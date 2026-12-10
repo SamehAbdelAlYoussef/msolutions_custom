@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form" model="ir.ui.view">
+        <field name="name">sale.order.form.inherit.sidi_sale_controls</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sales_orders_payment_follow.view_order_form_inherit_create_invoice_sp"/>
+        <field name="arch" type="xml">
+            <button id="create_invoice_direct" position="attributes">
+                <attribute name="invisible">invoice_status == 'invoiced' or not is_delivery_done</attribute>
+            </button>
+            <button id="create_invoice_direct" position="after">
+                <field name="is_delivery_done" invisible="1"/>
+            </button>
+        </field>
+    </record>
+</odoo>
