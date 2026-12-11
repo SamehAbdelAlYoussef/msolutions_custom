@@ -2475,3 +2475,96 @@ msgstr ""
 #: model:crm.stage,name:ai_leadgen.crm_stage_commented
 msgid "تم التعليق"
 msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.res_config_settings_view_form
+msgid ""
+"A new request gets its reply planned 3 to 8 minutes after the post was read:"
+" service requests first, questions when the daily maximum allows. No reply "
+"is posted between 01:00 and 07:00 Cairo time."
+msgstr ""
+
+#. module: ai_leadgen
+#: model:ir.model.fields,help:ai_leadgen.field_res_config_settings__ai_leadgen_auto_comment_enabled
+msgid ""
+"Every new request from a Facebook group gets its reply planned 3 to 8 "
+"minutes after the post was read. Off: replies are only written, and you plan"
+" each one from the lead."
+msgstr ""
+
+#. module: ai_leadgen
+#: model:ir.model.fields,field_description:ai_leadgen.field_crm_lead__fb_comment_image
+msgid "Reply Picture"
+msgstr ""
+
+#. module: ai_leadgen
+#: model:ir.model.fields,help:ai_leadgen.field_crm_lead__fb_comment_image
+msgid ""
+"The picture posted with the reply. Download it to post the reply by hand."
+msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Ready to copy"
+msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Reply text"
+msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Approve and post"
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "Post the reply by hand"
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid ""
+"A request was found but its reply was not posted automatically (%s). Copy "
+"the reply and its picture from the AI Lead Gen tab."
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "waiting for your approval"
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "Somebody answered your reply"
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid ""
+"A reply came under your comment. Answer it while the conversation is warm."
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid ""
+"Your reply is no longer under the post: the group or the author removed it."
+msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Download picture"
+msgstr ""
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "This reply has no picture."
+msgstr ""
