@@ -6,3 +6,5 @@ from . import saas_backup_job
 from . import saas_backup_download
 from . import saas_tenant
 from . import ir_module_module
+from . import saas_backup_restore
+from . import saas_tenant_metric

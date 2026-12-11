@@ -85,6 +85,7 @@ PY
     case "$SRC" in
       nightly)  LSQL="$LOCAL_DIR/$DATE/$TENANT.sql"; LFS="$LOCAL_DIR/$DATE/$TENANT.filestore.tar.gz" ;;
       pre_drop) base="${REF#predrop-}"; LSQL="$PREDROP/$base.sql"; LFS="$PREDROP/$base.filestore.tar.gz" ;;
+      pre_update) base="${REF#preupdate-}"; d="$(ls -1d /opt/backups/preupdate/*/ 2>/dev/null | while read -r x; do [ -f "$x$base.sql" ] && echo "$x"; done | tail -1)"; [ -n "$d" ] && { LSQL="$d$base.sql"; LFS="$d$base.filestore.tar.gz"; } ;;
       manual)   : ;;   # local copy was deleted after upload -> restic only
     esac
 
@@ -98,6 +99,7 @@ PY
       case "$SRC" in
         nightly)  inc=(--include "*/$TENANT.sql" --include "*/$TENANT.filestore.tar.gz") ;;
         pre_drop) inc=(--include "*${base}*") ;;
+        pre_update) inc=(--include "*${REF#preupdate-}*") ;;
         *)        inc=(--include "*${TENANT}_*") ;;
       esac
       if restic_run restore "$SNAP" --target "$tmp" "${inc[@]}" >/tmp/rest.$ID.log 2>&1; then

@@ -2,6 +2,7 @@ import json
 import logging
 import os
 import zipfile
+from urllib.parse import quote
 
 import werkzeug.wrappers
 
@@ -81,6 +82,17 @@ class SaasBackupDownloadController(Controller):
     def _rec(self, token):
         return request.env["saas.backup.download"]._by_token(token)
 
+    def _operator_ok(self, rec):
+        """Internal (operator) links need a logged-in SaaS Developer on top of the
+        token: a leaked link alone is not enough. Customer links (audience
+        'customer', handed to a terminated tenant who has no account on the
+        control plane) stay token-only, single-use and time-limited."""
+        if rec.audience != "internal":
+            return True
+        user = request.env.user
+        return bool(request.session.uid) and not user._is_public() and \
+            user.has_group("msolutions_saas.group_saas_developer")
+
     def _valid(self, rec):
         return bool(rec) and rec.state != "expired" and not (
             rec.expires_at and rec.expires_at < fields.Datetime.now())
@@ -92,6 +104,9 @@ class SaasBackupDownloadController(Controller):
         rec = self._rec(token)
         if not self._valid(rec):
             return request.make_response(_PAGE_GONE, [("Content-Type", "text/html")])
+        if not self._operator_ok(rec):
+            return request.redirect("/web/login?redirect=%s" % quote(
+                "/saas/backup/download/%s" % token))
         rec._activate()            # dormant customer link -> begin regeneration
         html = _PAGE_TMPL % {
             "tenant": _esc(rec.tenant_name),
@@ -108,7 +123,7 @@ class SaasBackupDownloadController(Controller):
            methods=["GET"], csrf=False, sitemap=False)
     def status(self, token, **kw):
         rec = self._rec(token)
-        if not rec:
+        if not rec or not self._operator_ok(rec):
             return request.make_response(json.dumps({"state": "expired"}),
                                          [("Content-Type", "application/json")])
         return request.make_response(json.dumps(rec._status_dict()),
@@ -119,7 +134,7 @@ class SaasBackupDownloadController(Controller):
            methods=["GET"], csrf=False, sitemap=False)
     def stream(self, token, **kw):
         rec = self._rec(token)
-        if not self._valid(rec) or rec.state != "ready":
+        if not self._valid(rec) or rec.state != "ready" or not self._operator_ok(rec):
             return request.not_found()
         if not rec._claim_for_stream():        # atomic ready->streaming, single use
             return request.not_found()

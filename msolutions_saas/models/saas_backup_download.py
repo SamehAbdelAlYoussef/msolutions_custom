@@ -308,7 +308,8 @@ class SaasBackupDownload(models.Model):
         if not os.path.isdir(result_dir):
             return
         for fn in sorted(os.listdir(result_dir)):
-            if not fn.endswith(".json"):
+            # r<id>.json markers belong to saas.backup.restore (same host runner)
+            if not fn.endswith(".json") or fn.startswith("r"):
                 continue
             try:
                 with open(os.path.join(result_dir, fn)) as fh:

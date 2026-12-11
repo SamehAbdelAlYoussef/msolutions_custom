@@ -1,6 +1,6 @@
 {
     'name': 'SaaS dbfilter patch',
-    'version': '19.0.1.0.0',
+    'version': '19.0.1.1.0',
     'category': 'Hidden',
     'summary': 'Enumerate tenant databases by CONNECT privilege, not ownership',
     'description': """

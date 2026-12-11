@@ -3,7 +3,8 @@ import logging
 import os
 
 import odoo
-from odoo import api, fields, models
+from odoo import _, api, fields, models
+from odoo.exceptions import UserError
 
 _logger = logging.getLogger(__name__)
 
@@ -36,8 +37,44 @@ class SaasBackup(models.Model):
     tenant_name = fields.Char(required=True, index=True)
     backup_date = fields.Datetime(required=True, index=True)
     source = fields.Selection(
-        [("nightly", "Nightly"), ("manual", "Manual"), ("pre_drop", "Pre-drop safety")],
+        [("nightly", "Nightly"), ("manual", "Manual"), ("pre_drop", "Pre-drop safety"),
+         ("pre_update", "Before update")],
         required=True, default="nightly")
+
+    # ---- Odoo.sh-style presentation (manifest keys, all optional) ----------
+    # The host manifest may carry these keys; older entries without them keep
+    # working with the fallbacks below (see BACKUP_MANIFEST.md).
+    backup_type = fields.Selection(
+        [("daily", "Automatic daily backup"),
+         ("daily_remote", "Automatic daily backup (remote)"),
+         ("pre_update", "Automatic backup before Update"),
+         ("manual", "Manual backup"),
+         ("pre_drop", "Safety backup before drop")],
+        string="Comment", default="daily")
+    branch = fields.Char(default="main")
+    odoo_version = fields.Char("Version")
+    git_sha = fields.Char("Revision")
+    git_sha_short = fields.Char("Rev.", compute="_compute_git_sha_short")
+    comment = fields.Char("Note")
+    deployment_ref = fields.Char("Deployment")
+    checksum_db = fields.Char("DB checksum (sha256)")
+    checksum_fs = fields.Char("Filestore checksum (sha256)")
+    local_available = fields.Boolean(
+        "On local disk",
+        help="The dump is still on the server's local disk and can be downloaded "
+             "directly. Remote-only backups (B2) are restored instead, like Odoo.sh.")
+    # Owned by the module (set by the Verify / Restore pipeline), never by the
+    # manifest sync -- a backup that was taken is not a backup that restores.
+    verify_state = fields.Selection(
+        [("unverified", "Unverified"), ("verifying", "Verifying"),
+         ("verified", "Verified"), ("failed", "Verification failed")],
+        string="Verification", default="unverified", required=True, readonly=True)
+    verified_at = fields.Datetime(readonly=True)
+    verify_message = fields.Char(readonly=True)
+    status = fields.Selection(
+        [("completed", "Completed")], default="completed", readonly=True,
+        help="A registry row only exists for a backup the host finished. Running "
+             "and failed backups are the Backup Jobs listed above the table.")
 
     # Float, not Integer: a large tenant dump easily exceeds the 2 GB int range.
     db_bytes = fields.Float("Database Size (bytes)")
@@ -66,6 +103,11 @@ class SaasBackup(models.Model):
             rec.size_bytes = total
             rec.size_display = self._human(total)
 
+    @api.depends("git_sha")
+    def _compute_git_sha_short(self):
+        for rec in self:
+            rec.git_sha_short = (rec.git_sha or "")[:8]
+
     @staticmethod
     def _human(n):
         n = float(n or 0)
@@ -82,6 +124,62 @@ class SaasBackup(models.Model):
     # writes backup_manifest.json into the data_dir; we just read it. If it is
     # missing or stale, the resulting empty/old list is itself the alarm.
     # ------------------------------------------------------------------
+
+    SOURCES = ("nightly", "manual", "pre_drop", "pre_update")
+    TYPES = ("daily", "daily_remote", "pre_update", "manual", "pre_drop")
+
+    @api.model
+    def _type_for(self, declared, source, local):
+        """The Odoo.sh 'Comment' badge: the manifest's own backup_type when it
+        sends a valid one, else derived from the source and where the file is."""
+        if declared in self.TYPES:
+            return declared
+        if source == "nightly":
+            return "daily" if local else "daily_remote"
+        return {"manual": "manual", "pre_drop": "pre_drop",
+                "pre_update": "pre_update"}.get(source, "daily")
+
+    # ------------------------------------------------------------------
+    # Row actions (Odoo.sh-style tab on the tenant form)
+    # ------------------------------------------------------------------
+    def _tenant(self):
+        self.ensure_one()
+        tenant = self.tenant_id or self.env["saas.tenant"].search(
+            [("name", "=", self.tenant_name)], limit=1)
+        if not tenant:
+            raise UserError(_("The customer of this backup no longer exists."))
+        return tenant
+
+    def _open_wizard(self, model, title):
+        self.env["saas.tenant"]._check_developer_group()
+        self.ensure_one()
+        return {
+            "type": "ir.actions.act_window", "name": title, "res_model": model,
+            "view_mode": "form", "target": "new",
+            "context": {"default_backup_id": self.id},
+        }
+
+    def action_download(self):
+        return self._open_wizard("saas.backup.download.wizard", _("Download backup"))
+
+    def action_download_remote(self):
+        self.env["saas.tenant"]._check_developer_group()
+        raise UserError(_(
+            "This backup is only on remote storage (B2). Like Odoo.sh, remote "
+            "backups are not downloaded directly: restore it into a new database "
+            "first, or download a backup that is still on the server."))
+
+    def action_restore(self):
+        return self._open_wizard("saas.backup.restore.wizard", _("Restore backup"))
+
+    def action_verify(self):
+        """Restore this backup into a throw-away database, check it, drop it."""
+        self.env["saas.tenant"]._check_developer_group()
+        self.env["saas.tenant"]._assert_control_plane()
+        self.ensure_one()
+        op = self.env["saas.backup.restore"]._queue(self, kind="verify")
+        return op._notify(_("Verification queued: the backup is restored into a "
+                            "temporary database, checked, then dropped."))
 
     @api.model
     def _manifest_path(self):
@@ -119,12 +217,29 @@ class SaasBackup(models.Model):
             if not (name and date and key):
                 continue
             seen.add(key)
+            source = e.get("source") or "nightly"
+            if source not in self.SOURCES:
+                source = "nightly"
+            # nightly / pre_drop entries come from the host's LOCAL disk scan;
+            # manual ones are B2-only (the staged dump is deleted after upload).
+            # An explicit local_available key always wins.
+            local = (bool(e["local_available"]) if "local_available" in e
+                     else source in ("nightly", "pre_drop") or bool(e.get("local_path")))
             vals = {
                 "ref_key": key,
                 "tenant_name": name,
                 "tenant_id": tenant_ids.get(name),
                 "backup_date": date,
-                "source": e.get("source") or "nightly",
+                "source": source,
+                "backup_type": self._type_for(e.get("backup_type"), source, local),
+                "branch": e.get("branch") or "main",
+                "odoo_version": e.get("odoo_version") or odoo.release.major_version,
+                "git_sha": e.get("git_sha") or False,
+                "comment": e.get("comment") or False,
+                "deployment_ref": e.get("deployment_ref") or False,
+                "checksum_db": e.get("checksum_db") or False,
+                "checksum_fs": e.get("checksum_fs") or False,
+                "local_available": local,
                 "db_bytes": e.get("db_bytes") or 0.0,
                 "fs_bytes": e.get("fs_bytes") or 0.0,
                 "has_filestore": bool(e.get("has_filestore")),

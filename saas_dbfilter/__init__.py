@@ -25,6 +25,10 @@ def _list_dbs_by_connect(force=False):
                 "select datname from pg_database "
                 "where has_database_privilege(current_user, datname, 'CONNECT') "
                 "and not datistemplate and datallowconn and datname not in %s "
+                # quarantine: restore / verification work databases (vfy_*, rst_*)
+                # are invisible to Odoo -- no cron, no web access -- until the
+                # control plane has neutralized and renamed them.
+                "and datname !~ '^(vfy|rst)_' "
                 "order by datname", (templates_list,))
             return [name for (name,) in cr.fetchall()]
         except Exception:

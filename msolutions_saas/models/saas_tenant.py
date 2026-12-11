@@ -225,6 +225,9 @@ class SaasTenant(models.Model):
 
     # ---- Backups (read-only registry; populated from the host manifest) ----
     backup_ids = fields.One2many("saas.backup", "tenant_id", string="Backups")
+    backup_job_ids = fields.One2many("saas.backup.job", "tenant_id", string="Backup Jobs")
+    restore_ids = fields.One2many("saas.backup.restore", "tenant_id", string="Restore history")
+    metric_count = fields.Integer(compute="_compute_metric_count")
     backup_count = fields.Integer(compute="_compute_backup_state")
     last_backup_date = fields.Datetime(compute="_compute_backup_state")
     # Stored so the list can be FILTERED on stale/failed (a non-stored computed
@@ -628,6 +631,39 @@ class SaasTenant(models.Model):
             tenant._log("backup_queued")
         self._trigger_backup_cron()
         return created.ids
+
+    def _compute_metric_count(self):
+        Metric = self.env["saas.tenant.metric"]
+        counts = dict(Metric._read_group([("tenant_id", "in", self.ids)],
+                                         ["tenant_id"], ["__count"]))
+        for tenant in self:
+            tenant.metric_count = counts.get(tenant, 0)
+
+    def action_create_backup(self):
+        """Odoo.sh 'Create Backup' button: queue a manual off-site backup."""
+        self.action_backup_now()
+        return {"type": "ir.actions.client", "tag": "display_notification",
+                "params": {"title": _("Backups"), "type": "info",
+                           "message": _("Backup queued. It appears in the list when "
+                                        "the server has uploaded it."),
+                           "next": {"type": "ir.actions.client", "tag": "soft_reload"}}}
+
+    def action_import_database(self):
+        self._check_developer_group()
+        self.ensure_one()
+        return {"type": "ir.actions.act_window", "name": _("Import Database"),
+                "res_model": "saas.backup.import.wizard", "view_mode": "form",
+                "target": "new", "context": {"default_tenant_id": self.id}}
+
+    def action_open_activity(self):
+        self._check_developer_group()
+        self.ensure_one()
+        action = self.env["ir.actions.act_window"]._for_xml_id(
+            "msolutions_saas.action_saas_tenant_metric")
+        action["domain"] = [("tenant_id", "=", self.id)]
+        action["context"] = {"default_tenant_id": self.id}
+        action["name"] = _("Activity of %s", self.name)
+        return action
 
     def _downloadable_backups(self):
         """Existing backups for this tenant, newest first, for the download

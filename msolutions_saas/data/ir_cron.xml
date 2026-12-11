@@ -122,5 +122,28 @@
             <field name="interval_type">minutes</field>
             <field name="active" eval="True"/>
         </record>
+
+        <!-- Restore / verify / import: ask the host to stage a backup, then load
+             it into a NEW database and verify it. Triggered on demand. -->
+        <record id="cron_process_restores" model="ir.cron">
+            <field name="name">SaaS: process restores and verifications</field>
+            <field name="model_id" ref="model_saas_backup_restore"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_tick()</field>
+            <field name="interval_number">1</field>
+            <field name="interval_type">minutes</field>
+            <field name="active" eval="True"/>
+        </record>
+
+        <!-- Tenant activity: one DB sample for all tenants + host web traffic. -->
+        <record id="cron_collect_metrics" model="ir.cron">
+            <field name="name">SaaS: collect tenant activity</field>
+            <field name="model_id" ref="model_saas_tenant_metric"/>
+            <field name="state">code</field>
+            <field name="code">model._cron_collect()</field>
+            <field name="interval_number">5</field>
+            <field name="interval_type">minutes</field>
+            <field name="active" eval="True"/>
+        </record>
     </data>
 </odoo>

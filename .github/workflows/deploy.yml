@@ -18,8 +18,24 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key:      ${{ secrets.SSH_PRIVATE_KEY }}
           port:     22
+          command_timeout: 45m
           script: |
+            set -e
             cd /opt/odoo/msolutions_custom
-            git pull origin main
+            git fetch -q origin main
+            CUR=$(git rev-parse HEAD); NEW=$(git rev-parse origin/main)
+            echo "deploy $CUR -> $NEW"
+            # 1. Mandatory pre-deployment backup: dump + filestore + checksums +
+            #    restore test + B2 upload of the control DB and every active
+            #    customer. If it fails, NOTHING is changed on the server.
+            if ! /opt/scripts/predeploy_backup.sh "$CUR" "gh-${{ github.run_id }} -> ${NEW:0:12}"; then
+              echo "::error::Pre-deployment backup failed: deployment ABORTED, server unchanged"
+              exit 1
+            fi
+            # 2. New code, then restart every Odoo service (nginx re-resolves the new IPs).
+            git merge -q --ff-only origin/main
             cd /opt/odoo
-            docker-compose restart odoo_web odoo_gevent odoo_worker
+            docker-compose restart odoo_web odoo_heavy odoo_gevent odoo_worker odoo_trial
+            # 3. Post-deployment verification; a failure marks this run red.
+            sleep 20
+            /opt/scripts/postdeploy_check.sh

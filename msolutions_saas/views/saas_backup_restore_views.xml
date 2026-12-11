@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Restore / verify / import history -->
+    <record id="view_saas_backup_restore_list" model="ir.ui.view">
+        <field name="name">saas.backup.restore.list</field>
+        <field name="model">saas.backup.restore</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" decoration-danger="state == 'failed'">
+                <field name="requested_at" string="Requested (UTC)"/>
+                <field name="tenant_name" string="Customer"/>
+                <field name="kind"/>
+                <field name="backup_date" string="Backup"/>
+                <field name="target_db"/>
+                <field name="state" widget="badge"
+                       decoration-success="state == 'done'"
+                       decoration-danger="state == 'failed'"
+                       decoration-info="state not in ('done', 'failed')"/>
+                <field name="smoke_ok" string="Checks"/>
+                <field name="started_at" optional="hide"/>
+                <field name="finished_at" optional="show"/>
+                <field name="requested_by" optional="show"/>
+                <field name="message" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_saas_backup_restore_form" model="ir.ui.view">
+        <field name="name">saas.backup.restore.form</field>
+        <field name="model">saas.backup.restore</field>
+        <field name="arch" type="xml">
+            <form create="0" edit="0">
+                <header>
+                    <field name="state" widget="statusbar"
+                           statusbar_visible="queued,staging,loading,verifying,done"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group string="Operation">
+                            <field name="kind"/>
+                            <field name="tenant_name" string="Customer"/>
+                            <field name="backup_ref"/>
+                            <field name="backup_date"/>
+                            <field name="target_db"/>
+                            <field name="reason"/>
+                        </group>
+                        <group string="Timing">
+                            <field name="requested_by"/>
+                            <field name="requested_at"/>
+                            <field name="started_at"/>
+                            <field name="finished_at"/>
+                        </group>
+                        <group string="Verification">
+                            <field name="smoke_ok"/>
+                            <field name="sql_errors"/>
+                            <field name="table_count"/>
+                            <field name="module_count"/>
+                            <field name="user_count"/>
+                            <field name="attachment_count"/>
+                            <field name="fs_file_count"/>
+                        </group>
+                    </group>
+                    <field name="message" readonly="1"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_saas_backup_restore_search" model="ir.ui.view">
+        <field name="name">saas.backup.restore.search</field>
+        <field name="model">saas.backup.restore</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="tenant_name"/>
+                <field name="target_db"/>
+                <filter name="failed" string="Failed" domain="[('state', '=', 'failed')]"/>
+                <filter name="running" string="In progress"
+                        domain="[('state', 'not in', ('done', 'failed'))]"/>
+                <group>
+                    <filter name="by_kind" string="Type" context="{'group_by': 'kind'}"/>
+                    <filter name="by_tenant" string="Customer" context="{'group_by': 'tenant_name'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_saas_backup_restore" model="ir.actions.act_window">
+        <field name="name">Restore History</field>
+        <field name="res_model">saas.backup.restore</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_saas_backup_restores" name="Restore History" sequence="45"
+              parent="menu_saas_configuration" action="action_saas_backup_restore"/>
+
+    <!-- Wizards -->
+    <record id="view_saas_backup_restore_wizard_form" model="ir.ui.view">
+        <field name="name">saas.backup.restore.wizard.form</field>
+        <field name="model">saas.backup.restore.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Restore backup">
+                <group>
+                    <group string="Backup">
+                        <field name="backup_id" invisible="1"/>
+                        <field name="tenant_name" string="Database"/>
+                        <field name="backup_date" string="Time (UTC)"/>
+                        <field name="odoo_version" string="Version"/>
+                        <field name="git_sha" string="Revision" class="font-monospace"/>
+                        <field name="size_display" string="Size"/>
+                        <field name="has_filestore" string="Includes filestore"/>
+                        <field name="verify_state" widget="badge"/>
+                    </group>
+                    <group string="Destination">
+                        <field name="mode" widget="radio"/>
+                        <field name="target_db" invisible="mode != 'new'" required="mode == 'new'"/>
+                        <field name="include_filestore" invisible="mode != 'new'"/>
+                        <field name="confirm_text" invisible="mode != 'new'" placeholder="RESTORE"/>
+                        <field name="prod_confirm_name" invisible="mode != 'prod'"
+                               placeholder="customer name"/>
+                        <field name="reason" required="mode == 'prod'"
+                               placeholder="Why is this restore needed?"/>
+                    </group>
+                </group>
+                <div class="alert alert-info" role="status" invisible="mode != 'new'">
+                    The backup and its filestore are restored into a <b>new</b> database.
+                    The customer's live database is not touched. The result is shown only
+                    after the restored database has been checked (tables, modules, users,
+                    attachments vs filestore).
+                </div>
+                <div class="alert alert-danger" role="alert" invisible="mode != 'prod'">
+                    <b>This replaces the customer's live database.</b> The server first takes
+                    a fresh backup of the current database and filestore, puts the customer
+                    in maintenance, restores, verifies, and only then switches traffic.
+                    Data entered after the backup time is lost from the live system (it stays
+                    in the fresh backup). The request is executed by the server; Odoo shows
+                    "Succeeded" only when the server confirms it.
+                </div>
+                <footer>
+                    <button name="action_confirm" type="object" string="Restore" class="btn-primary"
+                            invisible="mode != 'new'"/>
+                    <button name="action_confirm" type="object" string="Request production restore"
+                            class="btn-danger" invisible="mode != 'prod'"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_saas_backup_import_wizard_form" model="ir.ui.view">
+        <field name="name">saas.backup.import.wizard.form</field>
+        <field name="model">saas.backup.import.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Import Database">
+                <group>
+                    <field name="tenant_id" invisible="not tenant_id"/>
+                    <field name="upload" filename="filename"/>
+                    <field name="filename" invisible="1"/>
+                    <field name="target_db"/>
+                    <field name="reason"/>
+                    <field name="max_mb" string="Size limit (MB)" readonly="1"/>
+                </group>
+                <div class="alert alert-info" role="status">
+                    Accepted: an Odoo backup <code>.zip</code> (dump.sql + filestore/ +
+                    manifest.json), a plain <code>.sql</code> dump or a pg_dump custom-format
+                    <code>.dump</code>. The file is always imported into a <b>new</b> database;
+                    no existing database is replaced. Format, Odoo version, name conflicts and
+                    attachments vs filestore are checked.
+                </div>
+                <footer>
+                    <button name="action_import" type="object" string="Import" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_saas_backup_download_wizard_form" model="ir.ui.view">
+        <field name="name">saas.backup.download.wizard.form</field>
+        <field name="model">saas.backup.download.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Download backup">
+                <group>
+                    <field name="backup_id" invisible="1"/>
+                    <field name="tenant_name" string="Database"/>
+                    <field name="backup_date" string="Time (UTC)"/>
+                    <field name="size_display" string="Size"/>
+                    <field name="reason" placeholder="Why is this download needed? (logged)"/>
+                </group>
+                <div class="text-muted">
+                    A single-use link valid for 1 hour opens in a new tab. You must be logged in
+                    as a SaaS Developer to use it. The download is logged under Data Exports.
+                </div>
+                <footer>
+                    <button name="action_download" type="object" string="Download" class="btn-primary"/>
+                    <button string="Cancel" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+</odoo>

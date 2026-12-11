@@ -71,6 +71,12 @@
                     <field name="ever_active" invisible="1"/>
                 </header>
                 <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_activity" type="object" class="oe_stat_button"
+                                icon="fa-line-chart" invisible="state != 'active'">
+                            <field name="metric_count" widget="statinfo" string="Activity"/>
+                        </button>
+                    </div>
                     <div class="oe_title">
                         <label for="name"/>
                         <h1><field name="name" placeholder="acme"
@@ -124,24 +130,87 @@
                                 by default for every new customer.
                             </div>
                         </page>
-                        <page string="Backups" name="backups" invisible="not is_active_customer">
-                            <group>
-                                <group>
-                                    <field name="backup_state"/>
-                                    <field name="last_backup_date"/>
-                                    <field name="backup_count"/>
-                                </group>
-                            </group>
+                        <!-- Odoo.sh-style Backups tab: one place for backups,
+                             restore, download and import. -->
+                        <page string="Backups" name="backups" invisible="state != 'active'">
+                            <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                                <span class="me-auto text-muted">
+                                    Backup <field name="backup_state" class="d-inline" readonly="1"/> ·
+                                    last <field name="last_backup_date" class="d-inline" readonly="1"/>
+                                </span>
+                                <button name="action_create_backup" type="object" string="Create Backup"
+                                        class="btn-secondary" icon="fa-cloud-upload"
+                                        invisible="not is_active_customer"/>
+                                <button name="action_import_database" type="object" string="Import Database"
+                                        class="btn-primary" icon="fa-upload"/>
+                            </div>
+                            <div class="alert alert-info py-2" role="status"
+                                 invisible="is_active_customer">
+                                Demo customers are not backed up. Move the customer to Active to enable backups.
+                            </div>
+                            <field name="backup_job_ids" nolabel="1" readonly="1"
+                                   invisible="not backup_job_ids">
+                                <list create="0" edit="0" delete="0" limit="3"
+                                      decoration-danger="state == 'failed'"
+                                      decoration-info="state in ('queued', 'running', 'uploading')">
+                                    <field name="requested_at" string="Requested (UTC)"/>
+                                    <field name="state" widget="badge" string="Backup status"
+                                           decoration-success="state == 'done'"
+                                           decoration-danger="state == 'failed'"
+                                           decoration-info="state in ('queued', 'running', 'uploading')"/>
+                                    <field name="requested_by" optional="show"/>
+                                    <field name="message" optional="show"/>
+                                </list>
+                            </field>
                             <field name="backup_ids" nolabel="1" readonly="1">
-                                <list create="0" edit="0" delete="0"
-                                      decoration-muted="not reached_b2">
-                                    <field name="backup_date"/>
-                                    <field name="source"/>
-                                    <field name="size_display"/>
-                                    <field name="has_filestore" string="Filestore"/>
-                                    <field name="reached_b2" string="Off-site"/>
-                                    <field name="restic_repo" optional="show"/>
-                                    <field name="restic_snapshot_id" optional="hide"/>
+                                <list create="0" edit="0" delete="0" class="o_ms_backups">
+                                    <field name="backup_date" string="Time (UTC)"/>
+                                    <field name="tenant_name" string="Database name"/>
+                                    <field name="branch"/>
+                                    <field name="odoo_version" string="Version"/>
+                                    <field name="backup_type" string="Comment" widget="badge"
+                                           decoration-info="backup_type == 'daily'"
+                                           decoration-success="backup_type == 'pre_update'"
+                                           decoration-warning="backup_type == 'pre_drop'"
+                                           decoration-primary="backup_type == 'manual'"
+                                           decoration-muted="backup_type == 'daily_remote'"/>
+                                    <field name="git_sha_short" string="Revision" class="font-monospace text-info"/>
+                                    <field name="size_display" string="Size"/>
+                                    <field name="verify_state" string="Verification" widget="badge"
+                                           decoration-success="verify_state == 'verified'"
+                                           decoration-danger="verify_state == 'failed'"
+                                           decoration-info="verify_state == 'verifying'"
+                                           decoration-muted="verify_state == 'unverified'"/>
+                                    <field name="status" string="Status" widget="badge"
+                                           decoration-success="status == 'completed'"/>
+                                    <field name="reached_b2" string="Off-site" optional="hide"/>
+                                    <field name="local_available" column_invisible="1"/>
+                                    <button name="action_download" type="object" icon="fa-download"
+                                            title="Download" invisible="not local_available"/>
+                                    <button name="action_download_remote" type="object" icon="fa-download"
+                                            title="Remote only: restore it instead" class="opacity-25"
+                                            invisible="local_available"/>
+                                    <button name="action_restore" type="object" icon="fa-undo" title="Restore"/>
+                                    <button name="action_verify" type="object" icon="fa-check-square-o"
+                                            title="Verify (restore into a temporary database and check)"
+                                            invisible="verify_state == 'verifying'"/>
+                                </list>
+                            </field>
+                            <separator string="Restore history" invisible="not restore_ids"/>
+                            <field name="restore_ids" nolabel="1" readonly="1" invisible="not restore_ids">
+                                <list create="0" edit="0" delete="0" limit="10"
+                                      decoration-danger="state == 'failed'">
+                                    <field name="requested_at" string="Requested (UTC)"/>
+                                    <field name="kind"/>
+                                    <field name="backup_date" string="Backup"/>
+                                    <field name="target_db"/>
+                                    <field name="state" widget="badge"
+                                           decoration-success="state == 'done'"
+                                           decoration-danger="state == 'failed'"
+                                           decoration-info="state not in ('done', 'failed')"/>
+                                    <field name="smoke_ok" string="Checks" optional="show"/>
+                                    <field name="requested_by" optional="show"/>
+                                    <field name="message" optional="show"/>
                                 </list>
                             </field>
                         </page>

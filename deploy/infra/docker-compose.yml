@@ -11,6 +11,21 @@ services:
       - "127.0.0.1:8069:8069"
     restart: always
 
+  # Heavy pool: reports, exports, xlsx. Same image/addons/filestore/databases as
+  # odoo_web; nginx routes ^/report/, ^/web/export/ here so long requests never
+  # occupy the interactive workers. Config: config/odoo-heavy.conf.
+  odoo_heavy:
+    image: odoo:19
+    container_name: odoo_heavy
+    volumes:
+      - ./msolutions_custom:/mnt/msolutions_custom
+      - ./config/odoo-heavy.conf:/etc/odoo/odoo.conf:ro
+      - ./filestore:/var/lib/odoo
+      - ./logs/odoo:/var/log/odoo
+    mem_limit: 8g
+    cpus: 3.0
+    restart: always
+
   # Free-trial customers (website signups, 15 days). Same image/addons/filestore
   # and the same databases as odoo_web -- only the resources differ. nginx routes
   # a tenant here while it is on trial and to odoo_web once it is promoted to
@@ -65,6 +80,7 @@ services:
       - "443:443"
     depends_on:
       - odoo_web
+      - odoo_heavy
       - odoo_trial
       - odoo_gevent
       - odoo_worker
