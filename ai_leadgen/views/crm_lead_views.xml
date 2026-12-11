@@ -31,6 +31,9 @@
                         <field name="fb_comment_draft" string="Reply text" widget="CopyClipboardText" readonly="1"/>
                         <field name="fb_comment_image" widget="image" options="{'size': [360, 360]}" invisible="not fb_comment_image"/>
                     </group>
+                    <div invisible="not fb_comment_image" class="mb-3">
+                        <button name="action_fb_comment_download_image" type="object" class="btn-secondary" icon="fa-download" string="Download picture"/>
+                    </div>
                     <div invisible="not fb_post_url or fb_comment_status == 'posted'">
                         <button name="action_fb_comment_queue" type="object" class="btn-primary me-2" icon="fa-clock-o"
                                 string="Approve and post" invisible="fb_comment_status == 'queued'"/>

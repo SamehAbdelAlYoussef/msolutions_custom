@@ -76,6 +76,14 @@ class CrmLead(models.Model):
             lead.fb_comment_tier = 'high_lead'  # a reply asked for by hand is served first
         return True
 
+    def action_fb_comment_download_image(self):
+        """Download the reply's picture, to post the reply by hand."""
+        self.ensure_one()
+        if not self.fb_comment_image:
+            raise UserError(self.env._("This reply has no picture."))
+        return {'type': 'ir.actions.act_url', 'target': 'self',
+                'url': f'/web/content/crm.lead/{self.id}/fb_comment_image/reply-{self.id}.jpg?download=true'}
+
     def action_fb_comment_skip(self):
         self.filtered(lambda lead: lead.fb_comment_status != 'posted').write(
             {'fb_comment_status': 'skipped', 'fb_comment_error': self.env._("Skipped by %s", self.env.user.name)})

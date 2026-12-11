@@ -70,6 +70,9 @@ class TestAiLeadgenComments(BaseCommon):
         self.assertTrue(self.Lead.ai_leadgen_comment_followup(lead.id, 'answered'))
         self.assertEqual(lead.activity_ids.summary, "Somebody answered your reply")
         self.assertFalse(self.Lead.ai_leadgen_comment_followup(lead.id, 'liked'))
+        self.assertIn(f'/web/content/crm.lead/{lead.id}/fb_comment_image', lead.action_fb_comment_download_image()['url'])
+        with self.assertRaises(UserError):
+            self.lead(9).action_fb_comment_download_image()
 
     def test_skip(self):
         lead = self.lead(1, fb_comment_status='queued')

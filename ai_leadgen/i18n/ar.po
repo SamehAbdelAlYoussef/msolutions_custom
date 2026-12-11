@@ -2626,3 +2626,14 @@ msgstr "جالك رد تحت تعليقك. رد عليه دلوقتي والكل
 #: code:addons/ai_leadgen/models/crm_lead.py:0
 msgid "Your reply is no longer under the post: the group or the author removed it."
 msgstr "تعليقك مبقاش موجود تحت البوست: الجروب أو صاحب البوست مسحه."
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Download picture"
+msgstr "تنزيل الصورة"
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "This reply has no picture."
+msgstr "الرد ده مالوش صورة."

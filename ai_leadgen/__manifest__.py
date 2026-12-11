@@ -1,6 +1,6 @@
 {
     'name': 'AI Lead Gen',
-    'version': '19.0.1.2.0',
+    'version': '19.0.1.2.1',
     'category': 'Sales/CRM',
     'summary': 'Run the AI lead generation engine from CRM and review what it found',
     'description': """
