@@ -58,7 +58,7 @@
                     </block>
                     <block title="Replies on Facebook posts">
                         <setting string="Automatic replies"
-                                 help="A new request gets its reply planned 10 to 20 minutes after the post was read: service requests first, questions when the daily maximum allows. No reply is posted between 01:00 and 07:00 Cairo time.">
+                                 help="A new request gets its reply planned 3 to 8 minutes after the post was read: service requests first, questions when the daily maximum allows. No reply is posted between 01:00 and 07:00 Cairo time.">
                             <field name="ai_leadgen_auto_comment_enabled"/>
                             <div class="content-group">
                                 <div class="row mt8">

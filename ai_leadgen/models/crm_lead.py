@@ -12,7 +12,7 @@ COMMENT_STATES = [
     ('none', "Not planned"), ('queued', "Queued"), ('posted', "Posted"), ('skipped', "Skipped"), ('failed', "Failed"),
     ('paused_risk', "Paused (risk)"),
 ]
-COMMENT_DELAY_MINUTES = (10, 20)  # a reply is never instant and never late: a random moment in this window after the post was read
+COMMENT_DELAY_MINUTES = (3, 8)  # a reply is never instant and never late: a random moment in this window after the post was read
 REQUEUE_MAX_AGE_HOURS = 48  # after a pause, older posts are not worth a reply any more
 STATE_PARAM = 'ai_leadgen.comment_state'
 KILL_PARAM = 'ai_leadgen.comment_kill'
@@ -50,6 +50,9 @@ class CrmLead(models.Model):
     fb_comment_scheduled_at = fields.Datetime(string="Reply Planned At", copy=False)
     fb_comment_posted_at = fields.Datetime(string="Reply Posted At", copy=False)
     fb_comment_error = fields.Text(string="Reply Problem", copy=False)
+    fb_comment_image = fields.Image(
+        string="Reply Picture", copy=False, max_width=1080, max_height=1080,
+        help="The picture posted with the reply. Download it to post the reply by hand.")
 
     # -------------------------------------------------------------------------
     # ACTIONS
@@ -60,7 +63,7 @@ class CrmLead(models.Model):
         return fields.Datetime.now() + timedelta(seconds=random.randint(COMMENT_DELAY_MINUTES[0] * 60, COMMENT_DELAY_MINUTES[1] * 60))
 
     def action_fb_comment_queue(self):
-        """Plan (or plan again) the reply: the engine posts it at a random moment 10 to 20 minutes from now."""
+        """Plan (or plan again) the reply: the engine posts it at a random moment 3 to 8 minutes from now."""
         for lead in self:
             if not lead.fb_post_url or not (lead.fb_comment_draft or '').strip():
                 raise UserError(self.env._("A reply needs the post link and the reply text."))
@@ -142,6 +145,7 @@ class CrmLead(models.Model):
                                   ('fb_post_url', '!=', False)], order='fb_comment_scheduled_at, id')
         due = due.sorted(lambda lead: (lead.fb_comment_tier != 'high_lead', lead.fb_comment_scheduled_at, lead.id))[:limit]
         return [{'id': lead.id, 'url': lead.fb_post_url, 'text': lead.fb_comment_draft or '', 'tier': lead.fb_comment_tier or 'none',
+                 'image': lead.fb_comment_image.decode() if lead.fb_comment_image else '',
                  'scheduled_at': fields.Datetime.to_string(lead.fb_comment_scheduled_at),
                  'created_at': fields.Datetime.to_string(lead.create_date)} for lead in due]
 
@@ -161,10 +165,48 @@ class CrmLead(models.Model):
             if stage and lead.stage_id in self._ai_leadgen_early_stages():
                 vals['stage_id'] = stage.id
         lead.write(vals)
+        if status == 'skipped' and lead.fb_comment_tier == 'high_lead':
+            lead._ai_leadgen_manual_reply_todo()
         if status == 'posted':
             lead.message_post(body=Markup("<p><b>%s</b></p><p>%s</p><p><a href=\"%s\" target=\"_blank\">%s</a></p>") % (
                 self.env._("Reply posted on the Facebook post"), Markup("<br/>").join((lead.fb_comment_draft or '').splitlines()),
                 lead.fb_post_url or '#', lead.fb_post_url or ''))
+        return True
+
+    @api.model_create_multi
+    def create(self, vals_list):
+        leads = super().create(vals_list)
+        # A service request whose reply could not be planned automatically is never left behind: the salesperson gets a to-do.
+        leads.filtered(lambda lead: lead.fb_comment_tier == 'high_lead' and lead.fb_comment_draft
+                       and lead.fb_comment_status in ('none', 'skipped'))._ai_leadgen_manual_reply_todo()
+        return leads
+
+    def _ai_leadgen_manual_reply_todo(self):
+        """A to-do on the lead: the reply and its picture are ready to copy from the AI Lead Gen tab and to post by hand."""
+        for lead in self:
+            lead.activity_schedule(
+                'mail.mail_activity_data_todo', user_id=lead.user_id.id or self.env.ref('base.user_admin').id,
+                summary=self.env._("Post the reply by hand"),
+                note=Markup("<p>%s</p><p>%s</p>") % (
+                    self.env._("A request was found but its reply was not posted automatically (%s). Copy the reply and its picture from the AI Lead Gen tab.",
+                               lead.fb_comment_error or self.env._("waiting for your approval")),
+                    lead.fb_post_url or ''))
+
+    @api.model
+    def ai_leadgen_comment_followup(self, lead_id, event):
+        """What a later visit saw under one of our replies. answered: the author or somebody replied to it, call them now. removed: the reply is gone."""
+        self._ai_leadgen_check_engine()
+        lead = self.sudo().browse(int(lead_id)).exists()
+        if not lead or event not in ('answered', 'removed'):
+            return False
+        if event == 'answered':
+            lead.activity_schedule(
+                'mail.mail_activity_data_todo', user_id=lead.user_id.id or self.env.ref('base.user_admin').id,
+                summary=self.env._("Somebody answered your reply"),
+                note=Markup("<p>%s</p><p><a href=\"%s\" target=\"_blank\">%s</a></p>") % (
+                    self.env._("A reply came under your comment. Answer it while the conversation is warm."), lead.fb_post_url or '#', lead.fb_post_url or ''))
+        else:
+            lead.message_post(body=self.env._("Your reply is no longer under the post: the group or the author removed it."))
         return True
 
     @api.model

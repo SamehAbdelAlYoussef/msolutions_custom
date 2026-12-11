@@ -76,11 +76,11 @@ msgstr "توجد نافذة تسجيل دخول مفتوحة بالفعل لهذ
 #. module: ai_leadgen
 #: model_terms:ir.ui.view,arch_db:ai_leadgen.res_config_settings_view_form
 msgid ""
-"A new request gets its reply planned 10 to 20 minutes after the post was "
+"A new request gets its reply planned 3 to 8 minutes after the post was "
 "read: service requests first, questions when the daily maximum allows. No "
 "reply is posted between 01:00 and 07:00 Cairo time."
 msgstr ""
-"كل طلب جديد يُجدول الرد عليه بعد 10 إلى 20 دقيقة من قراءة المنشور: طلبات "
+"كل طلب جديد يُجدول الرد عليه بعد 3 إلى 8 دقائق من قراءة المنشور: طلبات "
 "الخدمات أولاً، ثم الأسئلة إذا سمح الحد الأقصى اليومي. لا يُنشر أي رد بين "
 "01:00 و07:00 بتوقيت القاهرة."
 
@@ -761,11 +761,11 @@ msgstr "عدد الأخطاء"
 #. module: ai_leadgen
 #: model:ir.model.fields,help:ai_leadgen.field_res_config_settings__ai_leadgen_auto_comment_enabled
 msgid ""
-"Every new request from a Facebook group gets its reply planned 10 to 20 "
+"Every new request from a Facebook group gets its reply planned 3 to 8 "
 "minutes after the post was read. Off: replies are only written, and you plan"
 " each one from the lead."
 msgstr ""
-"كل طلب جديد من مجموعة فيسبوك يُجدول الرد عليه بعد 10 إلى 20 دقيقة من قراءة "
+"كل طلب جديد من مجموعة فيسبوك يُجدول الرد عليه بعد 3 إلى 8 دقائق من قراءة "
 "المنشور. عند الإيقاف: تُكتب الردود فقط، وتجدول كل رد بنفسك من العميل "
 "المحتمل."
 
@@ -2565,3 +2565,64 @@ msgstr "أبداً"
 #: model:crm.stage,name:ai_leadgen.crm_stage_commented
 msgid "تم التعليق"
 msgstr "تم التعليق"
+
+#. module: ai_leadgen
+#: model:ir.model.fields,field_description:ai_leadgen.field_crm_lead__fb_comment_image
+msgid "Reply Picture"
+msgstr "صورة الرد"
+
+#. module: ai_leadgen
+#: model:ir.model.fields,help:ai_leadgen.field_crm_lead__fb_comment_image
+msgid "The picture posted with the reply. Download it to post the reply by hand."
+msgstr "الصورة اللي بتتنشر مع الرد. نزّلها لو هتنشر الرد بنفسك."
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Ready to copy"
+msgstr "جاهز للنسخ"
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Reply text"
+msgstr "نص الرد"
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Approve and post"
+msgstr "موافقة ونشر"
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "Post the reply by hand"
+msgstr "انشر الرد بنفسك"
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "A request was found but its reply was not posted automatically (%s). Copy the reply and its picture from the AI Lead Gen tab."
+msgstr "فيه طلب اتلقط بس الرد ما اتنشرش لوحده (%s). انسخ الرد والصورة من تبويب جلب العملاء بالذكاء الاصطناعي."
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "waiting for your approval"
+msgstr "مستني موافقتك"
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "Somebody answered your reply"
+msgstr "حد رد على تعليقك"
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "A reply came under your comment. Answer it while the conversation is warm."
+msgstr "جالك رد تحت تعليقك. رد عليه دلوقتي والكلام لسه سخن."
+
+#. module: ai_leadgen
+#. odoo-python
+#: code:addons/ai_leadgen/models/crm_lead.py:0
+msgid "Your reply is no longer under the post: the group or the author removed it."
+msgstr "تعليقك مبقاش موجود تحت البوست: الجروب أو صاحب البوست مسحه."

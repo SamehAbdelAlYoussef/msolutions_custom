@@ -27,9 +27,13 @@
                         <field name="fb_comment_error" invisible="not fb_comment_error"/>
                         <field name="fb_comment_draft" readonly="fb_comment_status == 'posted'"/>
                     </group>
+                    <group string="Ready to copy" invisible="not fb_comment_draft">
+                        <field name="fb_comment_draft" string="Reply text" widget="CopyClipboardText" readonly="1"/>
+                        <field name="fb_comment_image" widget="image" options="{'size': [360, 360]}" invisible="not fb_comment_image"/>
+                    </group>
                     <div invisible="not fb_post_url or fb_comment_status == 'posted'">
                         <button name="action_fb_comment_queue" type="object" class="btn-primary me-2" icon="fa-clock-o"
-                                string="Plan the reply" invisible="fb_comment_status == 'queued'"/>
+                                string="Approve and post" invisible="fb_comment_status == 'queued'"/>
                         <button name="action_fb_comment_queue" type="object" class="btn-secondary me-2" icon="fa-clock-o"
                                 string="Plan again" invisible="fb_comment_status != 'queued'"/>
                         <button name="action_fb_comment_skip" type="object" class="btn-secondary" icon="fa-ban"

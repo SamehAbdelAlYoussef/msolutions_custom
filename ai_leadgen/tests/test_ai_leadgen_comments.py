@@ -1,3 +1,4 @@
+import base64
 from datetime import timedelta
 
 from odoo import fields
@@ -32,13 +33,13 @@ class TestAiLeadgenComments(BaseCommon):
         leads.invalidate_recordset(['create_date'])
 
     # ------------------------------------------------------------------ planning
-    def test_plan_reply_lands_between_10_and_20_minutes(self):
+    def test_plan_reply_lands_between_3_and_8_minutes(self):
         lead = self.lead(1)
         before = fields.Datetime.now()
         lead.action_fb_comment_queue()
         self.assertEqual(lead.fb_comment_status, 'queued')
         delay = (lead.fb_comment_scheduled_at - before).total_seconds() / 60
-        self.assertTrue(10 <= delay <= 20.1, delay)
+        self.assertTrue(3 <= delay <= 8.1, delay)
 
     def test_plan_reply_needs_link_and_text(self):
         with self.assertRaises(UserError):
@@ -50,6 +51,25 @@ class TestAiLeadgenComments(BaseCommon):
         self.params.set_param('ai_leadgen.comment_kill', 'checkpoint')
         with self.assertRaises(UserError):
             self.lead(1).action_fb_comment_queue()
+
+    def test_a_request_not_posted_automatically_gets_a_to_do(self):
+        waiting = self.lead(1, fb_comment_status='none')
+        queued = self.lead(2, fb_comment_status='queued')
+        question = self.lead(3, fb_comment_status='none', fb_comment_tier='inquiry')
+        self.assertEqual(waiting.activity_ids.summary, "Post the reply by hand")
+        self.assertFalse(queued.activity_ids or question.activity_ids)
+        self.Lead.ai_leadgen_comment_result(queued.id, 'skipped', 'too late')
+        self.assertEqual(queued.activity_ids.summary, "Post the reply by hand")
+
+    def test_answered_reply_gets_a_to_do_and_the_queue_carries_the_picture(self):
+        jpeg = base64.b64encode(self.env['ir.binary']._placeholder())  # a real picture, as the engine sends one
+        lead = self.lead(1, fb_comment_status='queued', fb_comment_image=jpeg,
+                         fb_comment_scheduled_at=fields.Datetime.now() - timedelta(minutes=1))
+        item = next(i for i in self.Lead.ai_leadgen_comment_queue() if i['id'] == lead.id)
+        self.assertTrue(item['image'])
+        self.assertTrue(self.Lead.ai_leadgen_comment_followup(lead.id, 'answered'))
+        self.assertEqual(lead.activity_ids.summary, "Somebody answered your reply")
+        self.assertFalse(self.Lead.ai_leadgen_comment_followup(lead.id, 'liked'))
 
     def test_skip(self):
         lead = self.lead(1, fb_comment_status='queued')

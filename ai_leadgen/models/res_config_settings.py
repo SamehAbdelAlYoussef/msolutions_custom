@@ -77,7 +77,7 @@ class ResConfigSettings(models.TransientModel):
     # --- replies on Facebook posts ------------------------------------------------
     ai_leadgen_auto_comment_enabled = fields.Boolean(
         string="Reply Automatically", config_parameter='ai_leadgen.auto_comment_enabled',
-        help="Every new request from a Facebook group gets its reply planned 10 to 20 minutes after the post was read. "
+        help="Every new request from a Facebook group gets its reply planned 3 to 8 minutes after the post was read. "
              "Off: replies are only written, and you plan each one from the lead.")
     ai_leadgen_max_comments_per_day = fields.Integer(
         string="Replies per Day (maximum)", config_parameter='ai_leadgen.max_comments_per_day', default=10,
