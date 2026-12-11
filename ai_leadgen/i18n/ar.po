@@ -2655,6 +2655,7 @@ msgstr "افتح البوست"
 msgid "Copy the reply"
 msgstr "انسخ الرد"
 
+#. module: ai_leadgen
 #: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
 msgid "I commented by hand"
 msgstr "علّقت بنفسي"

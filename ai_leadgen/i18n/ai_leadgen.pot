@@ -2579,6 +2579,7 @@ msgstr ""
 msgid "Copy the reply"
 msgstr ""
 
+#. module: ai_leadgen
 #: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
 msgid "I commented by hand"
 msgstr ""
