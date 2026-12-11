@@ -2568,3 +2568,8 @@ msgstr ""
 #: code:addons/ai_leadgen/models/crm_lead.py:0
 msgid "This reply has no picture."
 msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Open the post"
+msgstr ""

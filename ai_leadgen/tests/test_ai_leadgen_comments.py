@@ -198,6 +198,15 @@ class TestAiLeadgenComments(BaseCommon):
         self.assertFalse((old_new | old_commented).exists())
         self.assertEqual((old_qualified | old_manual | recent).exists(), old_qualified | old_manual | recent)
 
+    def test_cleanup_keeps_a_commented_lead_two_days_after_the_comment(self):
+        now = fields.Datetime.now()
+        fresh_comment = self.lead(1, stage_id=self.commented.id, fb_comment_status='posted', fb_comment_posted_at=now - timedelta(days=1))
+        old_comment = self.lead(2, stage_id=self.commented.id, fb_comment_status='posted', fb_comment_posted_at=now - timedelta(days=3))
+        self.age(fresh_comment | old_comment, 5)
+        self.assertEqual(self.Lead._cron_ai_leadgen_cleanup(), 1)
+        self.assertTrue(fresh_comment.exists())
+        self.assertFalse(old_comment.exists())
+
     def test_cleanup_follows_the_setting(self):
         lead = self.lead(1)
         self.age(lead, 4)

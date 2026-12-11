@@ -12,6 +12,7 @@ COMMENT_STATES = [
     ('none', "Not planned"), ('queued', "Queued"), ('posted', "Posted"), ('skipped', "Skipped"), ('failed', "Failed"),
     ('paused_risk', "Paused (risk)"),
 ]
+COMMENT_KEEP_DAYS = 2  # a lead we commented on is kept this long after the comment, whatever its age
 COMMENT_DELAY_MINUTES = (3, 8)  # a reply is never instant and never late: a random moment in this window after the post was read
 REQUEUE_MAX_AGE_HOURS = 48  # after a pause, older posts are not worth a reply any more
 STATE_PARAM = 'ai_leadgen.comment_state'
@@ -261,13 +262,16 @@ class CrmLead(models.Model):
     @api.model
     def _cron_ai_leadgen_cleanup(self):
         """Delete the generated leads nobody picked up: older than the configured days and still in New or 'commented'.
+        A lead we commented on stays two more days after the comment, to catch the author's answer.
         A lead moved to any later stage is kept for good."""
         days = int(self.env['ir.config_parameter'].sudo().get_param('ai_leadgen.auto_delete_days') or 3)
         stages = self._ai_leadgen_early_stages()
         if days <= 0 or not stages:
             return 0
-        stale = self.sudo().search([('ai_score', '>', 0), ('stage_id', 'in', stages.ids),
-                                    ('create_date', '<', fields.Datetime.now() - timedelta(days=days))])
+        now = fields.Datetime.now()
+        stale = self.sudo().search([('ai_score', '>', 0), ('stage_id', 'in', stages.ids), ('create_date', '<', now - timedelta(days=days)),
+                                    '|', ('fb_comment_posted_at', '=', False),
+                                    ('fb_comment_posted_at', '<', now - timedelta(days=COMMENT_KEEP_DAYS))])
         count = len(stale)
         stale.unlink()
         return count
