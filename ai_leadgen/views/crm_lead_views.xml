@@ -19,7 +19,9 @@
                         <field name="fb_comment_posted_at" invisible="not fb_comment_posted_at"/>
                     </group>
                     <group invisible="not fb_comment_draft">
-                        <field name="fb_comment_draft" string="Reply text" widget="CopyClipboardText" readonly="1"/>
+                        <field name="fb_comment_draft" string="Reply text" readonly="1"/>
+                        <field name="fb_comment_draft" string="Copy the reply" widget="CopyClipboardButton" nolabel="1" colspan="2"
+                               class="o_ai_leadgen_copy"/>
                         <field name="fb_comment_image" widget="image" options="{'size': [300, 300]}" invisible="not fb_comment_image" readonly="1"/>
                     </group>
                     <div class="d-flex flex-wrap gap-2 mb-3">

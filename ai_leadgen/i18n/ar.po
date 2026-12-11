@@ -2642,3 +2642,8 @@ msgstr "الرد ده مالوش صورة."
 #: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
 msgid "Open the post"
 msgstr "افتح البوست"
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Copy the reply"
+msgstr "انسخ الرد"

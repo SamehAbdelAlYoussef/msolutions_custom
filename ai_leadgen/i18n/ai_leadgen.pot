@@ -2573,3 +2573,8 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
 msgid "Open the post"
 msgstr ""
+
+#. module: ai_leadgen
+#: model_terms:ir.ui.view,arch_db:ai_leadgen.crm_lead_view_form
+msgid "Copy the reply"
+msgstr ""
