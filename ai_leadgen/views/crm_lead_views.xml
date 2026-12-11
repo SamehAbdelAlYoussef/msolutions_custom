@@ -29,6 +29,8 @@
                                 string="Download picture" invisible="not fb_comment_image"/>
                         <button name="action_fb_comment_queue" type="object" class="btn-primary" icon="fa-check"
                                 string="Approve and post" invisible="not fb_post_url or fb_comment_status in ('posted', 'queued')"/>
+                        <button name="action_fb_comment_mark_posted" type="object" class="btn-secondary" icon="fa-comment"
+                                string="I commented by hand" invisible="not fb_post_url or fb_comment_status == 'posted'"/>
                         <button name="action_fb_comment_skip" type="object" class="btn-secondary" icon="fa-ban"
                                 string="Skip" invisible="not fb_post_url or fb_comment_status in ('posted', 'skipped')"/>
                     </div>

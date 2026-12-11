@@ -85,6 +85,17 @@ class CrmLead(models.Model):
         return {'type': 'ir.actions.act_url', 'target': 'self',
                 'url': f'/web/content/crm.lead/{self.id}/fb_comment_image/reply-{self.id}.jpg?download=true'}
 
+    def action_fb_comment_mark_posted(self):
+        """The reply was posted by hand: the lead moves to 'commented' and is deleted two days later like any commented lead."""
+        stage = self.env.ref('ai_leadgen.crm_stage_commented', raise_if_not_found=False)
+        early = self._ai_leadgen_early_stages()
+        for lead in self.filtered(lambda lead: lead.fb_comment_status != 'posted'):
+            vals = {'fb_comment_status': 'posted', 'fb_comment_posted_at': fields.Datetime.now(), 'fb_comment_error': False}
+            if stage and lead.stage_id in early:
+                vals['stage_id'] = stage.id
+            lead.write(vals)
+        return True
+
     def action_fb_comment_skip(self):
         self.filtered(lambda lead: lead.fb_comment_status != 'posted').write(
             {'fb_comment_status': 'skipped', 'fb_comment_error': self.env._("Skipped by %s", self.env.user.name)})
@@ -261,16 +272,15 @@ class CrmLead(models.Model):
 
     @api.model
     def _cron_ai_leadgen_cleanup(self):
-        """Delete the generated leads nobody picked up: older than the configured days and still in New or 'commented'.
-        A lead we commented on stays two more days after the comment, to catch the author's answer.
-        A lead moved to any later stage is kept for good."""
+        """Delete the generated leads nobody picked up. Still in New with no comment: after the configured days.
+        In 'commented': two days after the comment, to catch the author's answer. A lead moved to any later stage is kept for good."""
         days = int(self.env['ir.config_parameter'].sudo().get_param('ai_leadgen.auto_delete_days') or 3)
         stages = self._ai_leadgen_early_stages()
         if days <= 0 or not stages:
             return 0
         now = fields.Datetime.now()
-        stale = self.sudo().search([('ai_score', '>', 0), ('stage_id', 'in', stages.ids), ('create_date', '<', now - timedelta(days=days)),
-                                    '|', ('fb_comment_posted_at', '=', False),
+        stale = self.sudo().search([('ai_score', '>', 0), ('stage_id', 'in', stages.ids), '|',
+                                    '&', ('fb_comment_posted_at', '=', False), ('create_date', '<', now - timedelta(days=days)),
                                     ('fb_comment_posted_at', '<', now - timedelta(days=COMMENT_KEEP_DAYS))])
         count = len(stale)
         stale.unlink()

@@ -207,6 +207,19 @@ class TestAiLeadgenComments(BaseCommon):
         self.assertTrue(fresh_comment.exists())
         self.assertFalse(old_comment.exists())
 
+    def test_a_commented_lead_goes_two_days_after_the_comment_even_when_young(self):
+        now = fields.Datetime.now()
+        lead = self.lead(1, stage_id=self.commented.id, fb_comment_status='posted', fb_comment_posted_at=now - timedelta(days=2, hours=1))
+        self.age(lead, 2)  # younger than the three days of an untouched lead
+        self.assertEqual(self.Lead._cron_ai_leadgen_cleanup(), 1)
+        self.assertFalse(lead.exists())
+
+    def test_marking_a_reply_posted_by_hand_moves_the_lead_to_commented(self):
+        lead = self.lead(1, fb_comment_status='none')
+        lead.action_fb_comment_mark_posted()
+        self.assertEqual((lead.fb_comment_status, lead.stage_id), ('posted', self.commented))
+        self.assertTrue(lead.fb_comment_posted_at)
+
     def test_cleanup_follows_the_setting(self):
         lead = self.lead(1)
         self.age(lead, 4)
