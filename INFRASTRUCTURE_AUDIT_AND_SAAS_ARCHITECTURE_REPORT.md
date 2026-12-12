@@ -733,3 +733,30 @@ Result: an active tenant uses idle capacity immediately, an idle tenant holds no
 | DB disk (item 5) | **needs the hosting provider**: resize the DB VPS disk (72 GB) before ~130 tenants | — |
 | Not done | Prometheus/Grafana stack, DB replica (needs a second DB server), offsite copy of WAL/base backups (B2 credentials live on the web host only) | — |
 | Found | DB host cron `backup_all.sh` (02:00) backs up nothing (old `client_%` naming); real backups are the web host restic chain | — |
+
+### B2 Class B cap fix — 2026-12-12
+
+**Problem.** The free B2 tier allows 2,500 Class B (read) transactions a day. The cap was reached every day at about 05:00 UTC. From then until midnight, every B2 read failed: the backup registry went stale and a deploy that ran late in the day aborted at its upload step (first deploy 23:52 UTC failed, the retry at 00:05 UTC passed).
+
+**Cause.** The timer services run without `HOME`, so restic could not find a cache. Every run re-downloaded all snapshot files from B2. `backup_manifest.sh` ran `restic snapshots` on two repositories every 15 minutes, about 125 reads a run, which would have needed roughly 12,000 a day. Upload shape was not the problem: each tenant's filestore is already one `.filestore.tar.gz`, and uploads are Class A, which is free.
+
+**Fix (applied live; the old copies are kept as `*.bak-<ts>`).**
+
+| Change | Where |
+|---|---|
+| `export RESTIC_CACHE_DIR=/var/cache/restic`, seeded from `/root/.cache/restic` (verified honored under systemd with an empty `HOME`) | `/opt/scripts/backup.env` |
+| Manifest timer changed from every 15 min to hourly; the manifest also refreshes after the nightly, manual and pre-deploy backups | `odoo-backup-manifest.timer`, `backup_tenants.sh`, `backup_now.sh` |
+| `restic ls` removed from the pre-deploy gate. It now checks the snapshot id and file count from restic's `--json` summary against the local file count, and still aborts the deploy on mismatch | `predeploy_backup.sh` |
+| Weekly restore test from B2: restore the newest nightly dump of one tenant, check it is complete and byte-identical to the local copy, alert on failure | `b2_restore_test.sh` + `odoo-b2-restore-test.timer` (Mon 01:00 UTC) |
+
+**Expected.** Under 500 Class B reads a day. **How to confirm:** the manifest journal shows no `unreachable` after 05:00 UTC, and the Backblaze Caps & Alerts page shows the daily count.
+
+**Backup health on 2026-12-12:**
+- **Nightly backups:** every run from 2026-11-28 to 2026-12-12 succeeded, each with a saved B2 snapshot.
+- **Local copies:** 8 days are kept. The latest dumps are complete and the latest filestore archives pass `gzip -t`.
+- **Restore checks:** a sameh backup was restored and verified from the UI. A PITR restore test passed.
+- **WAL archiving:** 248 files archived, 0 failed.
+- **Base backups:** 2 nightly base backups kept.
+- **Still open:**
+  - The immutable `repo_locked` (Object Lock) repository is not configured. It needs a B2 application key with write-only rights and Object Lock.
+  - WAL and base backups exist only on the DB host and have no offsite copy.
