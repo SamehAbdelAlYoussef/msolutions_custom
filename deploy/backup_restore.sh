@@ -16,6 +16,11 @@
 # directly. Otherwise `restic restore` pulls it from B2 (checksum-verified). It
 # takes the SAME flock as the nightly + Backup Now so it never runs alongside a
 # dump. It is read-only w.r.t. the backups themselves -- it only reads them.
+#
+# "verify": true in the request (the Backups tab's Verify button): after staging,
+# the backup is restored in a throw-away, network-less container on THIS host
+# (isolated_restore_check.sh), the staged copy is deleted, and the check's
+# figures go back in the result. Nothing is loaded into the production DB server.
 set -euo pipefail
 
 [ -r /opt/scripts/backup.env ] && . /opt/scripts/backup.env
@@ -45,13 +50,16 @@ restic_run() {   # creds via exported env in a subshell -> never in `ps`
     restic "$@" )
 }
 
-result() {   # result_filename id status message
-  local rn="$1" id="$2" status="$3" msg="$4"
-  RN="$rn" ID="$id" ST="$status" MSG="$msg" GID="$STATUS_GID" RES="$RESULTS" python3 - <<'PY'
+result() {   # result_filename id status message [check-json]
+  local rn="$1" id="$2" status="$3" msg="$4" chk="${5:-}"
+  RN="$rn" ID="$id" ST="$status" MSG="$msg" CHK="$chk" GID="$STATUS_GID" RES="$RESULTS" python3 - <<'PY'
 import json, os
 p = os.path.join(os.environ["RES"], os.environ["RN"]); tmp = p + ".tmp"
-open(tmp, "w").write(json.dumps({"id": int(os.environ["ID"]), "status": os.environ["ST"],
-                                 "message": os.environ["MSG"]}))
+out = {"id": int(os.environ["ID"]), "status": os.environ["ST"], "message": os.environ["MSG"]}
+if os.environ["CHK"]:
+    try: out["verified"] = json.loads(os.environ["CHK"])
+    except ValueError: out["verified"] = {"ok": False, "message": "unreadable check result"}
+open(tmp, "w").write(json.dumps(out))
 os.chown(tmp, 0, int(os.environ["GID"])); os.chmod(tmp, 0o640); os.replace(tmp, p)
 PY
 }
@@ -61,12 +69,13 @@ for req in "$SPOOL"/*.json; do
   mapfile -t F < <(python3 - "$req" <<'PY'
 import json, sys
 try: d = json.load(open(sys.argv[1]))
-except Exception: print("\n\n\n\n\n\n"); raise SystemExit
+except Exception: print("\n\n\n\n\n\n\n"); raise SystemExit
 for k in ("id","tenant","staging_rel","ref_key","source","date","snapshot_id"):
     print(d.get(k,""))
+print("1" if d.get("verify") is True else "")
 PY
 ) || { rm -f "$req"; continue; }
-  ID="${F[0]}"; TENANT="${F[1]}"; SREL="${F[2]}"; REF="${F[3]}"; SRC="${F[4]}"; DATE="${F[5]}"; SNAP="${F[6]}"
+  ID="${F[0]}"; TENANT="${F[1]}"; SREL="${F[2]}"; REF="${F[3]}"; SRC="${F[4]}"; DATE="${F[5]}"; SNAP="${F[6]}"; VERIFY="${F[7]:-}"
   RN="$(basename "$req")"
 
   if ! printf '%s' "$ID" | grep -qE '^[0-9]+$' \
@@ -116,7 +125,15 @@ PY
     dt=$(( $(date +%s) - t0 ))
     if [ -f "$STAGING/dump.sql" ] && [ "$(stat -c%s "$STAGING/dump.sql")" -ge 4096 ]; then
       echo "backup_restore: $ID staged from $origin in ${dt}s"
-      result "$RN" "$ID" ok "restored from $origin in ${dt}s"
+      if [ -n "$VERIFY" ]; then
+        chk="$(/opt/scripts/isolated_restore_check.sh "$TENANT" "$STAGING/dump.sql" "$STAGING/filestore" | tail -1)" || true
+        rm -rf "$STAGING"
+        [ -n "$chk" ] || chk='{"ok": false, "message": "the isolated check produced no result"}'
+        echo "backup_restore: $ID isolated check: $chk"
+        result "$RN" "$ID" ok "fetched from $origin in ${dt}s" "$chk"
+      else
+        result "$RN" "$ID" ok "restored from $origin in ${dt}s"
+      fi
     else
       rm -rf "$STAGING"
       result "$RN" "$ID" failed "could not locate/restore backup $REF"

@@ -163,6 +163,42 @@ class TestBackupRestore(TransactionCase):
         self.assertEqual(op.state, "failed")
         self.assertEqual(b.verify_state, "failed")
 
+    def _verify_with_host_result(self, result):
+        b = self._backup()
+        op = self.Op._queue(b, "verify")
+        op._request_staging()
+        with open(os.path.join(self.tmp, restore_mod.RESTORE_SPOOL_REL, "r%d.json" % op.id)) as fh:
+            self.assertIs(json.load(fh)["verify"], True)
+        res_dir = os.path.join(self.tmp, restore_mod.RESTORE_RESULT_REL)
+        os.makedirs(res_dir, exist_ok=True)
+        with open(os.path.join(res_dir, "r%d.json" % op.id), "w") as fh:
+            json.dump(dict({"id": op.id, "status": "ok", "message": "fetched"}, **result), fh)
+        with patch.object(type(self.Op), "_run_load") as load:
+            self.Op._collect_staged()
+            self.assertFalse(self.Op._claim())
+            load.assert_not_called()
+        return b, op
+
+    def test_verify_records_the_isolated_check_and_never_loads_the_db_server(self):
+        b, op = self._verify_with_host_result({"verified": {
+            "ok": True, "message": "Restored in an isolated container", "tables": 528,
+            "modules": 99, "users": 1, "attachments": 462, "files": 463}})
+        self.assertEqual(op.state, "done")
+        self.assertEqual((op.table_count, op.attachment_count, op.fs_file_count), (528, 462, 463))
+        self.assertEqual(b.verify_state, "verified")
+
+    def test_failed_isolated_check_fails_the_verification(self):
+        b, op = self._verify_with_host_result({"verified": {
+            "ok": False, "message": "1 of 462 attachments are missing", "tables": 528}})
+        self.assertEqual(op.state, "failed")
+        self.assertEqual(b.verify_state, "failed")
+        self.assertIn("missing", op.message)
+
+    def test_host_without_isolated_check_fails_instead_of_loading(self):
+        b, op = self._verify_with_host_result({})
+        self.assertEqual(op.state, "failed")
+        self.assertEqual(b.verify_state, "failed")
+
     def test_invalid_import_file_is_refused(self):
         with self.assertRaises(UserError):
             self.Op._queue_import(self.tenant, "x.exe", b"data", "acmebk_import_1")

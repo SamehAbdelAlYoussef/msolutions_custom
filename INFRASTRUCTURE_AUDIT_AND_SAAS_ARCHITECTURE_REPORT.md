@@ -760,3 +760,37 @@ Result: an active tenant uses idle capacity immediately, an idle tenant holds no
 - **Still open:**
   - The immutable `repo_locked` (Object Lock) repository is not configured. It needs a B2 application key with write-only rights and Object Lock.
   - WAL and base backups exist only on the DB host and have no offsite copy.
+
+### Restore tests moved off the production DB server — 2026-12-12
+
+All restore tests now run in a throw-away PostgreSQL container on the web host (`/opt/scripts/isolated_restore_check.sh`).
+
+**The container:**
+- No network.
+- 1 CPU at low priority, 2 GB RAM, no swap.
+- Runs one at a time and is deleted with its data afterwards.
+
+**What a test checks:**
+- The dump has its completeness marker.
+- It loads with `ON_ERROR_STOP`, so any SQL error fails the test.
+- The database is not empty.
+- **Every** attachment the database references is present in the filestore.
+
+**Who uses it:**
+- The pre-deploy gate. It no longer creates `vfy_pre_*` databases; it also compares the table count with production.
+- The Backups tab's **Verify** button. The host restores the backup in the container and returns the figures; the module never loads it into the DB server and fails if the host has no isolated check.
+- "Restore to a new database" still creates a real database, by design.
+
+**Tests on 2026-12-12:**
+- **Nightly set, isolated:**
+
+  | Database | Tables | Attachments | Missing | Time |
+  |---|---|---|---|---|
+  | msolutions | 597 | 475 | 0 | 23 s |
+  | sameh | 528 | 462 | 0 | 26 s |
+  | sidi | 679 | 848 | 0 | 29 s |
+
+- **Failures it must catch, and did:** a truncated dump, a dump with an SQL error, and a filestore missing one file.
+- **Pre-deploy stage on live data:** 3 databases in 1 m 34 s.
+- **Verify request end-to-end through the real spool:** verified, staging deleted, 0 `vfy_`/`rst_` databases on the DB server.
+- **Module tests:** 74 passed (3 new).

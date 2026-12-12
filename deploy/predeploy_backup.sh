@@ -7,8 +7,9 @@
 # For the control DB + every active customer:
 #   1. pg_dump (plain SQL, the format backup_restore.sh / the module load) + filestore tar
 #   2. sha256 of both, dump completeness marker checked
-#   3. restore test: each dump is loaded into a throw-away database vfy_pre_<tenant>
-#      with ON_ERROR_STOP and its table count compared to the source, then dropped
+#   3. restore test in an isolated, network-less container on this host (never on the
+#      production DB server): ON_ERROR_STOP load, every attachment present in the
+#      filestore, table count equal to the source (isolated_restore_check.sh)
 #   4. restic upload to B2 (tags preupdate, sha-<sha>); the snapshot id and stored file count are checked
 #   5. one record per tenant in .backup_status/manual (source pre_update) so the
 #      msolutions_saas Backups tab shows "Automatic backup before Update"
@@ -29,11 +30,6 @@ LOCK="$FS_ROOT/.backup_locks/global.lock"
 STATUS_GID="$(stat -c %g "$FILESTORE" 2>/dev/null || echo 101)"
 export PGPASSWORD="${PGPASSWORD:-}"
 CONN="host=$DB_HOST port=$DB_PORT user=$DB_USER sslmode=require"
-# A role that may CREATE DATABASE, for the restore test (odoo_provision, from the worker config).
-PROV_PW="$(sed -n 's/^db_password *= *//p' /opt/odoo/config/odoo-worker.conf)"
-PROV_USER="$(sed -n 's/^db_user *= *//p' /opt/odoo/config/odoo-worker.conf)"
-PCONN="host=$DB_HOST port=5432 user=$PROV_USER sslmode=require"
-pq(){ PGPASSWORD="$PROV_PW" psql "$@"; }
 
 log(){ echo "$(date -u +%FT%TZ) predeploy: $*"; }
 die(){ log "FAILED: $*"; echo "$(date -u +%FT%TZ) $*" > "$ROOT/LAST_FAILED"; exit 1; }
@@ -60,18 +56,12 @@ for T in $TENANTS; do
   DBB[$T]="$(stat -c%s "$DIR/$base.sql")"; FSB[$T]="$(stat -c%s "$DIR/$base.filestore.tar.gz")"
   gzip -t "$DIR/$base.filestore.tar.gz" || die "filestore archive of $T is corrupt"
 
-  # restore test into a throw-away database (never a tenant name)
-  V="vfy_pre_${T}"
-  pq "$PCONN dbname=postgres" -qtAc "DROP DATABASE IF EXISTS \"$V\" WITH (FORCE)" >/dev/null || die "cannot reach the DB as $PROV_USER"
-  pq "$PCONN dbname=postgres" -qtAc "CREATE DATABASE \"$V\" TEMPLATE template0" >/dev/null || die "cannot create $V"
-  if ! pq "$PCONN dbname=$V" -q -v ON_ERROR_STOP=1 --no-psqlrc -f "$DIR/$base.sql" >/dev/null 2>"$DIR/$base.restore.err"; then
-    pq "$PCONN dbname=postgres" -qtAc "DROP DATABASE IF EXISTS \"$V\" WITH (FORCE)" >/dev/null || true
-    die "restore test of $T failed: $(grep -m1 ERROR "$DIR/$base.restore.err" | cut -c1-200)"
-  fi
+  # restore test in a throw-away, network-less container on THIS host: the
+  # production database server is never used for it (isolated_restore_check.sh)
+  CHK="$(/opt/scripts/isolated_restore_check.sh "$T" "$DIR/$base.sql" "$DIR/$base.filestore.tar.gz" | tail -1)" || true
+  RES_T="$(printf '%s' "$CHK" | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d["tables"] if d["ok"] else "")' 2>/dev/null || true)"
+  [ -n "$RES_T" ] || die "restore test of $T failed: $(printf '%s' "$CHK" | python3 -c 'import json,sys; print(json.load(sys.stdin)["message"])' 2>/dev/null || echo "no result")"
   SRC_T="$(psql "$CONN dbname=$T" -tAc "select count(*) from information_schema.tables where table_schema='public'")"
-  RES_T="$(pq "$PCONN dbname=$V" -tAc "select count(*) from information_schema.tables where table_schema='public'")"
-  pq "$PCONN dbname=postgres" -qtAc "DROP DATABASE IF EXISTS \"$V\" WITH (FORCE)" >/dev/null || true
-  rm -f "$DIR/$base.restore.err"
   [ "$SRC_T" = "$RES_T" ] || die "restore test of $T: $RES_T tables restored, $SRC_T in production"
   log "$T ok: db $(numfmt --to=iec "${DBB[$T]}") fs $(numfmt --to=iec "${FSB[$T]}"), restore test $RES_T tables"
 done

@@ -32,6 +32,7 @@ does. Same day. Every time.
 
 | script | live path | what it does |
 |---|---|---|
+| `isolated_restore_check.sh` | `/opt/scripts/isolated_restore_check.sh` | restores a dump in a throw-away PostgreSQL container on the web host (no network, 1 CPU at low priority, 2 GB, one at a time) and checks every attachment is in the filestore; used by the pre-deploy gate and the Verify button, so restore tests never touch the production DB server |
 | `backup_manifest.sh`    | `/opt/scripts/backup_manifest.sh`    | host-side, read-only generator of the backup-registry JSON the Odoo module reads (runs after every nightly, manual and pre-deploy backup, plus hourly via `odoo-backup-manifest.timer`; restic uses the shared cache `RESTIC_CACHE_DIR=/var/cache/restic` from `backup.env`, without it each systemd run re-downloads every snapshot from B2) |
 | `update_tenant_list.sh` | `/opt/scripts/update_tenant_list.sh` | regenerates the nginx tenant + suspended maps (runs ~every 2 s via `odoo-tenant-sync.timer`) |
 | `restic_prune.sh`       | `/opt/scripts/restic_prune.sh`       | weekly offsite space reclamation (`odoo-prune.timer`) |

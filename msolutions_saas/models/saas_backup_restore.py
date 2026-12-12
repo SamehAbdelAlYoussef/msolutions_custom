@@ -257,6 +257,8 @@ class SaasBackupRestore(models.Model):
             "ref_key": b.ref_key, "source": b.source,
             "date": b.backup_date.strftime("%Y-%m-%d") if b.backup_date else "",
             "snapshot_id": b.restic_snapshot_id or "",
+            # verify: the host restores it in an isolated container, never here
+            "verify": self.kind == "verify",
         })
         self.env.cr.commit()
 
@@ -269,13 +271,34 @@ class SaasBackupRestore(models.Model):
                 op._finish(False, _("The server could not fetch the backup: %s",
                                     (res.get("message") or "")[:300]))
                 continue
+            if op.kind == "verify":
+                op._finish_isolated_check(res.get("verified"))
+                continue
             op._set_state("loading", message=res.get("message") or False)
             self.env.cr.commit()
+
+    def _finish_isolated_check(self, check):
+        """A verification ran on the host, in a throw-away container with no
+        network: record its figures. A host without that check fails the
+        verification; it never falls back to loading the production DB server."""
+        self.ensure_one()
+        self._cleanup_files()
+        if not isinstance(check, dict):
+            return self._finish(False, _("The server did not run the isolated restore check; "
+                                         "nothing was loaded into the database server."))
+        ok = check.get("ok") is True
+        self.write({"table_count": int(check.get("tables") or 0),
+                    "module_count": int(check.get("modules") or 0),
+                    "user_count": int(check.get("users") or 0),
+                    "attachment_count": int(check.get("attachments") or 0),
+                    "fs_file_count": int(check.get("files") or 0),
+                    "smoke_ok": ok})
+        self._finish(ok, str(check.get("message") or "")[:500])
 
     def _claim(self):
         self.env.cr.execute("""
             SELECT id FROM saas_backup_restore
-             WHERE (state = 'loading' AND kind IN ('restore_new', 'verify'))
+             WHERE (state = 'loading' AND kind = 'restore_new')
                 OR (state = 'queued' AND kind = 'import')
              ORDER BY requested_at, id FOR UPDATE SKIP LOCKED LIMIT 1""")
         row = self.env.cr.fetchone()
