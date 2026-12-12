@@ -37,6 +37,7 @@ pq(){ PGPASSWORD="$PROV_PW" psql "$@"; }
 
 log(){ echo "$(date -u +%FT%TZ) predeploy: $*"; }
 die(){ log "FAILED: $*"; echo "$(date -u +%FT%TZ) $*" > "$ROOT/LAST_FAILED"; exit 1; }
+trap 'die "unexpected error at line $LINENO"' ERR
 restic_run(){ ( export RESTIC_REPOSITORY="$RESTIC_REPOSITORY" RESTIC_PASSWORD="$RESTIC_PASSWORD" \
                 AWS_ACCESS_KEY_ID="${AWS_ACCESS_KEY_ID:-}" AWS_SECRET_ACCESS_KEY="${AWS_SECRET_ACCESS_KEY:-}"; restic "$@" ); }
 
@@ -76,9 +77,16 @@ for T in $TENANTS; do
 done
 ( cd "$DIR" && sha256sum ./*.sql ./*.tar.gz > SHA256SUMS )
 
-SNAP="$(restic_run backup "$DIR" --tag preupdate --tag "sha-${SHA:0:12}" --json 2>/dev/null | sed -n 's/.*"snapshot_id":"\([0-9a-f]*\)".*/\1/p' | tail -1)"
-[ -n "$SNAP" ] || die "restic upload failed"
-N="$(restic_run ls "$SNAP" 2>/dev/null | grep -c "$TS")" || true
+SNAP=""
+for attempt in 1 2 3; do   # a nightly/manual upload may hold the repository lock for a while
+  SNAP="$(restic_run backup "$DIR" --tag preupdate --tag "sha-${SHA:0:12}" --json 2>"$DIR/restic.err" \
+          | sed -n 's/.*"snapshot_id":"\([0-9a-f]*\)".*/\1/p' | tail -1)" || true
+  [ -n "$SNAP" ] && break
+  log "restic attempt $attempt failed: $(tail -c 300 "$DIR/restic.err" | tr '\n' ' ')"; sleep 60
+done
+[ -n "$SNAP" ] || die "restic upload failed: $(tail -c 300 "$DIR/restic.err" | tr '\n' ' ')"
+rm -f "$DIR/restic.err"
+N="$(restic_run ls "$SNAP" 2>/dev/null | grep -c "$TS" || true)"
 [ "${N:-0}" -ge 2 ] || die "snapshot $SNAP does not list the backup files"
 log "uploaded to B2: snapshot ${SNAP:0:8} ($N entries)"
 
