@@ -32,7 +32,7 @@ does. Same day. Every time.
 
 | script | live path | what it does |
 |---|---|---|
-| `backup_manifest.sh`    | `/opt/scripts/backup_manifest.sh`    | host-side, read-only generator of the backup-registry JSON the Odoo module reads (runs every 15 min via `odoo-backup-manifest.timer`) |
+| `backup_manifest.sh`    | `/opt/scripts/backup_manifest.sh`    | host-side, read-only generator of the backup-registry JSON the Odoo module reads (runs after every nightly, manual and pre-deploy backup, plus hourly via `odoo-backup-manifest.timer`; restic uses the shared cache `RESTIC_CACHE_DIR=/var/cache/restic` from `backup.env`, without it each systemd run re-downloads every snapshot from B2) |
 | `update_tenant_list.sh` | `/opt/scripts/update_tenant_list.sh` | regenerates the nginx tenant + suspended maps (runs ~every 2 s via `odoo-tenant-sync.timer`) |
 | `restic_prune.sh`       | `/opt/scripts/restic_prune.sh`       | weekly offsite space reclamation (`odoo-prune.timer`) |
 | `tenant_health.sh`      | `/opt/scripts/tenant_health.sh`      | tenant reachability + orphan-DB probe for the dashboard (runs every 5 min via `odoo-tenant-health.timer`); read-only, hits `/web/health` (no session, no tenant DB load) |

@@ -97,6 +97,7 @@ PY
   # cleaned up): nothing to upload, drop the request.
   if [ ! -f "$SQL" ]; then rm -f "$req"; continue; fi
 
+  ran=1
   (
     flock -w 3600 9 || { echo "backup_now: lock timeout for job $JOB"; exit 0; }
 
@@ -135,3 +136,6 @@ print(json.dumps({"job_id": int(os.environ["JOB"]), "status": os.environ["STATUS
     rm -f "$req"
   ) 9>"$LOCK"
 done
+# Refresh the backup registry now rather than waiting for the hourly timer.
+if [ -n "${ran:-}" ]; then /opt/scripts/backup_manifest.sh >/dev/null 2>&1 || true; fi
+exit 0

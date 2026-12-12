@@ -9,7 +9,7 @@
 #   2. sha256 of both, dump completeness marker checked
 #   3. restore test: each dump is loaded into a throw-away database vfy_pre_<tenant>
 #      with ON_ERROR_STOP and its table count compared to the source, then dropped
-#   4. restic upload to B2 (tags preupdate, sha-<sha>) and the snapshot is listed back
+#   4. restic upload to B2 (tags preupdate, sha-<sha>); the snapshot id and stored file count are checked
 #   5. one record per tenant in .backup_status/manual (source pre_update) so the
 #      msolutions_saas Backups tab shows "Automatic backup before Update"
 # Local copies: /opt/backups/preupdate/<ts>/, newest KEEP kept.
@@ -77,18 +77,33 @@ for T in $TENANTS; do
 done
 ( cd "$DIR" && sha256sum ./*.sql ./*.tar.gz > SHA256SUMS )
 
-SNAP=""
+# restic prints the snapshot id only after the snapshot is saved in B2, and its
+# summary counts the files it stored. Checking both replaces a `restic ls`,
+# which re-read the repository from B2 (Class B transactions, capped per day).
+NF="$(find "$DIR" -type f | wc -l)"
+OUT="$DIR.restic.json"; ERR="$DIR.restic.err"
+SNAP=""; N=0
 for attempt in 1 2 3; do   # a nightly/manual upload may hold the repository lock for a while
-  SNAP="$(restic_run backup "$DIR" --tag preupdate --tag "sha-${SHA:0:12}" --json 2>"$DIR/restic.err" \
-          | sed -n 's/.*"snapshot_id":"\([0-9a-f]*\)".*/\1/p' | tail -1)" || true
+  restic_run backup "$DIR" --tag preupdate --tag "sha-${SHA:0:12}" --json >"$OUT" 2>"$ERR" || true
+  read -r SNAP N < <(python3 - "$OUT" <<'PY'
+import json, sys
+snap, n = "", 0
+for line in open(sys.argv[1]):
+    try: m = json.loads(line)
+    except ValueError: continue
+    if m.get("message_type") == "summary":
+        snap, n = m.get("snapshot_id") or "", m.get("total_files_processed") or 0
+print(snap or "-", n)
+PY
+) || true
+  [ "$SNAP" = "-" ] && SNAP=""
   [ -n "$SNAP" ] && break
-  log "restic attempt $attempt failed: $(tail -c 300 "$DIR/restic.err" | tr '\n' ' ')"; sleep 60
+  log "restic attempt $attempt failed: $(tail -c 300 "$ERR" | tr '\n' ' ')"; sleep 60
 done
-[ -n "$SNAP" ] || die "restic upload failed: $(tail -c 300 "$DIR/restic.err" | tr '\n' ' ')"
-rm -f "$DIR/restic.err"
-N="$(restic_run ls "$SNAP" 2>/dev/null | grep -c "$TS" || true)"
-[ "${N:-0}" -ge 2 ] || die "snapshot $SNAP does not list the backup files"
-log "uploaded to B2: snapshot ${SNAP:0:8} ($N entries)"
+[ -n "$SNAP" ] || die "restic upload failed: $(tail -c 300 "$ERR" | tr '\n' ' ')"
+[ "${N:-0}" = "$NF" ] || die "snapshot ${SNAP:0:8} stored $N files, the backup has $NF"
+rm -f "$OUT" "$ERR"
+log "uploaded to B2: snapshot ${SNAP:0:8} ($N files)"
 
 for T in $TENANTS; do
   python3 - "$REC/preupdate-${T}_$TS.json" <<EOF

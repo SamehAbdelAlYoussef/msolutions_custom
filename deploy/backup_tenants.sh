@@ -86,4 +86,6 @@ else
 fi
 if [ "$fail" = 0 ]; then rm -f "$BACKUP_ROOT/LAST_BACKUP_FAILED"; date -u +%FT%TZ > "$BACKUP_ROOT/LAST_BACKUP_OK"; echo "=== OK ==="
 else echo "=== FAILED (see $LOG) ==="; fi
+# Refresh the backup registry now rather than waiting for the hourly timer.
+/opt/scripts/backup_manifest.sh >/dev/null 2>&1 || true
 exit $fail
