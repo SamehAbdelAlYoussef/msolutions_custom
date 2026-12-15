@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 2 94 90" fill="none">
+<style>.m{stroke-dasharray:190;animation:d 1.1s cubic-bezier(.6,0,.2,1) both}.b{transform-box:fill-box;transform-origin:50% 100%;animation:b .5s cubic-bezier(.3,1.5,.5,1) both}.a{transform-box:fill-box;transform-origin:20% 80%;animation:b .4s 1s both}@keyframes d{from{stroke-dashoffset:190}}@keyframes b{from{transform:scale(0)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path class="m" d="M16 84V28l29 44 24-36 23-20" stroke="#714B67" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="a" d="M77 13 99 9 95 33z" fill="#B37A4E"/>
+<g fill="#B37A4E"><rect class="b" style="animation-delay:.6s" x="39" y="60" width="8.5" height="24" rx="1.5"/><rect class="b" style="animation-delay:.72s" x="53" y="50" width="8.5" height="34" rx="1.5"/><rect class="b" style="animation-delay:.84s" x="67" y="40" width="8.5" height="44" rx="1.5"/></g>
+</svg>

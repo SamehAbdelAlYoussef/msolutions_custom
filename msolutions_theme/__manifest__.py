@@ -8,7 +8,7 @@ a distinctive Arabic/RTL landing page, a redesigned navbar and footer built by
 *inheriting* the standard website templates (never replacing them, so the
 website editor keeps working), self-hosted fonts, and SEO metadata.
 """,
-    "version": "19.0.1.0.0",
+    "version": "19.0.2.0.0",
     "category": "Theme/Corporate",
     "sequence": 100,
     "author": "Manager Solutions",
@@ -26,10 +26,19 @@ website editor keeps working), self-hosted fonts, and SEO metadata.
     ],
     "assets": {
         "web.assets_frontend": [
-            # fonts.scss (self-hosted Reem Kufi / IBM Plex) intentionally not loaded —
-            # the site keeps the default system font per the owner's preference.
+            "msolutions_theme/static/src/scss/fonts.scss",
             "msolutions_theme/static/src/scss/theme.scss",
+            "msolutions_theme/static/src/scss/journey.scss",
             "msolutions_theme/static/src/js/hero_reveal.js",
+            "msolutions_theme/static/src/interactions/journey.js",
+            "msolutions_theme/static/src/interactions/homepage.js",
+        ],
+        # Loaded on demand by interactions/journey.js, on the homepage only.
+        "msolutions_theme.assets_journey": [
+            "msolutions_theme/static/lib/three/three.custom.min.js",
+            "msolutions_theme/static/lib/gsap/gsap.min.js",
+            "msolutions_theme/static/src/journey/props.js",
+            "msolutions_theme/static/src/journey/world.js",
         ],
     },
     "post_init_hook": "post_init_hook",

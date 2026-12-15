@@ -1,392 +1,431 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <!-- ================================================================
-         Landing page: three sections injected inside the standard,
-         still-editable homepage structure (#wrap stays an oe_structure).
-         ================================================================ -->
+    <!-- Landing page, inside the standard, still-editable homepage structure.
+         Source text is English; Arabic (the site's default) is in i18n/ar.po.
+
+         .ms-j is the scroll journey: the hero, then the five steps of a
+         project. Without JavaScript, WebGL or motion its panels are plain
+         sections; interactions/journey.js pins them over the 3D stage.
+         data-from / data-to are positions on that timeline (journey/world.js).
+         The other moving sections are in interactions/homepage.js. -->
     <template id="ms_homepage" inherit_id="website.homepage" name="Manager Solutions — Home">
         <xpath expr="//div[@id='wrap']" position="attributes">
             <attribute name="class">oe_structure oe_structure_solo ms-site</attribute>
         </xpath>
         <xpath expr="//div[@id='wrap']" position="inside">
 
-            <!-- ============ HERO ============ -->
-            <section class="ms-hero" data-name="Hero">
-                <div class="ms-hero-bg" aria-hidden="true">
-                    <svg viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" fill="none" stroke="#c9945e">
-                        <g opacity="0.16" stroke-width="2" stroke-linecap="round">
-                            <path class="ms-flow" d="M-20 560 C 240 520, 470 420, 1220 150"/>
-                            <path class="ms-flow ms-flow-2" d="M-20 620 C 300 585, 560 470, 1220 250"/>
-                            <path class="ms-flow ms-flow-3" d="M-20 500 C 210 470, 520 350, 1220 60"/>
-                        </g>
-                        <g stroke="none" fill="#c9945e">
-                            <circle class="ms-spark" cx="200" cy="470" r="3.5"/>
-                            <circle class="ms-spark ms-spark-2" cx="470" cy="420" r="3"/>
-                            <circle class="ms-spark ms-spark-3" cx="780" cy="300" r="3.5"/>
-                            <circle class="ms-spark ms-spark-4" cx="1020" cy="200" r="3"/>
-                        </g>
-                    </svg>
-                </div>
-                <div class="ms-wrap">
-                    <div class="ms-hero-grid">
-                        <div class="ms-hero-copy">
-                            <span class="ms-eyebrow">مانجر سوليوشنز — حلول مالية وإدارية</span>
-                            <h1>دقّة المحاسبة وخبرة الميدان،<br/><span class="ms-accent">في شريكٍ واحد.</span></h1>
-                            <p class="ms-lead">نقدّم حلولًا متكاملة للمراجعة والإدارة المالية، مصمّمة لدعم نموّ الشركات الصغيرة والمتوسطة — مع خبرة عميقة في تطبيق وتشغيل نظام Odoo ERP.</p>
-                            <div class="ms-hero-actions">
-                                <a href="#ms-start" class="ms-btn ms-btn-primary ms-start-cta">ابدأ في ثوانٍ</a>
-                                <a href="/#ms-about" class="ms-btn ms-btn-ghost">تعرّف علينا</a>
-                                <span class="ms-trial-badge">تجربة مجانية 15 يوم</span>
-                            </div>
+            <section class="ms-j" data-name="Journey">
+                <div class="ms-j-stage">
+                    <div class="ms-j-panel ms-j-hero" data-step="0" data-from="-1" data-to="0.5">
+                        <p class="ms-j-badge">Official Odoo Partner</p>
+                        <h1>Odoo for your company, whatever your industry</h1>
+                        <p>Sales, stock, manufacturing, accounts and staff in one system. Create yours now and try it free for 15 days.</p>
+                        <div class="ms-actions">
+                            <a href="#ms-start" class="ms-btn ms-btn-solid ms-btn-glow">Start 15 days free</a>
+                            <a href="/contactus" class="ms-btn ms-btn-line">Talk to us</a>
                         </div>
-                        <div class="ms-hero-art" aria-hidden="true">
-                            <svg viewBox="0 0 108 98" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                                <!-- logo mark: growth "M" + ascending bars + arrow -->
-                                <g fill="#b07a4e">
-                                    <rect class="ms-mark-bar" x="38" y="60" width="9" height="26" rx="2"/>
-                                    <rect class="ms-mark-bar" x="53" y="50" width="9" height="36" rx="2"/>
-                                    <rect class="ms-mark-bar" x="68" y="40" width="9" height="46" rx="2"/>
-                                </g>
-                                <g stroke="#b07a4e" stroke-width="13" fill="none">
-                                    <path data-draw="1" d="M16 86 V28"/>
-                                    <path data-draw="1" d="M16 28 L45 74 L70 36 L93 15"/>
-                                </g>
-                                <path class="ms-mark-arrow" d="M78 12 L101 8 L97 33 Z" fill="#b07a4e"/>
-                            </svg>
+                    </div>
+                    <div class="ms-j-panel ms-j-strip" data-step="0" data-from="-1" data-to="0.42">
+                        <p class="ms-j-point"><span>Pick your package</span><svg viewBox="0 0 60 64" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6C34 8 44 24 40 54"/><path d="M25 42l14 14 14-15"/></svg></p>
+                        <div class="ms-slide ms-slide-a"><ul aria-label="Packages">
+                                <li><a href="#ms-start" data-package="basic" data-plan=""><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="agriculture" data-plan="agriculture"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="furniture" data-plan="furniture"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="advanced" data-plan=""><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="complete" data-plan=""><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
+                        </ul></div>
+                    </div>
+                    <div class="ms-j-panel ms-j-step-1" data-step="1" data-from="0.92" data-to="1.72">
+                        <p class="ms-j-count">Step 1 of 5</p>
+                        <h2>We learn how you work today</h2>
+                        <p>We sit with every department and see where your data lives: Excel files, notebooks and phone messages.</p>
+                        <p class="ms-j-get"><b>You receive:</b><span>A clear list of needs for each department</span></p>
+                    </div>
+                    <div class="ms-j-panel ms-j-step-2" data-step="2" data-from="2.16" data-to="2.98">
+                        <p class="ms-j-count">Step 2 of 5</p>
+                        <h2>We design it before we build it</h2>
+                        <p>We pick only the apps you need and draw how information moves between them.</p>
+                        <p class="ms-j-get"><b>You receive:</b><span>An agreed plan and scope</span></p>
+                    </div>
+                    <div class="ms-j-panel ms-j-step-3" data-step="3" data-from="3.4" data-to="4.22">
+                        <p class="ms-j-count">Step 3 of 5</p>
+                        <h2>We set it up and move your data</h2>
+                        <p>We fit Odoo to your workflow, bring in customers, products and balances, and check them with you.</p>
+                        <p class="ms-j-get"><b>You receive:</b><span>A trial system with your own data</span></p>
+                    </div>
+                    <div class="ms-j-panel ms-j-step-4" data-step="4" data-from="4.65" data-to="5.38">
+                        <p class="ms-j-count">Step 4 of 5</p>
+                        <h2>We train people on their real work</h2>
+                        <p>Everyone learns their own screens, so they can do the job alone from day one.</p>
+                        <p class="ms-j-get"><b>You receive:</b><span>A team that knows the system</span></p>
+                    </div>
+                    <div class="ms-j-panel ms-j-step-5" data-step="5" data-from="5.8" data-to="99">
+                        <p class="ms-j-count">Step 5 of 5</p>
+                        <h2>We go live and stay with you</h2>
+                        <p>We follow the first days step by step, then support you as the business grows.</p>
+                        <p class="ms-j-get"><b>You receive:</b><span>Support after launch</span></p>
+                        <div class="ms-actions"><a href="#ms-start" class="ms-btn ms-btn-solid ms-btn-glow">Start 15 days free</a></div>
+                    </div>
+                    <div class="ms-j-labels" dir="ltr" aria-hidden="true">
+                        <span class="ms-j-app" data-app="crm">CRM</span>
+                        <span class="ms-j-app" data-app="sale_management">Sales</span>
+                        <span class="ms-j-app" data-app="account">Accounting</span>
+                        <span class="ms-j-app" data-app="purchase">Purchase</span>
+                        <span class="ms-j-app" data-app="stock">Inventory</span>
+                        <span class="ms-j-app" data-app="point_of_sale">Point of Sale</span>
+                        <span class="ms-j-app" data-app="hr">Employees</span>
+                        <span class="ms-j-app" data-app="mrp">Manufacturing</span>
+                        <span class="ms-j-app" data-app="project">Projects</span>
+                    </div>
+                    <ol class="ms-j-steps" aria-label="Project steps">
+                        <li><button type="button"><b>1</b><span>Understand</span></button></li>
+                        <li><button type="button"><b>2</b><span>Design</span></button></li>
+                        <li><button type="button"><b>3</b><span>Build</span></button></li>
+                        <li><button type="button"><b>4</b><span>Train</span></button></li>
+                        <li><button type="button"><b>5</b><span>Launch</span></button></li>
+                    </ol>
+                </div>
+            </section>
+
+            <section id="ms-preview" class="ms-section ms-preview" data-name="Preview">
+                <div class="ms-wrap">
+                    <h2 class="ms-title">Watch Odoo at work</h2>
+                    <p class="ms-lead">Follow one order from the first call to the payment. Press any stage to see it.</p>
+                    <div class="ms-preview-grid">
+                        <div class="ms-tabs" role="group" aria-label="Stages">
+                        <button type="button" class="ms-tab" aria-pressed="true" data-clip="crm"><img src="/msolutions_theme/static/src/img/apps/crm.svg" alt="" width="34" height="34"/><span><b>CRM</b><small>The customer asks</small></span></button>
+                        <button type="button" class="ms-tab" aria-pressed="false" data-clip="sales"><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="34" height="34"/><span><b>Sales</b><small>The order is confirmed</small></span></button>
+                        <button type="button" class="ms-tab" aria-pressed="false" data-clip="stock"><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="34" height="34"/><span><b>Inventory</b><small>The warehouse prepares it</small></span></button>
+                        <button type="button" class="ms-tab" aria-pressed="false" data-clip="mrp"><img src="/msolutions_theme/static/src/img/apps/mrp.svg" alt="" width="34" height="34"/><span><b>Manufacturing</b><small>The factory makes the rest</small></span></button>
+                        <button type="button" class="ms-tab" aria-pressed="false" data-clip="account"><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="34" height="34"/><span><b>Accounting</b><small>The money comes in</small></span></button>
+                        </div>
+                        <div class="ms-show">
+                            <div class="ms-screen">
+                                <video class="ms-clip" poster="/msolutions_theme/static/src/img/preview/crm.webp" width="1120" height="654" muted="muted" playsinline="playsinline" preload="none" aria-label="Recording of the Odoo screen"></video>
+                            </div>
+                            <div class="ms-stories" aria-live="polite">
+                            <p class="ms-story is-on">Each new request is a card. The team moves it from stage to stage until it is won.</p>
+                            <p class="ms-story">The quotation becomes a sales order in one click, with prices and taxes worked out.</p>
+                            <p class="ms-story">The delivery appears to the storekeeper on its own, and stock drops when it leaves.</p>
+                            <p class="ms-story">Out of stock? A manufacturing order lists the materials and the work to do.</p>
+                            <p class="ms-story">The invoice is ready from the order, and the balance updates when it is paid.</p>
+                            </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- ============ ① من نحن ============ -->
-            <section id="ms-about" class="ms-section" data-name="About">
+            <section id="ms-sectors" class="ms-section ms-sectors" data-name="Industries">
                 <div class="ms-wrap">
-                    <div class="ms-about-grid">
-                        <div class="ms-about-body ms-reveal">
-                            <span class="ms-eyebrow">من نحن</span>
-                            <h2 class="ms-title">خبرة تجمع بين المال والصناعة</h2>
-                            <p>نمتلك خبرة قوية في تطبيق وتشغيل نظام Odoo ERP، ونساعد الشركات على التحوّل الرقمي وتنظيم عملياتها المالية والإدارية بكفاءة وسهولة.</p>
-                            <p>فريقنا يمتلك خبرة طويلة في إدارة وتشغيل مصانع ومعارض الأثاث في مصر، وهو ما يجعلنا نفهم السوق عن قُرب، ونقدّم حلولًا عملية تناسب التحدّيات الحقيقية.</p>
-                        </div>
-                        <div class="ms-pillars ms-stagger">
-                            <div class="ms-pillar">
-                                <div class="ms-pillar-k"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 1.5 14.5 8 8 14.5 1.5 8Z"/></svg></div>
-                                <h3>تحوّل رقمي منظّم</h3>
-                                <p>ننقل عملياتك إلى نظام واحد واضح، بدل الملفات المتفرّقة.</p>
-                            </div>
-                            <div class="ms-pillar">
-                                <div class="ms-pillar-k"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 1.5 14.5 8 8 14.5 1.5 8Z"/></svg></div>
-                                <h3>خبرة من داخل الميدان</h3>
-                                <p>من مصانع ومعارض الأثاث، لا من الورق فقط.</p>
-                            </div>
-                            <div class="ms-pillar">
-                                <div class="ms-pillar-k"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 1.5 14.5 8 8 14.5 1.5 8Z"/></svg></div>
-                                <h3>قرارات أدقّ</h3>
-                                <p>بيانات مالية واضحة، في وقتها، تدعم كل قرار.</p>
-                            </div>
-                        </div>
+                    <h2 class="ms-title">Choose your industry</h2>
+                    <p class="ms-lead">See how Odoo runs it, from start to finish.</p>
+                </div>
+                <div class="ms-picker">
+                    <div class="ms-ring" role="group" aria-label="Industries">
+                        <button type="button" class="ms-card" aria-pressed="true"><img src="/msolutions_theme/static/src/img/industry/factory.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l5 3.5V10l5 3.5V6l4 2.5V21M9 21v-3h3v3"/></svg><b>Manufacturing plants</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/shop.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg><b>Retail</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/truck.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v8H3zM14 9h3.5L21 12.5V15h-7M7.5 18.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0M18.5 18.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/></svg><b>Trade and distribution</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/sofa.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><b>Furniture</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/shirt.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg><b>Clothing</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/shoe.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8v8a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1c0-2-1.5-3-4-3.5L11 7.5 9 9C7 10 5 9.5 3 8zM3 15h18M11.5 11l1.5-1.5M14 12.5l1.2-1.4"/></svg><b>Shoes</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/home.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg><b>Homeware</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/ac.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg><b>Air conditioning</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/build.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V7l7-3v17M10 21V10l8 3v8M3 21h18M6 9v.01M6 13v.01M6 17v.01M14 14v.01M14 18v.01"/></svg><b>Contracting</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/food.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 10v11M17 3c-1.6 0-2.6 2-2.6 5s1 3.6 2.6 3.6m0-8.6V21"/></svg><b>Restaurants</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/leaf.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9M12 12C12 8 9 5.5 4.5 5.5 4.5 10 7.5 12 12 12zM12 15c0-4 3-6 7.5-6 0 4.500-3 6-7.500 6zM6 21h12"/></svg><b>Agriculture</b></span></button>
+                        <button type="button" class="ms-card" aria-pressed="false"><img src="/msolutions_theme/static/src/img/industry/health.webp" alt="" width="640" height="480" loading="lazy"/><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-8-4.600-8-10.500A4.500 4.500 0 0 1 12 6.700 4.500 4.500 0 0 1 20 9.500C20 15.400 12 20 12 20zM12 9.500v5M9.500 12h5"/></svg><b>Healthcare</b></span></button>
                     </div>
+                    <button type="button" class="ms-arrow ms-arrow-prev" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                    <button type="button" class="ms-arrow ms-arrow-next" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+                </div>
+                <div class="ms-wrap ms-infos" aria-live="polite">
+                        <div class="ms-info is-on">
+                            <p>Materials, work orders and the real cost of every product.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/mrp.svg" alt="" width="60" height="60" loading="lazy"/><b>Manufacturing</b><span>Makes the product</span></li><li><img src="/msolutions_theme/static/src/img/apps/maintenance.svg" alt="" width="60" height="60" loading="lazy"/><b>Maintenance</b><span>Keeps machines running</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>A fast till in every branch and one stock for all of them.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/website_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>eCommerce</b><span>Takes online orders</span></li><li><img src="/msolutions_theme/static/src/img/apps/point_of_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>Point of Sale</b><span>Sells in the branch</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Orders, deliveries and customer balances, always up to date.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="60" height="60" loading="lazy"/><b>Sales</b><span>Confirms the order</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/fleet.svg" alt="" width="60" height="60" loading="lazy"/><b>Fleet</b><span>Delivers</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Sizes, colours, down payments and made-to-order pieces.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="60" height="60" loading="lazy"/><b>Sales</b><span>Confirms the order</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/mrp.svg" alt="" width="60" height="60" loading="lazy"/><b>Manufacturing</b><span>Makes the product</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Every style, size and colour tracked on its own.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/mrp.svg" alt="" width="60" height="60" loading="lazy"/><b>Manufacturing</b><span>Makes the product</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/point_of_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>Point of Sale</b><span>Sells in the branch</span></li><li><img src="/msolutions_theme/static/src/img/apps/website_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>eCommerce</b><span>Takes online orders</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Know which size is left, in which branch.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/point_of_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>Point of Sale</b><span>Sells in the branch</span></li><li><img src="/msolutions_theme/static/src/img/apps/website_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>eCommerce</b><span>Takes online orders</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Thousands of items, with retail and wholesale prices.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/point_of_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>Point of Sale</b><span>Sells in the branch</span></li><li><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="60" height="60" loading="lazy"/><b>Sales</b><span>Confirms the order</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Sale, installation, maintenance and warranty in one file.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/crm.svg" alt="" width="60" height="60" loading="lazy"/><b>CRM</b><span>Records the customer</span></li><li><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="60" height="60" loading="lazy"/><b>Sales</b><span>Confirms the order</span></li><li><img src="/msolutions_theme/static/src/img/apps/project.svg" alt="" width="60" height="60" loading="lazy"/><b>Projects</b><span>Follows the work</span></li><li><img src="/msolutions_theme/static/src/img/apps/repair.svg" alt="" width="60" height="60" loading="lazy"/><b>Repairs</b><span>Repairs under warranty</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>The cost, purchases and progress of every project.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/project.svg" alt="" width="60" height="60" loading="lazy"/><b>Projects</b><span>Follows the work</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/hr.svg" alt="" width="60" height="60" loading="lazy"/><b>Employees</b><span>Organises the team</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Tables, kitchen orders and the cost of every dish.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/point_of_sale.svg" alt="" width="60" height="60" loading="lazy"/><b>Point of Sale</b><span>Sells in the branch</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/hr_attendance.svg" alt="" width="60" height="60" loading="lazy"/><b>Attendance</b><span>Records shifts</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Weights, scale deductions and supplier accounts.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/sale_management.svg" alt="" width="60" height="60" loading="lazy"/><b>Sales</b><span>Confirms the order</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/fleet.svg" alt="" width="60" height="60" loading="lazy"/><b>Fleet</b><span>Delivers</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
+                        <div class="ms-info">
+                            <p>Appointments, supplies and the accounts of every branch.</p>
+                            <ul><li><img src="/msolutions_theme/static/src/img/apps/calendar.svg" alt="" width="60" height="60" loading="lazy"/><b>Appointments</b><span>Books the visit</span></li><li><img src="/msolutions_theme/static/src/img/apps/hr.svg" alt="" width="60" height="60" loading="lazy"/><b>Employees</b><span>Organises the team</span></li><li><img src="/msolutions_theme/static/src/img/apps/stock.svg" alt="" width="60" height="60" loading="lazy"/><b>Inventory</b><span>Prepares and tracks</span></li><li><img src="/msolutions_theme/static/src/img/apps/purchase.svg" alt="" width="60" height="60" loading="lazy"/><b>Purchase</b><span>Orders what is missing</span></li><li><img src="/msolutions_theme/static/src/img/apps/account.svg" alt="" width="60" height="60" loading="lazy"/><b>Accounting</b><span>Invoices and collects</span></li></ul>
+                        </div>
                 </div>
             </section>
 
-            <!-- ============ ② خدماتنا ============ -->
-            <section id="ms-services" class="ms-section ms-services" data-name="Services">
-                <div class="ms-focus" aria-hidden="true"><span></span><span></span></div>
-                <div class="ms-wrap">
-                    <span class="ms-eyebrow">خدماتنا</span>
-                    <h2 class="ms-title">أربع خدمات تبني أساسًا ماليًا متينًا</h2>
-                    <p class="ms-lead">من إدارة الحسابات اليومية إلى تشغيل نظام متكامل يدير نشاطك بالكامل.</p>
-                    <div class="ms-services-grid ms-stagger">
-                        <div class="ms-svc">
-                            <div class="ms-svc-mark"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="24" height="16" rx="1.5"/><path d="M4 26h24M11 22v4m10-4v4M9 12h6m-6 4h10"/></svg></div>
-                            <h3>المحاسبة عن بُعد</h3>
-                            <p>إدارة حساباتك بالكامل عن بُعد، بفريق محترف وتقارير منتظمة تصلك في موعدها.</p>
-                        </div>
-                        <div class="ms-svc">
-                            <div class="ms-svc-mark"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="8"/><path d="M20 20l6 6M11 14h6m-6-3h4m-4 6h5"/></svg></div>
-                            <h3>المراجعة المالية</h3>
-                            <p>مراجعة دقيقة لحساباتك تكشف الفجوات مبكرًا وتحمي مالك من المخاطر.</p>
-                        </div>
-                        <div class="ms-svc">
-                            <div class="ms-svc-mark"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v24M6 10l10-6 10 6M8 13v8m16-8v8"/><circle cx="16" cy="16" r="2.4"/></svg></div>
-                            <h3>الاستشارات المالية والإدارية</h3>
-                            <p>رؤية عملية لقراراتك المالية والتشغيلية، مبنية على أرقام لا تخمين.</p>
-                        </div>
-                        <div class="ms-svc">
-                            <div class="ms-svc-mark"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="3"/><circle cx="24" cy="8" r="3"/><circle cx="16" cy="24" r="3"/><path d="M8 11v4a3 3 0 003 3h10a3 3 0 003-3v-4M16 18v3"/></svg></div>
-                            <h3>تطبيق وتشغيل أنظمة ERP</h3>
-                            <p>تطبيق وتشغيل Odoo خصيصًا لطبيعة نشاطك، حتى يعمل النظام كما تحتاجه تمامًا.</p>
+            <section id="ms-about" class="ms-section ms-about" data-name="Services">
+                <div class="ms-about-stage"><div class="ms-wrap ms-about-grid">
+                    <div>
+                        <h2 class="ms-title">We know accounts and operations, as well as the software</h2>
+                        <p class="ms-lead">Our team brings together accountants and people who have run factories and showrooms in Egypt.</p>
+                        <div class="ms-face-btns" role="group" aria-label="Services">
+                            <button type="button" class="ms-face-btn" aria-pressed="true">Odoo implementation</button>
+                            <button type="button" class="ms-face-btn" aria-pressed="false">Remote accounting</button>
+                            <button type="button" class="ms-face-btn" aria-pressed="false">Financial review</button>
+                            <button type="button" class="ms-face-btn" aria-pressed="false">Financial and management advice</button>
                         </div>
                     </div>
+                    <div class="ms-prism"><div class="ms-prism-body">
+                                <div class="ms-face"><img t-attf-src="/msolutions_theme/static/src/img/preview/sales#{'' if (request.env.lang or '').startswith('ar') else '_en'}.webp" alt="" width="640" height="480" loading="lazy"/><div><h3>Odoo implementation</h3><p>We fit the system to your business and run it with you until it works the way you need.</p></div></div>
+                                <div class="ms-face"><img src="/msolutions_theme/static/src/img/industry/books.webp" alt="" width="640" height="480" loading="lazy"/><div><h3>Remote accounting</h3><p>Our accountants keep your books, and your reports arrive on time.</p></div></div>
+                                <div class="ms-face"><img src="/msolutions_theme/static/src/img/industry/audit.webp" alt="" width="640" height="480" loading="lazy"/><div><h3>Financial review</h3><p>A careful review that finds gaps early and protects your money.</p></div></div>
+                                <div class="ms-face"><img src="/msolutions_theme/static/src/img/industry/advice.webp" alt="" width="640" height="480" loading="lazy"/><div><h3>Financial and management advice</h3><p>Decisions based on your numbers instead of guesses.</p></div></div>
+                    </div></div>
+                </div></div>
+            </section>
+
+            <section id="ms-partners" class="ms-partners" data-name="Clients">
+                <div class="ms-wrap"><h2 class="ms-title">Companies that work with us</h2></div>
+                <div class="ms-slides">
+                    <div class="ms-slide ms-slide-a"><ul>
+                        <li><img src="/msolutions_theme/static/src/img/industry/shop.webp" alt="" width="640" height="480" loading="lazy"/><div><b>iFruit</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg><i>Retail</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/sofa.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Menon Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/shirt.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Minaflex Clothing</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg><i>Clothing</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/ac.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Wael Mohamed Air Conditioning</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg><i>Air conditioning</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/shoe.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Normandy Shoes</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8v8a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1c0-2-1.5-3-4-3.5L11 7.5 9 9C7 10 5 9.5 3 8zM3 15h18M11.5 11l1.5-1.5M14 12.5l1.2-1.4"/></svg><i>Shoes</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shop.webp" alt="" width="640" height="480" loading="lazy"/><div><b>iFruit</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg><i>Retail</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Menon Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shirt.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Minaflex Clothing</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg><i>Clothing</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/ac.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Wael Mohamed Air Conditioning</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg><i>Air conditioning</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shoe.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Normandy Shoes</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8v8a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1c0-2-1.5-3-4-3.5L11 7.5 9 9C7 10 5 9.5 3 8zM3 15h18M11.5 11l1.5-1.5M14 12.5l1.2-1.4"/></svg><i>Shoes</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shop.webp" alt="" width="640" height="480" loading="lazy"/><div><b>iFruit</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg><i>Retail</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Menon Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shirt.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Minaflex Clothing</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg><i>Clothing</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/ac.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Wael Mohamed Air Conditioning</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg><i>Air conditioning</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shoe.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Normandy Shoes</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8v8a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1c0-2-1.5-3-4-3.5L11 7.5 9 9C7 10 5 9.5 3 8zM3 15h18M11.5 11l1.5-1.5M14 12.5l1.2-1.4"/></svg><i>Shoes</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shop.webp" alt="" width="640" height="480" loading="lazy"/><div><b>iFruit</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg><i>Retail</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Menon Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shirt.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Minaflex Clothing</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg><i>Clothing</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/ac.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Wael Mohamed Air Conditioning</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg><i>Air conditioning</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/shoe.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Normandy Shoes</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8v8a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1c0-2-1.5-3-4-3.5L11 7.5 9 9C7 10 5 9.5 3 8zM3 15h18M11.5 11l1.5-1.5M14 12.5l1.2-1.4"/></svg><i>Shoes</i></span></div></li>
+                    </ul></div>
+                    <div class="ms-slide ms-slide-b"><ul>
+                        <li><img src="/msolutions_theme/static/src/img/industry/home.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Quds Homeware</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg><i>Homeware</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/sofa2.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Grand Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/sofa3.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Gloria Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/sofa4.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Ezora Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li><img src="/msolutions_theme/static/src/img/industry/sofa5.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Mowahedoun Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/home.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Quds Homeware</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg><i>Homeware</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa2.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Grand Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa3.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Gloria Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa4.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Ezora Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa5.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Mowahedoun Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/home.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Quds Homeware</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg><i>Homeware</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa2.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Grand Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa3.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Gloria Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa4.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Ezora Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa5.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Mowahedoun Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/home.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Quds Homeware</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg><i>Homeware</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa2.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Grand Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa3.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Gloria Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa4.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Ezora Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                        <li aria-hidden="true"><img src="/msolutions_theme/static/src/img/industry/sofa5.webp" alt="" width="640" height="480" loading="lazy"/><div><b>Al Mowahedoun Furniture</b><span><svg class="ms-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg><i>Furniture</i></span></div></li>
+                    </ul></div>
                 </div>
             </section>
 
-            <!-- ============ فيديوهات / تيك توك ============ -->
-            <section id="ms-media" class="ms-section" data-name="Videos">
+            <section id="ms-media" class="ms-section ms-media" data-name="Videos">
                 <div class="ms-wrap">
-                    <span class="ms-eyebrow">تعرّف علينا</span>
-                    <h2 class="ms-title">شاهدنا على تيك توك</h2>
-                    <p class="ms-lead">فيديوهات قصيرة تعرّفك على «مانجر سوليوشنز» وطريقة عملنا.</p>
-                    <div class="ms-videos">
+                    <h2 class="ms-title">We explain it on video</h2>
+                    <p class="ms-lead">Short answers from our team. Choose a video and turn the sound on.</p>
+                </div>
+                <div class="ms-videos">
                         <div class="ms-video">
-                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v1.mp4" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
-                            <button class="ms-video-sound" type="button" aria-label="تشغيل الصوت">
+                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v1.mp4" poster="/msolutions_theme/static/src/video/v1.webp" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
+                            <button class="ms-video-sound" type="button">
                                 <svg class="ms-ic ms-ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-5 6M17 9l5 6"/></svg>
                                 <svg class="ms-ic ms-ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>
-                            </button>
+                            <span class="ms-snd-off">Turn sound on</span><span class="ms-snd-on">Mute</span></button>
                         </div>
                         <div class="ms-video">
-                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v2.mp4" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
-                            <button class="ms-video-sound" type="button" aria-label="تشغيل الصوت">
+                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v2.mp4" poster="/msolutions_theme/static/src/video/v2.webp" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
+                            <button class="ms-video-sound" type="button">
                                 <svg class="ms-ic ms-ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-5 6M17 9l5 6"/></svg>
                                 <svg class="ms-ic ms-ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>
-                            </button>
+                            <span class="ms-snd-off">Turn sound on</span><span class="ms-snd-on">Mute</span></button>
                         </div>
                         <div class="ms-video">
-                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v3.mp4" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
-                            <button class="ms-video-sound" type="button" aria-label="تشغيل الصوت">
+                            <video class="ms-video-el" src="/msolutions_theme/static/src/video/v3.mp4" poster="/msolutions_theme/static/src/video/v3.webp" muted="muted" loop="loop" playsinline="playsinline" preload="none"></video>
+                            <button class="ms-video-sound" type="button">
                                 <svg class="ms-ic ms-ic-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M22 9l-5 6M17 9l5 6"/></svg>
                                 <svg class="ms-ic ms-ic-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M16 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></svg>
-                            </button>
+                            <span class="ms-snd-off">Turn sound on</span><span class="ms-snd-on">Mute</span></button>
                         </div>
-                    </div>
                 </div>
             </section>
 
-            <!-- ============ تعرّف علينا ============ -->
-            <section id="ms-whyus" class="ms-section" data-name="About us">
+            <section id="ms-packages" class="ms-section ms-packages" data-name="Packages">
                 <div class="ms-wrap">
-                    <div class="ms-whyus-head ms-reveal">
-                        <span class="ms-eyebrow">تعرّف علينا</span>
-                        <h2 class="ms-title">لماذا «مانجر سوليوشنز»؟</h2>
-                        <p class="ms-lead">نجمع بين الدقّة المحاسبية والخبرة الميدانية الحقيقية لنبني معك أساسًا ماليًا وإداريًا تثق به.</p>
-                    </div>
-                    <div class="ms-whyus-grid ms-stagger">
-                        <div class="ms-why">
-                            <span class="ms-why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
-                            <h3>خبرة ميدانية حقيقية</h3>
-                            <p>من داخل مصانع ومعارض الأثاث في مصر، لا استشارات نظرية فقط.</p>
-                        </div>
-                        <div class="ms-why">
-                            <span class="ms-why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 3v18M4 7.5l8 4.5 8-4.5"/></svg></span>
-                            <h3>إتقان Odoo ERP</h3>
-                            <p>تطبيق وتشغيل فعلي للنظام، مُصمّم على طبيعة نشاطك.</p>
-                        </div>
-                        <div class="ms-why">
-                            <span class="ms-why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5 5 0 0 1 12 6a5 5 0 0 1 9.5 3C19.5 16.5 12 21 12 21z"/></svg></span>
-                            <h3>شريك في نجاحك</h3>
-                            <p>هدفنا أن نكون جزءًا من نموّك، لا مجرّد خدمة تنتهي.</p>
-                        </div>
-                        <div class="ms-why">
-                            <span class="ms-why-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5-7-11a7 7 0 1 1 14 0c0 6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-                            <h3>فهم للسوق المصري</h3>
-                            <p>حلول عملية تناسب تحدّياتك الحقيقية على أرض الواقع.</p>
-                        </div>
-                    </div>
+                    <h2 class="ms-title">Try any package <span class="ms-mark">free for 15 days</span></h2>
+                    <p class="ms-lead">Create your system yourself, use it, then decide.</p>
                 </div>
-            </section>
-
-            <!-- ============ ③ القطاعات ============ -->
-            <section id="ms-sectors" class="ms-section ms-sectors" data-name="Sectors">
-                <div class="ms-wrap">
-                    <span class="ms-eyebrow">القطاعات التي نخدمها</span>
-                    <h2 class="ms-title">خبرة تمتدّ عبر قطاعات متعددة</h2>
-                    <p class="ms-lead">من خطوط الإنتاج إلى المعارض ونقاط البيع — نفهم طبيعة كل قطاع ونبني له الحل المناسب.</p>
-                    <div class="ms-sectors-grid ms-stagger">
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V10l5 3.5V10l5 3.5V6l4 2.5V21M9 21v-3h3v3"/></svg></span><span class="ms-sector-name">التصنيع</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2M3 14a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v4H3zM6 20v1M18 20v1"/></svg></span><span class="ms-sector-name">الأثاث</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4 4 6l2 4 2-1v11h8V9l2 1 2-4-4-2-4 3z"/></svg></span><span class="ms-sector-name">الملابس</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v10h16V10M3 10l1.5-5h15L21 10a2.5 2.5 0 0 1-5 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-4 0 2.5 2.5 0 0 1-5 0M10 20v-6h4v6"/></svg></span><span class="ms-sector-name">التجزئة والمعارض</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7M5 9.5V20h14V9.5M9.5 20v-6h5v6"/></svg></span><span class="ms-sector-name">الأدوات المنزلية</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v9l-2 4a1 1 0 0 0 1 1.5h16a3 3 0 0 0-2.2-2.9L12 13V4zM5 13h4"/></svg></span><span class="ms-sector-name">الأحذية</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="9" rx="1.5"/><path d="M5 9h8M6 17s.6-1 1.6-1 1 1 2 1M12.8 17s.6-1 1.6-1 1 1 2 1"/></svg></span><span class="ms-sector-name">التكييف والتبريد</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V7l7-3v17M10 21V10l8 3v8M3 21h18M6 9v.01M6 13v.01M6 17v.01M14 14v.01M14 18v.01"/></svg></span><span class="ms-sector-name">المقاولات</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v7a2 2 0 0 0 4 0V3M8 10v11M17 3c-1.6 0-2.6 2-2.6 5s1 3.6 2.6 3.6m0-8.6V21"/></svg></span><span class="ms-sector-name">المطاعم والضيافة</span></div>
-                        <div class="ms-sector"><span class="ms-sector-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v8H3zM14 9h3.5L21 12.5V15h-7M7.5 18.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0M18.5 18.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/></svg></span><span class="ms-sector-name">التجارة والتوزيع</span></div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ============ ③ شركاؤنا ============ -->
-            <section id="ms-partners" class="ms-section" data-name="Partners">
-                <div class="ms-wrap">
-                    <div class="ms-partners-head ms-reveal">
-                        <span class="ms-eyebrow">شركاء النجاح</span>
-                        <h2 class="ms-title">شركات وثقت في «مانجر سوليوشنز»</h2>
-                        <p class="ms-lead">تشرّفنا بالتعاون مع نخبة من الشركات في مجالات الأثاث والملابس والتكييفات والأدوات المنزلية والأحذية.</p>
-                    </div>
-                </div>
-                <div class="ms-marquee">
-                    <div class="ms-marquee-track">
-                        <div class="ms-partner"><span class="ms-partner-mono">i</span><span class="ms-partner-name">iFruit</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">م</span><span class="ms-partner-name">مينون للأثاث</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">ج</span><span class="ms-partner-name">جراند للأثاث</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">م</span><span class="ms-partner-name">مينفلكس للملابس</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">و</span><span class="ms-partner-name">وائل محمد للتكييفات</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">ق</span><span class="ms-partner-name">القدس للأدوات المنزلية</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">ج</span><span class="ms-partner-name">جلوريا للأثاث</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">E</span><span class="ms-partner-name">Ezora للأثاث</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">ن</span><span class="ms-partner-name">نورماندي للأحذية</span></div>
-                        <div class="ms-partner"><span class="ms-partner-mono">م</span><span class="ms-partner-name">الموحّدون للأثاث</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">i</span><span class="ms-partner-name">iFruit</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">م</span><span class="ms-partner-name">مينون للأثاث</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">ج</span><span class="ms-partner-name">جراند للأثاث</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">م</span><span class="ms-partner-name">مينفلكس للملابس</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">و</span><span class="ms-partner-name">وائل محمد للتكييفات</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">ق</span><span class="ms-partner-name">القدس للأدوات المنزلية</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">ج</span><span class="ms-partner-name">جلوريا للأثاث</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">E</span><span class="ms-partner-name">Ezora للأثاث</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">ن</span><span class="ms-partner-name">نورماندي للأحذية</span></div>
-                        <div class="ms-partner" aria-hidden="true"><span class="ms-partner-mono">م</span><span class="ms-partner-name">الموحّدون للأثاث</span></div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- ============ ④ الباقات ============ -->
-            <section id="ms-packages" class="ms-section" data-name="Packages">
-                <div class="ms-wrap">
-                    <span class="ms-eyebrow">باقات الاشتراك</span>
-                    <h2 class="ms-title">اختر الباقة التي تناسب نموّ شركتك</h2>
-                    <p class="ms-lead">باقات متدرّجة من تشغيل البرنامج وإدخال البيانات إلى المراجعة الميدانية والتحليل الشهري، وباقات جاهزة لنشاطك (الأثاث، وكلاء الزراعة) يُجهَّز نظامك فيها فورًا مع فاتورة الاشتراك.</p>
-                    <div class="ms-plans ms-stagger">
+                <div class="ms-plans ms-auto">
                         <div class="ms-plan">
-                            <h3 class="ms-plan-name">الباقة الأساسية</h3>
-                            <div class="ms-plan-price"><span class="ms-plan-num">3,500</span><span class="ms-plan-per">ج.م / شهريًا</span></div>
-                            <ul class="ms-plan-feats">
-                                <li>تطبيق وتشغيل البرنامج (Odoo)</li>
-                                <li>إدخال البيانات (داتا إنتري)</li>
-                            </ul>
-                            <a href="#ms-signup" class="ms-btn ms-btn-ghost ms-plan-cta" data-package="الباقة الأساسية">اختر الباقة</a>
+                            <h3 class="ms-plan-name">Basic</h3>
+                            <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
+                            <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="basic" data-plan="">Start your free trial</a>
+                            <p class="ms-plan-price"><span>Then</span> <b>3,500</b> <span>EGP per month</span></p>
+                            <ul class="ms-plan-feats"><li>Odoo set up and running</li><li>Your data entered for you</li></ul>
                         </div>
                         <div class="ms-plan">
-                            <span class="ms-plan-ico" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 30v-6a6 6 0 0 1 6-6h32a6 6 0 0 1 6 6v6"/><path d="M6 36a4 4 0 0 1 8 0v4h36v-4a4 4 0 0 1 8 0v12H6z"/><path d="M12 52v4M52 52v4"/></svg></span>
-                            <h3 class="ms-plan-name">باقة الأثاث</h3>
-                            <div class="ms-plan-price"><span class="ms-plan-num">10,000</span><span class="ms-plan-per">ج.م / شهريًا</span></div>
-                            <ul class="ms-plan-feats">
-                                <li>كل التطبيقات الأساسية (مبيعات، مشتريات، مخزون، تصنيع، محاسبة، CRM…)</li>
-                                <li>متابعة الدفعات المقدّمة على أوامر البيع وكشف مدفوعات العميل</li>
-                                <li>جاهز للعمل خلال ثوانٍ</li>
-                            </ul>
-                            <a href="#ms-signup" class="ms-btn ms-btn-primary ms-plan-cta" data-package="باقة الأثاث" data-plan="furniture">اختر الباقة</a>
+                            <h3 class="ms-plan-name">Agriculture agents</h3>
+                            <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
+                            <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="agriculture" data-plan="agriculture">Start your free trial</a>
+                            <p class="ms-plan-price"><span>Then</span> <b>9,000</b> <span>EGP per month</span></p>
+                            <ul class="ms-plan-feats"><li>All the core apps: sales, purchase, inventory, manufacturing, accounting, CRM</li><li>Scale deduction on sale and purchase lines</li><li>Customer orders created from the purchase order</li></ul>
                         </div>
                         <div class="ms-plan">
-                            <span class="ms-plan-ico" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M32 56V26"/><path d="M32 34c-8 0-12-5-12-12 8 0 12 5 12 12z"/><path d="M32 28c8 0 12-5 12-12-8 0-12 5-12 12z"/><path d="M32 44c-7 0-11-4-11-10 7 0 11 4 11 10z"/><path d="M32 40c7 0 11-4 11-10-7 0-11 4-11 10z"/><path d="M20 56h24"/></svg></span>
-                            <h3 class="ms-plan-name">باقة وكلاء الزراعة</h3>
-                            <div class="ms-plan-price"><span class="ms-plan-num">9,000</span><span class="ms-plan-per">ج.م / شهريًا</span></div>
-                            <ul class="ms-plan-feats">
-                                <li>كل التطبيقات الأساسية (مبيعات، مشتريات، مخزون، تصنيع، محاسبة، CRM…)</li>
-                                <li>نظام السكيل: خصم السكيل على بنود المبيعات والمشتريات</li>
-                                <li>إنشاء أوامر البيع للعملاء تلقائيًا من أمر الشراء</li>
-                            </ul>
-                            <a href="#ms-signup" class="ms-btn ms-btn-primary ms-plan-cta" data-package="باقة وكلاء الزراعة" data-plan="agriculture">اختر الباقة</a>
+                            <h3 class="ms-plan-name">Furniture</h3>
+                            <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
+                            <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="furniture" data-plan="furniture">Start your free trial</a>
+                            <p class="ms-plan-price"><span>Then</span> <b>10,000</b> <span>EGP per month</span></p>
+                            <ul class="ms-plan-feats"><li>All the core apps: sales, purchase, inventory, manufacturing, accounting, CRM</li><li>Down payments on orders and customer payment statements</li></ul>
                         </div>
                         <div class="ms-plan ms-plan-featured">
-                            <span class="ms-plan-badge">الأكثر طلبًا</span>
-                            <h3 class="ms-plan-name">الباقة المتقدّمة</h3>
-                            <div class="ms-plan-price"><span class="ms-plan-num">15,900</span><span class="ms-plan-per">ج.م / شهريًا</span></div>
-                            <ul class="ms-plan-feats">
-                                <li>تطبيق وتشغيل البرنامج (Odoo)</li>
-                                <li>إدخال البيانات (داتا إنتري)</li>
-                                <li>مراجعة مالية أونلاين</li>
-                            </ul>
-                            <a href="#ms-signup" class="ms-btn ms-btn-primary ms-plan-cta" data-package="الباقة المتقدّمة">اختر الباقة</a>
+                            <h3 class="ms-plan-name">Advanced</h3>
+                            <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
+                            <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="advanced" data-plan="">Start your free trial</a>
+                            <p class="ms-plan-price"><span>Then</span> <b>15,900</b> <span>EGP per month</span></p>
+                            <ul class="ms-plan-feats"><li>Odoo set up and running</li><li>Your data entered for you</li><li>Online financial review</li></ul>
                         </div>
                         <div class="ms-plan">
-                            <h3 class="ms-plan-name">الباقة الشاملة</h3>
-                            <div class="ms-plan-price"><span class="ms-plan-num">24,900</span><span class="ms-plan-per">ج.م / شهريًا</span></div>
-                            <ul class="ms-plan-feats">
-                                <li>تطبيق وتشغيل البرنامج (Odoo)</li>
-                                <li>إدخال البيانات (داتا إنتري)</li>
-                                <li>مراجعة ميدانية — أربع زيارات شهرية</li>
-                                <li>تحليل شهري لنتائج الأعمال</li>
-                                <li>تقديم التوصيات اللازمة</li>
-                            </ul>
-                            <a href="#ms-signup" class="ms-btn ms-btn-ghost ms-plan-cta" data-package="الباقة الشاملة">اختر الباقة</a>
+                            <h3 class="ms-plan-name">Complete</h3>
+                            <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
+                            <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="complete" data-plan="">Start your free trial</a>
+                            <p class="ms-plan-price"><span>Then</span> <b>24,900</b> <span>EGP per month</span></p>
+                            <ul class="ms-plan-feats"><li>Odoo set up and running</li><li>Your data entered for you</li><li>On-site review, four visits a month</li><li>Monthly analysis of your results, with recommendations</li></ul>
                         </div>
-                    </div>
                 </div>
-                <!-- full-width self-service signup wizard -->
                 <div id="ms-signup" class="ms-signup" hidden="hidden" aria-hidden="true">
                     <div class="ms-signup-backdrop" data-close="1"></div>
-                    <div class="ms-signup-sheet" role="dialog" aria-modal="true" aria-label="إنشاء حساب">
+                    <div class="ms-signup-sheet" role="dialog" aria-modal="true" aria-label="Create your system">
                         <span class="ms-sheet-handle"></span>
-                        <button type="button" class="ms-signup-close" data-close="1" aria-label="إغلاق">✕</button>
+                        <button type="button" class="ms-signup-close" data-close="1" aria-label="Close">✕</button>
                         <div class="ms-signup-wrap">
                         <div class="ms-signup-info">
-                            <span class="ms-eyebrow">إنشاء حسابك الآن</span>
-                            <h3 class="ms-signup-title">ابدأ مع <span class="ms-signup-pkg">الباقة</span></h3>
-                            <p class="ms-signup-sub">جهّز نظامك المتكامل في ثوانٍ — بكل التطبيقات الأساسية جاهزة:</p>
-                            <ul class="ms-signup-feats">
-                                <li>المحاسبة (Accounting)</li>
-                                <li>إدارة العملاء (CRM)</li>
-                                <li>المبيعات (Sales)</li>
-                                <li>المشتريات (Purchase)</li>
-                                <li>المخزون (Inventory)</li>
-                            </ul>
-                            <span class="ms-signup-trial">✓ تجربة مجانية 15 يوم — بدون بطاقة ائتمان</span>
+                            <h3 class="ms-signup-title">Create your own system, now</h3>
+                            <p class="ms-signup-sub">Fill in the form and your Odoo is ready in seconds.</p>
+                            <ol class="ms-signup-steps">
+                                <li>Write your company name</li>
+                                <li>Choose the address of your system</li>
+                                <li>Sign in and start working</li>
+                            </ol>
+                            <p class="ms-signup-trial">15 days free. No card needed.</p>
+                            <p class="ms-signup-chosen"><span>Package:</span> <b class="ms-signup-pkg"></b></p>
                         </div>
                         <form class="ms-signup-form">
-                            <div class="ms-field"><label>اسم الشركة *</label><input type="text" name="company" autocomplete="organization" required="required"/></div>
-                            <div class="ms-field"><label>نشاط الشركة</label><input type="text" name="activity" placeholder="مثال: تجارة أثاث"/></div>
-                            <div class="ms-field"><label>رابط حسابك</label><div class="ms-subfield"><input type="text" name="subdomain" placeholder="yourco"/><span class="ms-sub-suffix">.msolutions-eg.com</span></div></div>
+                            <div class="ms-field"><label for="ms-f-company">Company name *</label><input id="ms-f-company" type="text" name="company" autocomplete="organization" required="required"/></div>
+                            <div class="ms-field"><label for="ms-f-sub">System address *</label><div class="ms-subfield"><input id="ms-f-sub" type="text" name="subdomain" placeholder="yourco" required="required" autocapitalize="none" spellcheck="false"/><span class="ms-sub-suffix">.msolutions-eg.com</span></div></div>
                             <div class="ms-field-row">
-                                <div class="ms-field"><label>البريد الإلكتروني</label><input type="email" name="email"/></div>
-                                <div class="ms-field"><label>رقم الهاتف</label><input type="tel" name="phone"/></div>
+                                <div class="ms-field"><label for="ms-f-phone">Phone</label><input id="ms-f-phone" type="tel" name="phone" autocomplete="tel"/></div>
+                                <div class="ms-field"><label for="ms-f-email">Email</label><input id="ms-f-email" type="email" name="email" autocomplete="email"/></div>
                             </div>
+                            <div class="ms-field"><label for="ms-f-act">Your activity</label><input id="ms-f-act" type="text" name="activity" placeholder="For example: furniture trade"/></div>
                             <input type="text" name="company_url" class="ms-hp" tabindex="-1" autocomplete="off" aria-hidden="true"/>
                             <input type="hidden" name="package"/>
                             <input type="hidden" name="plan"/>
-                            <button type="submit" class="ms-btn ms-btn-primary ms-signup-go">ابدأ الإنشاء</button>
+                            <button type="submit" class="ms-btn ms-btn-primary ms-signup-go">Create my system</button>
                             <p class="ms-signup-msg" role="alert"></p>
                         </form>
                         <div class="ms-signup-result" hidden="hidden">
                             <div class="ms-res-badge">✓</div>
-                            <h3>تم إنشاء حسابك بنجاح 🎉</h3>
-                            <p>احفظ بيانات الدخول دي دلوقتي:</p>
+                            <h3>Your system is ready</h3>
+                            <p>Save these sign-in details now:</p>
                             <div class="ms-res-grid">
-                                <div class="ms-res-row"><span>الرابط</span><a class="ms-res-url" target="_blank" rel="noopener"></a></div>
-                                <div class="ms-res-row"><span>المستخدم</span><b class="ms-res-login"></b></div>
-                                <div class="ms-res-row"><span>كلمة المرور</span><b class="ms-res-pass"></b></div>
+                                <div class="ms-res-row"><span>Address</span><a class="ms-res-url" target="_blank" rel="noopener"></a></div>
+                                <div class="ms-res-row"><span>User</span><b class="ms-res-login"></b></div>
+                                <div class="ms-res-row"><span>Password</span><b class="ms-res-pass"></b></div>
                             </div>
-                            <a class="ms-btn ms-btn-primary ms-res-open" target="_blank" rel="noopener">افتح حسابك الآن</a>
+                            <a class="ms-btn ms-btn-primary ms-res-open" target="_blank" rel="noopener">Open my system</a>
                         </div>
                         </div>
                     </div>
                 </div>
             </section>
 
-            <!-- ============ CTA ============ -->
-            <section id="ms-cta" class="ms-section ms-cta ms-on-dark" data-name="Call to action">
+            <section id="ms-cta" class="ms-section ms-cta" data-name="Start now">
                 <div class="ms-wrap">
-                    <span class="ms-eyebrow">لنبدأ</span>
-                    <h2 class="ms-title">خلّينا نكون شريك نجاحك</h2>
-                    <p class="ms-lead">هدفنا ليس تقديم خدمة فحسب، بل أن نكون شريكًا حقيقيًا في نجاح شركتك.</p>
-                    <div class="ms-cta-actions">
-                        <a href="/contactus" class="ms-btn ms-btn-primary">تواصل معنا</a>
-                        <a href="/#ms-services" class="ms-btn ms-btn-ghost">استعرض الخدمات</a>
-                    </div>
+                    <h2 class="ms-title">Start now, in seconds</h2>
+                    <p class="ms-lead">Choose an address and create your system yourself.</p>
+                    <form class="ms-quick">
+                        <div class="ms-quick-field" dir="ltr"><input type="text" name="address" placeholder="yourco" aria-label="System address" autocapitalize="none" autocomplete="off" spellcheck="false"/><span>.msolutions-eg.com</span></div>
+                        <button type="submit" class="ms-btn ms-btn-white ms-btn-glow">Create my system</button>
+                    </form>
+                    <p class="ms-quick-note">15 days free. No card needed. <a href="/contactus">Prefer to talk first?</a></p>
                 </div>
             </section>
-
         </xpath>
     </template>
 
-    <!-- ================================================================
-         SEO: Organization structured data in <head> (the inheritance
-         chain resolves web.layout's head, so //head matches here).
-         ================================================================ -->
     <template id="ms_head_seo" inherit_id="website.layout" name="Manager Solutions — head SEO">
         <xpath expr="//head" position="inside">
+            <link rel="preload" as="font" type="font/woff2" crossorigin="anonymous" t-attf-href="/msolutions_theme/static/src/fonts/plexar-#{'arabic' if (request.env.lang or '').startswith('ar') else 'latin'}-700.woff2"/>
             <script type="application/ld+json">{
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "ProfessionalService",
     "name": "Manager Solutions",
     "url": "https://msolutions-eg.com",
-    "description": "حلول متكاملة في المراجعة والإدارة المالية وتطبيق وتشغيل Odoo ERP للشركات الصغيرة والمتوسطة في مصر.",
+    "image": "https://msolutions-eg.com/msolutions_theme/static/src/img/preview/sales.webp",
+    "telephone": "+201131316911",
+    "email": "info@msolutions-eg.com",
+    "address": {"@type": "PostalAddress", "addressCountry": "EG"},
     "areaServed": "EG",
-    "knowsAbout": ["المحاسبة عن بعد", "المراجعة المالية", "الاستشارات المالية والإدارية", "Odoo ERP"]
+    "priceRange": "3500-24900 EGP",
+    "description": "شريك أودو الرسمي: تطبيق وتشغيل Odoo ERP لكل الأنشطة، مع المحاسبة والمراجعة المالية.",
+    "knowsAbout": ["Odoo ERP", "المحاسبة عن بعد", "المراجعة المالية", "الاستشارات المالية والإدارية"]
 }</script>
         </xpath>
     </template>
-
 </odoo>

@@ -1,0 +1,1027 @@
+# Arabic translation of msolutions_theme
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ar\n"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Official Odoo Partner"
+msgstr "شريك أودو الرسمي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Odoo for your company, whatever your industry"
+msgstr "نطبّق أودو في شركتك، أيًّا كان نشاطك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Sales, stock, manufacturing, accounts and staff in one system. Create yours now and try it free for 15 days."
+msgstr "بيع ومخازن وتصنيع وحسابات وموظفون في نظام واحد. أنشئ نظامك دلوقتي وجرّبه 15 يومًا مجانًا."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Start 15 days free"
+msgstr "ابدأ 15 يومًا مجانًا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Talk to us"
+msgstr "كلّمنا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Pick your package</span>"
+msgstr "<span>اختر باقتك</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span>"
+msgstr "<b>الأساسية</b><small>15 يومًا مجانًا</small><span>3,500 ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span>"
+msgstr "<b>وكلاء الزراعة</b><small>15 يومًا مجانًا</small><span>9,000 ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span>"
+msgstr "<b>الأثاث</b><small>15 يومًا مجانًا</small><span>10,000 ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span>"
+msgstr "<b>المتقدّمة</b><small>15 يومًا مجانًا</small><span>15,900 ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span>"
+msgstr "<b>الشاملة</b><small>15 يومًا مجانًا</small><span>24,900 ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+#: model:website.menu,name:msolutions_theme.ms_menu_packages
+msgid "Packages"
+msgstr "الباقات"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Step 1 of 5"
+msgstr "الخطوة 1 من 5"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We learn how you work today"
+msgstr "نفهم شغلك كما هو اليوم"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We sit with every department and see where your data lives: Excel files, notebooks and phone messages."
+msgstr "نجلس مع كل قسم ونرى أين تتوزّع بياناتك: ملفات إكسل، دفاتر، ورسائل على الموبايل."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>You receive:</b><span>A clear list of needs for each department</span>"
+msgstr "<b>تستلم:</b><span>تقرير احتياجات واضح لكل قسم</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Step 2 of 5"
+msgstr "الخطوة 2 من 5"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We design it before we build it"
+msgstr "نصمّم الحل قبل أن نبنيه"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We pick only the apps you need and draw how information moves between them."
+msgstr "نختار التطبيقات التي تحتاجها فقط، ونرسم كيف تنتقل المعلومة من قسم إلى آخر."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>You receive:</b><span>An agreed plan and scope</span>"
+msgstr "<b>تستلم:</b><span>خطة تنفيذ ونطاق عمل متفق عليه</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Step 3 of 5"
+msgstr "الخطوة 3 من 5"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We set it up and move your data"
+msgstr "نجهّز النظام وننقل بياناتك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We fit Odoo to your workflow, bring in customers, products and balances, and check them with you."
+msgstr "نضبط أودو على دورة عملك، وننقل العملاء والأصناف والأرصدة، ثم نراجعها معك."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>You receive:</b><span>A trial system with your own data</span>"
+msgstr "<b>تستلم:</b><span>نظام تجريبي ببياناتك أنت</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Step 4 of 5"
+msgstr "الخطوة 4 من 5"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We train people on their real work"
+msgstr "ندرّب فريقك على عمله الفعلي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Everyone learns their own screens, so they can do the job alone from day one."
+msgstr "كل موظف يتدرّب على شاشاته ودوره، حتى ينجز مهامه بنفسه من أول يوم."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>You receive:</b><span>A team that knows the system</span>"
+msgstr "<b>تستلم:</b><span>فريق يعرف يستخدم النظام</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Step 5 of 5"
+msgstr "الخطوة 5 من 5"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We go live and stay with you"
+msgstr "نطلق النظام ونبقى معك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We follow the first days step by step, then support you as the business grows."
+msgstr "نتابع أيام التشغيل الأولى خطوة بخطوة، ثم ندعمك ونطوّر النظام كلما كبر شغلك."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>You receive:</b><span>Support after launch</span>"
+msgstr "<b>تستلم:</b><span>دعم ومتابعة بعد التشغيل</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span class=\"ms-j-app\" data-app=\"crm\">CRM</span>\n                        <span class=\"ms-j-app\" data-app=\"sale_management\">Sales</span>\n                        <span class=\"ms-j-app\" data-app=\"account\">Accounting</span>\n                        <span class=\"ms-j-app\" data-app=\"purchase\">Purchase</span>\n                        <span class=\"ms-j-app\" data-app=\"stock\">Inventory</span>\n                        <span class=\"ms-j-app\" data-app=\"point_of_sale\">Point of Sale</span>\n                        <span class=\"ms-j-app\" data-app=\"hr\">Employees</span>\n                        <span class=\"ms-j-app\" data-app=\"mrp\">Manufacturing</span>\n                        <span class=\"ms-j-app\" data-app=\"project\">Projects</span>"
+msgstr "<span class=\"ms-j-app\" data-app=\"crm\">العملاء</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"sale_management\">المبيعات</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"account\">المحاسبة</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"purchase\">المشتريات</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"stock\">المخزون</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"point_of_sale\">نقطة البيع</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"hr\">الموظفون</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"mrp\">التصنيع</span>\n                        \n                        <span class=\"ms-j-app\" data-app=\"project\">المشاريع</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>1</b><span>Understand</span>"
+msgstr "<b>1</b><span>نفهم</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>2</b><span>Design</span>"
+msgstr "<b>2</b><span>نصمّم</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>3</b><span>Build</span>"
+msgstr "<b>3</b><span>ننفّذ</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>4</b><span>Train</span>"
+msgstr "<b>4</b><span>ندرّب</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>5</b><span>Launch</span>"
+msgstr "<b>5</b><span>نطلق</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Project steps"
+msgstr "خطوات المشروع"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Watch Odoo at work"
+msgstr "شاهد أودو وهو يعمل"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Follow one order from the first call to the payment. Press any stage to see it."
+msgstr "تابع طلبًا واحدًا من أول مكالمة حتى التحصيل. اضغط على أي مرحلة لتشاهدها."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span><b>CRM</b><small>The customer asks</small></span>"
+msgstr "<span><b>العملاء</b><small>العميل يسأل</small></span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span><b>Sales</b><small>The order is confirmed</small></span>"
+msgstr "<span><b>المبيعات</b><small>الطلب يتأكد</small></span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span><b>Inventory</b><small>The warehouse prepares it</small></span>"
+msgstr "<span><b>المخزون</b><small>المخزن يجهّز</small></span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span><b>Manufacturing</b><small>The factory makes the rest</small></span>"
+msgstr "<span><b>التصنيع</b><small>المصنع يكمّل الناقص</small></span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span><b>Accounting</b><small>The money comes in</small></span>"
+msgstr "<span><b>المحاسبة</b><small>الفلوس تدخل</small></span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Stages"
+msgstr "المراحل"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Recording of the Odoo screen"
+msgstr "تسجيل لشاشة أودو"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Each new request is a card. The team moves it from stage to stage until it is won."
+msgstr "كل طلب جديد بطاقة، ينقلها فريق البيع من مرحلة إلى مرحلة حتى تتم البيعة."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "The quotation becomes a sales order in one click, with prices and taxes worked out."
+msgstr "عرض السعر يتحوّل إلى أمر بيع بضغطة، والأسعار والضرائب محسوبة."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "The delivery appears to the storekeeper on its own, and stock drops when it leaves."
+msgstr "إذن التسليم يظهر لأمين المخزن تلقائيًا، والرصيد ينقص فور خروج البضاعة."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Out of stock? A manufacturing order lists the materials and the work to do."
+msgstr "الصنف غير متوفر؟ أمر تصنيع يوضّح الخامات وخطوات العمل."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "The invoice is ready from the order, and the balance updates when it is paid."
+msgstr "الفاتورة جاهزة من الطلب نفسه، ورصيد العميل يتحدّث بمجرد الدفع."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Choose your industry"
+msgstr "اختر نشاطك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "See how Odoo runs it, from start to finish."
+msgstr "وشاهد كيف يديره أودو من البداية للنهاية."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Manufacturing plants</b>"
+msgstr "<b>التصنيع</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Retail</b>"
+msgstr "<b>التجزئة والمعارض</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Trade and distribution</b>"
+msgstr "<b>التجارة والتوزيع</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Furniture</b>"
+msgstr "<b>الأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Clothing</b>"
+msgstr "<b>الملابس</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Shoes</b>"
+msgstr "<b>الأحذية</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Homeware</b>"
+msgstr "<b>الأدوات المنزلية</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Air conditioning</b>"
+msgstr "<b>التكييف والتبريد</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Contracting</b>"
+msgstr "<b>المقاولات</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Restaurants</b>"
+msgstr "<b>المطاعم والضيافة</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Agriculture</b>"
+msgstr "<b>الزراعة</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Healthcare</b>"
+msgstr "<b>الرعاية الصحية</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+#: model:website.menu,name:msolutions_theme.ms_menu_sectors
+msgid "Industries"
+msgstr "الأنشطة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Previous"
+msgstr "السابق"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Next"
+msgstr "التالي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Materials, work orders and the real cost of every product."
+msgstr "الخامات وأوامر الإنتاج والتكلفة الحقيقية لكل منتج."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Purchase</b><span>Orders what is missing</span>"
+msgstr "<b>المشتريات</b><span>يطلب الناقص</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Inventory</b><span>Prepares and tracks</span>"
+msgstr "<b>المخزون</b><span>يجهّز ويتابع الرصيد</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Manufacturing</b><span>Makes the product</span>"
+msgstr "<b>التصنيع</b><span>يصنّع المنتج</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Maintenance</b><span>Keeps machines running</span>"
+msgstr "<b>الصيانة</b><span>يصون الماكينات</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Accounting</b><span>Invoices and collects</span>"
+msgstr "<b>المحاسبة</b><span>يفوتر ويحصّل</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "A fast till in every branch and one stock for all of them."
+msgstr "كاشير سريع في كل فرع، ومخزون واحد لكل الفروع."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>eCommerce</b><span>Takes online orders</span>"
+msgstr "<b>المتجر الإلكتروني</b><span>يستقبل طلبات الموقع</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Point of Sale</b><span>Sells in the branch</span>"
+msgstr "<b>نقطة البيع</b><span>يبيع في الفرع</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Orders, deliveries and customer balances, always up to date."
+msgstr "الطلبات والتسليم وأرصدة العملاء أولًا بأول."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Sales</b><span>Confirms the order</span>"
+msgstr "<b>المبيعات</b><span>يؤكد الطلب</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Fleet</b><span>Delivers</span>"
+msgstr "<b>المركبات</b><span>يوصّل للعميل</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Sizes, colours, down payments and made-to-order pieces."
+msgstr "مقاسات وألوان ودفعات مقدّمة وتصنيع حسب الطلب."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Every style, size and colour tracked on its own."
+msgstr "كل موديل ومقاس ولون له رصيده وحركته."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Know which size is left, in which branch."
+msgstr "تعرف أي مقاس متبقٍّ، وفي أي فرع."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Thousands of items, with retail and wholesale prices."
+msgstr "آلاف الأصناف بأسعار القطاعي والجملة."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Sale, installation, maintenance and warranty in one file."
+msgstr "البيع والتركيب والصيانة والضمان في ملف واحد."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>CRM</b><span>Records the customer</span>"
+msgstr "<b>العملاء</b><span>يسجّل العميل</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Projects</b><span>Follows the work</span>"
+msgstr "<b>المشاريع</b><span>يتابع التنفيذ</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Repairs</b><span>Repairs under warranty</span>"
+msgstr "<b>الإصلاح</b><span>يصلّح بالضمان</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "The cost, purchases and progress of every project."
+msgstr "تكلفة كل مشروع ومشترياته ونسبة إنجازه."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Employees</b><span>Organises the team</span>"
+msgstr "<b>الموظفون</b><span>ينظّم الفريق</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Tables, kitchen orders and the cost of every dish."
+msgstr "الطاولات وطلبات المطبخ وتكلفة كل صنف."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Attendance</b><span>Records shifts</span>"
+msgstr "<b>الحضور</b><span>يسجّل الورديات</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Weights, scale deductions and supplier accounts."
+msgstr "الأوزان وخصم السكيل وحسابات الموردين."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Appointments, supplies and the accounts of every branch."
+msgstr "المواعيد والمستلزمات وحسابات كل فرع."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Appointments</b><span>Books the visit</span>"
+msgstr "<b>المواعيد</b><span>يحجز الموعد</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We know accounts and operations, as well as the software"
+msgstr "نفهم الحسابات والتشغيل، لا البرنامج فقط"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Our team brings together accountants and people who have run factories and showrooms in Egypt."
+msgstr "فريقنا يجمع بين المحاسبين ومن أداروا مصانع ومعارض بأنفسهم في السوق المصري."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Odoo implementation"
+msgstr "تطبيق أودو"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Remote accounting"
+msgstr "المحاسبة عن بُعد"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Financial review"
+msgstr "المراجعة المالية"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Financial and management advice"
+msgstr "الاستشارات المالية والإدارية"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+#: model:website.menu,name:msolutions_theme.ms_menu_about
+msgid "Services"
+msgstr "خدماتنا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We fit the system to your business and run it with you until it works the way you need."
+msgstr "نضبط النظام على طبيعة نشاطك ونشغّله معك حتى يعمل كما تحتاجه."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Our accountants keep your books, and your reports arrive on time."
+msgstr "محاسبونا يديرون حساباتك بالكامل، وتقاريرك تصلك في موعدها."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "A careful review that finds gaps early and protects your money."
+msgstr "مراجعة دقيقة تكشف الفجوات مبكرًا وتحمي مالك."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Decisions based on your numbers instead of guesses."
+msgstr "قرارات مبنية على أرقامك، لا على التخمين."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Companies that work with us"
+msgstr "شركات تعمل معنا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Retail</i>"
+msgstr "<i>التجزئة والمعارض</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Menon Furniture</b>"
+msgstr "<b>مينون للأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Furniture</i>"
+msgstr "<i>الأثاث</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Minaflex Clothing</b>"
+msgstr "<b>مينفلكس للملابس</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Clothing</i>"
+msgstr "<i>الملابس</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Wael Mohamed Air Conditioning</b>"
+msgstr "<b>وائل محمد للتكييفات</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Air conditioning</i>"
+msgstr "<i>التكييف والتبريد</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Normandy Shoes</b>"
+msgstr "<b>نورماندي للأحذية</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Shoes</i>"
+msgstr "<i>الأحذية</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Al Quds Homeware</b>"
+msgstr "<b>القدس للأدوات المنزلية</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<i>Homeware</i>"
+msgstr "<i>الأدوات المنزلية</i>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Grand Furniture</b>"
+msgstr "<b>جراند للأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Gloria Furniture</b>"
+msgstr "<b>جلوريا للأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Ezora Furniture</b>"
+msgstr "<b>Ezora للأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b>Al Mowahedoun Furniture</b>"
+msgstr "<b>الموحّدون للأثاث</b>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "We explain it on video"
+msgstr "نشرح لك بالفيديو"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Short answers from our team. Choose a video and turn the sound on."
+msgstr "إجابات قصيرة من فريقنا. اختر الفيديو وشغّل الصوت."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span class=\"ms-snd-off\">Turn sound on</span><span class=\"ms-snd-on\">Mute</span>"
+msgstr "<span class=\"ms-snd-off\">شغّل الصوت</span><span class=\"ms-snd-on\">اكتم الصوت</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Try any package <span class=\"ms-mark\">free for 15 days</span>"
+msgstr "جرّب أي باقة <span class=\"ms-mark\">15 يومًا مجانًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Create your system yourself, use it, then decide."
+msgstr "أنشئ نظامك بنفسك، استخدمه، ثم قرّر."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Basic"
+msgstr "الأساسية"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<b><span class=\"ms-mark\">15 days</span></b><span>free, no card needed</span>"
+msgstr "<b><span class=\"ms-mark\">15 يومًا</span></b><span>مجانًا، بدون بطاقة</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Start your free trial"
+msgstr "ابدأ تجربتك المجانية"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Then</span> <b>3,500</b> <span>EGP per month</span>"
+msgstr "<span>ثم</span>  <b>3,500</b>  <span>ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Odoo set up and running"
+msgstr "تطبيق وتشغيل نظام أودو"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Your data entered for you"
+msgstr "إدخال بياناتك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Agriculture agents"
+msgstr "وكلاء الزراعة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Then</span> <b>9,000</b> <span>EGP per month</span>"
+msgstr "<span>ثم</span>  <b>9,000</b>  <span>ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "All the core apps: sales, purchase, inventory, manufacturing, accounting, CRM"
+msgstr "كل التطبيقات الأساسية: مبيعات، مشتريات، مخزون، تصنيع، محاسبة، عملاء"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Scale deduction on sale and purchase lines"
+msgstr "خصم السكيل على بنود المبيعات والمشتريات"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Customer orders created from the purchase order"
+msgstr "أوامر بيع للعملاء تلقائيًا من أمر الشراء"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Furniture"
+msgstr "الأثاث"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Then</span> <b>10,000</b> <span>EGP per month</span>"
+msgstr "<span>ثم</span>  <b>10,000</b>  <span>ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Down payments on orders and customer payment statements"
+msgstr "دفعات مقدّمة على أوامر البيع وكشف مدفوعات العميل"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Advanced"
+msgstr "المتقدّمة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Then</span> <b>15,900</b> <span>EGP per month</span>"
+msgstr "<span>ثم</span>  <b>15,900</b>  <span>ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Online financial review"
+msgstr "مراجعة مالية أونلاين"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Complete"
+msgstr "الشاملة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Then</span> <b>24,900</b> <span>EGP per month</span>"
+msgstr "<span>ثم</span>  <b>24,900</b>  <span>ج.م شهريًا</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "On-site review, four visits a month"
+msgstr "مراجعة ميدانية، أربع زيارات شهريًا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Monthly analysis of your results, with recommendations"
+msgstr "تحليل شهري لنتائج الأعمال مع التوصيات"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Create your own system, now"
+msgstr "أنشئ نظامك بنفسك، دلوقتي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Fill in the form and your Odoo is ready in seconds."
+msgstr "املأ البيانات، ونظام أودو الخاص بك يجهز في ثوانٍ."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Write your company name"
+msgstr "اكتب اسم شركتك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Choose the address of your system"
+msgstr "اختر رابط نظامك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Sign in and start working"
+msgstr "ادخل وابدأ الشغل"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "15 days free. No card needed."
+msgstr "15 يومًا مجانًا، بدون بطاقة ائتمان."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Package:</span> <b class=\"ms-signup-pkg\"/>"
+msgstr "<span>الباقة:</span>  <b class=\"ms-signup-pkg\"/>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Company name *"
+msgstr "اسم الشركة *"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "System address *"
+msgstr "رابط نظامك *"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Phone"
+msgstr "رقم الهاتف"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Your activity"
+msgstr "نشاط الشركة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "For example: furniture trade"
+msgstr "مثال: تجارة أثاث"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Create my system"
+msgstr "أنشئ نظامي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Your system is ready"
+msgstr "نظامك جاهز"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Save these sign-in details now:"
+msgstr "احفظ بيانات الدخول دي دلوقتي:"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Address</span>"
+msgstr "<span>الرابط</span>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>User</span><b class=\"ms-res-login\"/>"
+msgstr "<span>المستخدم</span><b class=\"ms-res-login\"/>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "<span>Password</span><b class=\"ms-res-pass\"/>"
+msgstr "<span>كلمة المرور</span><b class=\"ms-res-pass\"/>"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Open my system"
+msgstr "افتح نظامي"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Create your system"
+msgstr "أنشئ نظامك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Start now, in seconds"
+msgstr "ابدأ دلوقتي، في ثوانٍ"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Choose an address and create your system yourself."
+msgstr "اختر رابطًا وأنشئ نظامك بنفسك."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "System address"
+msgstr "رابط نظامك"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_homepage
+msgid "Prefer to talk first?"
+msgstr "تحب تكلّمنا الأول؟"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "We set up, run and support Odoo for every industry, with accounting and financial review."
+msgstr "نطبّق أودو ونشغّله وندعمه لكل الأنشطة، مع المحاسبة والمراجعة المالية."
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Links"
+msgstr "روابط سريعة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Home"
+msgstr "الرئيسية"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "About us"
+msgstr "من نحن"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Clients"
+msgstr "شركاؤنا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Find us on the map"
+msgstr "موقعنا على الخريطة"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "Contact form"
+msgstr "نموذج التواصل"
+
+#. module: msolutions_theme
+#: model_terms:ir.ui.view,arch_db:msolutions_theme.ms_footer
+msgid "<span>© 2026 All rights reserved</span>\n                        <span>Odoo is a registered trademark of Odoo S.A.</span>"
+msgstr "<span>© 2026 جميع الحقوق محفوظة</span>\n                        \n                        <span>Odoo علامة تجارية مسجّلة لشركة Odoo S.A.</span>"
+
+#. module: msolutions_theme
+#: model:website.menu,name:msolutions_theme.ms_menu_preview
+msgid "How it works"
+msgstr "كيف يعمل"
+
+#. module: msolutions_theme
+#: model:website.menu,name:msolutions_theme.ms_menu_partners
+msgid "Clients"
+msgstr "عملاؤنا"
+
+#. module: msolutions_theme
+#: model:website.menu,name:msolutions_theme.ms_menu_start
+msgid "Start free"
+msgstr "ابدأ مجانًا"
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "The request could not be sent."
+msgstr "تعذّر إرسال الطلب."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "Please write the company name."
+msgstr "من فضلك اكتب اسم الشركة."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "System address: 3 to 31 small English letters and digits, starting with a letter."
+msgstr "العنوان الفرعي: حروف إنجليزية صغيرة وأرقام فقط، يبدأ بحرف (3–31 خانة)."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "This address is reserved. Choose another one."
+msgstr "هذا العنوان الفرعي محجوز، اختر غيره."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "You sent a request a moment ago. Try again in a few minutes."
+msgstr "لقد أرسلت طلبًا منذ قليل، برجاء المحاولة بعد بضع دقائق."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "Other systems are being created right now. Try again in a minute."
+msgstr "النظام يُنشئ حسابات أخرى الآن، برجاء المحاولة بعد دقيقة."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "This address is already taken. Choose another one."
+msgstr "العنوان الفرعي مستخدم بالفعل، اختر غيره."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "A system with this address already exists. Choose another one."
+msgstr "يوجد حساب بنفس هذا العنوان بالفعل، اختر غيره."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "The system could not be created. Try again later."
+msgstr "حدث خطأ أثناء إنشاء الحساب، برجاء المحاولة لاحقًا."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "No system is being created."
+msgstr "لا توجد عملية إنشاء جارية."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "The system could not be found."
+msgstr "تعذّر العثور على الحساب."
+
+#. module: msolutions_theme
+#. odoo-python
+#: code:addons/msolutions_theme/controllers/main.py:0
+msgid "The system could not be completed."
+msgstr "تعذّر إكمال الإنشاء."

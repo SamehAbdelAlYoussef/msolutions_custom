@@ -67,19 +67,58 @@ def post_init_hook(env):
     except Exception as e:  # noqa: BLE001
         _logger.warning("msolutions_theme: company config failed: %s", e)
 
-    # 4) Homepage SEO — applied to whatever page answers at '/'.
+    # 4) Page titles, menus and header, in both languages.
     try:
-        for page in env["website.page"].search([("url", "=", "/")]):
-            page.website_meta_title = (
-                "مانجر سوليوشنز | المراجعة والإدارة المالية وتطبيق Odoo ERP"
-            )
-            page.website_meta_description = (
-                "مانجر سوليوشنز تقدّم المحاسبة عن بُعد، المراجعة المالية، "
-                "الاستشارات المالية والإدارية، وتطبيق وتشغيل Odoo ERP "
-                "للشركات الصغيرة والمتوسطة في مصر."
-            )
-            page.website_meta_keywords = (
-                "محاسبة عن بعد, مراجعة مالية, استشارات مالية, Odoo, ERP, مصر"
-            )
+        setup_site_content(env)
     except Exception as e:  # noqa: BLE001
-        _logger.warning("msolutions_theme: homepage SEO failed: %s", e)
+        _logger.warning("msolutions_theme: site content failed: %s", e)
+
+
+_HOME_META = {
+    "en_US": {
+        "website_meta_title": "Official Odoo Partner in Egypt | Try Odoo free for 15 days",
+        "website_meta_description": (
+            "Create your own Odoo system in seconds and try it free for 15 days. Sales, stock, "
+            "manufacturing, accounting and staff for every industry, with set-up and support."
+        ),
+    },
+    "ar_001": {
+        "website_meta_title": "شريك أودو الرسمي في مصر | جرّب أودو 15 يومًا مجانًا",
+        "website_meta_description": (
+            "أنشئ نظام أودو لشركتك في ثوانٍ وجرّبه 15 يومًا مجانًا: مبيعات ومخازن وتصنيع "
+            "وحسابات وموظفون لكل الأنشطة، مع التطبيق والتدريب والدعم."
+        ),
+    },
+}
+
+
+def setup_site_content(env):
+    """Homepage SEO in both languages, and the header that stays in view.
+
+    Also run by the upgrade: websites keep their own copies of the menus, which
+    the module's data files do not reach.
+    """
+    langs = set(env["res.lang"].search([]).mapped("code"))
+    pages = env["website.page"].search([("url", "=", "/")])
+    for lang, values in _HOME_META.items():
+        if lang in langs:
+            pages.with_context(lang=lang).write(values)
+    for key, active in (
+        ("website.header_visibility_standard", False),
+        ("website.header_visibility_fixed", True),
+    ):
+        env["ir.ui.view"].with_context(active_test=False).search([("key", "=", key)]).active = active
+
+    menus = env["website.menu"]
+    root = env.ref("website.main_menu")
+    for source in menus.search([("parent_id", "=", root.id), ("url", "=like", "/#ms-%")]):
+        for website in env["website"].search([]):
+            top = website.menu_id
+            copy = menus.search([("parent_id", "=", top.id), ("url", "=", source.url)], limit=1)
+            if not copy and top != root:
+                copy = source.copy({"parent_id": top.id, "website_id": website.id})
+            copy.sequence = source.sequence
+            for lang in langs & {"en_US", "ar_001"}:
+                copy.with_context(lang=lang).name = source.with_context(lang=lang).name
+    urls = menus.search([("parent_id", "=", root.id)]).mapped("url")
+    menus.search([("url", "=like", "/#ms-%"), ("url", "not in", urls)]).unlink()

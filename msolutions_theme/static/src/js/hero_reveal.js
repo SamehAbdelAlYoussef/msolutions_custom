@@ -1,39 +1,7 @@
-/* Manager Solutions — hero line-draw + on-scroll reveals.
-   No library. All motion is gated on prefers-reduced-motion, and the reveal
-   hidden-state is applied via the .ms-anim class (added here) so content stays
-   visible if JS never runs. */
+/* Homepage helpers: contact details and the self-service signup sheet.
+   The scroll journey lives in interactions/journey.js. */
 (function () {
     "use strict";
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    function drawHero() {
-        var art = document.querySelector(".ms-hero-art");
-        if (!art || reduce) return;
-        var paths = art.querySelectorAll("[data-draw]");
-        Array.prototype.forEach.call(paths, function (p, i) {
-            var len = p.getTotalLength ? p.getTotalLength() : 0;
-            if (!len) return;
-            p.style.strokeDasharray = len;
-            p.style.strokeDashoffset = len;
-            p.style.transition = "stroke-dashoffset 1.1s cubic-bezier(.22,.61,.36,1) " + (0.15 + i * 0.12) + "s";
-            requestAnimationFrame(function () {
-                requestAnimationFrame(function () { p.style.strokeDashoffset = "0"; });
-            });
-        });
-    }
-
-    function initReveal() {
-        if (reduce || !("IntersectionObserver" in window)) return;
-        var els = document.querySelectorAll(".ms-reveal, .ms-stagger, .ms-focus");
-        if (!els.length) return;
-        document.documentElement.classList.add("ms-anim");
-        var io = new IntersectionObserver(function (entries) {
-            entries.forEach(function (e) {
-                if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); }
-            });
-        }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-        Array.prototype.forEach.call(els, function (el) { io.observe(el); });
-    }
 
     function brandContact() {
         // Replace Odoo's placeholder header phone/email with the real ones.
@@ -50,38 +18,19 @@
         });
     }
 
-    function initVideos() {
-        var cards = document.querySelectorAll(".ms-video");
-        if (!cards.length) return;
-        var vids = document.querySelectorAll(".ms-video-el");
-        // Autoplay muted while in view; pause when out (saves resources).
-        if ("IntersectionObserver" in window) {
-            var io = new IntersectionObserver(function (entries) {
-                entries.forEach(function (e) {
-                    if (e.isIntersecting) { e.target.play().catch(function () {}); }
-                    else { e.target.pause(); }
-                });
-            }, { threshold: 0.35 });
-            Array.prototype.forEach.call(vids, function (v) { io.observe(v); });
-        }
-        // Tap the button to turn sound on (and ensure only one plays with sound).
-        Array.prototype.forEach.call(cards, function (card) {
-            var v = card.querySelector(".ms-video-el");
-            var btn = card.querySelector(".ms-video-sound");
-            if (!v || !btn) return;
-            btn.addEventListener("click", function () {
-                if (v.muted) {
-                    Array.prototype.forEach.call(vids, function (o) { if (o !== v) { o.muted = true; } });
-                    Array.prototype.forEach.call(document.querySelectorAll(".ms-video.is-playing"), function (c) { c.classList.remove("is-playing"); });
-                    v.muted = false;
-                    v.play().catch(function () {});
-                    card.classList.add("is-playing");
-                } else {
-                    v.muted = true;
-                    card.classList.remove("is-playing");
-                }
-            });
-        });
+    var AR = document.documentElement.lang.indexOf("ar") === 0;
+    var TEXT = AR ? {
+        go: "أنشئ نظامي", busy: "جاري الإنشاء…", error: "حدث خطأ.", offline: "تعذّر الاتصال، حاول مرة أخرى.",
+        failed: "تعذّر إكمال الإنشاء.", slow: "الإنشاء يستغرق وقتًا أطول من المعتاد، سنُعلمك قريبًا.",
+        address: "حروف إنجليزية صغيرة وأرقام فقط، 3 خانات على الأقل، ويبدأ بحرف.", company: "من فضلك اكتب اسم الشركة.",
+    } : {
+        go: "Create my system", busy: "Creating…", error: "Something went wrong.", offline: "No connection. Try again.",
+        failed: "The system could not be completed.", slow: "This is taking longer than usual. We will let you know soon.",
+        address: "Use small English letters and digits, at least 3, starting with a letter.", company: "Please write the company name.",
+    };
+
+    function cleanAddress(value) {
+        return (value || "").toLowerCase().replace(/[^a-z0-9]+/g, "").replace(/^[0-9]+/, "").slice(0, 31);
     }
 
     function rpc(url, params) {
@@ -107,10 +56,14 @@
         var subEdited = false;
 
         var sheet = wiz.querySelector(".ms-signup-sheet");
-        function openSheet(pkg, plan) {
-            pkgLabel.textContent = pkg || "";
-            pkgInput.value = pkg || "";
+        function openSheet(pkg, plan, address) {
+            // The package is sent by its key; the visitor reads its name.
+            var card = wiz.parentElement.querySelector('.ms-plan-cta[data-package="' + (pkg || "basic") + '"]');
+            pkgLabel.textContent = card ? card.closest(".ms-plan").querySelector(".ms-plan-name").textContent : "";
+            pkgInput.value = pkg || "basic";
             if (planInput) planInput.value = plan || "";
+            if (address) { sub.value = address; subEdited = true; }
+            msg.textContent = "";
             result.hidden = true;
             form.hidden = false;
             wiz.hidden = false;
@@ -132,21 +85,27 @@
             setTimeout(function () { wiz.hidden = true; }, 450);
         }
 
-        // The whole plan card opens the wizard (not just the button).
-        Array.prototype.forEach.call(document.querySelectorAll(".ms-plan"), function (card) {
-            card.addEventListener("click", function (e) {
-                e.preventDefault();
-                var cta = card.querySelector(".ms-plan-cta");
-                openSheet(cta ? cta.getAttribute("data-package") : "", cta ? cta.getAttribute("data-plan") : "");
-            });
+        // Every "start" link opens the form, on its own package if it names one.
+        document.addEventListener("click", function (e) {
+            var link = e.target.closest('a[href$="#ms-start"]');
+            var card = !link && e.target.closest(".ms-plan");
+            if (card) link = card.querySelector(".ms-plan-cta");
+            if (!link) return;
+            e.preventDefault();
+            openSheet(link.getAttribute("data-package"), link.getAttribute("data-plan"));
         });
-        // Header + hero "start in seconds" links open the wizard on the recommended plan.
-        Array.prototype.forEach.call(document.querySelectorAll('a[href$="#ms-start"]'), function (a) {
-            a.addEventListener("click", function (e) {
-                e.preventDefault();
-                openSheet("الباقة المتقدّمة");
+        // The short form at the end of the page: address first.
+        var quick = document.querySelector(".ms-quick");
+        if (quick) {
+            quick.elements.address.addEventListener("input", function () {
+                this.value = cleanAddress(this.value);
             });
-        });
+            quick.addEventListener("submit", function (e) {
+                e.preventDefault();
+                openSheet("", "", quick.elements.address.value);
+            });
+        }
+        if (location.hash === "#ms-start") openSheet();
         Array.prototype.forEach.call(wiz.querySelectorAll("[data-close]"), function (el) {
             el.addEventListener("click", closeSheet);
         });
@@ -154,32 +113,35 @@
             if (e.key === "Escape" && !wiz.hidden) closeSheet();
         });
 
-        sub.addEventListener("input", function () { subEdited = true; });
+        sub.addEventListener("input", function () { subEdited = true; sub.value = cleanAddress(sub.value); });
         company.addEventListener("input", function () {
             if (subEdited) return;
-            sub.value = (company.value || "").toLowerCase().replace(/[^a-z0-9]+/g, "").slice(0, 30);
+            sub.value = cleanAddress(company.value);
         });
 
+        form.noValidate = true;
         form.addEventListener("submit", function (e) {
             e.preventDefault();
             msg.textContent = "";
+            if (!company.value.trim()) { msg.textContent = TEXT.company; company.focus(); return; }
+            if (!/^[a-z][a-z0-9]{2,30}$/.test(sub.value)) { msg.textContent = TEXT.address; sub.focus(); return; }
             var data = {};
             ["company", "activity", "subdomain", "email", "phone", "package", "plan", "company_url"].forEach(function (n) {
                 var el = form.querySelector("[name=" + n + "]");
                 data[n] = el ? el.value : "";
             });
-            go.disabled = true; go.textContent = "جاري الإنشاء…";
+            go.disabled = true; go.textContent = TEXT.busy;
             rpc("/ms/signup", data).then(function (r) {
-                if (!r.ok) { msg.textContent = r.error || "حدث خطأ."; go.disabled = false; go.textContent = "ابدأ الإنشاء"; return; }
+                if (!r.ok) { msg.textContent = r.error || TEXT.error; go.disabled = false; go.textContent = TEXT.go; return; }
                 poll(0);
-            }).catch(function () { msg.textContent = "تعذّر الاتصال، حاول مرة أخرى."; go.disabled = false; go.textContent = "ابدأ الإنشاء"; });
+            }).catch(function () { msg.textContent = TEXT.offline; go.disabled = false; go.textContent = TEXT.go; });
         });
 
         function poll(n) {
             rpc("/ms/signup/status", {}).then(function (r) {
                 if (r.state === "active") { showResult(r); return; }
-                if (r.state === "error") { msg.textContent = r.error || "تعذّر إكمال الإنشاء."; go.disabled = false; go.textContent = "ابدأ الإنشاء"; return; }
-                if (n > 40) { msg.textContent = "الإنشاء يستغرق وقتًا أطول من المعتاد، سنُعلمك قريبًا."; go.disabled = false; go.textContent = "ابدأ الإنشاء"; return; }
+                if (r.state === "error") { msg.textContent = r.error || TEXT.failed; go.disabled = false; go.textContent = TEXT.go; return; }
+                if (n > 40) { msg.textContent = TEXT.slow; go.disabled = false; go.textContent = TEXT.go; return; }
                 setTimeout(function () { poll(n + 1); }, 2000);
             }).catch(function () { setTimeout(function () { poll(n + 1); }, 2500); });
         }
@@ -196,7 +158,7 @@
         }
     }
 
-    function init() { drawHero(); initReveal(); brandContact(); initVideos(); initSignup(); }
+    function init() { brandContact(); initSignup(); }
     if (document.readyState !== "loading") init();
     else document.addEventListener("DOMContentLoaded", init);
 })();

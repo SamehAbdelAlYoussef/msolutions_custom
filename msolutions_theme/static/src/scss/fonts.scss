@@ -43,8 +43,8 @@ $ms-range-arabic: U+0600-06FF, U+0750-077F, U+0870-088E, U+0890-0891,
   unicode-range: $ms-range-latin;
 }
 
-// ---- IBM Plex Sans Arabic (400 / 500 / 600) ----
-@each $w in (400, 500, 600) {
+// ---- IBM Plex Sans Arabic (400 / 500 / 600 / 700) ----
+@each $w in (400, 500, 600, 700) {
   @font-face {
     font-family: "IBM Plex Sans Arabic";
     font-style: normal;

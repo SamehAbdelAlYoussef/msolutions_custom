@@ -53,7 +53,7 @@ class MsSignup(http.Controller):
     def signup(self, **kw):
         # 1) Honeypot — real users never fill this hidden field.
         if (kw.get("company_url") or "").strip():
-            return _err("تعذّر إرسال الطلب.")
+            return _err(request.env._("The request could not be sent."))
 
         company = (kw.get("company") or "").strip()
         activity = (kw.get("activity") or "").strip()
@@ -63,27 +63,27 @@ class MsSignup(http.Controller):
         package = (kw.get("package") or "").strip()
 
         if not company:
-            return _err("من فضلك اكتب اسم الشركة.")
+            return _err(request.env._("Please write the company name."))
         if not _NAME_RE.match(subdomain):
-            return _err("العنوان الفرعي: حروف إنجليزية صغيرة وأرقام فقط، يبدأ بحرف (3–31 خانة).")
+            return _err(request.env._("System address: 3 to 31 small English letters and digits, starting with a letter."))
         if subdomain in _RESERVED:
-            return _err("هذا العنوان الفرعي محجوز، اختر غيره.")
+            return _err(request.env._("This address is reserved. Choose another one."))
 
         # 2) Per-IP cooldown.
         ip = request.httprequest.remote_addr or "?"
         now = time.time()
         if now - _last_signup_by_ip.get(ip, 0) < _IP_COOLDOWN_S:
-            return _err("لقد أرسلت طلبًا منذ قليل، برجاء المحاولة بعد بضع دقائق.")
+            return _err(request.env._("You sent a request a moment ago. Try again in a few minutes."))
 
         Tenant = request.env["saas.tenant"].sudo()
 
         # 3) Global concurrency cap.
         if Tenant.search_count([("state", "=", "provisioning")]) >= _MAX_CONCURRENT_PROVISION:
-            return _err("النظام يُنشئ حسابات أخرى الآن، برجاء المحاولة بعد دقيقة.")
+            return _err(request.env._("Other systems are being created right now. Try again in a minute."))
 
         # 4) Uniqueness (tenant record + an actual database of that name).
         if Tenant.search_count([("name", "=", subdomain)]):
-            return _err("العنوان الفرعي مستخدم بالفعل، اختر غيره.")
+            return _err(request.env._("This address is already taken. Choose another one."))
 
         plan_key = (kw.get("plan") or "").strip()
         # sudo: the visitor is the public user, who cannot read saas.plan.
@@ -104,7 +104,7 @@ class MsSignup(http.Controller):
             })
             if tenant._database_exists():
                 tenant.unlink()
-                return _err("يوجد حساب بنفس هذا العنوان بالفعل، اختر غيره.")
+                return _err(request.env._("A system with this address already exists. Choose another one."))
             # Queue it (same effect as action_provision, without the dev-group gate).
             tenant.write({
                 "state": "provisioning",
@@ -122,7 +122,7 @@ class MsSignup(http.Controller):
         except Exception as e:  # noqa: BLE001
             _logger.exception("public signup failed")
             request.env.cr.rollback()
-            return _err("حدث خطأ أثناء إنشاء الحساب، برجاء المحاولة لاحقًا.")
+            return _err(request.env._("The system could not be created. Try again later."))
 
         # 5) Nudge the provisioning cron so it runs within seconds, not up to 1 min.
         try:
@@ -174,10 +174,10 @@ class MsSignup(http.Controller):
     def status(self, **kw):
         tid = request.session.get("ms_tenant_id")
         if not tid:
-            return _err("لا توجد عملية إنشاء جارية.")
+            return _err(request.env._("No system is being created."))
         t = request.env["saas.tenant"].sudo().browse(tid)
         if not t.exists():
-            return _err("تعذّر العثور على الحساب.")
+            return _err(request.env._("The system could not be found."))
         if t.state == "active":
             # One-time reveal to the creating session only.
             return {
@@ -186,5 +186,5 @@ class MsSignup(http.Controller):
             }
         if t.state == "error":
             return {"ok": True, "state": "error",
-                    "error": t.error_message or "تعذّر إكمال الإنشاء."}
+                    "error": t.error_message or request.env._("The system could not be completed.")}
         return {"ok": True, "state": t.state}
