@@ -10,14 +10,20 @@ class SaleOrder(models.Model):
     is_delivery_done = fields.Boolean(
         string="Delivery Done",
         compute='_compute_is_delivery_done',
-        help="The order is confirmed and none of its transfers is still waiting to be processed.",
+        help="The order is delivered and none of its transfers is still waiting to be processed.",
     )
 
-    @api.depends('state', 'picking_ids.state')
+    @api.depends('state', 'picking_ids.state', 'picking_ids.picking_type_code', 'order_line.product_id.type')
     def _compute_is_delivery_done(self):
         for order in self:
             pickings = order.picking_ids.filtered(lambda p: p.state != 'cancel')
-            order.is_delivery_done = order.state == 'sale' and all(p.state == 'done' for p in pickings)
+            has_goods = 'consu' in order.order_line.product_id.mapped('type')
+            delivered = any(p.picking_type_code in ('outgoing', 'dropship') for p in pickings)
+            order.is_delivery_done = (
+                order.state == 'sale'
+                and all(p.state == 'done' for p in pickings)
+                and (delivered or not has_goods)
+            )
 
     def _check_paid_before_confirm(self):
         """ Users outside the free-confirm group need the order paid up to its
@@ -41,8 +47,12 @@ class SaleOrder(models.Model):
         return super().action_confirm()
 
     def action_create_invoice_direct(self):
-        """ Invoicing comes after the delivery: never deliver from this button. """
+        """ Create the draft invoice of what is delivered, or the draft credit note of what is returned, and open it.
+
+        The parent method is replaced on purpose: it delivers the order itself, posts the invoice, and marks
+        returned goods as delivered again, which leaves nothing to refund.
+        """
         self.ensure_one()
         if not self.is_delivery_done:
             raise UserError(_("Deliver the order %s before creating its invoice.", self.display_name))
-        return super().action_create_invoice_direct()
+        return self.action_view_invoice(self._create_invoices(final=True))

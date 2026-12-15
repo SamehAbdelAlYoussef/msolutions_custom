@@ -16,6 +16,7 @@ class TestSaleControls(TransactionCase):
         cls.partner = cls.env['res.partner'].create({'name': 'Sidi Customer'})
         cls.product = cls.env['product.product'].create({
             'name': 'Sidi Item', 'type': 'consu', 'is_storable': True, 'list_price': 100.0, 'taxes_id': False,
+            'invoice_policy': 'delivery',
         })
         cls.env['stock.quant']._update_available_quantity(cls.product, cls.env.ref('stock.stock_location_stock'), 10.0)
 
@@ -55,6 +56,33 @@ class TestSaleControls(TransactionCase):
         order.with_user(self.manager).action_confirm()
         self.assertEqual(order.state, 'sale')
 
+    def _process(self, picking, quantity):
+        picking.move_ids.quantity = quantity
+        picking.move_ids.picked = True
+        picking.with_context(skip_backorder=True).button_validate()
+        self.assertEqual(picking.state, 'done')
+
+    def _return(self, picking, quantity):
+        wizard = self.env['stock.return.picking'].with_context(
+            active_id=picking.id, active_ids=picking.ids, active_model='stock.picking').create({})
+        wizard.product_return_moves.quantity = quantity
+        returned = self.env['stock.picking'].browse(wizard.action_create_returns()['res_id'])
+        self._process(returned, quantity)
+
+    def _delivered_order(self):
+        order = self._order()
+        order.with_user(self.manager).action_confirm()
+        self._process(order.picking_ids, 2.0)
+        return order
+
+    def _click(self, order):
+        """ Click the button as the form shows it: only there when there is something to invoice. """
+        self.assertEqual(order.invoice_status, 'to invoice')
+        self.assertTrue(order.is_delivery_done)
+        action = order.with_user(self.manager).action_create_invoice_direct()
+        self.assertEqual(action['res_model'], 'account.move')
+        return self.env['account.move'].browse(action['res_id'])
+
     def test_invoice_only_after_delivery(self):
         order = self._order()
         self.assertFalse(order.is_delivery_done)
@@ -62,13 +90,46 @@ class TestSaleControls(TransactionCase):
         self.assertFalse(order.is_delivery_done)
         with self.assertRaises(UserError):
             order.action_create_invoice_direct()
-        picking = order.picking_ids
-        self.assertNotEqual(picking.state, 'done')
-        for move in picking.move_ids:
-            move.quantity = move.product_uom_qty
-        picking.with_context(skip_backorder=True).button_validate()
-        self.assertEqual(picking.state, 'done')
-        order.invalidate_recordset()
-        self.assertTrue(order.is_delivery_done)
-        order.action_create_invoice_direct()
-        self.assertTrue(order.invoice_ids)
+        self.assertNotEqual(order.picking_ids.state, 'done')
+        self._process(order.picking_ids, 2.0)
+        invoice = self._click(order)
+        self.assertEqual(invoice, order.invoice_ids)
+        self.assertEqual((invoice.move_type, invoice.state, invoice.amount_total), ('out_invoice', 'draft', 200.0))
+
+    def test_full_return_creates_credit_note(self):
+        order = self._delivered_order()
+        self._click(order).action_post()
+        self.assertEqual(order.invoice_status, 'invoiced')
+        self._return(order.picking_ids, 2.0)
+        refund = self._click(order)
+        self.assertEqual((refund.move_type, refund.state, refund.amount_total), ('out_refund', 'draft', 200.0))
+        self.assertEqual(order.order_line.qty_delivered, 0.0)
+        refund.action_post()
+        self.assertNotEqual(order.invoice_status, 'to invoice', "nothing is left to invoice")
+
+    def test_partial_return_credits_the_returned_part(self):
+        order = self._delivered_order()
+        self._click(order).action_post()
+        self._return(order.picking_ids, 1.0)
+        refund = self._click(order)
+        self.assertEqual((refund.move_type, refund.amount_total), ('out_refund', 100.0))
+
+    def test_return_before_invoicing_leaves_nothing_to_invoice(self):
+        order = self._delivered_order()
+        self._return(order.picking_ids, 2.0)
+        self.assertNotEqual(order.invoice_status, 'to invoice')
+        with self.assertRaises(UserError):
+            order.action_create_invoice_direct()
+        self.assertFalse(order.invoice_ids)
+
+    def test_waits_for_backorder(self):
+        order = self._order()
+        order.with_user(self.manager).action_confirm()
+        self._process(order.picking_ids, 1.0)
+        self.assertFalse(order.is_delivery_done)
+
+    def test_cancelled_delivery_is_not_a_delivery(self):
+        order = self._order()
+        order.with_user(self.manager).action_confirm()
+        order.picking_ids.action_cancel()
+        self.assertFalse(order.is_delivery_done)
