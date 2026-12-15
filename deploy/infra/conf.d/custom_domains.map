@@ -1,0 +1,4 @@
+# <domain> <tenant subdomain>;  Odoo picks the database from the domain's first
+# label (dbfilter ^%d$), so that label must equal the tenant name.
+sameh.ink sameh.msolutions-eg.com;
+www.sameh.ink sameh.msolutions-eg.com;

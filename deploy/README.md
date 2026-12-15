@@ -119,3 +119,22 @@ sudo /opt/odoo/msolutions_custom/deploy/check_drift.sh
 
 Run it after any ops-script change, and periodically (e.g. from cron) if you want
 an early warning that the server and the repo have drifted apart.
+
+## Connecting a customer's own domain to a tenant
+
+Live example: `sameh.ink` (and `www.sameh.ink`, redirected to it) -> tenant `sameh`.
+
+The domain's first label must equal the tenant name: Odoo picks the database from it
+(`dbfilter ^%d$`). Any other name needs a dbfilter change first.
+
+1. DNS: A records for `@` and `www` -> the web server; remove parking/redirect records.
+2. `/opt/odoo/conf.d/custom_domains.map`: `<domain> <tenant>.msolutions-eg.com;` for both names, so the
+   suspended / maintenance / trial lists apply to the domain too.
+3. `/opt/odoo/conf.d/custom_domains/<domain>.conf`: copy `infra/conf.d/custom_domains/sameh.ink.conf`.
+   Install only its port 80 block until the certificate exists.
+4. Certificate (renews by itself and reloads nginx):
+   `certbot certonly -n --webroot -w /opt/odoo/html --cert-name <domain> -d <domain> -d www.<domain> --deploy-hook "docker exec odoo_nginx nginx -s reload"`
+5. Install the full file, then `docker exec odoo_nginx nginx -t && docker exec odoo_nginx nginx -s reload`.
+
+Edit `/opt/odoo/nginx.conf` in place (`cat new > nginx.conf`): it is a single-file bind mount, and replacing
+the file leaves the container on the old one.
