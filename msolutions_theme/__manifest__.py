@@ -8,7 +8,7 @@ a distinctive Arabic/RTL landing page, a redesigned navbar and footer built by
 *inheriting* the standard website templates (never replacing them, so the
 website editor keeps working), self-hosted fonts, and SEO metadata.
 """,
-    "version": "19.0.2.0.0",
+    "version": "19.0.2.0.1",
     "category": "Theme/Corporate",
     "sequence": 100,
     "author": "Manager Solutions",
@@ -25,6 +25,9 @@ website editor keeps working), self-hosted fonts, and SEO metadata.
         "static/description/ms_screenshot.webp",
     ],
     "assets": {
+        "web._assets_primary_variables": [
+            ("after", "website/static/src/scss/primary_variables.scss", "msolutions_theme/static/src/scss/primary_variables.scss"),
+        ],
         "web.assets_frontend": [
             "msolutions_theme/static/src/scss/fonts.scss",
             "msolutions_theme/static/src/scss/theme.scss",

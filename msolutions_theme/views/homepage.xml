@@ -29,23 +29,23 @@
                         <p class="ms-j-point"><span>Pick your package</span><svg viewBox="0 0 60 64" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6C34 8 44 24 40 54"/><path d="M25 42l14 14 14-15"/></svg></p>
                         <div class="ms-slide ms-slide-a"><ul aria-label="Packages">
                                 <li><a href="#ms-start" data-package="basic" data-plan=""><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
-                                <li><a href="#ms-start" data-package="agriculture" data-plan="agriculture"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
-                                <li><a href="#ms-start" data-package="furniture" data-plan="furniture"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="agriculture" data-plan="agriculture"><b>Agriculture agents</b><small>15 days free</small><span>2,000 EGP per month</span></a></li>
+                                <li><a href="#ms-start" data-package="furniture" data-plan="furniture"><b>Furniture</b><small>15 days free</small><span>2,500 EGP per month</span></a></li>
                                 <li><a href="#ms-start" data-package="advanced" data-plan=""><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
                                 <li><a href="#ms-start" data-package="complete" data-plan=""><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>2,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>2,500 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>2,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>2,500 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="basic" data-plan="" tabindex="-1"><b>Basic</b><small>15 days free</small><span>3,500 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>9,000 EGP per month</span></a></li>
-                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>10,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="agriculture" data-plan="agriculture" tabindex="-1"><b>Agriculture agents</b><small>15 days free</small><span>2,000 EGP per month</span></a></li>
+                                <li aria-hidden="true"><a href="#ms-start" data-package="furniture" data-plan="furniture" tabindex="-1"><b>Furniture</b><small>15 days free</small><span>2,500 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="advanced" data-plan="" tabindex="-1"><b>Advanced</b><small>15 days free</small><span>15,900 EGP per month</span></a></li>
                                 <li aria-hidden="true"><a href="#ms-start" data-package="complete" data-plan="" tabindex="-1"><b>Complete</b><small>15 days free</small><span>24,900 EGP per month</span></a></li>
                         </ul></div>
@@ -323,14 +323,14 @@
                             <h3 class="ms-plan-name">Agriculture agents</h3>
                             <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
                             <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="agriculture" data-plan="agriculture">Start your free trial</a>
-                            <p class="ms-plan-price"><span>Then</span> <b>9,000</b> <span>EGP per month</span></p>
+                            <p class="ms-plan-price"><span>Then</span> <b>2,000</b> <span>EGP per month</span></p>
                             <ul class="ms-plan-feats"><li>All the core apps: sales, purchase, inventory, manufacturing, accounting, CRM</li><li>Scale deduction on sale and purchase lines</li><li>Customer orders created from the purchase order</li></ul>
                         </div>
                         <div class="ms-plan">
                             <h3 class="ms-plan-name">Furniture</h3>
                             <p class="ms-plan-free"><b><span class="ms-mark">15 days</span></b><span>free, no card needed</span></p>
                             <a href="#ms-start" class="ms-btn ms-plan-cta" data-package="furniture" data-plan="furniture">Start your free trial</a>
-                            <p class="ms-plan-price"><span>Then</span> <b>10,000</b> <span>EGP per month</span></p>
+                            <p class="ms-plan-price"><span>Then</span> <b>2,500</b> <span>EGP per month</span></p>
                             <ul class="ms-plan-feats"><li>All the core apps: sales, purchase, inventory, manufacturing, accounting, CRM</li><li>Down payments on orders and customer payment statements</li></ul>
                         </div>
                         <div class="ms-plan ms-plan-featured">

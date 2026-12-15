@@ -1,0 +1,6 @@
+// The site's font is served from this module. Odoo's two default families are
+// pointed at it, so the first paint never waits for Google Fonts.
+$o-theme-font-configs: map-merge($o-theme-font-configs, (
+    'Inter': ('family': ('IBM Plex Sans Arabic', sans-serif)),
+    'Inter Tight': ('family': ('IBM Plex Sans Arabic', sans-serif)),
+));
