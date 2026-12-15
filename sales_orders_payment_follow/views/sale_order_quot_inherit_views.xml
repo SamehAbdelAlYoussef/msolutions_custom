@@ -74,7 +74,7 @@
         <field name="arch" type="xml">
             <!-- Insert a banner at top of form -->
             <xpath expr="//sheet" position="inside">
-                <div class="alert alert-info o_alert" role="alert" t-attf-class="{'o_invisible': not near_confirm_threshold}">
+                <div class="alert alert-info o_alert" role="alert" invisible="not near_confirm_threshold">
                     <strong>Payment Notice:</strong>
                     <span>Your paid percentage is <field name="amount_paid_percent"/>%. Minimum required to confirm: <field name="confirm_on_percent"/>%.</span>
                 </div>

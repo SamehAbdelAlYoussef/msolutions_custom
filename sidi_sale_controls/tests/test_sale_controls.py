@@ -136,6 +136,14 @@ class TestSaleControls(TransactionCase):
         self._return(order.picking_ids, 2.0)
         self.assertEqual(self._click(order).amount_total, 200.0, "only the returned goods are refunded")
 
+    def test_remaining_button_opens_payments_and_refunds(self):
+        order = self._order()
+        payments = self.env['account.payment'].create([{
+            'partner_id': order.partner_id.id, 'payment_type': payment_type, 'amount': 50.0, 'sale_order_id': order.id,
+        } for payment_type in ('inbound', 'outbound')])
+        action = order.action_open_so_remaining()
+        self.assertEqual(self.env[action['res_model']].search(action['domain']), payments)
+
     def test_waits_for_backorder(self):
         order = self._order()
         order.with_user(self.manager).action_confirm()

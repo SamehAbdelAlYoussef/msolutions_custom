@@ -376,3 +376,9 @@ msgstr "نسبة الدفع الخاصة بك هي"
 #: code:addons/sales_orders_payment_follow/models/sale_order.py:0
 msgid "sale_order_id"
 msgstr "معرّف أمر البيع"
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "SO Payments and Refunds"
+msgstr "مدفوعات أمر البيع والمبالغ المستردة"

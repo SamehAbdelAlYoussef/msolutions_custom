@@ -81,7 +81,16 @@ class SaleOrder(models.Model):
         return action
 
     def action_open_so_remaining(self):
-        pass
+        """ Open everything the remaining amount is computed from: payments and refunds. """
+        self.ensure_one()
+        return {
+            'type': 'ir.actions.act_window',
+            'name': _('SO Payments and Refunds'),
+            'res_model': 'account.payment',
+            'view_mode': 'list,form',
+            'domain': [('sale_order_id', '=', self.id)],
+            'context': {'default_partner_id': self.partner_id.id, 'default_sale_order_id': self.id},
+        }
 
     # Open payment creation popup (advance payment)
     def action_open_create_payment(self):
