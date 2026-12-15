@@ -35,9 +35,9 @@ class SaleOrder(models.Model):
             rec.so_remaining = rec.amount_total - rec.so_payments + rec.so_refunds
 
     def _compute_amount_paid_percent(self):
-        """Compute paid percent — always fresh, recomputed on every access."""
+        """Compute paid percent, net of refunds — always fresh, recomputed on every access."""
         for rec in self:
-            rec.amount_paid_percent = (rec.so_payments / rec.amount_total * 100) if rec.amount_total else 0.0
+            rec.amount_paid_percent = ((rec.so_payments - rec.so_refunds) / rec.amount_total * 100) if rec.amount_total else 0.0
 
     def _compute_near_confirm_threshold(self):
         for rec in self:

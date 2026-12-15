@@ -136,6 +136,16 @@ class TestSaleControls(TransactionCase):
         self._return(order.picking_ids, 2.0)
         self.assertEqual(self._click(order).amount_total, 200.0, "only the returned goods are refunded")
 
+    def test_paid_percent_is_net_of_refunds(self):
+        order = self._order()
+        for payment_type, percent in (('inbound', 100.0), ('outbound', 0.0)):
+            self.env['account.payment'].create({
+                'partner_id': order.partner_id.id, 'payment_type': payment_type,
+                'amount': order.amount_total, 'sale_order_id': order.id,
+            }).action_post()
+            order.invalidate_recordset()
+            self.assertEqual(order.amount_paid_percent, percent)
+
     def test_remaining_button_opens_payments_and_refunds(self):
         order = self._order()
         payments = self.env['account.payment'].create([{

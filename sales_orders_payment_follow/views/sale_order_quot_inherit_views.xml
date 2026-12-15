@@ -91,17 +91,30 @@
             <xpath expr="//form/sheet/div" position="inside">
             <!--<xpath expr="//header" position="before">-->
                 <!-- Buttons show counts or amounts (use string with values) -->
-                <button name="action_open_so_payments" type="object" class="btn btn-sm btn-outline-secondary" icon="fa-money">
-                    <field name="so_payments" widget="monetary" options="{'no_open': True}"/>
+                <button name="action_open_so_payments" type="object" class="oe_stat_button" icon="fa-money">
+                    <div class="o_stat_info">
+                        <span class="o_stat_value"><field name="so_payments" widget="monetary"/></span>
+                        <div class="d-flex gap-1">
+                            <span class="o_stat_text">Payments</span>
+                            <span class="o_stat_text"><field name="amount_paid_percent" digits="[16, 0]"/>%</span>
+                        </div>
+                    </div>
                 </button>
-                <button name="action_open_so_refunds" type="object" class="btn btn-sm btn-outline-secondary" icon="fa-undo">
-                    <field name="so_refunds" widget="monetary" options="{'no_open': True}"/>
+                <button name="action_open_so_refunds" type="object" class="oe_stat_button" icon="fa-undo">
+                    <div class="o_stat_info">
+                        <span class="o_stat_value"><field name="so_refunds" widget="monetary"/></span>
+                        <span class="o_stat_text">Refunds</span>
+                    </div>
                 </button>
-                <button name="action_open_so_remaining" type="object" class="btn btn-sm btn-outline-secondary" icon="fa-balance-scale">
-                    <field name="so_remaining" widget="monetary" options="{'no_open': True}"/>
+                <button name="action_open_so_remaining" type="object" class="oe_stat_button" icon="fa-balance-scale">
+                    <div class="o_stat_info">
+                        <span class="o_stat_value"><field name="so_remaining" widget="monetary"/></span>
+                        <span class="o_stat_text">Remaining</span>
+                    </div>
                 </button>
-
-
+            </xpath>
+            <xpath expr="//form/sheet/div" position="after">
+                <widget name="web_ribbon" title="Fully Paid" invisible="state == 'cancel' or amount_paid_percent &lt; 100"/>
             </xpath>
             <xpath expr="//header" position="inside">
                 <!-- action buttons to create payment/refund -->

@@ -2,7 +2,7 @@
 
 {
     'name': 'Advance Payments on SO and Customer Smart Buttons',
-    'version': '19.0.1.0.0',
+    'version': '19.0.1.1.0',
     'summary': 'Smart Buttons on the Customer or Partner Forms to calculate the payments related to SO & Remaining or SO ammount & Total Refunds ',
     'author': 'Alaa Bektash, OVERNETWORK',
     'sequence': 2,

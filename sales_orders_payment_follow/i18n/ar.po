@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e-20261121\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 19:29+0000\n"
-"PO-Revision-Date: 2026-12-15 19:29+0000\n"
+"POT-Creation-Date: 2026-12-15 20:15+0000\n"
+"PO-Revision-Date: 2026-12-15 20:15+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -34,6 +34,21 @@ msgstr "<span class=\"o_stat_text\">مبالغ مستردة للعميل</span>"
 #: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
 msgid "<span class=\"o_stat_text\">Customer Remaining</span>"
 msgstr "<span class=\"o_stat_text\">المتبقي للعميل</span>"
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "<span class=\"o_stat_text\">Payments</span>"
+msgstr "<span class=\"o_stat_text\">الدفعات</span>"
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "<span class=\"o_stat_text\">Refunds</span>"
+msgstr "<span class=\"o_stat_text\">المبالغ المستردة</span>"
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "<span class=\"o_stat_text\">Remaining</span>"
+msgstr "<span class=\"o_stat_text\">المتبقي</span>"
 
 #. module: sales_orders_payment_follow
 #: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
@@ -121,6 +136,11 @@ msgid "Display Name"
 msgstr "اسم العرض"
 
 #. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "Fully Paid"
+msgstr "مدفوع بالكامل"
+
+#. module: sales_orders_payment_follow
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_account_payment__id
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__id
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__id
@@ -206,6 +226,12 @@ msgstr "نسبة تأكيد أمر البيع"
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__so_payments
 msgid "SO Payments"
 msgstr "مدفوعات أمر البيع"
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "SO Payments and Refunds"
+msgstr "مدفوعات أمر البيع والمبالغ المستردة"
 
 #. module: sales_orders_payment_follow
 #. odoo-python
@@ -376,9 +402,3 @@ msgstr "نسبة الدفع الخاصة بك هي"
 #: code:addons/sales_orders_payment_follow/models/sale_order.py:0
 msgid "sale_order_id"
 msgstr "معرّف أمر البيع"
-
-#. module: sales_orders_payment_follow
-#. odoo-python
-#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
-msgid "SO Payments and Refunds"
-msgstr "مدفوعات أمر البيع والمبالغ المستردة"
