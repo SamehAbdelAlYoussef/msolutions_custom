@@ -6,10 +6,10 @@
         <field name="inherit_id" ref="sales_orders_payment_follow.view_order_form_inherit_create_invoice_sp"/>
         <field name="arch" type="xml">
             <button id="create_invoice_direct" position="attributes">
-                <attribute name="invisible">invoice_status != 'to invoice' or not is_delivery_done</attribute>
+                <attribute name="invisible">not can_create_invoice</attribute>
             </button>
             <button id="create_invoice_direct" position="after">
-                <field name="is_delivery_done" invisible="1"/>
+                <field name="can_create_invoice" invisible="1"/>
             </button>
         </field>
     </record>

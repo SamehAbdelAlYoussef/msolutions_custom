@@ -13,6 +13,11 @@ class SaleOrder(models.Model):
         help="The order is delivered and none of its transfers is still waiting to be processed.",
     )
 
+    can_create_invoice = fields.Boolean(
+        compute='_compute_can_create_invoice',
+        help="The order is delivered and something is left to invoice or to refund.",
+    )
+
     @api.depends('state', 'picking_ids.state', 'picking_ids.picking_type_code', 'order_line.product_id.type')
     def _compute_is_delivery_done(self):
         for order in self:
@@ -24,6 +29,25 @@ class SaleOrder(models.Model):
                 and all(p.state == 'done' for p in pickings)
                 and (delivered or not has_goods)
             )
+
+    @api.depends('is_delivery_done', 'invoice_status', 'order_line.qty_delivered', 'order_line.qty_invoiced')
+    def _compute_can_create_invoice(self):
+        for order in self:
+            order.can_create_invoice = order.is_delivery_done and (
+                order.invoice_status == 'to invoice' or bool(order._get_services_to_deliver())
+            )
+
+    def _get_services_to_deliver(self):
+        """ Services invoiced on delivered quantities (e.g. transport) have no transfer to deliver them:
+        they are delivered along with the order. """
+        return self.order_line.filtered(
+            lambda line: not line.display_type
+            and line.product_id.type == 'service'
+            and line.product_id.invoice_policy == 'delivery'
+            and line.qty_delivered_method in ('manual', 'stock_move')
+            and not line.qty_delivered
+            and not line.qty_invoiced
+        )
 
     def _check_paid_before_confirm(self):
         """ Users outside the free-confirm group need the order paid up to its
@@ -55,4 +79,6 @@ class SaleOrder(models.Model):
         self.ensure_one()
         if not self.is_delivery_done:
             raise UserError(_("Deliver the order %s before creating its invoice.", self.display_name))
+        for line in self._get_services_to_deliver():
+            line.qty_delivered = line.product_uom_qty
         return self.action_view_invoice(self._create_invoices(final=True))

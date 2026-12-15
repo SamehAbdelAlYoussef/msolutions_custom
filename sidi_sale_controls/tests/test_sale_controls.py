@@ -77,8 +77,7 @@ class TestSaleControls(TransactionCase):
 
     def _click(self, order):
         """ Click the button as the form shows it: only there when there is something to invoice. """
-        self.assertEqual(order.invoice_status, 'to invoice')
-        self.assertTrue(order.is_delivery_done)
+        self.assertTrue(order.can_create_invoice)
         action = order.with_user(self.manager).action_create_invoice_direct()
         self.assertEqual(action['res_model'], 'account.move')
         return self.env['account.move'].browse(action['res_id'])
@@ -99,13 +98,13 @@ class TestSaleControls(TransactionCase):
     def test_full_return_creates_credit_note(self):
         order = self._delivered_order()
         self._click(order).action_post()
-        self.assertEqual(order.invoice_status, 'invoiced')
+        self.assertFalse(order.can_create_invoice)
         self._return(order.picking_ids, 2.0)
         refund = self._click(order)
         self.assertEqual((refund.move_type, refund.state, refund.amount_total), ('out_refund', 'draft', 200.0))
         self.assertEqual(order.order_line.qty_delivered, 0.0)
         refund.action_post()
-        self.assertNotEqual(order.invoice_status, 'to invoice', "nothing is left to invoice")
+        self.assertFalse(order.can_create_invoice, "nothing is left to invoice")
 
     def test_partial_return_credits_the_returned_part(self):
         order = self._delivered_order()
@@ -117,10 +116,25 @@ class TestSaleControls(TransactionCase):
     def test_return_before_invoicing_leaves_nothing_to_invoice(self):
         order = self._delivered_order()
         self._return(order.picking_ids, 2.0)
-        self.assertNotEqual(order.invoice_status, 'to invoice')
+        self.assertFalse(order.can_create_invoice)
         with self.assertRaises(UserError):
             order.action_create_invoice_direct()
         self.assertFalse(order.invoice_ids)
+
+    def test_services_are_invoiced_with_the_delivered_order(self):
+        transport = self.env['product.product'].create({
+            'name': 'Transport', 'type': 'service', 'invoice_policy': 'delivery', 'list_price': 30.0, 'taxes_id': False,
+        })
+        order = self._order()
+        order.order_line = [Command.create({'product_id': transport.id, 'product_uom_qty': 1.0})]
+        order.with_user(self.manager).action_confirm()
+        self.assertFalse(order.can_create_invoice)
+        self._process(order.picking_ids, 2.0)
+        invoice = self._click(order)
+        self.assertEqual(invoice.amount_total, 230.0)
+        invoice.action_post()
+        self._return(order.picking_ids, 2.0)
+        self.assertEqual(self._click(order).amount_total, 200.0, "only the returned goods are refunded")
 
     def test_waits_for_backorder(self):
         order = self._order()
