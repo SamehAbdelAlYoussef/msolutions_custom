@@ -1,0 +1,2869 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* msolutions_saas
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20261121\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 19:31+0000\n"
+"PO-Revision-Date: 2026-12-15 19:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_backup_job
+msgid ""
+"\"Backup Now\" from a tenant queues a job here. One dump runs at a\n"
+"               time, and never alongside the nightly job."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "%s SQL errors while loading"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "%s days old"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"%s is a demo customer. Demos are not backed up; move it to Active Customers "
+"first."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "%s is not active; its users can only be read once it is."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "%s is not active; only active tenants can be backed up."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "%s recent attachments missing from the filestore"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"'%(name)s' is not a usable tenant name.\n"
+"\n"
+"Use 3 to 31 characters: lowercase letters and digits only, starting with a letter."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "'%(name)s' is reserved and cannot be used as a tenant name."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid ""
+"'%(tpl)s' is not a valid template name.\n"
+"\n"
+"Use 'tpl_' followed by lowercase letters, digits and underscores, e.g. tpl_basic."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"'%s' is not a valid database name: 3 to 63 characters, lowercase letters, "
+"digits and _ only, starting with a letter."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "1 day old"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__errors_5xx
+msgid "5xx errors"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid ""
+"<b>This replaces the customer's live database.</b> The server first takes\n"
+"                    a fresh backup of the current database and filestore, puts the customer\n"
+"                    in maintenance, restores, verifies, and only then switches traffic.\n"
+"                    Data entered after the backup time is lost from the live system (it stays\n"
+"                    in the fresh backup). The request is executed by the server; Odoo shows\n"
+"                    \"Succeeded\" only when the server confirms it."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "A backup of %(name)s is already %(state)s."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"A database named %(name)s already exists on the server. Pick another name, "
+"or drop that database first."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"A database named %s already exists. Restore and import never overwrite a "
+"database: pick a new name."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_backup__status
+msgid ""
+"A registry row only exists for a backup the host finished. Running and "
+"failed backups are the Backup Jobs listed above the table."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+msgid ""
+"A single-use link valid for 1 hour opens in a new tab. You must be logged in\n"
+"                    as a SaaS Developer to use it. The download is logged under Data Exports."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.constraint,message:msolutions_saas.constraint_saas_tenant_name_uniq
+msgid "A tenant with that name already exists."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid ""
+"A tenant's monthly invoice is\n"
+"                        <strong>its storage quota (GB) × price per GB</strong>.\n"
+"                        Set the rate from your market/cost rate."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_download.py:0
+msgid "A written reason is required to download a backup."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid "A written reason is required to replace production."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_import_wizard_form
+msgid ""
+"Accepted: an Odoo backup <code>.zip</code> (dump.sql + filestore/ +\n"
+"                    manifest.json), a plain <code>.sql</code> dump or a pg_dump custom-format\n"
+"                    <code>.dump</code>. The file is always imported into a <b>new</b> database;\n"
+"                    no existing database is replaced. Format, Odoo version, name conflicts and\n"
+"                    attachments vs filestore are checked."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Access denied: the SaaS Developer role is required."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__action
+msgid "Action"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__active
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__active
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list_active
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list_trial
+msgid "Active"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__is_active_customer
+msgid "Active Customer"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_customers_active
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_customers_active
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list_active
+msgid "Active Customers"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Active customers"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__active_queries
+msgid "Active queries"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__audit_ids
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Activity"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Activity of %s"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__admin_login
+msgid "Admin Login"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__admin_password
+msgid "Admin Password"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Another operation is already restoring into %s."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Apps"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__apps_hidden
+msgid "Apps Hidden"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__apps_shown
+msgid "Apps Shown"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"Apps are installed during provisioning.\n"
+"                                This list has no effect after the tenant is created."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_plan__module_ids
+msgid ""
+"Apps installed into this plan's template database. Edit, then rebuild the "
+"template so the change takes effect."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid ""
+"Apps selected here are installed automatically in every\n"
+"                        new tenant database. You can override the list per tenant\n"
+"                        in the <strong>Apps</strong> tab before clicking Create."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__audience
+msgid "Audience"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_audit_log
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_audit_log
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_list
+msgid "Audit Log"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_audit_log.py:0
+msgid "Audit log entries are immutable."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_audit_log.py:0
+msgid "Audit log entries cannot be deleted."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__suspended
+msgid ""
+"Auto-set when storage exceeds the quota; the customer sees an upgrade page "
+"until you raise the quota."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__backup_type__pre_update
+msgid "Automatic backup before Update"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__backup_type__daily
+msgid "Automatic daily backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__backup_type__daily_remote
+msgid "Automatic daily backup (remote)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__avg_ms
+msgid "Avg response (ms)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__dormant
+msgid "Awaiting first open"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__restic_repo
+msgid "B2 Repo"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__backup_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__backup_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__backup_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__backup_state
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list
+msgid "Backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__backup_count
+msgid "Backup Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__backup_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__backup_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__backup_date
+msgid "Backup Date"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__backup_failed
+msgid "Backup Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_backup_job
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__backup_job_ids
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_backup_jobs
+msgid "Backup Jobs"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Backup Now"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__backup_queued
+msgid "Backup Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__backup_ref
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__backup_ref
+msgid "Backup Ref"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__backup_ok
+msgid "Backup Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__verify_ok
+msgid "Backup Verified"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_download
+msgid "Backup download link / data-export log"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__upload
+msgid "Backup file"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_job.py:0
+msgid "Backup handoff failed: %s"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Backup of %(name)s failed at the filestore step (%(err)s)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Backup of %(name)s is implausibly small (%(size)d bytes); refusing it."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Backup queued. It appears in the list when the server has uploaded it."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Backup refused: needs %(need)s (DB %(db)s + files %(fs)s, x%(mult)s + "
+"%(floor)s GB floor), %(free)s free on the backup volume."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Backup status"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__backup_date
+msgid "Backup time"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_backup
+#: model:ir.actions.server,name:msolutions_saas.action_saas_backup_refresh
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__backup_ids
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_backups
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Backups"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_form
+msgid "Basic"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__source__pre_update
+msgid "Before update"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__branch
+msgid "Branch"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid ""
+"Building template %(tpl)s failed:\n"
+"%(err)s"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "By Action"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "By Date"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "By Tenant"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "By User"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__byte_count
+msgid "Byte Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:res.groups,comment:msolutions_saas.group_saas_manager
+msgid "Can create and drop tenant databases."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_import_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Cancel"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Cannot delete '%(name)s': the database exists but could not be dropped (%(err)s).\n"
+"\n"
+"Use the Drop button so the worker handles it with the correct database role, then delete the record once it reaches Terminated."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Checks"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid "Choose a backup file to import."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__backup_type
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__backup_type
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Comment"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__company_name
+msgid "Company"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__status__completed
+msgid "Completed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.action_saas_config
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Could not read the users of %(name)s: %(err)s"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Create"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Create Backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__create_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__create_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Crons and mail servers are switched off in this copy."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__price_currency
+msgid "Currency"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_config__price_currency
+msgid "Currency label shown next to computed prices (e.g. EGP, USD)."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_search
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Customer"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__audience__customer
+msgid "Customer (terminated tenant)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Customers"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Customers by container"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__checksum_db
+msgid "DB checksum (sha256)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__connections
+msgid "DB connections"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__reachability_has_db
+msgid "DB present"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__db_size_mb
+msgid "DB size (MB)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__restic_repo__daily
+msgid "Daily (prunable)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.client,name:msolutions_saas.action_saas_dashboard
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_backup_download
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_backup_downloads
+msgid "Data Exports"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__source_date
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_list
+msgid "Data as of"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Database"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Database %(name)s was created but Odoo did not initialise it. See the server log for the traceback.\n"
+"\n"
+"%(error)s"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Database %(name)s was created but the 'base' module is not installed. See "
+"the server log for the traceback."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Database %s already exists; nothing was overwritten."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__db_bytes
+msgid "Database Size (bytes)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Database name"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__name
+msgid ""
+"Database name and subdomain. Lowercase letters and digits, starting with a "
+"letter."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Date"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__db_bytes
+msgid "Db Bytes"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid "Default Apps"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__default_module_ids
+msgid "Default Modules"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__default_plan_id
+msgid "Default Plan"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__default_quota_gb
+msgid "Default Storage Quota (GB)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_customers_trial
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_customers_trial
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list_trial
+msgid "Demo Customers"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__trial_days_left
+msgid "Demo Days Left"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__trial_end
+msgid "Demo Ends"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__trial_expired
+msgid "Demo Expired"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Demo customers"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"Demo customers are not backed up. Move the customer to Active to enable "
+"backups."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Demos by time left"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__deployment_ref
+msgid "Deployment"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Destination"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__detail
+msgid "Detail"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_ir_module_module__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__display_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_job__state__done
+msgid "Done"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Download"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_download_wizard
+msgid "Download a backup"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup.py:0
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+msgid "Download backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__done
+msgid "Downloaded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__streaming
+msgid "Downloading"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Drop"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__drop_failed
+msgid "Drop Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__drop_queued
+msgid "Drop Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__drop_ok
+msgid "Dropped"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Drops"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_job__state__running
+msgid "Dumping"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.constraint,message:msolutions_saas.constraint_saas_backup_ref_key_uniq
+msgid "Duplicate backup registry entry."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_form
+msgid ""
+"Edit the modules below, then rebuild this template with\n"
+"                        <code>/opt/scripts/rebuild_templates.sh</code> for the\n"
+"                        change to reach new tenants. Existing tenants are not\n"
+"                        touched by a rebuild."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__error
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__error
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_form
+msgid "Error"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__error_message
+msgid "Error Message"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__ever_active
+msgid "Ever Active"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_tenant_metric
+msgid ""
+"Every 5 minutes the platform samples each customer's database load and,\n"
+"               when the server traffic file is present, its web requests and response\n"
+"               times. Use the pivot to see peak hours by weekday."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__source__existing
+msgid "Existing backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__expired
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list_trial
+msgid "Expired"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__expires_at
+msgid "Expires At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__failed
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_job__state__failed
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__failed
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__backup_state__failed
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_search
+msgid "Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__staging
+msgid "Fetching backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__filename
+msgid "Filename"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__attachment_count
+msgid "Files expected"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__fs_file_count
+msgid "Files restored"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_list
+msgid "Filestore"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__fs_bytes
+msgid "Filestore Size (bytes)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__checksum_fs
+msgid "Filestore checksum (sha256)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__finished_at
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__finished_at
+msgid "Finished At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__company_name
+msgid "Free-text label. Does not affect provisioning."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__source__fresh
+msgid "Fresh dump"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__4
+msgid "Friday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__fs_bytes
+msgid "Fs Bytes"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__fs_file_count
+msgid "Fs File Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__fs_path
+msgid "Fs Path"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:res.groups,comment:msolutions_saas.group_saas_developer
+msgid "Full access to the SaaS control plane: tenants, audit log, metrics."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Full resources, backed up"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__admin_password
+msgid ""
+"Generated on provisioning. Shown so it can be handed to the customer once; "
+"change it after first login."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__reachability_http_code
+msgid ""
+"HTTP status from the last /web/health probe (200 = routed & up, 404 = not "
+"routed by nginx, 5xx/0 = Odoo/nginx down)."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__has_filestore
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__has_filestore
+msgid "Has Filestore"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__hide_apps
+msgid "Hide Apps"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"Hide Apps removes the Apps icon, its entries in the app\n"
+"                                switcher and in menu search for this customer. It is on\n"
+"                                by default for every new customer."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__hide_apps
+msgid ""
+"Hides the Apps menu (icon, app switcher, menu search) from this customer so "
+"they cannot install or remove apps. On by default for every new customer; "
+"untick to show it again."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__hour_of_day
+msgid "Hour (UTC)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Hour of day"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_ir_module_module__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__id
+msgid "ID"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_backup
+msgid ""
+"If this stays empty, the backup manifest is missing — the nightly\n"
+"               job or its manifest generator has stopped. Investigate before you\n"
+"               need a restore."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_import_wizard_form
+msgid "Import"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_import_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Import Database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__import_failed
+msgid "Import Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__import_queued
+msgid "Import Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__import_ok
+msgid "Import Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_import_wizard
+msgid "Import a database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__kind__import
+msgid "Import database"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid ""
+"Import queued into the new database %s. No existing database is replaced."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__state_since
+msgid "In State Since"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_search
+msgid "In progress"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__include_filestore
+msgid "Include Filestore"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Includes filestore"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__module_ids
+msgid ""
+"Installed automatically when the tenant is provisioned. Edit before clicking"
+" Create; cannot be changed after provisioning."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__module_count
+msgid "Installed modules"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__audience__internal
+msgid "Internal (developer)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__user_count
+msgid "Internal users in this customer's database, as of the last Sync."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__kind
+msgid "Kind"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Last 24 hours"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Last 7 days"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__last_backup_date
+msgid "Last Backup Date"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__reachability_http_code
+msgid "Last HTTP"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__write_uid
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__write_date
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__reachability_checked_at
+msgid "Last probed"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Limited resources, 15 days, not backed up"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__restic_repo__locked
+msgid "Locked (immutable)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "MISSING — run the rebuild script"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Make active"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__source__manual
+msgid "Manual"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_job
+msgid "Manual (on-demand) backup job"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__backup_type__manual
+msgid "Manual backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__max_mb
+msgid "Max Mb"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__message
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__message
+msgid "Message"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__metric_count
+msgid "Metric Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__mode
+msgid "Mode"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_ir_module_module
+msgid "Module"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__module_ids
+msgid "Modules"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_config__default_module_ids
+msgid ""
+"Modules installed automatically in every new tenant database. Includes apps "
+"AND technical modules (themes, web modules, etc.)."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__module_ids
+msgid "Modules to Install"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__0
+msgid "Monday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_monitoring
+msgid "Monitoring"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__price
+msgid "Monthly Price"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_plan__price
+msgid ""
+"Monthly subscription price (in the configured currency). A public signup on "
+"a plan with a price creates a draft customer invoice for this amount. Zero "
+"means no invoice is created."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__moved_to_trial
+msgid "Moved to Trial"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__name
+msgid "Name"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__backup_state__never
+msgid "Never"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "New active customer"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__target_db
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__target_db
+msgid "New database name"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "New demo customer"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid ""
+"New tenants use the <strong>Default Plan</strong> and its\n"
+"                        template, so they clone in seconds. Pick a plan whose\n"
+"                        template is built. Leave empty to build from scratch."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_config__default_plan_id
+msgid ""
+"New tenants use this plan (and its template) unless another is chosen. Pick "
+"a plan with a built template for instant provisioning."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__source__nightly
+msgid "Nightly"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_tenant_metric
+msgid "No activity samples yet"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_backup
+msgid "No backups on record."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "No customers yet."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid ""
+"No demo customers. Customers who sign up on the website start here, or "
+"create one with"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "No existing backup for %s yet -- take a fresh one instead."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.actions.act_window,help:msolutions_saas.action_saas_backup_job
+msgid "No on-demand backups yet."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"No progress for %s hours: the server step did not answer. Nothing was "
+"changed on production."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__comment
+msgid "Note"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__backup_state__ok
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__reachability_state__ok
+msgid "OK"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__backup_state
+msgid ""
+"OK: a backup within the last 48h. Stale: newest backup is older than 48h. "
+"Failed: the last run failed for this tenant. Never: no backup on record."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__reachability_state
+msgid ""
+"OK: active tenant whose public URL answered 200. Unreachable: active tenant "
+"that did NOT answer 200 (check the HTTP code). Stale: no fresh probe within "
+"15 min -- the probe has stopped. n/a: tenant is not active."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_job_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Off-site"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__reached_b2
+msgid "Off-site (B2)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__local_available
+msgid "On local disk"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.constraint,message:msolutions_saas.constraint_saas_tenant_metric_tenant_ts_uniq
+msgid "One sample per tenant and 5-minute bucket."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Open"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_form
+msgid "Operation"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_pivot
+msgid "Peak hours"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__pending
+msgid "Pending"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_download.py:0
+msgid "Pick an existing backup to download."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__plan_id
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_form
+msgid "Plan"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "Plan %s has no template database."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_plan
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_plans
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_list
+msgid "Plans"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_plan__template_db
+msgid ""
+"PostgreSQL database cloned to provision a tenant on this plan (must start "
+"with 'tpl_', e.g. tpl_basic). Leave empty to build every tenant on this plan"
+" from scratch. Build or refresh it with /opt/scripts/rebuild_templates.sh."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__source__pre_drop
+msgid "Pre-drop safety"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__preparing
+msgid "Preparing"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_config__price_per_gb
+msgid "Price / GB / month"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid "Pricing"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__prod_restore_failed
+msgid "Production Restore Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__prod_restore_requested
+msgid "Production Restore Requested"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__prod_restore_ok
+msgid "Production Restore Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Production restored and verified by the server"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__promoted_active
+msgid "Promoted to Active"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__provision_failed
+msgid "Provision Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__provision_queued
+msgid "Provision Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__provision_ok
+msgid "Provision Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__plan_id
+msgid ""
+"Provision by cloning this plan's template database. Defaults to the "
+"configured Default Plan, so tenants created from the dashboard clone in "
+"seconds. Without a plan (or if its template is missing) the tenant is built "
+"from scratch."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__provisioning
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Provisioning"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid "Provisioning Defaults"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_job__state__queued
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__queued
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "RESTORE"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_config__price_per_gb
+msgid ""
+"Rate charged per GB. The tenant's monthly invoice is its storage quota (GB) "
+"times this rate. Set it from your market/cost rate."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__reachability_state
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list
+msgid "Reachability"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__reached_b2
+msgid "Reached B2"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_download__state__ready
+msgid "Ready"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__reason
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__reason
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__reason
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__reason
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_form
+msgid "Reason (why the data left the platform)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-javascript
+#: code:addons/msolutions_saas/static/src/simple_dashboard/simple_dashboard.xml:0
+msgid "Recently added"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_audit_log__tenant_name
+msgid "Recorded at the time of the event; survives tenant deletion."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__ref_key
+msgid "Ref Key"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Refused: line %(n)s acts outside the new database (%(cmd)s)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"Refused: line %(n)s holds a psql command (%(cmd)s). Only plain schema and "
+"data dumps can be imported."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "Refusing a zip with unsafe path %s."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Refusing to drop %(name)s: the safety backup failed (%(err)s). No data was "
+"deleted."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Remote only: restore it instead"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__kind__restore_prod
+msgid "Replace production (host)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore_wizard__mode__prod
+msgid "Replace the production database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Request production restore"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid ""
+"Request sent to the server. It backs up the current database first, puts %s "
+"in maintenance, restores and verifies. The result appears in Restore history"
+" only when the server confirms it."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Requested (UTC)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__requested_at
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__requested_at
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__requested_at
+msgid "Requested At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__requested_by
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__requested_by
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__requested_by
+msgid "Requested By"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__requests
+msgid "Requests"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__restic_snapshot_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__restic_snapshot_id
+msgid "Restic Snapshot"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Restore"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__restore_failed
+msgid "Restore Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_backup_restore
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_backup_restores
+msgid "Restore History"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__restore_queued
+msgid "Restore Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__restore_ok
+msgid "Restore Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_restore_wizard
+msgid "Restore a backup"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup.py:0
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Restore backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__restore_ids
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Restore history"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__kind__restore_new
+msgid "Restore into a new database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore_wizard__mode__new
+msgid "Restore into a new database (safe)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid ""
+"Restore queued into the new database %s. Production is not touched. Follow "
+"it under Restore history."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__unsuspended
+msgid "Restored (within quota)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"Restored and verified: %(t)s tables, %(m)s modules, %(u)s users, %(f)s "
+"files."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__loading
+msgid "Restoring"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_job_form
+msgid "Result"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Retries"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Retry"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__retry_queued
+msgid "Retry Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__git_sha_short
+msgid "Rev."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__git_sha
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__git_sha
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Revision"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__sql_errors
+msgid "SQL errors"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_root
+msgid "SaaS"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_audit_log
+msgid "SaaS Audit Log"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid "SaaS Configuration"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:res.groups,name:msolutions_saas.group_saas_developer
+msgid "SaaS Developer"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_config
+msgid "SaaS Global Configuration"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:res.groups,name:msolutions_saas.group_saas_manager
+msgid "SaaS Manager"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_plan
+msgid "SaaS Plan (template-backed tenant tier)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_tenant
+msgid "SaaS Tenant"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup
+msgid "SaaS Tenant Backup (registry)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_backup_restore
+msgid "SaaS backup restore / verification / import"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model,name:msolutions_saas.model_saas_tenant_metric
+msgid "SaaS tenant activity sample (5 min)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_backup_watchdog_ir_actions_server
+msgid "SaaS: backup watchdog"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_collect_metrics_ir_actions_server
+msgid "SaaS: collect tenant activity"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_purge_demos_ir_actions_server
+msgid "SaaS: delete demos older than 30 days"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_enforce_quota_ir_actions_server
+msgid "SaaS: enforce storage quotas"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_expire_trials_ir_actions_server
+msgid "SaaS: expire finished trials"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_prepare_downloads_ir_actions_server
+msgid "SaaS: prepare backup downloads"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_process_backups_ir_actions_server
+msgid "SaaS: process backup jobs"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_process_tenants_ir_actions_server
+msgid "SaaS: process pending tenants"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_process_restores_ir_actions_server
+msgid "SaaS: process restores and verifications"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_sync_backups_ir_actions_server
+msgid "SaaS: sync backup registry"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_sync_reachability_ir_actions_server
+msgid "SaaS: sync tenant reachability"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.server,name:msolutions_saas.cron_watchdog_ir_actions_server
+msgid "SaaS: watchdog for stuck tenants"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__backup_type__pre_drop
+msgid "Safety backup before drop"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__5
+msgid "Saturday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_config_form
+msgid "Select apps…"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Select modules to install…"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__trial_expired
+msgid "Set automatically when the trial passes its end date."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_config
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Settings"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Shell Queries"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__shell_query
+msgid "Shell Query"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__size_display
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__size_display
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__size_display
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Size"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_import_wizard_form
+msgid "Size limit (MB)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__smoke_ok
+msgid "Smoke test passed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__source
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__source
+msgid "Source"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__source_bytes
+msgid "Source Bytes"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__sql_path
+msgid "Sql Path"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__staging_rel
+msgid "Staging Rel"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__backup_state__stale
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__reachability_state__stale
+msgid "Stale"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__started_at
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__started_at
+msgid "Started At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__state
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__state
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__state
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__state
+msgid "State"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__state_since
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__state_since
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__state_since
+msgid "State Since"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__status
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Status"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__quota_gb
+msgid "Storage Quota (GB)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__quota_gb
+msgid ""
+"Storage allowance for this tenant. When usage nears it, that is the signal "
+"to sell an upgrade (raise this number)."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_config__default_quota_gb
+msgid ""
+"Storage allowance given to a new tenant. Shown as a used/quota gauge; when a"
+" tenant nears it, that is the signal to sell an upgrade. Editable per "
+"tenant."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__done
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_search
+msgid "Succeeded"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__6
+msgid "Sunday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__suspended
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__suspended
+msgid "Suspended (over quota)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Sync"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list
+msgid "Sync from Server"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__table_count
+msgid "Table Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__target_db
+msgid "Target database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_list
+msgid "Template"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__template_age_display
+msgid "Template Age"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__template_db
+msgid "Template Database"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__template_exists
+msgid "Template Exists"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_plan__template_last_rebuilt
+msgid "Template Rebuilt"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_plan__template_age_display
+msgid ""
+"Templates go stale after every Odoo upgrade or module change. Rebuild them "
+"when this reads more than a few days old."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_import_wizard__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__tenant_id
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__tenant_id
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Tenant"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Tenant %(name)s is %(state)s and cannot be dropped."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Tenant %(name)s is %(state)s and cannot be provisioned."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "Tenant %(name)s is %(state)s; only a tenant in error can be retried."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Tenant %(name)s was live and holds customer data. Retry would re-provision "
+"it from scratch, destroying that data. If you really mean to destroy it, use"
+" Drop instead."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_tenant_metric
+#: model:ir.ui.menu,name:msolutions_saas.menu_saas_tenant_activity
+msgid "Tenant Activity"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download_wizard__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_job__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__tenant_name
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__name
+msgid "Tenant Name"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.actions.act_window,name:msolutions_saas.action_saas_tenant_records
+msgid "Tenant Records"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_graph
+msgid "Tenant activity"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Tenant is active but app installation failed.\n"
+"%(err)s"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_list
+msgid "Tenants"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__terminated
+msgid "Terminated"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__state__terminating
+msgid "Terminating"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid ""
+"The backup and its filestore are restored into a <b>new</b> database.\n"
+"                    The customer's live database is not touched. The result is shown only\n"
+"                    after the restored database has been checked (tables, modules, users,\n"
+"                    attachments vs filestore)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The backup no longer exists in the registry."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup.py:0
+msgid "The customer of this backup no longer exists."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_backup__local_available
+msgid ""
+"The dump is still on the server's local disk and can be downloaded directly."
+" Remote-only backups (B2) are restored instead, like Odoo.sh."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The fetched dump is missing or too small."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The file is larger than the %s MB import limit."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The file is not a valid PostgreSQL dump."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The server could not fetch the backup: %s"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"The server did not run the isolated restore check; nothing was loaded into "
+"the database server."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The server reported a failure"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The uploaded file is gone."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The zip has no dump.sql (expected an Odoo backup zip)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "The zip is corrupt (first bad member: %s)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "This backup is already being verified."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "This backup is from Odoo %(theirs)s; this platform runs %(ours)s."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup.py:0
+msgid ""
+"This backup is only on remote storage (B2). Like Odoo.sh, remote backups are"
+" not downloaded directly: restore it into a new database first, or download "
+"a backup that is still on the server."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"This database (%(current)s) is not the SaaS control plane. Tenant "
+"provisioning is only available in %(expected)s."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"This drops the half-created database left by the failed attempt and "
+"provisions this tenant again from scratch. The tenant was never live, so "
+"there is no customer data to lose. Continue?"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"This permanently deletes the database and its filestore. There is no backup."
+" Continue?"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__3
+msgid "Thursday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__is_active_customer
+msgid ""
+"Tick to move this customer from the Demo list to the Active list (full-"
+"resources container, backed up). Untick to put it back on demo (small "
+"container, never backed up)."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__ts
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Time (UTC)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid ""
+"Timed out in '%(prev)s' after %(mins)s minutes -- the worker likely died "
+"mid-run. Use Retry to clean up and try again."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_job.py:0
+msgid ""
+"Timed out in '%(prev)s' after %(mins)s minutes -- the worker or host "
+"uploader likely died. Staged files were deleted."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_form
+msgid "Timing"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__token
+msgid "Token"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__size_bytes
+msgid "Total Size"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__xact_per_min
+msgid "Transactions / min"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__xact_total
+msgid "Transactions counter"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__trial_expired
+msgid "Trial Expired"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__ttl_hours
+msgid "Ttl Hours"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__1
+msgid "Tuesday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.constraint,message:msolutions_saas.constraint_saas_plan_template_db_uniq
+msgid "Two plans cannot share one template database."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_search
+msgid "Type"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid "Type %s to confirm the restore."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__confirm_text
+msgid "Type RESTORE to confirm"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/wizard/saas_backup_wizards.py:0
+msgid "Type the customer name (%s) exactly to replace production."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__prod_confirm_name
+msgid "Type the customer name to confirm"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__reachability_state__unreachable
+msgid "Unreachable"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__verify_state__unverified
+msgid "Unverified"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__upload_rel
+msgid "Upload Rel"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid ""
+"Upload an Odoo backup .zip (dump.sql + filestore/), a plain .sql dump or a "
+"pg_dump custom-format .dump."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_job__state__uploading
+msgid "Uploading"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__url
+msgid "Url"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_download__used_at
+msgid "Used At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_audit_log__user_id
+msgid "User"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore__user_count
+msgid "User Count"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__user_count
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Users"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant__users_synced_at
+msgid "Users Synced"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__verify_state
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__verify_state
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Verification"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__verify_failed
+msgid "Verification Failed"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__verify_queued
+msgid "Verification Queued"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__verify_state__failed
+msgid "Verification failed"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup.py:0
+msgid ""
+"Verification queued: the backup is restored into a temporary database, "
+"checked, then dropped."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__verify_state__verified
+msgid "Verified"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__verified_at
+msgid "Verified At"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Verify (restore into a temporary database and check)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__verify_message
+msgid "Verify Message"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__kind__verify
+msgid "Verify backup"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup__verify_state__verifying
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__verifying
+msgid "Verifying"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup__odoo_version
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_backup_restore_wizard__odoo_version
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Version"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_backup_restore__state__awaiting_host
+msgid "Waiting for the server"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant_metric__weekday__2
+msgid "Wednesday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__weekday
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_metric_search
+msgid "Weekday"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_list
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "When"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_plan__template_last_rebuilt
+msgid "When rebuild_templates.sh last rebuilt this plan's template."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__trial_end
+msgid ""
+"When the demo ends. After this the customer sees a 'trial ended' page until "
+"you tick Active Customer."
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,help:msolutions_saas.field_saas_tenant__reachability_has_db
+msgid "Whether the tenant database existed at the last probe."
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_audit_log_list
+msgid "Who"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_download_wizard_form
+msgid "Why is this download needed? (logged)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "Why is this restore needed?"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "acme"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "built (age unknown)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_wizard_form
+msgid "customer name"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "filestore mismatch: %(f)s files for %(e)s attachments"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_tenant__reachability_state__na
+msgid "n/a"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "no template — built from scratch"
+msgstr ""
+
+#. module: msolutions_saas
+#: model:ir.model.fields,field_description:msolutions_saas.field_saas_tenant_metric__p95_ms
+msgid "p95 response (ms)"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_tenant.py:0
+msgid "pg_dump of %(name)s failed (%(err)s)."
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_plan.py:0
+msgid "rebuilt today"
+msgstr ""
+
+#. module: msolutions_saas
+#. odoo-python
+#: code:addons/msolutions_saas/models/saas_backup_restore.py:0
+msgid "the database looks empty (tables %(t)s, modules %(m)s, users %(u)s)"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_plan_form
+msgid "tpl_basic"
+msgstr ""
+
+#. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid ""
+"·\n"
+"                                    last"
+msgstr ""

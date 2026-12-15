@@ -4,17 +4,16 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0+e\n"
+"Project-Id-Version: Odoo Server 19.0+e-20261121\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-30 14:39+0000\n"
-"PO-Revision-Date: 2026-06-30 14:39+0000\n"
-"Last-Translator: Sameh AbdelAl\n"
+"POT-Creation-Date: 2026-12-15 19:29+0000\n"
+"PO-Revision-Date: 2026-12-15 19:29+0000\n"
+"Last-Translator: \n"
 "Language-Team: \n"
-"Language: ar\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
 
 #. module: sales_orders_payment_follow
 #: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_warning_sp
@@ -69,6 +68,12 @@ msgid "Allow to read only SO confirm percent"
 msgstr "السماح بقراءة نسبة تأكيد أمر البيع فقط"
 
 #. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Already invoiced."
+msgstr "تمت الفوترة بالفعل."
+
+#. module: sales_orders_payment_follow
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__confirm_on_percent
 msgid "Confirm On (%)"
 msgstr "التأكيد عند (%)"
@@ -79,9 +84,9 @@ msgid "Contact"
 msgstr "جهة الاتصال"
 
 #. module: sales_orders_payment_follow
-#: model:ir.model,website_form_label:sales_orders_payment_follow.model_res_partner
-msgid "Create a Customer"
-msgstr "إنشاء عميل"
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_create_invoice_sp
+msgid "Create Invoice"
+msgstr "إنشاء فاتورة"
 
 #. module: sales_orders_payment_follow
 #. odoo-python
@@ -102,6 +107,13 @@ msgid "Customers Payments Follow"
 msgstr "متابعة مدفوعات العملاء"
 
 #. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_addresses_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_list_view_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_tree_inherit_sp
+msgid "Delivery Address"
+msgstr "عنوان التسليم"
+
+#. module: sales_orders_payment_follow
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_account_payment__display_name
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__display_name
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__display_name
@@ -116,9 +128,40 @@ msgid "ID"
 msgstr "المُعرف"
 
 #. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice %(name)s created automatically."
+msgstr "تم إنشاء الفاتورة %(name)s تلقائياً."
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice %(name)s created."
+msgstr "تم إنشاء الفاتورة %(name)s."
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_addresses_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_list_view_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_tree_inherit_sp
+msgid "Invoice Address"
+msgstr "عنوان الفاتورة"
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice already exists: %(invoices)s."
+msgstr "الفاتورة موجودة بالفعل: %(invoices)s."
+
+#. module: sales_orders_payment_follow
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__near_confirm_threshold
 msgid "Near Confirm Threshold"
 msgstr "قريب من حد التأكيد"
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "No invoiceable lines found."
+msgstr "لا توجد بنود قابلة للفوترة."
 
 #. module: sales_orders_payment_follow
 #: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.report_payment_receipt_document_sp
@@ -202,6 +245,12 @@ msgstr "عدد أوامر البيع"
 #: model:ir.module.category,name:sales_orders_payment_follow.module_category_sales_orders_payment_follow
 msgid "Sales Orders Payment Follow"
 msgstr "متابعة مدفوعات أوامر البيع"
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Sales Visit Plan"
+msgstr "خطة زيارات المبيعات"
 
 #. module: sales_orders_payment_follow
 #: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_amount_so

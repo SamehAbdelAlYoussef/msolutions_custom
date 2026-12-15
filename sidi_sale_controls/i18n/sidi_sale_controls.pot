@@ -6,14 +6,19 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0+e-20261121\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 08:15+0000\n"
-"PO-Revision-Date: 2026-12-10 08:15+0000\n"
+"POT-Creation-Date: 2026-12-15 19:31+0000\n"
+"PO-Revision-Date: 2026-12-15 19:31+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
 "Plural-Forms: \n"
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,field_description:sidi_sale_controls.field_sale_order__can_create_invoice
+msgid "Can Create Invoice"
+msgstr ""
 
 #. module: sidi_sale_controls
 #. odoo-python
@@ -52,6 +57,11 @@ msgstr ""
 #. module: sidi_sale_controls
 #: model:ir.model.fields,help:sidi_sale_controls.field_sale_order__is_delivery_done
 msgid ""
-"The order is confirmed and none of its transfers is still waiting to be "
+"The order is delivered and none of its transfers is still waiting to be "
 "processed."
+msgstr ""
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,help:sidi_sale_controls.field_sale_order__can_create_invoice
+msgid "The order is delivered and something is left to invoice or to refund."
 msgstr ""

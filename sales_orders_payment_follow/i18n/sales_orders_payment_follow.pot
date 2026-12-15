@@ -1,0 +1,378 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sales_orders_payment_follow
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e-20261121\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15 19:31+0000\n"
+"PO-Revision-Date: 2026-12-15 19:31+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_warning_sp
+msgid "%. Minimum required to confirm:"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
+msgid "<span class=\"o_stat_text\">Customer Payments</span>"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
+msgid "<span class=\"o_stat_text\">Customer Refunds</span>"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
+msgid "<span class=\"o_stat_text\">Customer Remaining</span>"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_partner_form_sp
+msgid "<span class=\"o_stat_text\">Total SO</span>"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_warning_sp
+msgid "<strong>Payment Notice:</strong>"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.module.category,description:sales_orders_payment_follow.module_category_sales_orders_payment_follow
+msgid "Access rights for Sales Orders Payment Follow"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "Advance Payment"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:res.groups,name:sales_orders_payment_follow.group_modify_confirm_percent
+msgid "Allow to modify SO confirm percent"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:res.groups,name:sales_orders_payment_follow.group_readonly_confirm_percent
+msgid "Allow to read only SO confirm percent"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Already invoiced."
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__confirm_on_percent
+msgid "Confirm On (%)"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model,name:sales_orders_payment_follow.model_res_partner
+msgid "Contact"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_create_invoice_sp
+msgid "Create Invoice"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/cust_sbuttons_actions.py:0
+msgid "Customer Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/cust_sbuttons_actions.py:0
+msgid "Customer Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.actions.act_window,name:sales_orders_payment_follow.action_customers_payments_follow
+#: model:ir.ui.menu,name:sales_orders_payment_follow.menu_sales_reporting_customers_payments_follow
+msgid "Customers Payments Follow"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_addresses_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_list_view_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_tree_inherit_sp
+msgid "Delivery Address"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_account_payment__display_name
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_account_payment__id
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__id
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__id
+msgid "ID"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice %(name)s created automatically."
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice %(name)s created."
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_addresses_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_list_view_sp
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_tree_inherit_sp
+msgid "Invoice Address"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Invoice already exists: %(invoices)s."
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__near_confirm_threshold
+msgid "Near Confirm Threshold"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "No invoiceable lines found."
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.report_payment_receipt_document_sp
+msgid "Order ID:"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__amount_paid_percent
+msgid "Paid (%)"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model,name:sales_orders_payment_follow.model_account_payment
+msgid "Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__r_balance
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__r_balance
+msgid "R Balance"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Refund"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_buttons_sp
+msgid "Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:res.groups.privilege,name:sales_orders_payment_follow.privilege_so_confirm_percent
+msgid "SO Confirm Percent"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__so_payments
+msgid "SO Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__so_refunds
+msgid "SO Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_sale_order__so_remaining
+msgid "SO Remaining"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_account_payment__sale_order_id
+msgid "Sale Order"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model,name:sales_orders_payment_follow.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/cust_sbuttons_actions.py:0
+msgid "Sales Orders / Quotations"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__so_count
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__so_count
+msgid "Sales Orders Count"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.module.category,name:sales_orders_payment_follow.module_category_sales_orders_payment_follow
+msgid "Sales Orders Payment Follow"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "Sales Visit Plan"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_amount_so
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_amount_so
+msgid "T Amount So"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_count_so
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_count_so
+msgid "T Count So"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_res_partner_payments_follow_list
+msgid "T Customer Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_res_partner_payments_follow_list
+msgid "T Customer Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_res_partner_payments_follow_list
+msgid "T Customer Remaining"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_payments_so
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_payments_so
+msgid "T Payment SO"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_refunded
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_refunded
+msgid "T Refunded"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_refunds_so
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_refunds_so
+msgid "T Refunds SO"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_remaining_amount
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_remaining_amount
+msgid "T Remaining Amount"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_remaining_so
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_remaining_so
+msgid "T Remining SO"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.account_move_list_view_sp
+msgid "Tax Excluded"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.account_move_list_view_sp
+msgid "Total"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_free_payments
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_free_payments
+msgid "Total Free Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_free_refunds
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_free_refunds
+msgid "Total Free Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__t_paid_amount
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__t_paid_amount
+msgid "Total Paid"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_so_amount
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_so_amount
+msgid "Total SO Amount"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_so_payments
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_so_payments
+msgid "Total SO Payments"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_so_refunds
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_so_refunds
+msgid "Total SO Refunds"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_partner__total_so_remaining
+#: model:ir.model.fields,field_description:sales_orders_payment_follow.field_res_users__total_so_remaining
+msgid "Total SO Remaining"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.account_move_list_view_sp
+msgid "Total in Currency"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#: model_terms:ir.ui.view,arch_db:sales_orders_payment_follow.view_order_form_inherit_warning_sp
+msgid "Your paid percentage is"
+msgstr ""
+
+#. module: sales_orders_payment_follow
+#. odoo-python
+#: code:addons/sales_orders_payment_follow/models/sale_order.py:0
+msgid "sale_order_id"
+msgstr ""

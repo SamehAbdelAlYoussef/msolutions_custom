@@ -4,13 +4,27 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0\n"
+"Project-Id-Version: Odoo Server 19.0+e-20261121\n"
 "Report-Msgid-Bugs-To: \n"
-"Language: ar\n"
+"POT-Creation-Date: 2026-12-15 19:29+0000\n"
+"PO-Revision-Date: 2026-12-15 19:29+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Plural-Forms: \n"
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,field_description:sidi_sale_controls.field_sale_order__can_create_invoice
+msgid "Can Create Invoice"
+msgstr "يمكن إنشاء الفاتورة"
+
+#. module: sidi_sale_controls
+#. odoo-python
+#: code:addons/sidi_sale_controls/models/sale_order.py:0
+msgid "Deliver the order %s before creating its invoice."
+msgstr "يجب تسليم الطلب %s قبل إنشاء الفاتورة."
 
 #. module: sidi_sale_controls
 #: model:ir.model.fields,field_description:sidi_sale_controls.field_sale_order__is_delivery_done
@@ -18,10 +32,19 @@ msgid "Delivery Done"
 msgstr "تم التسليم"
 
 #. module: sidi_sale_controls
-#. odoo-python
-#: code:addons/sidi_sale_controls/models/sale_order.py:0
-msgid "Deliver the order %s before creating its invoice."
-msgstr "يجب تسليم الطلب %s قبل إنشاء الفاتورة."
+#: model:ir.model.fields,field_description:sidi_sale_controls.field_sale_order__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,field_description:sidi_sale_controls.field_sale_order__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: sidi_sale_controls
+#: model:ir.model,name:sidi_sale_controls.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
 
 #. module: sidi_sale_controls
 #. odoo-python
@@ -32,3 +55,15 @@ msgid ""
 msgstr ""
 "لا يمكن تأكيد الطلب %(order)s بعد: المدفوع %(paid)s من أصل %(required)s مطلوبة.\n"
 "سجّل باقي الدفعة أولاً، أو اطلب من مستخدم مسموح له بتأكيد الطلبات غير المدفوعة."
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,help:sidi_sale_controls.field_sale_order__is_delivery_done
+msgid ""
+"The order is delivered and none of its transfers is still waiting to be "
+"processed."
+msgstr "تم تسليم الطلب ولا يوجد أي تحويل مخزني معلّق له."
+
+#. module: sidi_sale_controls
+#: model:ir.model.fields,help:sidi_sale_controls.field_sale_order__can_create_invoice
+msgid "The order is delivered and something is left to invoice or to refund."
+msgstr "تم تسليم الطلب وما زال فيه ما يُفوتر أو يُرد."
