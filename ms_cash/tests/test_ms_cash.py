@@ -189,3 +189,11 @@ class TestMsCash(TransactionCase):
         # A Finance Manager also receives the Accountant alerts (implied group).
         self.assertIn(manager, self.env['ms.cheque']._ms_group_users('ms_cash.group_ms_cash_accountant'))
         self.assertIn(manager, self.env['ms.cheque']._ms_group_users('ms_cash.group_ms_cash_manager'))
+
+    def test_draft_cheque_has_aging_and_accountant_can_migrate(self):
+        c = self._cheque(cheque_number='AGE-DRAFT', due_date='2026-12-20')
+        self.assertTrue(c.age_bucket)  # set on save, not only by the daily job
+        accountant = self.env['res.users'].create({
+            'name': 'Cheque Accountant', 'login': 'ms_cash_test_accountant',
+            'group_ids': [(4, self.env.ref('ms_cash.group_ms_cash_accountant').id)]})
+        self.assertTrue(self.env['ms.cheque.migration.wizard'].with_user(accountant).has_access('create'))

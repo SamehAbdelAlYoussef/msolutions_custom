@@ -13,6 +13,8 @@ OUT_STATES = [
     ('delivered', 'Delivered'), ('paid', 'Paid by bank'), ('bounced', 'Rejected by bank'),
     ('refunded', 'Refunded by payee'), ('replaced', 'Replaced'), ('cancelled', 'Cancelled'),
 ]
+# Same list as the 'Open' filter: nothing is left to happen to these cheques.
+CLOSED_STATES = ('collected', 'paid', 'cancelled', 'refunded', 'replaced', 'returned')
 PROTECTED = ('amount', 'cheque_number', 'due_date', 'issue_date', 'partner_id', 'journal_id')
 AGE_BUCKETS = [('not_due', 'Not due'), ('0_30', '0-30 days late'), ('31_60', '31-60 days late'),
                ('61_90', '61-90 days late'), ('90_plus', 'Over 90 days late')]
@@ -52,7 +54,9 @@ class MsCheque(models.Model):
     due_date = fields.Date(string='Due date', required=True, tracking=True, index=True)
     days_left = fields.Integer(compute='_compute_days_left', search='_search_days_left', string='Days to due')
     is_postdated = fields.Boolean(compute='_compute_days_left', store=True, string='Post-dated')
-    age_bucket = fields.Selection(AGE_BUCKETS, string='Aging', copy=False, index=True)
+    age_bucket = fields.Selection(AGE_BUCKETS, string='Aging', copy=False, index=True,
+                                  compute='_compute_age_bucket', store=True,
+                                  help='Open cheques only. Set when the cheque is saved and refreshed every day.')
     memo = fields.Char(string='Memo')
     image_front = fields.Binary(string='Front image', attachment=True)
     image_back = fields.Binary(string='Back image', attachment=True)
@@ -83,6 +87,13 @@ class MsCheque(models.Model):
     def _compute_amount_words(self):
         for cheque in self:
             cheque.amount_words = cheque.currency_id.amount_to_text(cheque.amount) if cheque.currency_id else ''
+
+    @api.depends('due_date', 'state')
+    def _compute_age_bucket(self):
+        today = fields.Date.context_today(self)
+        for cheque in self:
+            open_ = cheque.due_date and cheque.state not in CLOSED_STATES
+            cheque.age_bucket = self._ms_bucket(cheque.due_date, today) if open_ else False
 
     @api.depends('due_date', 'received_date')
     def _compute_days_left(self):
@@ -451,8 +462,5 @@ class MsCheque(models.Model):
 
     @api.model
     def _cron_refresh_aging(self):
-        today = fields.Date.context_today(self)
-        for cheque in self.search([('state', 'in', ('in_safe', 'under_collection', 'bounced', 'delivered', 'issued', 'approved'))]):
-            bucket = self._ms_bucket(cheque.due_date, today)
-            if cheque.age_bucket != bucket:
-                cheque.age_bucket = bucket
+        # The bucket depends on today's date, so every open cheque is recomputed once a day.
+        self.search([('state', 'not in', CLOSED_STATES)])._compute_age_bucket()

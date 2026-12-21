@@ -8,3 +8,4 @@ access_ms_cheque_book_manager,ms.cheque.book manager,model_ms_cheque_book,group_
 access_ms_cheque_deposit_user,ms.cheque.deposit cashier,model_ms_cheque_deposit,group_ms_cash_user,1,1,1,0
 access_ms_cheque_deposit_accountant,ms.cheque.deposit accountant,model_ms_cheque_deposit,group_ms_cash_accountant,1,1,1,1
 access_ms_cheque_action_wizard_user,ms.cheque.action.wizard user,model_ms_cheque_action_wizard,group_ms_cash_user,1,1,1,1
+access_ms_cheque_migration_wizard_accountant,ms.cheque.migration.wizard accountant,model_ms_cheque_migration_wizard,group_ms_cash_accountant,1,1,1,1

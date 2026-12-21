@@ -1,7 +1,7 @@
 {
     'name': 'MS Cash - Cheque Manager',
     'summary': 'Received and issued cheques: cheque books, numbering, life cycle, automatic journal entries, alerts and reports',
-    'version': '19.0.1.0.1',
+    'version': '19.0.1.0.2',
     'category': 'Accounting/Accounting',
     'author': 'Msolutions',
     'license': 'LGPL-3',
