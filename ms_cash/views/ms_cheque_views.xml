@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_cheque_search" model="ir.ui.view">
+        <field name="name">ms.cheque.search</field>
+        <field name="model">ms.cheque</field>
+        <field name="arch" type="xml">
+            <search string="Cheques">
+                <field name="name"/>
+                <field name="cheque_number"/>
+                <field name="partner_id"/>
+                <field name="drawer_name"/>
+                <field name="bank_id"/>
+                <filter string="Open" name="open" domain="[('state', 'not in', ('collected', 'paid', 'cancelled', 'refunded', 'replaced', 'returned'))]"/>
+                <filter string="Due in 3 days" name="due3" domain="[('days_left', '&lt;=', 3), ('days_left', '&gt;=', 0)]"/>
+                <filter string="Bounced" name="bounced" domain="[('state', '=', 'bounced')]"/>
+                <filter string="Post-dated" name="postdated" domain="[('is_postdated', '=', True)]"/>
+                <separator/>
+                <filter string="Due date" name="group_due" context="{'group_by': 'due_date:month'}"/>
+                <filter string="Aging" name="group_age" context="{'group_by': 'age_bucket'}"/>
+                <filter string="Status" name="group_state" context="{'group_by': 'state'}"/>
+                <filter string="Bank account" name="group_journal" context="{'group_by': 'journal_id'}"/>
+                <filter string="Partner" name="group_partner" context="{'group_by': 'partner_id'}"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_ms_cheque_list" model="ir.ui.view">
+        <field name="name">ms.cheque.list</field>
+        <field name="model">ms.cheque</field>
+        <field name="arch" type="xml">
+            <list string="Cheques" decoration-danger="state == 'bounced'" decoration-success="state in ('collected', 'paid')" decoration-muted="state == 'cancelled'">
+                <field name="name"/>
+                <field name="cheque_number"/>
+                <field name="partner_id"/>
+                <field name="amount" sum="Total"/>
+                <field name="issue_date" optional="show"/>
+                <field name="due_date"/>
+                <field name="days_left" optional="show"/>
+                <field name="journal_id" optional="show"/>
+                <field name="bounce_count" optional="hide"/>
+                <field name="user_id" optional="show"/>
+                <field name="state" widget="badge"/>
+                <field name="cheque_type" column_invisible="True"/>
+                <field name="currency_id" column_invisible="True"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_cheque_form" model="ir.ui.view">
+        <field name="name">ms.cheque.form</field>
+        <field name="model">ms.cheque</field>
+        <field name="arch" type="xml">
+            <form string="Cheque">
+                <field name="cheque_type" invisible="1"/>
+                <field name="currency_id" invisible="1"/>
+                <header>
+                    <!-- received cheques -->
+                    <button name="action_receive" type="object" string="Receive into safe" class="btn-primary"
+                            invisible="cheque_type != 'in' or state != 'draft'" groups="ms_cash.group_ms_cash_user"/>
+                    <button name="action_collect" type="object" string="Collected by bank" class="btn-primary"
+                            invisible="cheque_type != 'in' or state != 'under_collection'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_collect_cash" type="object" string="Cash it now"
+                            invisible="cheque_type != 'in' or state != 'in_safe'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_bounce_request" type="object" string="Bounced"
+                            invisible="not ((cheque_type == 'in' and state == 'under_collection') or (cheque_type == 'out' and state == 'delivered'))"
+                            groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_redeposit" type="object" string="Re-deposit"
+                            invisible="cheque_type != 'in' or state != 'bounced'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_return_to_customer" type="object" string="Return to customer"
+                            invisible="cheque_type != 'in' or state not in ('in_safe', 'bounced')" groups="ms_cash.group_ms_cash_user"/>
+                    <button name="action_endorse" type="object" string="Endorse to supplier"
+                            invisible="cheque_type != 'in' or state != 'in_safe'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <!-- issued cheques -->
+                    <button name="action_approve" type="object" string="Approve" class="btn-primary"
+                            invisible="cheque_type != 'out' or state != 'draft'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_issue" type="object" string="Issue (reserve number)" class="btn-primary"
+                            invisible="cheque_type != 'out' or state != 'approved'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_deliver" type="object" string="Deliver to payee" class="btn-primary"
+                            invisible="cheque_type != 'out' or state != 'issued'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_pay" type="object" string="Paid by bank"
+                            invisible="cheque_type != 'out' or state != 'delivered'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_refund" type="object" string="Refunded by payee"
+                            invisible="cheque_type != 'out' or state != 'delivered'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_replace" type="object" string="Replace"
+                            invisible="cheque_type != 'out' or state not in ('delivered', 'issued')" groups="ms_cash.group_ms_cash_accountant"/>
+                    <button name="action_cancel_request" type="object" string="Cancel"
+                            invisible="state in ('collected', 'paid', 'cancelled', 'refunded', 'replaced', 'bounced')"
+                            groups="ms_cash.group_ms_cash_accountant" confirm="Cancel this cheque? Confirmed cheques are reversed."/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,in_safe,under_collection,collected"
+                           invisible="cheque_type != 'in'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,approved,issued,delivered,paid"
+                           invisible="cheque_type != 'out'"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_moves" type="object" class="oe_stat_button" icon="fa-book">
+                            <span>Journal entries</span>
+                        </button>
+                    </div>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group string="Cheque">
+                            <field name="cheque_type"/>
+                            <field name="cheque_number" placeholder="as printed on the cheque (received)"/>
+                            <field name="book_id" invisible="cheque_type != 'out'"/>
+                            <field name="partner_id" string="Customer / Supplier"/>
+                            <field name="drawer_name"/>
+                            <field name="amount"/>
+                            <field name="amount_words"/>
+                            <field name="journal_id" string="Company bank account"/>
+                            <field name="bank_id" invisible="cheque_type != 'in'"/>
+                            <field name="bank_branch" invisible="cheque_type != 'in'"/>
+                        </group>
+                        <group string="Dates">
+                            <field name="issue_date"/>
+                            <field name="received_date" string="Received / delivered on"/>
+                            <field name="due_date"/>
+                            <field name="days_left" invisible="state in ('collected', 'paid', 'cancelled')"/>
+                            <field name="is_postdated"/>
+                            <field name="deposit_date" invisible="cheque_type != 'in'"/>
+                            <field name="collect_date"/>
+                            <field name="user_id"/>
+                        </group>
+                    </group>
+                    <group>
+                        <group string="Links">
+                            <field name="invoice_id"/>
+                            <field name="expense_account_id" invisible="cheque_type != 'out'"/>
+                            <field name="endorsed_partner_id" invisible="cheque_type != 'in'"/>
+                            <field name="deposit_id" invisible="cheque_type != 'in'"/>
+                            <field name="replaces_id" invisible="not replaces_id"/>
+                            <field name="replaced_by_id" invisible="not replaced_by_id"/>
+                        </group>
+                        <group string="Bounce / cancel">
+                            <field name="bounce_count"/>
+                            <field name="bounce_reason"/>
+                            <field name="bounce_fees"/>
+                            <field name="cancel_reason"/>
+                            <field name="age_bucket"/>
+                            <field name="memo"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Images" name="images" invisible="cheque_type != 'in'">
+                            <group>
+                                <field name="image_front" widget="image" options="{'size': [0, 180]}"/>
+                                <field name="image_back" widget="image" options="{'size': [0, 180]}"/>
+                            </group>
+                        </page>
+                        <page string="Journal entries" name="entries">
+                            <field name="move_ids" readonly="1">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="date"/>
+                                    <field name="ref"/>
+                                    <field name="amount_total" string="Amount"/>
+                                    <field name="state" widget="badge"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_ms_cheque_pivot" model="ir.ui.view">
+        <field name="name">ms.cheque.pivot</field>
+        <field name="model">ms.cheque</field>
+        <field name="arch" type="xml">
+            <pivot string="Expected cash flow" sample="1">
+                <field name="cheque_type" type="row"/>
+                <field name="due_date" interval="week" type="row"/>
+                <field name="amount" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="action_ms_cheque_received" model="ir.actions.act_window">
+        <field name="name">Received Cheques</field>
+        <field name="res_model">ms.cheque</field>
+        <field name="view_mode">list,form,pivot</field>
+        <field name="context">{'default_cheque_type': 'in', 'search_default_open': 1}</field>
+        <field name="domain">[('cheque_type', '=', 'in')]</field>
+        <field name="search_view_id" ref="view_ms_cheque_search"/>
+        <field name="help" type="html">
+            <p>Record each cheque received from a customer with its number, bank, dates and amount.</p>
+        </field>
+    </record>
+
+    <record id="action_ms_cheque_issued" model="ir.actions.act_window">
+        <field name="name">Issued Cheques</field>
+        <field name="res_model">ms.cheque</field>
+        <field name="view_mode">list,form,pivot</field>
+        <field name="context">{'default_cheque_type': 'out', 'search_default_open': 1}</field>
+        <field name="domain">[('cheque_type', '=', 'out')]</field>
+        <field name="search_view_id" ref="view_ms_cheque_search"/>
+        <field name="help" type="html">
+            <p>Payable cheques: the number is taken from the cheque book when the cheque is issued.</p>
+        </field>
+    </record>
+
+    <record id="action_ms_cheque_aging" model="ir.actions.act_window">
+        <field name="name">Cheque Aging</field>
+        <field name="res_model">ms.cheque</field>
+        <field name="view_mode">list,pivot</field>
+        <field name="context">{'search_default_open': 1, 'search_default_group_age': 1}</field>
+        <field name="search_view_id" ref="view_ms_cheque_search"/>
+    </record>
+
+    <record id="action_ms_cheque_cashflow" model="ir.actions.act_window">
+        <field name="name">Expected Cash Flow</field>
+        <field name="res_model">ms.cheque</field>
+        <field name="view_mode">pivot,list</field>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="domain">[('state', 'not in', ('collected', 'paid', 'cancelled', 'refunded', 'replaced', 'returned'))]</field>
+        <field name="search_view_id" ref="view_ms_cheque_search"/>
+    </record>
+
+    <record id="action_ms_cheque_bounced" model="ir.actions.act_window">
+        <field name="name">Bounced Cheques</field>
+        <field name="res_model">ms.cheque</field>
+        <field name="view_mode">list,form</field>
+        <field name="domain">[('state', '=', 'bounced')]</field>
+        <field name="search_view_id" ref="view_ms_cheque_search"/>
+    </record>
+</odoo>

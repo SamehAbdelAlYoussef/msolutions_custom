@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ms_cash_root" name="Cheques" parent="account.menu_finance" sequence="45"
+              groups="ms_cash.group_ms_cash_user"/>
+    <menuitem id="menu_ms_cash_received" name="Received cheques" parent="menu_ms_cash_root"
+              action="action_ms_cheque_received" sequence="10"/>
+    <menuitem id="menu_ms_cash_issued" name="Issued cheques" parent="menu_ms_cash_root"
+              action="action_ms_cheque_issued" sequence="20"/>
+    <menuitem id="menu_ms_cash_deposits" name="Deposit slips" parent="menu_ms_cash_root"
+              action="action_ms_cheque_deposit" sequence="30"/>
+    <menuitem id="menu_ms_cash_bounced" name="Bounced cheques" parent="menu_ms_cash_root"
+              action="action_ms_cheque_bounced" sequence="40"/>
+    <menuitem id="menu_ms_cash_reports" name="Reports" parent="menu_ms_cash_root" sequence="50"
+              groups="ms_cash.group_ms_cash_accountant"/>
+    <menuitem id="menu_ms_cash_aging" name="Cheque aging" parent="menu_ms_cash_reports"
+              action="action_ms_cheque_aging" sequence="10"/>
+    <menuitem id="menu_ms_cash_cashflow" name="Expected cash flow" parent="menu_ms_cash_reports"
+              action="action_ms_cheque_cashflow" sequence="20"/>
+    <menuitem id="menu_ms_cash_config" name="Configuration" parent="menu_ms_cash_root" sequence="90"
+              groups="ms_cash.group_ms_cash_accountant"/>
+    <menuitem id="menu_ms_cash_books" name="Cheque books" parent="menu_ms_cash_config"
+              action="action_ms_cheque_book" sequence="10"/>
+    <menuitem id="menu_ms_cash_migration" name="Opening cheques (migration)" parent="menu_ms_cash_config"
+              action="action_ms_cheque_migration" sequence="20"/>
+</odoo>

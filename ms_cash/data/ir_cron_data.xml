@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ir_actions_server_ms_cheque_alerts" model="ir.actions.server">
+        <field name="name">MS Cash: cheque due-date alerts and aging</field>
+        <field name="model_id" ref="model_ms_cheque"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_ms_cheque_alerts()</field>
+    </record>
+    <record id="ir_cron_ms_cheque_alerts" model="ir.cron">
+        <field name="name">MS Cash: cheque due-date alerts and aging</field>
+        <field name="ir_actions_server_id" ref="ir_actions_server_ms_cheque_alerts"/>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

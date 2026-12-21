@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ms_cheque_user,ms.cheque cashier,model_ms_cheque,group_ms_cash_user,1,1,1,0
+access_ms_cheque_accountant,ms.cheque accountant,model_ms_cheque,group_ms_cash_accountant,1,1,1,0
+access_ms_cheque_manager,ms.cheque manager,model_ms_cheque,group_ms_cash_manager,1,1,1,1
+access_ms_cheque_book_user,ms.cheque.book cashier,model_ms_cheque_book,group_ms_cash_user,1,0,0,0
+access_ms_cheque_book_accountant,ms.cheque.book accountant,model_ms_cheque_book,group_ms_cash_accountant,1,1,1,0
+access_ms_cheque_book_manager,ms.cheque.book manager,model_ms_cheque_book,group_ms_cash_manager,1,1,1,1
+access_ms_cheque_deposit_user,ms.cheque.deposit cashier,model_ms_cheque_deposit,group_ms_cash_user,1,1,1,0
+access_ms_cheque_deposit_accountant,ms.cheque.deposit accountant,model_ms_cheque_deposit,group_ms_cash_accountant,1,1,1,1
+access_ms_cheque_action_wizard_user,ms.cheque.action.wizard user,model_ms_cheque_action_wizard,group_ms_cash_user,1,1,1,1

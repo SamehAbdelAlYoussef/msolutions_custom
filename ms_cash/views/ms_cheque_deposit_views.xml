@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_cheque_deposit_list" model="ir.ui.view">
+        <field name="name">ms.cheque.deposit.list</field>
+        <field name="model">ms.cheque.deposit</field>
+        <field name="arch" type="xml">
+            <list string="Deposit Slips">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="journal_id"/>
+                <field name="cheque_count"/>
+                <field name="amount_total" sum="Total"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_ms_cheque_deposit_form" model="ir.ui.view">
+        <field name="name">ms.cheque.deposit.form</field>
+        <field name="model">ms.cheque.deposit</field>
+        <field name="arch" type="xml">
+            <form string="Deposit Slip">
+                <header>
+                    <button name="action_deposit" type="object" string="Confirm deposit" class="btn-primary"
+                            invisible="state != 'draft'" groups="ms_cash.group_ms_cash_user"/>
+                    <button name="action_cancel" type="object" string="Cancel slip"
+                            invisible="state == 'cancelled'" groups="ms_cash.group_ms_cash_accountant"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" readonly="1"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="journal_id"/>
+                            <field name="date"/>
+                        </group>
+                        <group>
+                            <field name="cheque_count"/>
+                            <field name="amount_total"/>
+                            <field name="currency_id" invisible="1"/>
+                        </group>
+                    </group>
+                    <field name="pick_ids" widget="many2many_tags" readonly="state != 'draft'" placeholder="Cheques in the safe"/>
+                    <field name="cheque_ids" readonly="1">
+                        <list editable="bottom" create="0" delete="0">
+                            <field name="cheque_number"/>
+                            <field name="partner_id"/>
+                            <field name="drawer_name"/>
+                            <field name="amount" sum="Total"/>
+                            <field name="due_date"/>
+                            <field name="state" widget="badge"/>
+                        </list>
+                    </field>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_ms_cheque_deposit" model="ir.actions.act_window">
+        <field name="name">Deposit Slips</field>
+        <field name="res_model">ms.cheque.deposit</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

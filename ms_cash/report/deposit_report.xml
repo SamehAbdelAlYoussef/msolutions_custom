@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_report_ms_deposit_slip" model="ir.actions.report">
+        <field name="name">Deposit slip</field>
+        <field name="model">ms.cheque.deposit</field>
+        <field name="report_type">qweb-pdf</field>
+        <field name="report_name">ms_cash.report_ms_deposit_slip</field>
+        <field name="report_file">ms_cash.report_ms_deposit_slip</field>
+        <field name="binding_model_id" ref="model_ms_cheque_deposit"/>
+        <field name="binding_type">report</field>
+    </record>
+    <template id="report_ms_deposit_slip">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="slip">
+                <t t-call="web.external_layout">
+                    <div class="page">
+                        <h2>Deposit slip <span t-field="slip.name"/></h2>
+                        <p>Bank: <span t-field="slip.journal_id.name"/> &#160; Date: <span t-field="slip.date"/></p>
+                        <table class="table table-sm">
+                            <thead><tr><th>Cheque no.</th><th>Drawer</th><th>Bank</th><th>Due date</th><th class="text-end">Amount</th></tr></thead>
+                            <tbody>
+                                <tr t-foreach="slip.cheque_ids" t-as="c">
+                                    <td><span t-field="c.cheque_number"/></td>
+                                    <td><span t-field="c.drawer_name"/></td>
+                                    <td><span t-field="c.bank_id.name"/></td>
+                                    <td><span t-field="c.due_date"/></td>
+                                    <td class="text-end"><span t-field="c.amount"/></td>
+                                </tr>
+                            </tbody>
+                            <tfoot><tr><th colspan="4">Total (<span t-esc="len(slip.cheque_ids)"/> cheques)</th><th class="text-end"><span t-field="slip.amount_total"/></th></tr></tfoot>
+                        </table>
+                    </div>
+                </t>
+            </t>
+        </t>
+    </template>
+</odoo>

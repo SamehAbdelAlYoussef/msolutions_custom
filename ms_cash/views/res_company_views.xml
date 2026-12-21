@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_ms_cash" model="ir.ui.view">
+        <field name="name">res.company.form.ms.cash</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Cheques" name="ms_cash_cheques" groups="ms_cash.group_ms_cash_manager">
+                    <group>
+                        <group string="Intermediary accounts">
+                            <field name="ms_acc_notes_receivable_id"/>
+                            <field name="ms_acc_under_collection_id"/>
+                            <field name="ms_acc_notes_payable_id"/>
+                            <field name="ms_acc_bank_charges_id"/>
+                        </group>
+                        <group string="Rules">
+                            <field name="ms_cheque_approval_limit"/>
+                            <field name="ms_cheque_max_redeposit"/>
+                            <field name="ms_cheque_book_low_threshold"/>
+                            <field name="ms_cheque_due_alert_days"/>
+                            <field name="ms_cheque_payable_alert_days"/>
+                            <field name="ms_cheque_collection_max_days"/>
+                            <field name="ms_cheque_old_receipt_months"/>
+                            <field name="ms_cheque_block_credit_bounced"/>
+                        </group>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

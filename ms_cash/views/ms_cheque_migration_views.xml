@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_cheque_migration_form" model="ir.ui.view">
+        <field name="name">ms.cheque.migration.wizard.form</field>
+        <field name="model">ms.cheque.migration.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Opening cheques">
+                <group>
+                    <field name="file"/>
+                </group>
+                <group string="Result" invisible="not result">
+                    <field name="result" nolabel="1"/>
+                </group>
+                <footer>
+                    <button name="action_import" type="object" string="Import opening cheques" class="btn-primary"/>
+                    <button string="Close" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="action_ms_cheque_migration" model="ir.actions.act_window">
+        <field name="name">Opening cheques</field>
+        <field name="res_model">ms.cheque.migration.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>
