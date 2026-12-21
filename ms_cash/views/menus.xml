@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <menuitem id="menu_ms_cash_root" name="Cheques" parent="account.menu_finance" sequence="45"
-              groups="ms_cash.group_ms_cash_user"/>
+    <!-- A tab of the msolutions Accounting app, between Accounting (4) and Review (7).
+         Under account.menu_finance it showed as a separate "Invoicing" app, because
+         msolutions_accounting moves every other Invoicing tab to its own root. -->
+    <menuitem id="menu_ms_cash_root" name="Cheques" parent="msolutions_accounting.menu_msolutions_accounting_root"
+              sequence="5" groups="ms_cash.group_ms_cash_user"/>
     <menuitem id="menu_ms_cash_received" name="Received cheques" parent="menu_ms_cash_root"
               action="action_ms_cheque_received" sequence="10"/>
     <menuitem id="menu_ms_cash_issued" name="Issued cheques" parent="menu_ms_cash_root"

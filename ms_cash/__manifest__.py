@@ -1,11 +1,11 @@
 {
     'name': 'MS Cash - Cheque Manager',
     'summary': 'Received and issued cheques: cheque books, numbering, life cycle, automatic journal entries, alerts and reports',
-    'version': '19.0.1.0.0',
+    'version': '19.0.1.0.1',
     'category': 'Accounting/Accounting',
     'author': 'Msolutions',
     'license': 'LGPL-3',
-    'depends': ['account', 'mail', 'contacts'],
+    'depends': ['account', 'mail', 'contacts', 'msolutions_accounting'],
     'data': [
         'security/ms_cash_security.xml',
         'security/ir.model.access.csv',
