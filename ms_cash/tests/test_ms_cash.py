@@ -183,5 +183,9 @@ class TestMsCash(TransactionCase):
             self._cheque(cheque_number='ZERO-1', amount=0)
 
     def test_alert_recipients_resolve(self):
-        users = self.env['ms.cheque']._ms_group_users('ms_cash.group_ms_cash_manager')
-        self.assertIn(self.env.user, users)
+        manager = self.env['res.users'].create({
+            'name': 'Cheque Manager', 'login': 'ms_cash_test_manager',
+            'group_ids': [(4, self.env.ref('ms_cash.group_ms_cash_manager').id)]})
+        # A Finance Manager also receives the Accountant alerts (implied group).
+        self.assertIn(manager, self.env['ms.cheque']._ms_group_users('ms_cash.group_ms_cash_accountant'))
+        self.assertIn(manager, self.env['ms.cheque']._ms_group_users('ms_cash.group_ms_cash_manager'))

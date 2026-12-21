@@ -64,7 +64,8 @@ class MsChequeAlerts(models.Model):
 
     @api.model
     def _ms_group_users(self, xmlid):
-        return self.env.ref(xmlid).user_ids
+        # all_user_ids includes users who get the group through a higher one (a Finance Manager is also an Accountant).
+        return self.env.ref(xmlid).all_user_ids.filtered(lambda u: u.active and not u.share)
 
     def _ms_bank_balance(self, journal):
         account = journal.default_account_id
