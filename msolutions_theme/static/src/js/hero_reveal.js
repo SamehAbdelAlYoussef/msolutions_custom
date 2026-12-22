@@ -153,7 +153,7 @@
             u.textContent = r.url; u.href = r.url;
             result.querySelector(".ms-res-login").textContent = r.login;
             result.querySelector(".ms-res-pass").textContent = r.password;
-            result.querySelector(".ms-res-open").href = r.url;
+            result.querySelector(".ms-res-open").href = "/ms/signup/open";
             result.scrollIntoView({ behavior: "smooth", block: "center" });
         }
     }

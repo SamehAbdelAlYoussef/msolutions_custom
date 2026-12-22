@@ -188,3 +188,31 @@ class MsSignup(http.Controller):
             return {"ok": True, "state": "error",
                     "error": t.error_message or request.env._("The system could not be completed.")}
         return {"ok": True, "state": t.state}
+
+    # How long after creation the creating browser may still open the new
+    # system without a password.
+    OPEN_WINDOW_HOURS = 24
+
+    @http.route("/ms/signup/open", type="http", auth="public", methods=["GET"],
+                website=True, sitemap=False)
+    def open_system(self, **kw):
+        """'Open my system' after signup: log the creating browser straight
+        into the new system as its admin. A fresh one-time token is minted on
+        each click (saas.tenant._autologin_url), so the link never goes stale
+        while the customer reads the credentials. Only the session that
+        created the system, within OPEN_WINDOW_HOURS, gets this; anyone else
+        lands on the normal login page."""
+        tid = request.session.get("ms_tenant_id")
+        t = request.env["saas.tenant"].sudo().browse(tid).exists() if tid else None
+        if not t or t.state != "active":
+            return request.redirect("/")
+        if t.create_date < fields.Datetime.subtract(
+                fields.Datetime.now(), hours=self.OPEN_WINDOW_HOURS):
+            return request.redirect(t.url + "/web/login", local=False)
+        try:
+            url = t._autologin_url()
+            t._log("open_autologin", "signup: opened by the creating browser")
+        except Exception:  # noqa: BLE001
+            _logger.exception("signup one-click open failed for %s", t.name)
+            url = t.url + "/web/login"
+        return request.redirect(url, local=False)
