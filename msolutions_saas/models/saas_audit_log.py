@@ -57,6 +57,7 @@ class SaasAuditLog(models.Model):
             ("prod_restore_requested", "Production Restore Requested"),
             ("prod_restore_ok", "Production Restore Succeeded"),
             ("prod_restore_failed", "Production Restore Failed"),
+            ("open_autologin", "Opened (one-click login)"),
         ],
         string="Action",
         required=True,

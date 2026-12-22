@@ -1,3 +1,4 @@
+import hashlib
 import json
 import logging
 import os
@@ -564,9 +565,47 @@ class SaasTenant(models.Model):
         return True
 
     def action_open_url(self):
+        """Open the tenant already logged in as its administrator.
+
+        Writes a one-time token (60 s) into the tenant database; the tenant's
+        /saas/autologin route (saas_dbfilter, loaded in every process) consumes
+        it. If that fails for any reason the plain URL opens instead.
+        """
         self._check_developer_group()
         self.ensure_one()
-        return {"type": "ir.actions.act_url", "url": self.url, "target": "new"}
+        url = self.url
+        if self.state == "active":
+            try:
+                url = self._autologin_url()
+                self._log("open_autologin")
+            except Exception:  # noqa: BLE001
+                _logger.exception("SaaS: one-click login for %s failed, opening the plain URL", self.name)
+        return {"type": "ir.actions.act_url", "url": url, "target": "new"}
+
+    _AUTOLOGIN_TTL_SECONDS = 60
+
+    def _autologin_url(self):
+        self.ensure_one()
+        token = secrets.token_urlsafe(32)
+        digest = hashlib.sha256(token.encode()).hexdigest()
+        conn = odoo.sql_db.db_connect(self.name)
+        with closing(conn.cursor()) as cr:
+            cr.execute(
+                "CREATE TABLE IF NOT EXISTS saas_autologin_token ("
+                " token_hash varchar PRIMARY KEY,"
+                " user_id integer NOT NULL,"
+                " expires_at timestamp NOT NULL,"
+                " created_by varchar)")
+            cr.execute("SELECT res_id FROM ir_model_data WHERE module = 'base' AND name = 'user_admin'")
+            row = cr.fetchone()
+            uid = row[0] if row else 2
+            cr.execute("DELETE FROM saas_autologin_token WHERE expires_at <= (now() AT TIME ZONE 'utc')")
+            cr.execute(
+                "INSERT INTO saas_autologin_token (token_hash, user_id, expires_at, created_by) "
+                "VALUES (%s, %s, (now() AT TIME ZONE 'utc') + make_interval(secs => %s), %s)",
+                (digest, uid, self._AUTOLOGIN_TTL_SECONDS, self.env.user.login))
+            cr._cnx.commit()
+        return f"{self.url.rstrip('/')}/saas/autologin?token={token}"
 
     def _assert_control_plane(self):
         """Refuse to run anywhere but the designated control-plane database.

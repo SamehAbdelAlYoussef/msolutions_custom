@@ -4,6 +4,8 @@ from contextlib import closing
 import odoo
 import odoo.service.db as _dbsvc
 
+from . import controllers
+
 _logger = logging.getLogger(__name__)
 
 
