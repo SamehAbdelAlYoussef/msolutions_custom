@@ -1,11 +1,12 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: Odoo Server 19.0\n"
 "Language: ar\n"
-"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
 
 #. module: ms_cash
 #: model:ir.model.fields.selection,name:ms_cash.selection__ms_cheque__age_bucket__0_30
@@ -43,12 +44,12 @@ msgstr "حد اعتماد المحاسب"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_needaction
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_needaction
 msgid "Action Needed"
-msgstr ""
+msgstr "إجراء مطلوب"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_action_wizard__action_type
 msgid "Action Type"
-msgstr ""
+msgstr "نوع الإجراء"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_book_form
@@ -63,22 +64,22 @@ msgstr "نشط"
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_ids
 msgid "Activities"
-msgstr ""
+msgstr "الأنشطة"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "زخرفة استثناء النشاط"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "حالة النشاط"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "أيقونة نوع النشاط"
 
 #. module: ms_cash
 #. odoo-python
@@ -109,7 +110,7 @@ msgstr "المبلغ"
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__amount_total
 msgid "Amount Total"
-msgstr ""
+msgstr "المبلغ الإجمالي"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__amount_words
@@ -142,7 +143,7 @@ msgstr "يعتمد ما فوق الحد، ويلغي الشيكات المؤكد
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_attachment_count
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_attachment_count
 msgid "Attachment Count"
-msgstr ""
+msgstr "عدد المرفقات"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__image_back
@@ -181,7 +182,7 @@ msgstr "مصاريف بنكية (شيكات)"
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_deposit_slip
 msgid "Bank:"
-msgstr ""
+msgstr "البنك:"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_form
@@ -365,7 +366,7 @@ msgstr "دفاتر الشيكات"
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__cheque_count
 msgid "Cheque Count"
-msgstr ""
+msgstr "عدد الشيكات"
 
 #. module: ms_cash
 #: model:ir.model,name:ms_cash.model_ms_cheque_deposit
@@ -571,14 +572,14 @@ msgstr "يحصّل ويرتد ويصدر ويسلّم الشيكات، ويدي�
 #. module: ms_cash
 #: model:ir.model,name:ms_cash.model_res_company
 msgid "Companies"
-msgstr ""
+msgstr "الشركات"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__company_id
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__company_id
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__company_id
 msgid "Company"
-msgstr ""
+msgstr "الشركة"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__journal_id
@@ -604,7 +605,7 @@ msgstr "تأكيد الإيداع"
 #. module: ms_cash
 #: model:ir.model,name:ms_cash.model_res_partner
 msgid "Contact"
-msgstr ""
+msgstr "جهة الاتصال"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__create_uid
@@ -613,7 +614,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__create_uid
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_migration_wizard__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "أنشئ بواسطة"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__create_date
@@ -622,7 +623,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__create_date
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_migration_wizard__create_date
 msgid "Created on"
-msgstr ""
+msgstr "أنشئ في"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__currency_id
@@ -646,7 +647,7 @@ msgstr "التاريخ"
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_deposit_slip
 msgid "Date:"
-msgstr ""
+msgstr "التاريخ:"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_form
@@ -745,7 +746,7 @@ msgstr "تجاهل"
 #: model:ir.model.fields,field_description:ms_cash.field_res_company__display_name
 #: model:ir.model.fields,field_description:ms_cash.field_res_partner__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "اسم العرض"
 
 #. module: ms_cash
 #: model:ir.model.fields.selection,name:ms_cash.selection__ms_cheque__state__draft
@@ -856,19 +857,19 @@ msgstr "حروف ثابتة قبل الرقم، مثال: NBE-"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_follower_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_follower_ids
 msgid "Followers"
-msgstr ""
+msgstr "المتابعون"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__message_partner_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_partner_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "المتابعون (الشركاء)"
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "أيقونة من Font awesome مثال: fa-tasks"
 
 #. module: ms_cash
 #. odoo-python
@@ -892,7 +893,7 @@ msgstr "الفجوات في %(book)s: %(gaps)s"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__has_message
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "يحتوي على رسالة"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_account_move__id
@@ -904,24 +905,24 @@ msgstr ""
 #: model:ir.model.fields,field_description:ms_cash.field_res_company__id
 #: model:ir.model.fields,field_description:ms_cash.field_res_partner__id
 msgid "ID"
-msgstr ""
+msgstr "المُعرف"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "الأيقونة"
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "الأيقونة للإشارة إلى نشاط استثنائي."
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__message_needaction
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_book__message_needaction
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "إذا كان محدداً، فهناك رسائل جديدة تحتاج لرؤيتها."
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__message_has_error
@@ -931,7 +932,7 @@ msgstr ""
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__message_has_error
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__message_has_sms_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "إذا كان محدداً، فقد حدث خطأ في تسليم بعض الرسائل."
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_form
@@ -969,7 +970,7 @@ msgstr "المرجع الداخلي"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_is_follower
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_is_follower
 msgid "Is Follower"
-msgstr ""
+msgstr "متابع"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_form
@@ -1010,7 +1011,7 @@ msgstr "تم الإصدار وحجز الرقم من دفتر الشيكات."
 #. module: ms_cash
 #: model:ir.model,name:ms_cash.model_account_move
 msgid "Journal Entry"
-msgstr ""
+msgstr "قيد اليومية"
 
 #. module: ms_cash
 #. odoo-python
@@ -1027,7 +1028,7 @@ msgstr "القيود المحاسبية"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__write_uid
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_migration_wizard__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "آخر تحديث بواسطة"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__write_date
@@ -1036,7 +1037,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__write_date
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_migration_wizard__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "آخر تحديث في"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__last_issued
@@ -1084,14 +1085,14 @@ msgstr "البيان"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_has_error
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "خطأ في تسليم الرسائل"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__message_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "الرسائل"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__my_activity_date_deadline
@@ -1102,7 +1103,7 @@ msgstr "موعد نشاطي"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__name
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__name
 msgid "Name"
-msgstr ""
+msgstr "الاسم"
 
 #. module: ms_cash
 #: model:ir.model.fields.selection,name:ms_cash.selection__ms_cheque_book__state__new
@@ -1112,27 +1113,27 @@ msgstr "جديد"
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_calendar_event_id
 msgid "Next Activity Calendar Event"
-msgstr ""
+msgstr "فعالية التقويم للنشاط التالي"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "الموعد النهائي للنشاط التالي"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "ملخص النشاط التالي"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "نوع النشاط التالي"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__next_number
 msgid "Next number"
-msgstr ""
+msgstr "الرقم التالي"
 
 #. module: ms_cash
 #. odoo-python
@@ -1172,7 +1173,7 @@ msgstr "أوراق القبض (شيكات)"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_needaction_counter
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "عدد الإجراءات"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__digits
@@ -1184,21 +1185,21 @@ msgstr "عدد الخانات"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_has_error_counter
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "عدد الأخطاء"
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__message_needaction_counter
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_book__message_needaction_counter
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "عدد الرسائل التي تتطلب إجراء"
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__message_has_error_counter
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_book__message_has_error_counter
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "عدد الرسائل الحادث بها خطأ في التسليم"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__prefix
@@ -1375,7 +1376,7 @@ msgstr "يسجل الشيكات المستلمة، وينشئ حافظات ال�
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_cheque_aging
 msgid "Reference"
-msgstr ""
+msgstr "المرجع"
 
 #. module: ms_cash
 #: model:ir.model.fields.selection,name:ms_cash.selection__ms_cheque__state__refunded
@@ -1451,7 +1452,7 @@ msgstr "المسؤول"
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "المستخدم المسؤول"
 
 #. module: ms_cash
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_migration_wizard__result
@@ -1485,7 +1486,7 @@ msgstr "القواعد"
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__message_has_sms_error
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__message_has_sms_error
 msgid "SMS Delivery error"
-msgstr ""
+msgstr "خطأ في تسليم الرسائل النصية القصيرة"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_book_form
@@ -1545,7 +1546,7 @@ msgstr "الإجمالي"
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_deposit_slip
 msgid "Total ("
-msgstr ""
+msgstr "الإجمالي ("
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_cheque_aging
@@ -1555,7 +1556,7 @@ msgstr "النوع"
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "نوع النشاط الاستثنائي في السجل."
 
 #. module: ms_cash
 #: model:ir.model.fields.selection,name:ms_cash.selection__ms_cheque__state__under_collection
@@ -1594,14 +1595,14 @@ msgstr "تحذير: تم الاستلام بعد أكتر من %s شهور من 
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_book__website_message_ids
 #: model:ir.model.fields,field_description:ms_cash.field_ms_cheque_deposit__website_message_ids
 msgid "Website Messages"
-msgstr ""
+msgstr "رسائل الموقع الإلكتروني"
 
 #. module: ms_cash
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque__website_message_ids
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_book__website_message_ids
 #: model:ir.model.fields,help:ms_cash.field_ms_cheque_deposit__website_message_ids
 msgid "Website communication history"
-msgstr ""
+msgstr "سجل تواصل الموقع الإلكتروني"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_form
@@ -1611,7 +1612,7 @@ msgstr "زي ما هو مطبوع على الشيك (مستلم)"
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.report_ms_deposit_slip
 msgid "cheques)"
-msgstr ""
+msgstr "شيكات)"
 
 #. module: ms_cash
 #: model_terms:ir.ui.view,arch_db:ms_cash.view_ms_cheque_book_form
@@ -1633,13 +1634,13 @@ msgstr "الشيكات الصادرة بس اللي تتسلّم"
 #. odoo-python
 #: code:addons/ms_cash/models/ms_cheque.py:0
 msgid "ms_cheque_id"
-msgstr ""
+msgstr "ms_cheque_id"
 
 #. module: ms_cash
 #. odoo-python
 #: code:addons/ms_cash/models/ms_cheque_book.py:0
 msgid "none"
-msgstr ""
+msgstr "لا شيء"
 
 #. module: ms_cash
 #. odoo-python
@@ -1654,7 +1655,8 @@ msgid "unknown journal %(j)s or partner %(p)s"
 msgstr "دفتر %(j)s أو طرف %(p)s مش معروف"
 
 #. module: ms_cash
-msgid "Warning: deposited before its due date (%s) with Finance Manager approval."
+msgid ""
+"Warning: deposited before its due date (%s) with Finance Manager approval."
 msgstr "تحذير: تم الإيداع قبل تاريخ الاستحقاق (%s) باعتماد المدير المالي."
 
 #. module: ms_cash
@@ -1664,3 +1666,111 @@ msgstr "الشيكات الموجودة في الخزنة"
 #. module: ms_cash
 msgid "Received cheques that are in the safe and go to this deposit slip."
 msgstr "الشيكات المستلمة الموجودة في الخزنة واللي هتدخل الحافظة دي."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque.py:0
+msgid ""
+"Amount %s is above the approval limit: the Finance Manager must approve it."
+msgstr "المبلغ %s أعلى من حد الموافقة: يجب أن يوافق عليه المدير المالي."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque_book.py:0
+msgid ""
+"Bank account %s already has an active cheque book. Only the Finance Manager "
+"can open a second one."
+msgstr ""
+"الحساب البنكي %s لديه دفتر شيكات نشط بالفعل. يمكن للمدير المالي فقط فتح دفتر"
+" ثانٍ."
+
+#. module: ms_cash
+#: model:ir.model.fields,field_description:ms_cash.field_res_company__ms_cheque_block_credit_bounced
+msgid ""
+"Block confirming sales orders for customers with an open bounced cheque"
+msgstr "منع تأكيد أوامر البيع للعملاء الذين لديهم شيك مرتد مفتوح"
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque.py:0
+msgid ""
+"Cancelling a confirmed cheque needs the Finance Manager (reversing entry)."
+msgstr "إلغاء شيك مؤكد يتطلب المدير المالي (قيد عكسي)."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque.py:0
+msgid ""
+"Cheque %s cannot be cancelled in its current state. Use refund or replace."
+msgstr ""
+"لا يمكن إلغاء الشيك %s في حالته الحالية. استخدم الاسترداد أو الاستبدال."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque.py:0
+msgid ""
+"Cheque %s is confirmed: %s cannot be changed. Cancel it or reverse it "
+"instead."
+msgstr "الشيك %s مؤكد: لا يمكن تغيير %s. قم بإلغائه أو عكسه بدلاً من ذلك."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque_alerts.py:0
+msgid ""
+"Expected shortfall: payable cheques %(due)s exceed bank balance %(bal)s"
+msgstr "عجز متوقع: شيكات الدفع %(due)s تتجاوز رصيد البنك %(bal)s"
+
+#. module: ms_cash
+#: model:ir.model.fields,help:ms_cash.field_res_company__ms_cheque_approval_limit
+msgid ""
+"Issued cheques above this amount need the Finance Manager to approve them."
+msgstr ""
+"الشيكات الصادرة التي تتجاوز هذا المبلغ تحتاج إلى موافقة المدير المالي."
+
+#. module: ms_cash
+#: model_terms:ir.actions.act_window,help:ms_cash.action_ms_cheque_issued
+msgid ""
+"Payable cheques: the number is taken from the cheque book when the cheque is"
+" issued."
+msgstr "شيكات الدفع: يؤخذ الرقم من دفتر الشيكات عند إصدار الشيك."
+
+#. module: ms_cash
+#: model:ir.model.fields,help:ms_cash.field_ms_cheque__cheque_number
+msgid ""
+"Received: as printed on the cheque. Issued: taken from the cheque book."
+msgstr "المستلمة: كما هو مطبوع على الشيك. الصادرة: يؤخذ من دفتر الشيكات."
+
+#. module: ms_cash
+#: model_terms:ir.actions.act_window,help:ms_cash.action_ms_cheque_received
+msgid ""
+"Record each cheque received from a customer with its number, bank, dates and"
+" amount."
+msgstr "سجّل كل شيك مستلم من العميل برقمه وبنكه وتواريخه ومبلغه."
+
+#. module: ms_cash
+#: model_terms:ir.actions.act_window,help:ms_cash.action_ms_cheque_book
+msgid ""
+"Register the cheque book received from the bank. Issued cheques take their "
+"number from it."
+msgstr "سجّل دفتر الشيكات المستلم من البنك. تأخذ الشيكات الصادرة أرقامها منه."
+
+#. module: ms_cash
+#. odoo-python
+#: code:addons/ms_cash/models/ms_cheque.py:0
+msgid ""
+"Set the cheque accounts in Settings (Cheques tab of the company) first."
+msgstr ""
+"قم بتعيين حسابات الشيكات في الإعدادات (علامة تبويب الشيكات في الشركة) أولاً."
+
+#. module: ms_cash
+#: model:ir.model.fields,help:ms_cash.field_ms_cheque__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة على أساس الأنشطة\n"
+"متأخرة: تاريخ الاستحقاق قد مر\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط لها: الأنشطة المستقبلية."

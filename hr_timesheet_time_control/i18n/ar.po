@@ -16,8 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
@@ -26,6 +25,8 @@ msgid ""
 "%d running timers found. Cannot know which one to stop. Please stop them "
 "manually."
 msgstr ""
+"تم العثور على %d مؤقتات قيد التشغيل. لا يمكن تحديد أيها يجب إيقافه. يرجى "
+"إيقافها يدوياً."
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
@@ -33,6 +34,8 @@ msgid ""
 ".\n"
 "                            If you continue, it will be stopped with"
 msgstr ""
+".\n"
+"                            إذا تابعت، سيتم إيقافه بمدة"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_kanban_account_analytic_line
@@ -40,36 +43,44 @@ msgid ""
 "<br/>\n"
 "                    <span>to</span>"
 msgstr ""
+"<br/>\n"
+"                    <span>إلى</span>"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_project_kanban_inherited
 msgid ""
 "<span class=\"o_label\">\n"
-"                            <i class=\"fa fa-lg fa-play-circle text-"
-"success\"/>\n"
+"                            <i class=\"fa fa-lg fa-play-circle text-success\"/>\n"
 "                            Start work\n"
 "                        </span>"
 msgstr ""
+"<span class=\"o_label\">\n"
+"                            <i class=\"fa fa-lg fa-play-circle text-success\"/>\n"
+"                            بدء العمل\n"
+"                        </span>"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_project_kanban_inherited
 msgid ""
 "<span class=\"o_label\">\n"
-"                            <i class=\"fa fa-lg fa-stop-circle text-"
-"warning\"/>\n"
+"                            <i class=\"fa fa-lg fa-stop-circle text-warning\"/>\n"
 "                            Stop work\n"
 "                        </span>"
 msgstr ""
+"<span class=\"o_label\">\n"
+"                            <i class=\"fa fa-lg fa-stop-circle text-warning\"/>\n"
+"                            إيقاف العمل\n"
+"                        </span>"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model,name:hr_timesheet_time_control.model_account_analytic_line
 msgid "Analytic Line"
-msgstr ""
+msgstr "البند التحليلي"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "Cancel"
-msgstr ""
+msgstr "إلغاء"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
@@ -78,21 +89,23 @@ msgid ""
 "Cannot stop timer %d because it is not running. Refresh the page and check "
 "again."
 msgstr ""
+"لا يمكن إيقاف المؤقت %d لأنه ليس قيد التشغيل. قم بتحديث الصفحة وتحقق مرة "
+"أخرى."
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__company_id
 msgid "Company"
-msgstr ""
+msgstr "الشركة"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__create_uid
 msgid "Created by"
-msgstr ""
+msgstr "أنشئ بواسطة"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__create_date
 msgid "Created on"
-msgstr ""
+msgstr "أنشئ في"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_form2_inherited
@@ -102,7 +115,7 @@ msgstr "التاريخ"
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__name
 msgid "Description"
-msgstr ""
+msgstr "الوصف"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_account_analytic_line__display_name
@@ -111,13 +124,13 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_project__display_name
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_task__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "اسم العرض"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_account_analytic_line__date_time_end
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__date_time_end
 msgid "End Time"
-msgstr ""
+msgstr "وقت الانتهاء"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.project_invoice_form
@@ -126,12 +139,12 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_form2_inherited
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_tree2_inherited
 msgid "End work"
-msgstr ""
+msgstr "إنهاء العمل"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model,name:hr_timesheet_time_control.model_hr_timesheet_switch
 msgid "Helper to quickly switch between timesheet lines"
-msgstr ""
+msgstr "أداة مساعدة للتنقل السريع بين بنود الجداول الزمنية"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_account_analytic_line__id
@@ -140,7 +153,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_project__id
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_task__id
 msgid "ID"
-msgstr ""
+msgstr "المُعرف"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_account_analytic_line__show_time_control
@@ -148,22 +161,22 @@ msgstr ""
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_project_project__show_time_control
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_project_task__show_time_control
 msgid "Indicate which time control button to show, if any."
-msgstr ""
+msgstr "يحدد زر التحكم في الوقت الذي سيتم عرضه، إن وُجد."
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__write_uid
 msgid "Last Updated by"
-msgstr ""
+msgstr "آخر تحديث بواسطة"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__write_date
 msgid "Last Updated on"
-msgstr ""
+msgstr "آخر تحديث في"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model,name:hr_timesheet_time_control.model_hr_timesheet_time_control_mixin
 msgid "Mixin for records related with timesheet lines"
-msgstr ""
+msgstr "Mixin للسجلات المرتبطة ببنود الجداول الزمنية"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
@@ -172,38 +185,40 @@ msgid ""
 "No running timer found in %(model)s %(record)s. Refresh the page and check "
 "again."
 msgstr ""
+"لم يتم العثور على مؤقت قيد التشغيل في %(model)s %(record)s. قم بتحديث الصفحة"
+" وتحقق مرة أخرى."
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__analytic_line_id
 msgid "Origin line"
-msgstr ""
+msgstr "البند الأصلي"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__running_timer_id
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "Previous timer"
-msgstr ""
+msgstr "المؤقت السابق"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__running_timer_duration
 msgid "Previous timer duration"
-msgstr ""
+msgstr "مدة المؤقت السابق"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__running_timer_start
 msgid "Previous timer start"
-msgstr ""
+msgstr "بداية المؤقت السابق"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model,name:hr_timesheet_time_control.model_project_project
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__project_id
 msgid "Project"
-msgstr ""
+msgstr "المشروع"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__account_analytic_line__show_time_control__resume
 msgid "Resume"
-msgstr ""
+msgstr "استئناف"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
@@ -213,7 +228,7 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_kanban_account_analytic_line
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_form2_inherited
 msgid "Resume work"
-msgstr ""
+msgstr "استئناف العمل"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_account_analytic_line__show_time_control
@@ -221,7 +236,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_project__show_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_project_task__show_time_control
 msgid "Show Time Control"
-msgstr ""
+msgstr "إظهار التحكم في الوقت"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__crm_lead__show_time_control__start
@@ -229,19 +244,18 @@ msgstr ""
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__project_project__show_time_control__start
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__project_task__show_time_control__start
 msgid "Start"
-msgstr ""
+msgstr "بدء"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_account_analytic_line__date_time
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__date_time
 msgid "Start Time"
-msgstr ""
+msgstr "وقت البدء"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
-#, fuzzy
 msgid "Start new timer"
-msgstr "التاريخ"
+msgstr "بدء مؤقت جديد"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
@@ -255,7 +269,7 @@ msgstr "التاريخ"
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_kanban
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_tree2_inherited
 msgid "Start work"
-msgstr ""
+msgstr "بدء العمل"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__account_analytic_line__show_time_control__stop
@@ -264,17 +278,17 @@ msgstr ""
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__project_project__show_time_control__stop
 #: model:ir.model.fields.selection,name:hr_timesheet_time_control.selection__project_task__show_time_control__stop
 msgid "Stop"
-msgstr ""
+msgstr "إيقاف"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "Stop previous timer and start the new one"
-msgstr ""
+msgstr "إيقاف المؤقت السابق وبدء المؤقت الجديد"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "Stop that very old timer and start the new one"
-msgstr ""
+msgstr "إيقاف ذلك المؤقت القديم جداً وبدء المؤقت الجديد"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.account_analytic_line_tree
@@ -286,34 +300,34 @@ msgstr ""
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_kanban
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.view_task_tree2_inherited
 msgid "Stop work"
-msgstr ""
+msgstr "إيقاف العمل"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model,name:hr_timesheet_time_control.model_project_task
 #: model:ir.model.fields,field_description:hr_timesheet_time_control.field_hr_timesheet_switch__task_id
 msgid "Task"
-msgstr ""
+msgstr "المهمة"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "That is a lot of time! Make sure it is fine before saving."
-msgstr ""
+msgstr "هذا وقت طويل! تأكد من صحته قبل الحفظ."
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "The previous timer is old. Do you really want to stop it now?"
-msgstr ""
+msgstr "المؤقت السابق قديم. هل تريد حقاً إيقافه الآن؟"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_hr_timesheet_switch__running_timer_id
 msgid "This timer is running and will be stopped"
-msgstr ""
+msgstr "هذا المؤقت قيد التشغيل وسيتم إيقافه"
 
 #. module: hr_timesheet_time_control
 #. odoo-python
 #: code:addons/hr_timesheet_time_control/models/account_analytic_line.py:0
 msgid "Unsupported operator: %s"
-msgstr ""
+msgstr "معامل غير مدعوم: %s"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_project_task__display_name
@@ -327,29 +341,38 @@ msgid ""
 "        !! Set the task a high priority\n"
 "        !!! Set the task a urgent priority\n"
 "\n"
-"        Make sure to use the right format and order e.g. Improve the "
-"configuration screen 5h #feature #v16 @Mitchell !"
+"        Make sure to use the right format and order e.g. Improve the configuration screen 5h #feature #v16 @Mitchell !"
 msgstr ""
+"استخدم هذه الكلمات المفتاحية في العنوان لتعيين مهام جديدة:\n"
+"\n"
+"        30h تخصيص 30 ساعة للمهمة\n"
+"        #tags تعيين علامات تصنيف للمهمة\n"
+"        @user إسناد المهمة إلى مستخدم\n"
+"        ! تعيين أولوية متوسطة للمهمة\n"
+"        !! تعيين أولوية عالية للمهمة\n"
+"        !!! تعيين أولوية عاجلة للمهمة\n"
+"\n"
+"        تأكد من استخدام الصيغة والترتيب الصحيحين، مثال: تحسين شاشة التهيئة 5h #feature #v16 @Mitchell !"
 
 #. module: hr_timesheet_time_control
 #: model:ir.model.fields,help:hr_timesheet_time_control.field_hr_timesheet_switch__running_timer_duration
 msgid "When the previous timer is stopped, it will save this duration."
-msgstr ""
+msgstr "عند إيقاف المؤقت السابق، سيتم حفظ هذه المدة."
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "You have a running timer called"
-msgstr ""
+msgstr "لديك مؤقت قيد التشغيل باسم"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "and started at"
-msgstr ""
+msgstr "وبدأ في"
 
 #. module: hr_timesheet_time_control
 #: model_terms:ir.ui.view,arch_db:hr_timesheet_time_control.hr_timesheet_switch_form
 msgid "hour(s)."
-msgstr ""
+msgstr "ساعة/ساعات."
 
 #, fuzzy
 #~ msgid "Date Time"

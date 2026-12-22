@@ -13,8 +13,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: \n"
-"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
-"&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
 "X-Generator: Weblate 5.15.2\n"
 
 #. module: helpdesk_mgmt_project
@@ -24,7 +23,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_project__display_name
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_task__display_name
 msgid "Display Name"
-msgstr ""
+msgstr "اسم العرض"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model.fields,help:helpdesk_mgmt_project.field_project_project__label_tickets
@@ -41,7 +40,7 @@ msgstr "طلب"
 #. module: helpdesk_mgmt_project
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_milestone__helpdesk_ticket_count
 msgid "Helpdesk Ticket Count"
-msgstr ""
+msgstr "عدد تذاكر مكتب المساعدة"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model,name:helpdesk_mgmt_project.model_helpdesk_ticket_team
@@ -53,7 +52,7 @@ msgstr "فريق طلبات خدمة العملاء"
 #: code:addons/helpdesk_mgmt_project/models/project_milestone.py:0
 #: model:ir.actions.act_window,name:helpdesk_mgmt_project.action_view_helpdesk_ticket_for_milestone
 msgid "Helpdesk Tickets"
-msgstr ""
+msgstr "تذاكر مكتب المساعدة"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_helpdesk_ticket__id
@@ -62,17 +61,17 @@ msgstr ""
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_project__id
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_task__id
 msgid "ID"
-msgstr ""
+msgstr "المُعرف"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_helpdesk_ticket__milestone_id
 msgid "Milestone"
-msgstr ""
+msgstr "مؤشر التقدم"
 
 #. module: helpdesk_mgmt_project
 #: model_terms:ir.actions.act_window,help:helpdesk_mgmt_project.action_view_helpdesk_ticket_for_milestone
 msgid "No tickets found. Let's create one!"
-msgstr ""
+msgstr "لم يتم العثور على تذاكر. فلننشئ واحدة!"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model.fields,field_description:helpdesk_mgmt_project.field_project_project__todo_ticket_count
@@ -96,7 +95,7 @@ msgstr "قضية أو مسألة"
 #. module: helpdesk_mgmt_project
 #: model:ir.model,name:helpdesk_mgmt_project.model_project_milestone
 msgid "Project Milestone"
-msgstr ""
+msgstr "مؤشر تقدم المشروع"
 
 #. module: helpdesk_mgmt_project
 #: model:ir.model,name:helpdesk_mgmt_project.model_project_task
@@ -138,16 +137,25 @@ msgid ""
 "        !! Set the task a high priority\n"
 "        !!! Set the task a urgent priority\n"
 "\n"
-"        Make sure to use the right format and order e.g. Improve the "
-"configuration screen 5h #feature #v16 @Mitchell !"
+"        Make sure to use the right format and order e.g. Improve the configuration screen 5h #feature #v16 @Mitchell !"
 msgstr ""
+"استخدم هذه الكلمات المفتاحية في العنوان لتعيين مهام جديدة:\n"
+"\n"
+"        30h تخصيص 30 ساعة للمهمة\n"
+"        #tags تعيين علامات تصنيف للمهمة\n"
+"        @user إسناد المهمة إلى مستخدم\n"
+"        ! تعيين أولوية متوسطة للمهمة\n"
+"        !! تعيين أولوية عالية للمهمة\n"
+"        !!! تعيين أولوية عاجلة للمهمة\n"
+"\n"
+"        تأكد من استخدام الصيغة والترتيب الصحيحين، مثال: تحسين شاشة التهيئة 5h #feature #v16 @Mitchell !"
 
 #. module: helpdesk_mgmt_project
 #: model_terms:ir.ui.view,arch_db:helpdesk_mgmt_project.project_milestone_tree_view
 msgid "View Helpdesk Tickets"
-msgstr ""
+msgstr "عرض تذاكر مكتب المساعدة"
 
 #. module: helpdesk_mgmt_project
 #: model_terms:ir.ui.view,arch_db:helpdesk_mgmt_project.project_milestone_form_view
 msgid "View Tickets"
-msgstr ""
+msgstr "عرض التذاكر"
