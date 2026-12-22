@@ -58,7 +58,7 @@
                             class="btn-primary"
                             invisible="state != 'error' or ever_active"
                             confirm="This drops the half-created database left by the failed attempt and provisions this tenant again from scratch. The tenant was never live, so there is no customer data to lose. Continue?"/>
-                    <button name="action_open_url" type="object" string="Open"
+                    <button name="action_open_url" type="object" string="Open Services"
                             invisible="state != 'active'"/>
                     <button name="action_backup_now" type="object" string="Backup Now"
                             invisible="state != 'active'"/>

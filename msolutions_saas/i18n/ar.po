@@ -1662,6 +1662,16 @@ msgid "Open"
 msgstr "فتح"
 
 #. module: msolutions_saas
+#: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_tenant_form
+msgid "Open Services"
+msgstr "فتح الخدمات"
+
+#. module: msolutions_saas
+#: model:ir.model.fields.selection,name:msolutions_saas.selection__saas_audit_log__action__open_autologin
+msgid "Opened (one-click login)"
+msgstr "فتح (دخول مباشر)"
+
+#. module: msolutions_saas
 #: model_terms:ir.ui.view,arch_db:msolutions_saas.view_saas_backup_restore_form
 msgid "Operation"
 msgstr "العملية"
