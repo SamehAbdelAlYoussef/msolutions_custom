@@ -16,5 +16,8 @@ class IrHttp(models.AbstractModel):
         if (request and not hasattr(request, "is_frontend") and path != "/"
                 and request.httprequest.method in ("GET", "HEAD") and not request.cookies.get("frontend_lang")
                 and not request.session.uid):
+            # The browser may ask for a language that is not installed (ar-SY, ar-EG). Odoo refuses
+            # that language as soon as it has to read a record, so it must be gone before the lookup.
+            request.update_context(lang="en_US")
             request.update_context(lang=request.env["ir.http"]._get_default_lang().code)
         return super()._match(path)

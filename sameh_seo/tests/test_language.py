@@ -26,3 +26,25 @@ class TestLanguage(HttpCase):
 
     def test_home_follows_the_browser(self):
         self.assertEqual(self.lands_on("/")[1], "en")
+
+    def test_a_browser_language_that_is_not_installed(self):
+        # Only a website with its own domain is looked up by a record that has to be read.
+        self.env["website"].search([], limit=1).domain = self.base_url()
+        self.env.flush_all()
+        for language in ("ar", "ar-EG,ar;q=0.9,en;q=0.8", "fr-FR"):
+            for url in ("/services", "/en/services", "/contactus", "/robots.txt", "/web/login"):
+                self.opener.cookies.clear()
+                self.env.invalidate_all()
+                self.env.registry.clear_all_caches()  # like a server process that has just started
+                answer = self.url_open(url, headers={**BROWSER, "Accept-Language": language})
+                self.assertEqual(answer.status_code, 200, (language, url))
+
+    def test_https_in_the_files_for_search_engines(self):
+        site = self.env["website"].search([], limit=1)
+        for scheme in ("https", "http"):
+            site.domain = scheme + "://" + self.base_url().split("//")[1]
+            self.env.flush_all()
+            self.assertIn("Sitemap: %s/sitemap.xml" % site.domain, self.url_open("/robots.txt").text)
+            sitemap = self.url_open("/sitemap.xml").text
+            self.assertIn("<loc>%s/services</loc>" % site.domain, sitemap)
+            self.assertEqual("http://" in sitemap.replace("http://www.sitemaps.org", "").replace("http://www.w3.org", ""), scheme == "http")
