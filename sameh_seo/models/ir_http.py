@@ -7,13 +7,13 @@ class IrHttp(models.AbstractModel):
 
     @classmethod
     def _match(cls, path):
-        """A page opened from an Arabic search result stays Arabic.
+        """The address decides the language, never the browser.
 
-        Odoo sends a first visit to the language of the browser. Many people who search
-        in Arabic use a phone in English, and would land on another text than the one
-        they chose. So only the home page follows the browser; on every other page the
-        address decides, and the language button still does what it always did."""
-        if (request and not hasattr(request, "is_frontend") and path != "/"
+        Odoo sends a first visit to the language of the browser. Many customers use a phone
+        or a computer in English and still want the Arabic website, also after an Arabic
+        search result. The default language opens for everybody, and the language button
+        still does what it always did."""
+        if (request and not hasattr(request, "is_frontend")
                 and request.httprequest.method in ("GET", "HEAD") and not request.cookies.get("frontend_lang")
                 and not request.session.uid):
             # The browser may ask for a language that is not installed (ar-SY, ar-EG). Odoo refuses
