@@ -1,0 +1,95 @@
+{
+  "key": "tatpack",
+  "name": {
+    "en": "TatPack ERP",
+    "ar": "نظام ERP لشركة TatPack"
+  },
+  "h1": {
+    "en": "One Odoo system for a printing and packaging company",
+    "ar": "نظام أودو واحد لشركة طباعة وتغليف"
+  },
+  "summary": {
+    "en": "Sales, purchasing, stock, production, quality and accounting for TatPack in one Odoo system, with 7 custom modules and a new website.",
+    "ar": "المبيعات والمشتريات والمخزون والإنتاج والجودة والحسابات لشركة TatPack في نظام أودو واحد، مع 7 موديولات مخصصة وموقع جديد."
+  },
+  "sequence": 10,
+  "url": "https://tatpack.net",
+  "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+  },
+  "meta_title": {
+    "en": "TatPack: Odoo ERP for Printing and Packaging",
+    "ar": "TatPack: أودو لشركة طباعة وتغليف"
+  },
+  "meta_description": {
+    "en": "How sales, purchase, inventory, manufacturing, quality and accounting were brought into Odoo for a packaging company, with 7 custom modules.",
+    "ar": "كيف جُمعت المبيعات والمشتريات والمخزون والتصنيع والجودة والحسابات في أودو لشركة تغليف، مع 7 موديولات مخصصة."
+  },
+  "related_services": [
+    "odoo-implementation",
+    "odoo-development",
+    "odoo-website-development"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "In printing and packaging, one customer order touches every department: a quotation, raw material, a production job, a quality check, a delivery and an invoice. The purpose of this project was to have all of them in one system.",
+      "ar": "في الطباعة والتغليف يمر طلب العميل الواحد على كل الأقسام: عرض سعر، ومواد خام، وأمر إنتاج، وفحص جودة، وتسليم، وفاتورة. كان هدف المشروع أن تكون كلها في نظام واحد."
+    },
+    {
+      "tag": "h2",
+      "en": "What was set up",
+      "ar": "ما الذي تم إعداده؟"
+    },
+    {
+      "tag": "li",
+      "en": "CRM and sales, from the first enquiry to the confirmed order.",
+      "ar": "CRM والمبيعات، من أول استفسار حتى تأكيد الطلب."
+    },
+    {
+      "tag": "li",
+      "en": "Purchase and inventory for materials and finished goods.",
+      "ar": "المشتريات والمخزون للمواد والمنتجات التامة."
+    },
+    {
+      "tag": "li",
+      "en": "Manufacturing and quality.",
+      "ar": "التصنيع والجودة."
+    },
+    {
+      "tag": "li",
+      "en": "Accounting, connected to sales, purchase and stock.",
+      "ar": "الحسابات، مرتبطة بالمبيعات والمشتريات والمخزون."
+    },
+    {
+      "tag": "h2",
+      "en": "What was built",
+      "ar": "ما الذي تم بناؤه؟"
+    },
+    {
+      "tag": "p",
+      "en": "Standard Odoo did not cover everything the company needed, so the project includes 7 custom modules. They sit beside the standard apps and do not replace them.",
+      "ar": "لم يغطِّ أودو القياسي كل ما تحتاجه الشركة، لذلك يضم المشروع 7 موديولات مخصصة تعمل بجانب التطبيقات القياسية ولا تحل محلها."
+    },
+    {
+      "tag": "p",
+      "en": "The company also received a new website, which you can visit at tatpack.net.",
+      "ar": "كما حصلت الشركة على موقع جديد يمكنك زيارته على tatpack.net."
+    },
+    {
+      "tag": "h2",
+      "en": "If your factory looks similar",
+      "ar": "إن كان مصنعك مشابهًا"
+    },
+    {
+      "tag": "p",
+      "en": "The useful starting point is one real order followed through every department. The <a href=\"{{service:odoo-implementation}}\">implementation page</a> shows how that turns into a plan, and the <a href=\"{{service:odoo-development}}\">development page</a> explains when a custom module is justified.",
+      "ar": "نقطة البداية المفيدة هي طلب حقيقي واحد نتتبعه عبر كل الأقسام. توضح <a href=\"{{service:odoo-implementation}}\">صفحة التنفيذ</a> كيف يتحول ذلك إلى خطة، وتشرح <a href=\"{{service:odoo-development}}\">صفحة التطوير</a> متى يكون الموديول المخصص مبررًا."
+    }
+  ],
+  "client_sector": {
+    "en": "Printing and packaging",
+    "ar": "الطباعة والتغليف"
+  }
+}

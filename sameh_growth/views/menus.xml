@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Growth" web_icon="sameh_growth,static/description/icon.png" sequence="96" groups="website.group_website_designer">
+        <menuitem id="menu_dashboard" name="Dashboard" action="dashboard_action" sequence="1"/>
+        <menuitem id="menu_todo" name="To Do" action="recommendation_action" sequence="2"/>
+        <menuitem id="menu_leads" name="Leads" sequence="3">
+            <menuitem id="menu_lead_source" name="Lead Sources" action="lead_source_action" sequence="1" groups="sales_team.group_sale_salesman"/>
+            <menuitem id="menu_events" name="Conversion Actions" action="growth_event_action" sequence="2"/>
+        </menuitem>
+        <menuitem id="menu_visibility" name="AI Visibility" sequence="4">
+            <menuitem id="menu_questions" name="Tracked Questions" action="visibility_question_action" sequence="1"/>
+            <menuitem id="menu_checks" name="Results" action="visibility_check_action" sequence="2"/>
+            <menuitem id="menu_competitors" name="Competitors" action="visibility_competitor_action" sequence="3"/>
+            <menuitem id="menu_platforms" name="Platforms" action="visibility_platform_action" sequence="4"/>
+        </menuitem>
+        <menuitem id="menu_search" name="Search Figures" sequence="5">
+            <menuitem id="menu_metrics" name="Search Console" action="search_metric_action" sequence="1"/>
+            <menuitem id="menu_import" name="Import Figures" action="growth_import_action" sequence="2"/>
+        </menuitem>
+    </menuitem>
+    <menuitem id="menu_score_rules" name="Lead Score Rules" parent="crm.menu_crm_config_lead" action="lead_score_rule_action" sequence="30" groups="sales_team.group_sale_manager"/>
+</odoo>

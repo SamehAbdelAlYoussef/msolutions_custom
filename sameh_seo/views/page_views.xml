@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sameh_page_view_form" model="ir.ui.view">
+        <field name="name">sameh.page.form</field>
+        <field name="model">sameh.page</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <field name="is_published" widget="website_redirect_button"/>
+                    </div>
+                    <field name="website_url" invisible="1"/>
+                    <field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'image_128'}"/>
+                    <group>
+                        <field name="name"/>
+                        <field name="slug" readonly="id"/>
+                        <field name="h1"/>
+                        <field name="image_alt"/>
+                        <field name="summary"/>
+                        <field name="website_id" groups="website.group_multi_website"/>
+                    </group>
+                    <notebook>
+                        <page name="body" string="Page Text">
+                            <field name="body" options="{'codeview': true}"/>
+                        </page>
+                        <page name="seo" string="Search">
+                            <group>
+                                <field name="website_meta_title" string="Search Title"/>
+                                <field name="website_meta_description" string="Search Description"/>
+                                <field name="website_meta_keywords" string="Meta Keywords"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="sameh_page_view_list" model="ir.ui.view">
+        <field name="name">sameh.page.list</field>
+        <field name="model">sameh.page</field>
+        <field name="arch" type="xml">
+            <list create="0" delete="0">
+                <field name="name"/>
+                <field name="website_url"/>
+                <field name="is_published" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="sameh_page_action" model="ir.actions.act_window">
+        <field name="name">About and List Pages</field>
+        <field name="res_model">sameh.page</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_sameh_page" parent="website.menu_content" sequence="26"
+              name="About and List Pages" action="sameh_page_action"/>
+</odoo>

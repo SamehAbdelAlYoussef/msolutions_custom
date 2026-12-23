@@ -1,0 +1,228 @@
+{
+ "key": "support-odoo-slow",
+ "pillar": "support-guide",
+ "name": {
+  "en": "Why is Odoo slow? How to find the cause and fix it",
+  "ar": "لماذا أودو بطيء؟ كيف تحدد السبب وتعالجه"
+ },
+ "subtitle": {
+  "en": "Find out whether it is one screen, the server settings or the database, before you pay for a bigger server",
+  "ar": "اعرف هل المشكلة في شاشة واحدة أم في إعدادات السيرفر أم في قاعدة البيانات قبل أن تدفع مقابل سيرفر أكبر"
+ },
+ "teaser": {
+  "en": "A slow Odoo is usually one heavy screen, a server without workers, or a scheduled job running at the wrong hour. Here is how to tell which one you have.",
+  "ar": "بطء أودو سببه غالبا شاشة ثقيلة واحدة، أو سيرفر يعمل دون workers، أو مهمة مجدولة تعمل في وقت غير مناسب. إليك طريقة التمييز بينها."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Performance",
+   "ar": "الأداء"
+  },
+  {
+   "en": "Server",
+   "ar": "السيرفر"
+  }
+ ],
+ "meta_title": {
+  "en": "Why is Odoo slow? Find the cause and fix it",
+  "ar": "لماذا أودو بطيء؟ الأسباب وطريقة العلاج"
+ },
+ "meta_description": {
+  "en": "Odoo slow? Check if it is one screen or everything, read the timings in the server log, use the profiler, and set workers and memory limits correctly.",
+  "ar": "أودو بطيء؟ حدد هل البطء في شاشة واحدة أم في النظام كله، واقرأ أزمنة الطلبات في سجل السيرفر، واضبط workers وحدود الذاكرة بشكل صحيح."
+ },
+ "primary_keyword": {
+  "en": "why is Odoo slow",
+  "ar": "لماذا أودو بطيء"
+ },
+ "secondary_keywords": {
+  "en": [
+   "Odoo loading slowly",
+   "find slow Odoo screen",
+   "Odoo workers setting"
+  ],
+  "ar": [
+   "بطء نظام أودو",
+   "أسباب بطء أودو"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> check whether one screen is slow or everything is. One slow screen usually points to code: a custom module, a computed field or a report that reads too many records. If everything is slow, look at the server: no workers, a job during working hours, or a database short of memory. Only then can a bigger server help.",
+   "ar": "<strong>الإجابة المختصرة:</strong> حدد أولًا هل البطء في شاشة واحدة أم في كل النظام. الشاشة الواحدة تشير غالبًا إلى الكود: موديول مخصص أو حقل محسوب أو تقرير يقرأ سجلات كثيرة. وإذا كان كل شيء بطيئًا فانظر إلى الخادم: أودو دون workers، أو مهمة مجدولة أثناء الدوام، أو ذاكرة لا تكفي قاعدة البيانات. وهنا فقط قد يفيد خادم أكبر."
+  },
+  {
+   "tag": "h2",
+   "en": "Four questions that narrow it down in five minutes",
+   "ar": "أربعة أسئلة تضيق دائرة البحث في خمس دقائق"
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Is it one user or all users?</strong> If only one person is affected, try another browser and another network before touching Odoo.",
+   "ar": "<strong>هل المشكلة عند مستخدم واحد أم عند الجميع؟</strong> إذا كانت عند شخص واحد فجرب متصفحا آخر وشبكة أخرى قبل أن تلمس أودو."
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Is it one screen or every screen?</strong> Open Settings, Contacts and the slow screen. If the first two open quickly, the server is fine and the screen is the problem.",
+   "ar": "<strong>هل هي شاشة واحدة أم كل الشاشات؟</strong> افتح الإعدادات ثم جهات الاتصال ثم الشاشة البطيئة. إذا فتحت الأوليان بسرعة فالسيرفر سليم والمشكلة في الشاشة نفسها."
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Is it all day or at certain hours?</strong> Slowness that comes and goes at fixed times points to a scheduled action, a backup or a large export.",
+   "ar": "<strong>هل البطء طوال اليوم أم في ساعات معينة؟</strong> البطء الذي يظهر ويختفي في أوقات ثابتة يشير إلى إجراء مجدول أو نسخة احتياطية أو تصدير بيانات كبير."
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>When did it start?</strong> If it began after a module was installed or updated, start with that module.",
+   "ar": "<strong>متى بدأ؟</strong> إذا بدأ بعد تثبيت موديول أو تحديثه فابدأ بفحص هذا الموديول."
+  },
+  {
+   "tag": "h2",
+   "en": "Read the timings Odoo already writes in its log",
+   "ar": "اقرأ الأزمنة التي يكتبها أودو في السجل"
+  },
+  {
+   "tag": "p",
+   "en": "Every request line in the Odoo server log ends with three numbers. They tell you where the time went:",
+   "ar": "كل سطر طلب في سجل سيرفر أودو ينتهي بثلاثة أرقام توضح أين ذهب الوقت:"
+  },
+  {
+   "tag": "code",
+   "en": "\"POST /web/dataset/call_kw/sale.order/web_search_read HTTP/1.1\" 200 - 1840 3.912 6.120"
+  },
+  {
+   "tag": "p",
+   "en": "In this made-up example the request ran 1840 database queries, spent 3.9 seconds in the database and 6.1 seconds in everything else, mostly Python. The address also names the model, here <code>sale.order</code>, so you know which screen it was.",
+   "ar": "في هذا المثال التوضيحي نفذ الطلب 1840 استعلاما على قاعدة البيانات، وقضى 3.9 ثانية داخل القاعدة و6.1 ثانية في بقية العمل، ومعظمه كود Python. ويظهر في العنوان اسم الموديل أيضا، وهو هنا <code>sale.order</code>، فتعرف أي شاشة هي المقصودة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Many queries (first number in the hundreds or thousands):</strong> code that queries the database once per record inside a loop.",
+   "ar": "<strong>عدد استعلامات كبير (الرقم الأول بالمئات أو الآلاف):</strong> كود ينفذ استعلاما مستقلا لكل سجل داخل حلقة تكرار."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Few queries but a high second number:</strong> one heavy query, a missing index, or a database server under pressure.",
+   "ar": "<strong>استعلامات قليلة والرقم الثاني مرتفع:</strong> استعلام واحد ثقيل، أو فهرس (index) ناقص، أو سيرفر قاعدة بيانات تحت ضغط."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>A high third number:</strong> slow Python code, or a server whose processor is already busy.",
+   "ar": "<strong>الرقم الثالث مرتفع:</strong> كود Python بطيء، أو سيرفر معالجه مشغول أصلا."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Low numbers, but the user still waits:</strong> the delay is in the network, the proxy or the browser.",
+   "ar": "<strong>الأرقام منخفضة والمستخدم ما زال ينتظر:</strong> التأخير في الشبكة أو في الـ proxy أو في المتصفح."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 1: a slow screen or a custom module",
+   "ar": "السبب الأول: شاشة بطيئة أو موديول مخصص"
+  },
+  {
+   "tag": "p",
+   "en": "Odoo has a built-in profiler that shows which queries and which lines of code take the time. On a test copy, turn on developer mode from <strong>Settings › Developer Tools</strong>, open the bug icon menu at the top, switch on <strong>Enable profiling</strong>, repeat the slow action, then switch it off. The results are under <strong>Settings › Technical › Database Structure › Profiling</strong>. Odoo itself warns that profiling adds load, so avoid it on a busy production system.",
+   "ar": "في أودو أداة قياس مدمجة (profiler) تعرض الاستعلامات وأسطر الكود التي تستهلك الوقت. على نسخة اختبار، فعّل وضع المطور من <strong>Settings › Developer Tools</strong>، وافتح قائمة أيقونة الحشرة في الأعلى، وشغّل <strong>Enable profiling</strong>، ثم كرر العملية البطيئة وأوقف القياس. تجد النتائج في <strong>Settings › Technical › Database Structure › Profiling</strong>. أودو نفسه ينبه إلى أن القياس يزيد الحمل، فتجنبه على نظام فعلي مزدحم."
+  },
+  {
+   "tag": "p",
+   "en": "What usually comes up is a non-stored computed field shown in a list, a search inside a loop, or a dashboard that loads every record instead of grouping them. The fix is in the code: read records in one batch, store the field when its value rarely changes, use grouped queries, and add an index only on fields that are really filtered on. A quick relief without code is to hide the heavy column from the list or to set a narrower default filter.",
+   "ar": "أكثر ما يظهر هنا: حقل محسوب غير مخزن معروض في قائمة، أو بحث داخل حلقة تكرار، أو لوحة معلومات تحمّل كل السجلات بدل تجميعها. العلاج في الكود: قراءة السجلات دفعة واحدة، وتخزين الحقل إذا كانت قيمته نادرة التغير، واستخدام استعلامات مجمعة، وإضافة فهرس للحقول التي يتم البحث بها فعلا فقط. وكحل سريع دون كود، أخف العمود الثقيل من القائمة أو اضبط فلترا افتراضيا أضيق."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 2: Odoo is running without workers",
+   "ar": "السبب الثاني: أودو يعمل دون workers"
+  },
+  {
+   "tag": "p",
+   "en": "The <code>workers</code> option is 0 by default, which means a single process serves everyone, and one long report slows down all other users. On a Linux server used by a team, set it. The <a href=\"https://www.odoo.com/documentation/19.0/administration/on_premise/deploy.html\">official deployment guide</a> suggests (processors × 2) + 1 as the theoretical maximum, counts scheduled job workers within it, and estimates about six concurrent users per worker. Its example for four processors is 8 workers plus 1 for scheduled jobs, needing about 3 GB of memory for Odoo:",
+   "ar": "القيمة الافتراضية لخيار <code>workers</code> هي 0، أي أن عملية واحدة تخدم الجميع، فيبطئ تقرير طويل واحد عمل بقية المستخدمين. على سيرفر Linux يستخدمه فريق يجب ضبط هذا الخيار. <a href=\"https://www.odoo.com/documentation/19.0/administration/on_premise/deploy.html\">دليل التشغيل الرسمي</a> يقترح (عدد المعالجات × 2) + 1 كحد أقصى نظري يشمل عمليات المهام المجدولة، ويقدر أن كل worker يخدم نحو ستة مستخدمين متزامنين. ومثاله لأربعة معالجات هو 8 workers مع واحد للمهام المجدولة، بذاكرة تقارب 3 جيجابايت لأودو:"
+  },
+  {
+   "tag": "code",
+   "en": "[options]\nworkers = 8\nmax_cron_threads = 1\nproxy_mode = True\nlimit_time_cpu = 60\nlimit_time_real = 120"
+  },
+  {
+   "tag": "note",
+   "en": "With workers on, live chat and notifications use a separate port (8072 by default), and the proxy must send <code>/websocket</code> to it. If you skip that step, instant messages stop working. Set <code>proxy_mode</code> only when Odoo really is behind a proxy. Take a copy of the configuration file first and restart outside working hours.",
+   "ar": "عند تشغيل workers تعمل المحادثة الفورية والإشعارات على منفذ مستقل (8072 افتراضيا)، ويجب أن يوجه الـ proxy المسار <code>/websocket</code> إليه، وإلا توقفت الرسائل الفورية. لا تفعّل <code>proxy_mode</code> إلا إذا كان أودو خلف proxy فعلا. احفظ نسخة من ملف الإعدادات أولا وأعد التشغيل خارج وقت الدوام."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 3: requests that hit the limits",
+   "ar": "السبب الثالث: طلبات تتجاوز الحدود المسموحة"
+  },
+  {
+   "tag": "p",
+   "en": "With workers on, Odoo stops a request that uses more than 60 seconds of processor time or 120 seconds in total, by default. In the log you will see <code>CPU time limit exceeded</code>, or a line that says a worker reached a <code>timeout</code>. Raising the limits hides the symptom. Do it only for a known long task, such as one large import, and look for the reason behind the rest.",
+   "ar": "عند تشغيل workers يوقف أودو افتراضيا أي طلب يستهلك أكثر من 60 ثانية من وقت المعالج أو 120 ثانية إجمالا. ستجد في السجل <code>CPU time limit exceeded</code> أو سطرا يذكر أن أحد الـ workers وصل إلى <code>timeout</code>. رفع الحدود يخفي العرض ولا يعالج السبب. افعل ذلك فقط لمهمة طويلة معروفة مثل استيراد كبير، وابحث عن السبب في بقية الحالات."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 4: scheduled actions during working hours",
+   "ar": "السبب الرابع: إجراءات مجدولة وقت الدوام"
+  },
+  {
+   "tag": "p",
+   "en": "Open <strong>Settings › Technical › Automation › Scheduled Actions</strong> in developer mode and compare the next run times with the hours when users complain. Move heavy synchronisation, stock and reporting jobs to the night, and check custom jobs that run every minute without needing to.",
+   "ar": "افتح <strong>Settings › Technical › Automation › Scheduled Actions</strong> في وضع المطور وقارن أوقات التشغيل التالية بالساعات التي يشتكي فيها المستخدمون. انقل مهام المزامنة والمخزون والتقارير الثقيلة إلى الليل، وراجع المهام المخصصة التي تعمل كل دقيقة دون حاجة."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 5: the database server",
+   "ar": "السبب الخامس: سيرفر قاعدة البيانات"
+  },
+  {
+   "tag": "p",
+   "en": "PostgreSQL ships with cautious memory settings that suit a small machine. If several simple screens show a high second number in the log, check free memory, disk speed and disk space, make sure autovacuum has not been switched off, then have someone tune the memory settings. Do not add indexes or delete rows directly in the production database: Odoo does not know about such changes, and a wrong delete cannot be undone without a backup.",
+   "ar": "يأتي PostgreSQL بإعدادات ذاكرة متحفظة تناسب جهازا صغيرا. إذا ظهر الرقم الثاني مرتفعا في السجل لعدة شاشات بسيطة، فافحص الذاكرة المتاحة وسرعة القرص ومساحته، وتأكد من أن autovacuum غير معطل، ثم اطلب من مختص ضبط إعدادات الذاكرة. لا تضف فهارس ولا تحذف صفوفا مباشرة في قاعدة البيانات الفعلية، فأودو لا يعلم بهذه التغييرات، والحذف الخاطئ لا يمكن التراجع عنه دون نسخة احتياطية."
+  },
+  {
+   "tag": "h2",
+   "en": "How to keep it fast",
+   "ar": "كيف تحافظ على السرعة"
+  },
+  {
+   "tag": "li",
+   "en": "Test every new module on a copy that holds your real volume of data. A module that is fast with 50 orders may not be with 50,000.",
+   "ar": "اختبر كل موديول جديد على نسخة فيها حجم بياناتك الحقيقي، فالموديول السريع مع 50 طلبا قد لا يكون كذلك مع 50,000 طلب."
+  },
+  {
+   "tag": "li",
+   "en": "Note the time of three important screens every month, so you notice a gradual slowdown early.",
+   "ar": "سجل زمن فتح ثلاث شاشات مهمة كل شهر لتلاحظ البطء التدريجي مبكرا."
+  },
+  {
+   "tag": "li",
+   "en": "Ask users to export with filters instead of exporting whole tables.",
+   "ar": "اطلب من المستخدمين التصدير باستخدام الفلاتر بدل تصدير الجداول كاملة."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "If you know the slow screen but not the reason, or the slowness is on the server and you do not manage it yourself, this is the work of <a href=\"{{service:odoo-performance}}\">Odoo performance optimization</a>. Send the name of the screen, the log line with its three numbers, and your number of users. If slow requests end in an error page, read <a href=\"{{post:support-internal-server-error}}\">how to handle an Odoo internal server error</a>. For other symptoms, start from the <a href=\"{{post:support-guide}}\">guide to common Odoo problems</a>.",
+   "ar": "إذا عرفت الشاشة البطيئة ولم تعرف السبب، أو كان البطء في السيرفر ولا تديره بنفسك، فهذا عمل خدمة <a href=\"{{service:odoo-performance}}\">تحسين أداء أودو</a>. أرسل اسم الشاشة وسطر السجل بأرقامه الثلاثة وعدد المستخدمين. وإذا كانت الطلبات البطيئة تنتهي بصفحة خطأ فاقرأ <a href=\"{{post:support-internal-server-error}}\">كيفية التعامل مع خطأ internal server error في أودو</a>. ولبقية الأعراض ابدأ من <a href=\"{{post:support-guide}}\">دليل مشاكل أودو الشائعة</a>."
+  }
+ ],
+ "related_services": [
+  "odoo-performance",
+  "odoo-support"
+ ],
+ "related_posts": [
+  "support-guide",
+  "support-internal-server-error",
+  "support-stock-valuation-mismatch"
+ ]
+}

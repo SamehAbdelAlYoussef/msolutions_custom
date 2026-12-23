@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="post_cover_image" inherit_id="website_blog.post_cover_image" name="Article List: Small Covers">
+        <xpath expr="//t[@t-call='website.record_cover']/t[1]" position="before">
+            <t t-set="_resize_width" t-value="800"/>
+        </xpath>
+    </template>
+
+    <template id="blog_post_content" inherit_id="website_blog.blog_post_content" name="Article: Contents and Dates">
+        <xpath expr="//div[@t-field='blog_post.content']" position="before">
+            <p class="ss-post-meta text-muted small css_editable_mode_hidden">
+                <span class="ss-reading-time"><t t-out="blog_post.reading_time"/> min read</span>
+                <span t-if="blog_post.last_reviewed_date" class="ss-reviewed"> · Last reviewed <time t-att-datetime="blog_post.last_reviewed_date" t-out="blog_post.last_reviewed_date" t-options="{'widget': 'date', 'format': 'd MMMM y'}"/></span>
+            </p>
+            <t t-set="toc" t-value="blog_post._ss_toc()"/>
+            <nav t-if="len(toc) &gt; 2" class="ss-toc css_editable_mode_hidden mb-4" aria-labelledby="ss-toc-title">
+                <h2 id="ss-toc-title" class="ss-toc-title h6">In this article</h2>
+                <ol class="ss-toc-list">
+                    <li t-foreach="toc" t-as="item" t-attf-class="ss-toc-item ss-toc-level-{{item['level']}}"><a t-attf-href="##{item['id']}" t-out="item['text']"/></li>
+                </ol>
+            </nav>
+        </xpath>
+    </template>
+
+    <template id="blog_post_complete" inherit_id="website_blog.blog_post_complete" name="Article: Topic and Services" priority="10">
+        <xpath expr="//section[@id='o_wblog_post_footer']" position="before">
+            <t t-set="cluster" t-value="blog_post._ss_cluster()"/>
+            <t t-set="post_services" t-value="blog_post.sudo().related_service_ids._ss_published()"/>
+            <div class="ss-post-extra css_editable_mode_hidden">
+                <section t-if="(cluster[0] and cluster[0] != blog_post) or (cluster[1] - blog_post)" class="ss-section ss-cluster py-5" aria-labelledby="ss-cluster-title">
+                    <div class="container">
+                        <h2 id="ss-cluster-title" class="ss-section-title">More on this topic</h2>
+                        <p t-if="cluster[0] and cluster[0] != blog_post" class="ss-cluster-pillar">
+                            Main guide: <a t-att-href="cluster[0].website_url" t-out="cluster[0].name"/>
+                        </p>
+                        <ul class="ss-cluster-list">
+                            <li t-foreach="cluster[1] - blog_post" t-as="item"><a t-att-href="item.website_url" t-out="item.name"/></li>
+                        </ul>
+                    </div>
+                </section>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'services'"/><t t-set="section_title">Related services</t>
+                    <t t-set="cards" t-value="post_services"/><t t-set="card_name" t-value="'service'"/>
+                </t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'articles'"/><t t-set="section_title">Related articles</t>
+                    <t t-set="cards" t-value="blog_post._ss_related_posts()"/><t t-set="card_name" t-value="'post'"/>
+                </t>
+                <t t-call="sameh_seo.cta"><t t-set="cta_service" t-value="post_services[:1]"/></t>
+            </div>
+        </xpath>
+    </template>
+
+    <!-- Odoo prints the name of the person in one language only. -->
+    <template id="post_author" inherit_id="website_blog.post_author" name="Article: Author Name">
+        <xpath expr="//span[@t-out='blog_post.author_name']" position="attributes">
+            <attribute name="t-out">website._ss_author_name(blog_post)</attribute>
+        </xpath>
+    </template>
+
+    <!-- The lists by tag, date or search have no h1 in Odoo. -->
+    <template id="blog_post_short" inherit_id="website_blog.blog_post_short" name="Article List: Heading">
+        <xpath expr="//div[@id='o_wblog_blog_top']" position="before">
+            <h1 t-if="tag or date_begin or search" class="visually-hidden">
+                <t t-if="blog" t-out="blog.name"/><t t-else="">Blog</t><t t-if="tag and tags"><t t-foreach="tags.filtered(lambda t: t.id in (active_tag_ids or []))" t-as="one_tag">: <t t-out="one_tag.name"/></t></t>
+            </h1>
+        </xpath>
+    </template>
+</odoo>

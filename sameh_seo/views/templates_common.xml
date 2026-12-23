@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Head: structured data and Bing. Title, description, Open Graph, Twitter,
+         canonical and hreflang are already printed by website.layout. -->
+    <template id="layout_head" inherit_id="website.layout" name="Structured Data">
+        <xpath expr="//head" position="inside">
+            <meta t-if="website.sudo().ss_bing_verification" name="msvalidate.01" t-att-content="website.sudo().ss_bing_verification"/>
+            <t t-set="ss_jsonld" t-value="website._ss_jsonld(main_object, ss_breadcrumbs)"/>
+            <script t-if="ss_jsonld" type="application/ld+json" t-out="ss_jsonld"/>
+        </xpath>
+    </template>
+
+    <template id="breadcrumbs" name="Breadcrumbs">
+        <nav class="ss-breadcrumb css_editable_mode_hidden" aria-label="Breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <t t-foreach="ss_breadcrumbs" t-as="crumb">
+                    <li t-if="not crumb_last" class="breadcrumb-item"><a t-att-href="crumb[1]" t-out="crumb[0]"/></li>
+                    <li t-else="" class="breadcrumb-item active" aria-current="page" t-out="crumb[0]"/>
+                </t>
+            </ol>
+        </nav>
+    </template>
+
+    <template id="service_card" name="Service Card">
+        <article class="ss-card ss-service-card card h-100" t-att-data-ss-icon="service.icon">
+            <img t-if="service.image_512" class="ss-card-img card-img-top" t-att-src="website.image_url(service, 'image_1024')" t-att-srcset="service._ss_srcset(512, 1024)" sizes="(max-width: 767px) 92vw, (max-width: 991px) 46vw, 31vw"
+                 t-att-alt="service.image_alt or service.name" loading="lazy"/>
+            <div class="card-body">
+                <h3 class="ss-card-title h5 card-title">
+                    <a class="ss-card-link stretched-link text-decoration-none" t-att-href="service.website_url" t-out="service.name"/>
+                </h3>
+                <p class="ss-card-text card-text" t-out="service.summary"/>
+            </div>
+        </article>
+    </template>
+
+    <template id="work_card" name="Work Card">
+        <article class="ss-card ss-work-card card h-100">
+            <img t-if="work.image_512" class="ss-card-img card-img-top" t-att-src="website.image_url(work, 'image_1024')" t-att-srcset="work._ss_srcset(512, 1024)" sizes="(max-width: 767px) 92vw, (max-width: 991px) 46vw, 31vw"
+                 t-att-alt="work.image_alt or work.name" loading="lazy"/>
+            <div class="card-body">
+                <p t-if="work.client_sector or work.country" class="ss-card-meta small text-muted mb-1">
+                    <span t-if="work.client_sector" t-out="work.client_sector"/><t t-if="work.client_sector and work.country"> · </t><span t-if="work.country" t-out="work.country"/>
+                </p>
+                <h3 class="ss-card-title h5 card-title">
+                    <a class="ss-card-link stretched-link text-decoration-none" t-att-href="work.website_url" t-out="work.name"/>
+                </h3>
+                <p class="ss-card-text card-text" t-out="work.summary"/>
+            </div>
+        </article>
+    </template>
+
+    <template id="country_card" name="Country Card">
+        <article class="ss-card ss-country-card card h-100">
+            <div class="card-body">
+                <img t-if="country_page.flag_url" class="ss-flag mb-2" t-att-src="country_page.flag_url" alt="" width="40" loading="lazy"/>
+                <h3 class="ss-card-title h5 card-title">
+                    <a class="ss-card-link stretched-link text-decoration-none" t-att-href="country_page.website_url" t-out="country_page.name"/>
+                </h3>
+                <p class="ss-card-text card-text" t-out="country_page.summary"/>
+            </div>
+        </article>
+    </template>
+
+    <template id="post_card" name="Article Card">
+        <article class="ss-card ss-post-card card h-100">
+            <t t-set="cover" t-value="post._ss_cover_url()"/>
+            <img t-if="cover" class="ss-card-img card-img-top" t-att-src="cover" t-att-srcset="post._ss_cover_srcset()" sizes="(max-width: 767px) 92vw, (max-width: 991px) 46vw, 31vw" t-att-alt="post.cover_alt or post.name" loading="lazy" decoding="async"/>
+            <div class="card-body">
+                <h3 class="ss-card-title h5 card-title">
+                    <a class="ss-card-link stretched-link text-decoration-none" t-att-href="post.website_url" t-out="post.name"/>
+                </h3>
+                <p class="ss-card-text card-text" t-out="post.teaser"/>
+                <p class="ss-card-meta small text-muted mb-0"><t t-out="post.reading_time"/> min read</p>
+            </div>
+        </article>
+    </template>
+
+    <!-- Section with a title and a grid. Needs: section_id, section_title, cards, card_template, card_name -->
+    <template id="card_section" name="Card Section">
+        <section t-if="cards" t-attf-class="ss-section ss-section-{{section_id}} py-5" t-attf-aria-labelledby="ss-{{section_id}}">
+            <div class="container">
+                <h2 t-attf-id="ss-{{section_id}}" class="ss-section-title" t-out="section_title"/>
+                <div class="ss-grid row g-4">
+                    <div t-foreach="cards" t-as="card" class="col-md-6 col-lg-4">
+                        <t t-if="card_name == 'service'" t-call="sameh_seo.service_card"><t t-set="service" t-value="card"/></t>
+                        <t t-elif="card_name == 'work'" t-call="sameh_seo.work_card"><t t-set="work" t-value="card"/></t>
+                        <t t-else="" t-call="sameh_seo.post_card"><t t-set="post" t-value="card"/></t>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Short call to action. Optional: cta_service, cta_title -->
+    <template id="cta" name="Call to Action">
+        <t t-set="wa_url" t-value="website.sudo()._ss_whatsapp_url(cta_service.name if cta_service else None)"/>
+        <section class="ss-cta py-5" aria-labelledby="ss-cta-title" t-att-data-ss-service="cta_service.slug if cta_service else None">
+            <div class="container text-center">
+                <h2 id="ss-cta-title" class="ss-cta-title">
+                    <t t-if="cta_title" t-out="cta_title"/>
+                    <t t-else="">Tell me what you need from Odoo</t>
+                </h2>
+                <p class="ss-cta-text">Describe the problem or the project in a few lines. You get a direct answer about what can be done.</p>
+                <div class="ss-cta-actions d-flex flex-wrap gap-2 justify-content-center">
+                    <a class="ss-btn-contact btn btn-primary" t-att-href="website._ss_contact_url(cta_service)" rel="nofollow">Send your request</a>
+                    <a t-if="wa_url" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="wa_url" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <!-- Standard Odoo form: creates a CRM lead. Needs: form_record
+         (a service or a country page) -->
+    <template id="service_form" name="Service Inquiry Form">
+        <t t-set="is_service" t-value="form_record._name == 'sameh.service'"/>
+        <t t-set="wa_url" t-value="website.sudo()._ss_whatsapp_url(form_record.name)"/>
+        <section id="ss-contact" class="ss-cta ss-cta-form py-5" aria-labelledby="ss-form-title" t-att-data-ss-service="form_record.slug if is_service else None">
+            <div class="container">
+                <div class="row g-5">
+                    <div class="col-lg-5">
+                        <h2 id="ss-form-title" class="ss-cta-title"><t t-if="is_service">Ask about this service</t><t t-else="">Tell me what you need from Odoo</t></h2>
+                        <p class="ss-cta-text">
+                            <t t-if="form_record.cta_text" t-out="form_record.cta_text"/>
+                            <t t-else="">Describe the problem or the project in a few lines. You get a direct answer about what can be done.</t>
+                        </p>
+                        <a t-if="wa_url" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="wa_url" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                        <t t-set="consultation_url" t-value="website._ss_consultation_url(form_record if is_service else None)"/>
+                        <p t-if="consultation_url" class="ss-consultation mt-4 mb-0">Planning a whole project? <a t-att-href="consultation_url">Request a consultation</a></p>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="ss-form s_website_form" data-vcss="001" data-snippet="s_website_form">
+                            <form id="ss_service_form" action="/website/form/" method="post" enctype="multipart/form-data"
+                                  class="o_mark_required" data-mark="*" data-model_name="crm.lead"
+                                  data-success-mode="redirect" data-success-page="/contactus-thank-you" data-pre-fill="true">
+                                <div class="s_website_form_rows row s_col_no_bgcolor">
+                                    <input type="hidden" class="s_website_form_input" name="name" t-att-value="form_record.name"/>
+                                    <input t-if="is_service" type="hidden" class="s_website_form_input" name="ss_service_id" t-att-value="form_record.id"/>
+                                    <input type="hidden" class="s_website_form_input" name="ss_source_url" t-att-value="request.httprequest.path"/>
+                                    <div class="mb-3 col-md-6 s_website_form_field s_website_form_required" data-type="char" data-name="Field">
+                                        <label class="s_website_form_label form-label" for="ss_f_name">
+                                            <span class="s_website_form_label_content">Your Name</span><span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input id="ss_f_name" type="text" class="form-control s_website_form_input" name="contact_name" required="" autocomplete="name" data-fill-with="name"/>
+                                    </div>
+                                    <div class="mb-3 col-md-6 s_website_form_field s_website_form_required" data-type="email" data-name="Field">
+                                        <label class="s_website_form_label form-label" for="ss_f_email">
+                                            <span class="s_website_form_label_content">Email</span><span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <input id="ss_f_email" type="email" class="form-control s_website_form_input" name="email_from" required="" autocomplete="email" data-fill-with="email"/>
+                                    </div>
+                                    <div class="mb-3 col-md-6 s_website_form_field" data-type="tel" data-name="Field">
+                                        <label class="s_website_form_label form-label" for="ss_f_phone">
+                                            <span class="s_website_form_label_content">Phone</span>
+                                        </label>
+                                        <input id="ss_f_phone" type="tel" class="form-control s_website_form_input" name="phone" autocomplete="tel" data-fill-with="phone"/>
+                                    </div>
+                                    <div class="mb-3 col-md-6 s_website_form_field" data-type="char" data-name="Field">
+                                        <label class="s_website_form_label form-label" for="ss_f_company">
+                                            <span class="s_website_form_label_content">Company</span>
+                                        </label>
+                                        <input id="ss_f_company" type="text" class="form-control s_website_form_input" name="partner_name" autocomplete="organization" data-fill-with="commercial_company_name"/>
+                                    </div>
+                                    <div class="mb-3 col-12 s_website_form_field s_website_form_required" data-type="text" data-name="Field">
+                                        <label class="s_website_form_label form-label" for="ss_f_text">
+                                            <span class="s_website_form_label_content">What do you need?</span><span class="s_website_form_mark"> *</span>
+                                        </label>
+                                        <textarea id="ss_f_text" class="form-control s_website_form_input" name="description" required="" rows="5"/>
+                                    </div>
+                                    <div class="col-12 s_website_form_submit s_website_form_no_submit_label" data-name="Submit Button">
+                                        <a href="#" role="button" class="btn btn-primary s_website_form_send">Send your request</a>
+                                        <span id="s_website_form_result"/>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </template>
+</odoo>

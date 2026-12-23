@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+offer_user,offer user,model_sameh_ad,base.group_user,1,0,0,0
+offer_designer,offer designer,model_sameh_ad,website.group_website_designer,1,1,1,1
+stat_user,offer results user,model_sameh_ad_stat,base.group_user,1,0,0,0
+offer_ai_designer,offer ai designer,model_sameh_ad_ai,website.group_website_designer,1,1,1,1
+picture_user,offer picture user,model_sameh_ad_picture,base.group_user,1,0,0,0
+picture_designer,offer picture designer,model_sameh_ad_picture,website.group_website_designer,1,1,1,1
+campaign_designer,offer campaign designer,model_sameh_ad_campaign,website.group_website_designer,1,1,1,1

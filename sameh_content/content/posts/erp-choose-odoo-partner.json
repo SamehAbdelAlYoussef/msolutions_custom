@@ -1,0 +1,186 @@
+{
+  "key": "erp-choose-odoo-partner",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "How to choose an Odoo developer or implementation company",
+    "ar": "كيف تختار مبرمج أودو أو شركة تنفيذ"
+  },
+  "subtitle": {
+    "en": "Ten questions to ask before you pay",
+    "ar": "عشرة أسئلة قبل أن تدفع"
+  },
+  "teaser": {
+    "en": "The programme is the same everywhere. The person who sets it up makes the difference. These questions show who understands your work.",
+    "ar": "البرنامج واحد عند الجميع، والفرق فيمن ينفذه. هذه الأسئلة تكشف لك من يفهم عملك."
+  },
+  "tags": [
+    {
+      "en": "ERP",
+      "ar": "نظام ERP"
+    },
+    {
+      "en": "Choosing a developer",
+      "ar": "اختيار المنفّذ"
+    }
+  ],
+  "meta_title": {
+    "en": "How to Choose an Odoo Developer: 10 Questions",
+    "ar": "كيف تختار مبرمج أودو: 10 أسئلة قبل الدفع"
+  },
+  "meta_description": {
+    "en": "Freelance developer, Odoo partner or in-house team: when each one fits, ten questions to ask, what to put in the agreement and the warning signs.",
+    "ar": "مبرمج مستقل أم شريك أودو أم فريق داخلي: متى يناسبك كل منهم، وعشرة أسئلة تطرحها، وما يجب كتابته في الاتفاق، وعلامات التحذير."
+  },
+  "primary_keyword": {
+    "en": "choose an Odoo developer",
+    "ar": "اختيار مبرمج أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "hire Odoo developer questions",
+      "Odoo partner or freelancer",
+      "Odoo implementation company"
+    ],
+    "ar": [
+      "أفضل مبرمج أودو",
+      "شركة تنفيذ أودو",
+      "شريك أودو أم مبرمج مستقل",
+      "توظيف مبرمج Odoo"
+    ]
+  },
+  "search_intent": "commercial",
+  "related_services": [
+    "odoo-implementation",
+    "odoo-development",
+    "erp-consulting",
+    "odoo-support"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-odoo-cost",
+    "erp-company-system",
+    "dev-guide"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Choose the Odoo developer who asks about your work before showing you screens, gives you a written scope, lets you test on a copy, and leaves the code and passwords with you. Look at real websites and systems they built, and talk to the person who will do the work, not only to the one who sells it.",
+      "ar": "اختر مبرمج أودو الذي يسأل عن عملك قبل أن يعرض عليك الشاشات، ويعطيك نطاقًا مكتوبًا، ويتركك تجرب على نسخة، ويسلّمك الكود وكلمات المرور. شاهد مواقع وأنظمة حقيقية بناها، وتحدث مع من سينفذ العمل وليس مع من يبيعه فقط."
+    },
+    {
+      "tag": "h2",
+      "en": "Freelancer, partner or your own team?",
+      "ar": "مبرمج مستقل أم شريك أم فريق داخلي؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Freelance developer:</strong> direct contact and a clear task. Ask who replaces them when they are away.",
+      "ar": "<strong>مبرمج مستقل:</strong> تواصل مباشر ومهمة واضحة. اسأل من يحل محله عند غيابه."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Odoo partner:</strong> a team, and a listing in Odoo's directory. Suits many branches or departments at once. Ask who exactly will work with you.",
+      "ar": "<strong>شريك أودو:</strong> فريق واسم في دليل أودو. يناسب الفروع أو الأقسام الكثيرة في وقت واحد. اسأل من بالتحديد سيعمل معك."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Your own team:</strong> good when the system changes every week. It still needs an experienced start.",
+      "ar": "<strong>فريق داخلي:</strong> مناسب إذا كان النظام يتغير كل أسبوع، ويحتاج مع ذلك إلى بداية مع شخص خبير."
+    },
+    {
+      "tag": "h2",
+      "en": "Ten questions to ask",
+      "ar": "عشرة أسئلة اطرحها"
+    },
+    {
+      "tag": "oli",
+      "en": "Can I see a website or a system you built?",
+      "ar": "هل يمكن أن أرى موقعًا أو نظامًا بنيته؟"
+    },
+    {
+      "tag": "oli",
+      "en": "What did you understand about my work?",
+      "ar": "ماذا فهمت عن عملي؟"
+    },
+    {
+      "tag": "oli",
+      "en": "What can be done without any code?",
+      "ar": "ما الذي يمكن تنفيذه دون أي كود؟"
+    },
+    {
+      "tag": "oli",
+      "en": "What is not included in the price?",
+      "ar": "ما الذي لا يشمله السعر؟"
+    },
+    {
+      "tag": "oli",
+      "en": "Where will I test before the start?",
+      "ar": "أين سأجرّب قبل التشغيل؟"
+    },
+    {
+      "tag": "oli",
+      "en": "Who owns the code, and where is it kept?",
+      "ar": "من يملك الكود، وأين يُحفظ؟"
+    },
+    {
+      "tag": "oli",
+      "en": "How are the backups made, and did you ever restore one?",
+      "ar": "كيف تُؤخذ النسخ الاحتياطية، وهل استعدت واحدة منها من قبل؟"
+    },
+    {
+      "tag": "oli",
+      "en": "What happens to the changes at the next upgrade?",
+      "ar": "ماذا يحدث للتعديلات عند الترقية القادمة؟"
+    },
+    {
+      "tag": "oli",
+      "en": "Who trains my team?",
+      "ar": "من يدرّب فريقي؟"
+    },
+    {
+      "tag": "oli",
+      "en": "How do I reach you when work stops?",
+      "ar": "كيف أصل إليك إذا توقف العمل؟"
+    },
+    {
+      "tag": "h2",
+      "en": "What to write in the agreement",
+      "ar": "ماذا تكتب في الاتفاق؟"
+    },
+    {
+      "tag": "p",
+      "en": "The scope, what is outside it, the stages with a payment for each one, the time for your answers, delivery of the code, and access to the server in your company's name.",
+      "ar": "النطاق، وما هو خارجه، والمراحل ودفعة كل مرحلة، والمدة المتاحة لردودك، وتسليم الكود، والدخول إلى السيرفر باسم شركتك."
+    },
+    {
+      "tag": "h2",
+      "en": "Warning signs",
+      "ar": "علامات تحذير"
+    },
+    {
+      "tag": "li",
+      "en": "A final price in the first five minutes.",
+      "ar": "سعر نهائي في أول خمس دقائق."
+    },
+    {
+      "tag": "li",
+      "en": "\"Everything is possible\" without a question about why.",
+      "ar": "عبارة «كل شيء ممكن» دون سؤال عن السبب."
+    },
+    {
+      "tag": "li",
+      "en": "Changes made directly inside Odoo's own files.",
+      "ar": "تعديل مباشر داخل ملفات أودو الأصلية."
+    },
+    {
+      "tag": "li",
+      "en": "Tests done on the live system.",
+      "ar": "التجربة على النظام الفعلي مباشرة."
+    },
+    {
+      "tag": "p",
+      "en": "Ask me the same ten questions. Start with <a href=\"{{page:work}}\">the projects I built</a>, then <a href=\"{{page:contact}}\">write to me</a>.",
+      "ar": "اطرح عليّ الأسئلة العشرة نفسها. ابدأ من <a href=\"{{page:work}}\">المشاريع التي نفذتها</a>، ثم <a href=\"{{page:contact}}\">راسلني</a>."
+    }
+  ]
+}

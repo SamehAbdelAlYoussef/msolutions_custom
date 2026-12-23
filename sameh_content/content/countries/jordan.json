@@ -1,0 +1,142 @@
+{
+  "key": "jordan",
+  "country_code": "JO",
+  "name": {
+    "en": "Odoo in Jordan",
+    "ar": "أودو في الأردن"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in Jordan",
+    "ar": "مطوّر أودو للشركات في الأردن"
+  },
+  "summary": {
+    "en": "JoFotara, three-decimal dinars and several sales tax rates: the points to check before an Odoo system in Jordan sends its first invoice.",
+    "ar": "جو فوترة، ودينار بثلاث خانات عشرية، وعدة نسب لضريبة المبيعات: نقاط تراجعها قبل أن يرسل أودو في الأردن أول فاتورة."
+  },
+  "icon": "map-pin",
+  "sequence": 60,
+  "meta_title": {
+    "en": "Odoo Developer in Jordan: JoFotara and Setup",
+    "ar": "مطوّر أودو في الأردن: جو فوترة وإعداد"
+  },
+  "meta_description": {
+    "en": "Odoo for companies in Jordan: the JoFotara module in Odoo 19, the credentials you need, sales tax rates and rounding. Remote work from Cairo.",
+    "ar": "أودو للشركات في الأردن: موديول جو فوترة في أودو 19، والبيانات التي تحتاجها، ونسب ضريبة المبيعات والتقريب. عمل عن بُعد من القاهرة."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Jordan",
+    "ar": "مطور أودو في الأردن"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo JoFotara setup",
+      "Odoo support Jordan",
+      "Odoo Amman"
+    ],
+    "ar": [
+      "ربط أودو مع جو فوترة",
+      "دعم أودو في الأردن",
+      "أودو في عمّان"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community includes a module for JoFotara, Jordan's national e-invoicing system, and another for point of sale. <a href=\"https://edicomgroup.com/electronic-invoicing/jordan\">Compliance trackers</a> report that the mandatory stage started on 1 April 2025, so confirm your scope with your accountant. I set up Odoo remotely from Cairo, but I have not yet completed a live JoFotara connection for a client.",
+      "ar": "يتضمن أودو 19 Community وحدة لنظام الفوترة الوطني الأردني JoFotara ووحدة أخرى لنقاط البيع. وتذكر <a href=\"https://edicomgroup.com/electronic-invoicing/jordan\">مواقع متابعة الامتثال</a> أن المرحلة الإلزامية بدأت في 1 أبريل 2025، فتأكد مع محاسبك مما ينطبق عليك. أنفذ أودو عن بُعد من القاهرة، لكنني لم أُكمل حتى الآن ربطًا فعليًا مع JoFotara لأحد العملاء."
+    },
+    {
+      "tag": "h2",
+      "en": "JoFotara, the national e-invoicing system",
+      "ar": "جو فوترة: نظام الفوترة الوطني الإلكتروني"
+    },
+    {
+      "tag": "p",
+      "en": "Compliance trackers report that the mandatory stage started on 1 April 2025, and that invoices outside the system may not be accepted as a tax expense by the buyer. I could not open the Tax Department's own text when I checked on 22 December 2026, so confirm the scope and any exemption with your accountant.",
+      "ar": "تذكر جهات متابعة الامتثال أن المرحلة الإلزامية بدأت في 1 أبريل 2025، وأن الفواتير الصادرة خارج النظام قد لا تُقبل كمصروف ضريبي لدى المشتري. لم أتمكن من الوصول إلى نص دائرة الضريبة نفسه حين راجعت في 22 ديسمبر 2026، فتأكد من محاسبك من نطاق الإلزام وأي إعفاء."
+    },
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community includes a JoFotara module and another for point of sale. The connection asks for four things:",
+      "ar": "يتضمن Odoo 19 Community موديولًا لنظام جو فوترة وآخر لنقاط البيع. ويطلب الربط أربعة أشياء:"
+    },
+    {
+      "tag": "li",
+      "en": "the activity number of your income source,",
+      "ar": "رقم النشاط الخاص بمصدر الدخل،"
+    },
+    {
+      "tag": "li",
+      "en": "the client ID,",
+      "ar": "معرّف العميل،"
+    },
+    {
+      "tag": "li",
+      "en": "the secret key,",
+      "ar": "المفتاح السري،"
+    },
+    {
+      "tag": "li",
+      "en": "your taxpayer type.",
+      "ar": "نوع المكلّف."
+    },
+    {
+      "tag": "p",
+      "en": "You take these from your own JoFotara account, and the secret key is entered by you, not sent by WhatsApp. A demo mode checks the invoice inside Odoo before anything is sent. I have not completed a live JoFotara connection for a client so far, so I would treat the first one as a tested trial with your accountant present. My finished tax connections are listed under <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing</a>.",
+      "ar": "تحصل عليها من حسابك في جو فوترة، وتُدخل المفتاح السري بنفسك بدل إرساله عبر واتساب. ويوجد وضع تجريبي يفحص الفاتورة داخل أودو قبل إرسال أي شيء. لم أُنجز حتى الآن ربطًا فعليًا مع جو فوترة لعميل، لذلك أتعامل مع الأول كتجربة مختبرة بحضور محاسبك. وعمليات الربط الضريبي المنجزة لديّ مذكورة في صفحة <a href=\"{{service:odoo-e-invoicing}}\">الفوترة الإلكترونية</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Fils matter",
+      "ar": "الفلس مهم"
+    },
+    {
+      "tag": "p",
+      "en": "The dinar has three decimals. A price of 1.255 multiplied by a large quantity exposes any rounding shortcut. For Jordanian companies the module locks Odoo's tax rounding setting. If you import invoices from a till or another program, compare the totals to the last fils before going live.",
+      "ar": "للدينار ثلاث خانات عشرية، وسعر مثل 1.255 مضروب في كمية كبيرة يكشف أي تساهل في التقريب. ويقفل الموديول إعداد تقريب الضريبة في أودو للشركات الأردنية. إن كنت تستورد الفواتير من نقطة بيع أو برنامج آخر فقارن الإجماليات حتى آخر فلس قبل التشغيل."
+    },
+    {
+      "tag": "h2",
+      "en": "One product, the right rate",
+      "ar": "لكل منتج نسبته الصحيحة"
+    },
+    {
+      "tag": "p",
+      "en": "The Jordanian package comes with sales tax at 16%, 10%, 4% and other rates, with separate versions for imports, and account names in Arabic. The rate is set on the product. A shop with thousands of items should have its accountant approve the list by category, not discover mistakes one invoice at a time.",
+      "ar": "تأتي الحزمة الأردنية بضريبة مبيعات 16% و10% و4% ونسب أخرى، مع نسخ منفصلة للاستيراد، وأسماء حسابات بالعربية. تُحدد النسبة في بطاقة المنتج. ومن الأفضل لمتجر فيه آلاف الأصناف أن يعتمد محاسبه القائمة حسب الفئة، بدل اكتشاف الأخطاء فاتورة بعد أخرى."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Our Odoo is older than 19. Can it connect to JoFotara?",
+        "ar": "نستخدم أودو أقدم من 19، فهل يمكن ربطه مع جو فوترة؟"
+      },
+      "a": {
+        "en": "It depends on the version and the modules available for it. Send me the version number and I will check before you consider an <a href=\"{{service:odoo-migration}}\">upgrade</a>.",
+        "ar": "يعتمد ذلك على الإصدار والموديولات المتاحة له. أرسل لي رقم الإصدار لأتحقق قبل أن تفكر في <a href=\"{{service:odoo-migration}}\">الترقية</a>."
+      }
+    },
+    {
+      "q": {
+        "en": "An invoice was refused. What should I send you?",
+        "ar": "رُفضت فاتورة، فماذا أرسل لك؟"
+      },
+      "a": {
+        "en": "The reply text shown on the invoice, with the customer's name hidden, and one accepted invoice for comparison. That is normal <a href=\"{{service:odoo-support}}\">support work</a>.",
+        "ar": "نص الرد الظاهر على الفاتورة مع إخفاء اسم العميل، وفاتورة مقبولة للمقارنة. وهذا من أعمال <a href=\"{{service:odoo-support}}\">الدعم الفني</a> المعتادة."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-support",
+    "odoo-e-invoicing",
+    "odoo-migration"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Send your Odoo version and invoice type",
+    "ar": "أرسل إصدار أودو ونوع فواتيرك"
+  }
+}

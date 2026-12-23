@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Content of Odoo's default footer. It inherits that footer, not the
+         layout, so choosing another footer in the editor still works. -->
+    <template id="footer" name="Sameh Footer" inherit_id="website.footer_custom">
+        <xpath expr="//div[@id='footer']/section" position="replace">
+            <section class="s_text_block sh-foot" data-snippet="s_text_block" data-name="Footer">
+                <div class="container-fluid sh-wide">
+                    <div class="row">
+                        <div class="col-lg-6 pb32">
+                            <p class="sh-fname">Sameh Abdelaal</p>
+                            <p>Odoo developer in Cairo, working with companies across the Middle East.</p>
+                            <ul class="list-unstyled">
+                                <li><a href="https://wa.me/201017729427" target="_blank" rel="noopener"><span class="o_force_ltr">+20 101 772 9427</span></a></li>
+                                <li><a href="mailto:samehashraf947@gmail.com">samehashraf947@gmail.com</a></li>
+                                <li><a href="https://www.linkedin.com/in/sameh-abdel-al-085a9333a" target="_blank" rel="noopener me">LinkedIn</a></li>
+                                <li><a href="https://github.com/SamehAbdelAlYoussef" target="_blank" rel="noopener me">GitHub</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-lg-3 pb32">
+                            <h5>Services</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="/services/odoo-support">Odoo support</a></li>
+                                <li><a href="/services/odoo-implementation">Odoo implementation</a></li>
+                                <li><a href="/services/odoo-development">Custom development</a></li>
+                                <li><a href="/services/odoo-e-invoicing">E-invoicing</a></li>
+                                <li><a href="/services">All services</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-lg-3 pb32">
+                            <h5>Site</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="/work">Work</a></li>
+                                <li><a href="/blog">Blog</a></li>
+                                <li><a href="/about">About</a></li>
+                                <li><a href="/contactus">Contact</a></li>
+                                <li groups="base.group_public"><a href="/web/login">Sign in</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </xpath>
+    </template>
+    <template id="footer_name" name="Sameh Copyright" inherit_id="website.footer_copyright_company_name">
+        <xpath expr="//span[hasclass('o_footer_copyright_name')]" position="replace">
+            <span class="o_footer_copyright_name me-2 small">Copyright © Sameh Abdelaal</span>
+        </xpath>
+    </template>
+    <!-- The last line of every page: the name, with gold light passing over it -->
+    <template id="footer_flash" name="Sameh Footer Name" inherit_id="website.layout" priority="60">
+        <xpath expr="//div[hasclass('o_footer_copyright')]" position="after">
+            <div class="sh-glow o_not_editable" aria-hidden="true"><div class="sh-big"><div class="sh-out">Sameh Abdelaal</div><div class="sh-lit">Sameh Abdelaal</div></div></div>
+        </xpath>
+    </template>
+    <template id="brand_promotion" name="Sameh Powered By" inherit_id="website.brand_promotion">
+        <xpath expr="//div[hasclass('o_brand_promotion')]" position="replace">
+            <div class="o_brand_promotion">Powered by <a href="/">Sameh</a></div>
+        </xpath>
+    </template>
+</odoo>

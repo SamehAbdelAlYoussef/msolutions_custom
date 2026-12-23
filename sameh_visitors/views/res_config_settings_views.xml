@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.res_config_settings_view_form.visitors</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="website.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='robots_setting']/.." position="after">
+                <block title="Visitors" id="sv_settings">
+                    <setting id="sv_on" help="Counts visits and shows the last page and service of each visitor. Off means the standard behaviour of Odoo.">
+                        <field name="sv_on"/>
+                        <field name="sv_cookies_bar" invisible="1"/>
+                        <div class="text-warning mt8" invisible="not sv_on or sv_cookies_bar">The cookies bar is off, so visitors are remembered without being asked. Turn it on to record only visitors who agree; the others are only counted.</div>
+                    </setting>
+                    <setting id="sv_invite" help="After real interest in a service, a quiet block in the page offers an answer on WhatsApp. It is shown once.">
+                        <field name="sv_invite"/>
+                    </setting>
+                    <setting id="sv_notify" help="A message in Odoo when a known person returns to a service or a visitor becomes hot. At most once in 12 hours for one visitor.">
+                        <field name="sv_notify"/>
+                    </setting>
+                    <setting id="sv_live_days" string="Delete Anonymous Visitors" help="Visitors without a contact or a lead are deleted after this time without a visit. Daily totals stay.">
+                        <div>After <field name="sv_live_days" class="o_light_label" style="width: 4rem;"/> days</div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

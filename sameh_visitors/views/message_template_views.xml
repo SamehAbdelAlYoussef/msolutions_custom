@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="message_template_list" model="ir.ui.view">
+        <field name="name">sameh.visitor.template.message_template_list</field>
+        <field name="model">sameh.visitor.template</field>
+        <field name="arch" type="xml">
+            <list string="WhatsApp Messages">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="stage"/>
+                <field name="service_id"/>
+                <field name="next_days"/>
+            </list>
+        </field>
+    </record>
+    <record id="message_template_form" model="ir.ui.view">
+        <field name="name">sameh.visitor.template.message_template_form</field>
+        <field name="model">sameh.visitor.template</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Message">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <group>
+                        <group><field name="name"/><field name="stage"/><field name="service_id" options="{'no_create': True}"/><field name="active" invisible="1"/></group>
+                        <group><field name="next_days"/><field name="next_summary"/></group>
+                    </group>
+                    <field name="body" nolabel="1"/>
+                    <p class="text-muted">{name}, {service} and {sender} are filled in for each person. Use the language button in the text to write the message in Arabic.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="message_template_action" model="ir.actions.act_window">
+        <field name="name">WhatsApp Messages</field>
+        <field name="res_model">sameh.visitor.template</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

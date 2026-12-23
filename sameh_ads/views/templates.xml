@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- One offer. Needs: offer, design (strip, tile, side or corner). Only the texts of the owner, no claims added here. -->
+    <template id="offer" name="Offer">
+        <t t-set="href" t-value="(offer._side_href(website, sd_record) if design in ('tile', 'side') else offer._href(website)) or '#'"/>
+        <t t-set="chat" t-value="offer._whatsapp(website) if design != 'corner' else None"/>
+        <t t-set="more" t-value="offer._more_pictures() if design == 'strip' else None"/>
+        <t t-set="away" t-value="offer.link_type in ('whatsapp', 'url') and href.startswith('http')"/>
+        <article t-attf-class="sd-offer sd-#{design}" t-att-data-sd="offer.id" t-att-data-limit="offer.visitor_limit" t-att-data-until="offer.date_end or None" t-att-data-about="offer.service_id.slug or None" t-att-data-words="offer._words() if sd_open else None" t-att-data-only="'1' if sd_open and offer.target != 'all' else None">
+            <div class="sd-art">
+                <picture t-if="design == 'strip'">
+                    <source media="(max-width: 767.98px)" t-att-srcset="offer._picture('p')"/>
+                    <img t-att-src="offer._picture('w')" t-att-alt="offer.image_alt" width="1400" height="720" loading="lazy" decoding="async"/>
+                </picture>
+                <img t-elif="design != 'strip'" t-att-src="offer._picture('s')" t-att-alt="offer.image_alt" width="512" height="263" loading="lazy" decoding="async"/>
+                <img t-foreach="more or []" t-as="picture" class="sd-more" t-att-data-src="picture._address('w')" t-att-data-phone="picture._address('p')" t-att-alt="picture.alt or ''" aria-hidden="true" width="1400" height="788"/>
+                <div t-if="more" class="sd-dots"><button t-foreach="len(more) + 1" t-as="number" type="button" t-attf-aria-label="Picture {{number + 1}}" t-att-aria-current="'true' if number == 0 else None"/></div>
+            </div>
+            <div class="sd-copy">
+                <p t-if="sd_open" class="sd-why" hidden="hidden">Suggested for what you are looking for</p>
+                <p t-if="offer._available(website)" class="sd-now">Available now</p>
+                <p class="sd-title" t-out="offer.headline"/>
+                <p t-if="offer.text" class="sd-text" t-out="offer.text"/>
+                <a class="sd-go" t-att-href="href" t-att-target="'_blank' if away else None" t-att-rel="'noopener nofollow' if away else None"><span class="sd-long" t-out="offer.button_label"/><span t-if="design == 'side'" class="sd-short" t-out="offer.button_short or offer.button_label"/></a>
+                <a t-if="chat" class="sd-go sd-chat" t-att-href="chat" target="_blank" rel="noopener nofollow"><span>WhatsApp</span></a>
+                <t t-set="also" t-value="offer._related() if design == 'strip' else None"/>
+                <p t-if="also" class="sd-also"><span>Related services</span> <a t-foreach="also" t-as="service" t-att-href="service.website_url" t-out="service.name"/></p>
+            </div>
+            <button type="button" class="sd-close" aria-label="Hide this offer"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+        </article>
+    </template>
+
+    <!-- The offers that fit, best first. Only one is shown: the script runs before
+         the first paint, so choosing another one moves nothing on the page. -->
+    <template id="slot" name="Offer in the Page">
+        <aside t-attf-class="sd-slot sd-slot-#{design} o_not_editable" t-att-data-home="'1' if sd_home else None" contenteditable="false" aria-label="From my services">
+            <t t-foreach="offers" t-as="offer">
+                <t t-if="offer_first" t-call="sameh_ads.offer"/>
+                <template t-else=""><t t-call="sameh_ads.offer"/></template>
+            </t>
+            <script t-if="not sd_plain">window.sdPick &amp;&amp; (sdPick(document.currentScript.parentNode, 1), sdHome(document.currentScript.parentNode));</script>
+        </aside>
+    </template>
+
+    <template id="search_page" inherit_id="website.list_hybrid" name="Offer for a Search">
+        <xpath expr="//div[@id='wrap']" position="inside">
+            <t t-set="sd_open" t-value="True"/>
+            <t t-set="sd_found" t-value="website._sd_search_offers()"/>
+            <t t-if="sd_found" t-call="sameh_ads.slot"><t t-set="design" t-value="'strip'"/><t t-set="offers" t-value="sd_found"/></t>
+        </xpath>
+    </template>
+
+    <!-- Small screens: the offer about this page, inside the text after the second section.
+         Moved before the first paint; not while the page is edited, or it would be saved in the text. -->
+    <template id="tile" name="Offer in the Text">
+        <t t-set="sd_side" t-value="website._sd_side(main_object)"/>
+        <aside t-if="sd_side" class="sd-slot sd-slot-tile o_not_editable" contenteditable="false" aria-label="From my services">
+            <t t-call="sameh_ads.offer"><t t-set="offer" t-value="sd_side"/><t t-set="design" t-value="'tile'"/><t t-set="sd_record" t-value="main_object"/></t>
+            <script>window.sdPick &amp;&amp; (sdPick(document.currentScript.parentNode), sdPlace(document.currentScript.parentNode));</script>
+        </aside>
+    </template>
+
+    <template id="strip" name="Wide Offer after the Text">
+        <t t-set="sd_strip" t-value="website._sd_strip(main_object, sd_place or 'body')"/>
+        <t t-set="sd_open" t-value="website._sd_is_open(main_object)"/>
+        <t t-set="sd_home" t-value="sd_open and main_object._name == 'website.page' and main_object.url == '/'"/>
+        <t t-if="sd_strip" t-call="sameh_ads.slot"><t t-set="design" t-value="'strip'"/><t t-set="offers" t-value="sd_strip"/></t>
+    </template>
+
+    <template id="layout" inherit_id="website.layout" name="Offers">
+        <xpath expr="//head" position="inside">
+            <t t-set="sd_page" t-value="website._sd_page_ref(main_object)"/>
+            <script t-if="sd_page or request.httprequest.path == '/website/search'" t-att-data-sd-page="sd_page" t-att-data-topics="website._sd_topic_slugs(main_object) or None">
+                (function () {
+                    /* What the visitor is looking for: services of the pages read, and the last search. It stays in this browser, two weeks. */
+                    var me = document.currentScript.dataset, day = Math.floor(Date.now() / 864e5), hunt = { s: {}, q: "" };
+                    window.sdPage = me.sdPage || "";
+                    var plain = function (text) {
+                        return (text || "").toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, "").replace(/[أإآ]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي")
+                            .split(/[^a-z0-9\u0621-\u064a]+/).map(function (word) { return word.replace(/^(وال|بال|لل|ال)(?=.{3})/, ""); })
+                            .filter(function (word) { return word &amp;&amp; !/^(odoo|اودو|في|من|على|the|and|for|of|to|in|a)$/.test(word); });
+                    };
+                    try {
+                        var old = JSON.parse(localStorage.getItem("sd_i"));
+                        if (old &amp;&amp; day - old.d &lt; 14) { hunt = old; }
+                    } catch (e) {}
+                    (me.topics || "").split(",").forEach(function (slug, index) {
+                        if (slug) { hunt.s[slug] = Math.min(6, (hunt.s[slug] || 0) + (index ? 1 : 2)); }
+                    });
+                    var query = new URLSearchParams(location.search), asked = query.get("search") || query.get("q") || query.get("utm_term") || query.get("utm_campaign");
+                    if (asked) { hunt.q = asked.slice(0, 120); }
+                    hunt.d = day;
+                    if (asked || me.topics) { try { localStorage.setItem("sd_i", JSON.stringify(hunt)); } catch (e) {} }
+                    var words = plain(hunt.q);
+                    window.sdInterest = function (data) {
+                        var points = hunt.s[data.about] || 0;
+                        if (words.length &amp;&amp; data.words) {
+                            /* Every word of a phrase counts once; a complete phrase counts more than one word of it. */
+                            points += Math.max.apply(null, data.words.split(",").map(function (phrase) {
+                                var parts = plain(phrase), hits = parts.filter(function (part) {
+                                    return words.some(function (word) { return word === part || (word.length > 3 &amp;&amp; part.length > 3 &amp;&amp; (word.startsWith(part) || part.startsWith(word))); });
+                                }).length;
+                                return hits ? 6 * hits / parts.length + 2 * hits : 0;
+                            }));
+                        }
+                        return points;
+                    };
+                })();
+                /* Shows the offer the visitor looks for, else the one seen least. None that was closed, is over or was seen often enough. */
+                window.sdPick = function (box, auto) {
+                    var seen = {}, best = null, high = -Infinity, wanted = 0, now = new Date(), day = Math.floor(now / 864e5), today = now.toISOString().slice(0, 10);
+                    try { seen = JSON.parse(localStorage.getItem("sd_o")) || {}; } catch (e) {}
+                    if (auto &amp;&amp; document.querySelector("#wrap .s_sd_offer")) { return box.remove(); }
+                    box.querySelectorAll(":scope > .sd-offer, :scope > template").forEach(function (el) {
+                        var offer = el.content ? el.content.querySelector(".sd-offer") : el, data = offer.dataset, me = seen[data.sd] || {};
+                        var count = day - (me.t || 0) &lt; 7 ? me.n || 0 : 0, limit = +data.limit, interest = data.words === undefined ? 0 : sdInterest(data);
+                        el.remove();
+                        if ((data.only &amp;&amp; interest &lt; 2) || (me.x &amp;&amp; day - me.x &lt; 30) || (limit &amp;&amp; count >= limit) || (data.until &amp;&amp; data.until &lt; today) || interest - count &lt;= high || data.sd === box.dataset.skip) { return; }
+                        best = offer; high = interest - count; wanted = interest;
+                    });
+                    if (!best) { return box.remove(); }
+                    best = document.importNode(best, true);
+                    if (wanted >= 2 &amp;&amp; best.querySelector(".sd-why")) { best.querySelector(".sd-why").hidden = false; }
+                    box.prepend(best);
+                };
+                /* Home: right after the services, not at the end of the page. */
+                window.sdHome = function (box) {
+                    var place = box.isConnected &amp;&amp; box.dataset.home &amp;&amp; !document.documentElement.dataset.editable &amp;&amp; document.querySelector("#wrap > .sh-serv");
+                    if (place) { place.after(box); }
+                };
+                window.sdPlace = function (box) {
+                    if (!box || document.documentElement.dataset.editable || matchMedia("(min-width: 1200px)").matches) { return; }
+                    var text = document.querySelector(".o_wblog_post_content_field, .ss-page .ss-body"), next = text &amp;&amp; text.querySelectorAll(":scope > h2, :scope > section")[2];
+                    if (next) { return text.insertBefore(box, next); }
+                    var parts = document.querySelectorAll("#wrap.sp > section");
+                    if (parts[1]) { parts[1].after(box); }
+                };
+            </script>
+        </xpath>
+        <xpath expr="//div[@id='wrapwrap']/main" position="inside">
+            <div class="sd-end" t-ignore="true">
+                <t t-if="website._sd_kind(main_object) in ('help', 'industry')" t-call="sameh_ads.tile"/>
+                <t t-call="sameh_ads.strip"><t t-set="sd_place" t-value="'end'"/></t>
+            </div>
+        </xpath>
+        <xpath expr="//div[@id='wrapwrap']" position="inside">
+            <t t-set="sd_beside" t-value="website._sd_side(main_object)"/>
+            <aside t-if="sd_beside" class="sd-rail o_not_editable" hidden="hidden" aria-label="From my services">
+                <button type="button" class="sd-tab" aria-expanded="false" aria-controls="sd-side-card"><span t-out="sd_beside.service_id.name or sd_beside.headline"/></button>
+                <div id="sd-side-card" class="sd-box"><t t-call="sameh_ads.offer"><t t-set="offer" t-value="sd_beside"/><t t-set="design" t-value="'side'"/><t t-set="sd_record" t-value="main_object"/></t></div>
+            </aside>
+            <t t-set="sd_cards" t-value="website._sd_corner(main_object)"/>
+            <aside t-if="sd_cards" class="sd-hold o_not_editable" hidden="hidden" aria-label="From my services">
+                <t t-set="sd_open" t-value="True"/>
+                <template t-foreach="sd_cards" t-as="offer"><t t-call="sameh_ads.offer"><t t-set="design" t-value="'corner'"/></t></template>
+            </aside>
+        </xpath>
+    </template>
+
+    <template id="service_page" inherit_id="sameh_seo.service_page" name="Offer on a Service Page">
+        <xpath expr="//article" position="after"><t t-call="sameh_ads.tile"/><t t-call="sameh_ads.strip"/></xpath>
+    </template>
+    <template id="country_page" inherit_id="sameh_seo.country_page" name="Offer on a Country Page">
+        <xpath expr="//article" position="after"><t t-call="sameh_ads.tile"/><t t-call="sameh_ads.strip"/></xpath>
+    </template>
+    <template id="work_page" inherit_id="sameh_seo.work_page" name="Offer on a Project Page" priority="50">
+        <xpath expr="//article" position="after"><t t-call="sameh_ads.tile"/><t t-call="sameh_ads.strip"/></xpath>
+    </template>
+    <template id="blog_post_content" inherit_id="website_blog.blog_post_content" name="Offer in an Article" priority="50">
+        <xpath expr="//div[@t-field='blog_post.content']" position="after"><t t-call="sameh_ads.tile"/></xpath>
+    </template>
+    <template id="blog_post_complete" inherit_id="website_blog.blog_post_complete" name="Offer after an Article" priority="50">
+        <xpath expr="//section[@id='o_wblog_post_main']" position="after"><t t-call="sameh_ads.strip"/></xpath>
+    </template>
+
+    <template id="look" name="Offer Preview">
+        <t t-call="website.layout">
+            <div id="wrap" class="sd-look">
+                <section class="container pt32 pb64">
+                    <p class="sd-look-state">Preview for you only. <t t-if="offer.state == 'draft'">Visitors see this offer after you approve it.</t><t t-else="">This offer is approved.</t> Use the language menu to see the other language.</p>
+                    <h1 class="h4">Wide strip</h1>
+                </section>
+                <aside class="sd-slot sd-slot-strip"><t t-call="sameh_ads.offer"><t t-set="design" t-value="'strip'"/></t></aside>
+                <section class="container pt64 pb64">
+                    <h2 class="h4">Tile inside the text on small screens</h2>
+                    <aside class="sd-slot sd-slot-tile"><t t-call="sameh_ads.offer"><t t-set="design" t-value="'tile'"/></t></aside>
+                    <h2 class="h4 pt64">Beside the text on wide screens</h2>
+                    <aside class="sd-slot sd-look-side"><t t-call="sameh_ads.offer"><t t-set="design" t-value="'side'"/></t></aside>
+                    <h2 class="h4 pt64">Card at the corner</h2>
+                    <aside class="sd-slot"><t t-call="sameh_ads.offer"><t t-set="design" t-value="'corner'"/></t></aside>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

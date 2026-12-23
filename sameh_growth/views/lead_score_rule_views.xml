@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="lead_score_rule_list" model="ir.ui.view">
+        <field name="name">sameh.lead.score.rule.lead_score_rule_list</field>
+        <field name="model">sameh.lead.score.rule</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="domain"/>
+                <field name="points"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="lead_score_rule_form" model="ir.ui.view">
+        <field name="name">sameh.lead.score.rule.lead_score_rule_form</field>
+        <field name="model">sameh.lead.score.rule</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name" placeholder="For example: Wants to start this month"/>
+                        <field name="points"/>
+                        <field name="active" widget="boolean_toggle"/>
+                    </group>
+                    <field name="domain" widget="domain" options="{'model': 'crm.lead'}"/>
+                    <p class="text-muted">The score is the sum of the points of all rules that apply. Changing a rule updates every lead. Allowed fields: the answers of the request form, visit source, service, contact details, country, language and campaign.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="lead_score_rule_action" model="ir.actions.act_window">
+        <field name="name">Lead Score Rules</field>
+        <field name="res_model">sameh.lead.score.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'active_test': False}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add the first rule</p>
+            <p>Each rule adds or removes points when a lead matches its condition.</p>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="points" name="Interest Points">
+        <ul class="list-unstyled mb-0">
+            <li t-foreach="lines" t-as="line"><span class="badge text-bg-light border me-2" dir="ltr">+<t t-out="line[0]"/></span><bdi t-out="line[1]"/></li>
+        </ul>
+    </template>
+
+    <record id="visitor_list" model="ir.ui.view">
+        <field name="name">website.visitor.visitor_list</field>
+        <field name="model">website.visitor</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <list string="Visitors" create="0" default_order="last_connection_datetime desc">
+                <field name="country_flag" widget="image_url" options='{"size": [20, 20]}' nolabel="1" width="30px"/>
+                <field name="display_name" string="Visitor" decoration-bf="sv_known"/>
+                <field name="sv_last_page"/>
+                <field name="sv_service_id"/>
+                <field name="sv_source_class"/>
+                <field name="sv_score"/>
+                <field name="sv_level" string="Level" widget="badge" decoration-danger="sv_level == 'hot'" decoration-warning="sv_level == 'warm'"/>
+                <field name="sv_reason" optional="show" width="300px"/>
+                <field name="sv_stage" optional="show"/>
+                <field name="time_since_last_action" string="Last Seen"/>
+                <field name="last_connection_datetime" optional="hide"/>
+                <field name="visit_count" string="Visits" optional="hide"/>
+                <field name="sv_views" optional="hide"/>
+                <field name="sv_time" optional="hide"/>
+                <field name="sv_landing" optional="hide"/>
+                <field name="country_id" optional="hide"/>
+                <field name="sv_city" optional="hide"/>
+                <field name="lang_id" optional="hide"/>
+                <field name="sv_device" optional="hide"/>
+                <field name="sv_known" column_invisible="True"/>
+                <field name="sv_contact_state" column_invisible="True"/>
+                <button name="action_sv_whatsapp" type="object" string="WhatsApp" icon="fa-whatsapp" invisible="sv_contact_state != 'ok'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="visitor_kanban" model="ir.ui.view">
+        <field name="name">website.visitor.visitor_kanban</field>
+        <field name="model">website.visitor</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <kanban default_group_by="sv_stage" group_create="false" group_edit="false" group_delete="false" create="0" quick_create="false" default_order="last_connection_datetime desc">
+                <field name="sv_level"/>
+                <field name="sv_contact_state"/>
+                <field name="country_flag"/>
+                <templates>
+                    <t t-name="card">
+                        <div class="d-flex align-items-center gap-2">
+                            <img t-if="record.country_flag.raw_value" t-att-src="record.country_flag.raw_value" width="20" alt="Country"/>
+                            <field name="display_name" class="fw-bold flex-grow-1"/>
+                            <field name="sv_level" widget="badge" decoration-danger="sv_level == 'hot'" decoration-warning="sv_level == 'warm'"/>
+                        </div>
+                        <field name="sv_service_id" class="text-primary"/>
+                        <field name="sv_reason" class="small text-muted"/>
+                        <footer class="pt-1">
+                            <span class="small text-muted"><i class="fa fa-clock-o" title="Last Seen"/> <field name="time_since_last_action"/></span>
+                            <button t-if="record.sv_contact_state.raw_value == 'ok'" name="action_sv_whatsapp" type="object" class="btn btn-sm btn-success ms-auto"><i class="fa fa-whatsapp"/> WhatsApp</button>
+                        </footer>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="visitor_search" model="ir.ui.view">
+        <field name="name">website.visitor.visitor_search</field>
+        <field name="model">website.visitor</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <search string="Visitors">
+                <field name="name" string="Person" filter_domain="['|', '|', '|', ('partner_id.name', 'ilike', self), ('lead_ids.contact_name', 'ilike', self), ('lead_ids.phone', 'ilike', self), ('lead_ids.email_from', 'ilike', self)]"/>
+                <field name="sv_service_id"/>
+                <field name="country_id"/>
+                <filter name="hot_now" string="Hot Now" domain="[('sv_level', '=', 'hot'), ('last_connection_datetime', '&gt;', '-30M')]"/>
+                <filter name="hot" string="Hot" domain="[('sv_level', '=', 'hot')]"/>
+                <filter name="interested" string="Interested or Known" domain="['|', ('sv_level', '!=', 'cold'), ('sv_known', '=', True)]"/>
+                <separator/>
+                <filter name="known" string="Known People" domain="[('sv_known', '=', True)]"/>
+                <filter name="anonymous" string="Anonymous" domain="[('sv_known', '=', False)]"/>
+                <separator/>
+                <filter name="today" string="Today" domain="[('last_connection_datetime', '&gt;=', 'today')]"/>
+                <filter name="week" string="This Week" domain="[('last_connection_datetime', '&gt;=', '=monday')]"/>
+                <filter name="month" string="This Month" domain="[('last_connection_datetime', '&gt;=', '=1d')]"/>
+                <separator/>
+                <filter name="ai" string="From an AI Assistant" domain="[('sv_source_class', '=', 'ai')]"/>
+                <filter name="search" string="From a Search Engine" domain="[('sv_source_class', '=', 'organic')]"/>
+                <group>
+                    <filter name="by_stage" string="Follow-up" context="{'group_by': 'sv_stage'}"/>
+                    <filter name="by_service" string="Last Service" context="{'group_by': 'sv_service_id'}"/>
+                    <filter name="by_source" string="Source" context="{'group_by': 'sv_source_class'}"/>
+                    <filter name="by_country" string="Country" context="{'group_by': 'country_id'}"/>
+                    <filter name="by_landing" string="First Page" context="{'group_by': 'sv_landing'}"/>
+                    <filter name="by_seen" string="Last Seen" context="{'group_by': 'last_connection_datetime:day'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="visitor_form" model="ir.ui.view">
+        <field name="name">website.visitor.visitor_form</field>
+        <field name="model">website.visitor</field>
+        <field name="inherit_id" ref="website.website_visitor_view_form"/>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <!-- First, so that it stays visible on a phone. -->
+            <xpath expr="//header/*[1]" position="before">
+                <button name="action_sv_whatsapp" type="object" string="WhatsApp" icon="fa-whatsapp" class="btn btn-primary" invisible="sv_contact_state != 'ok'"/>
+            </xpath>
+            <header position="inside">
+                <button name="action_sv_lead" type="object" string="Open the Lead" invisible="not sv_known"/>
+                <button name="action_sv_own" type="object" string="This Is Me" invisible="sv_own"/>
+                <button name="action_sv_own" type="object" string="Not Me" invisible="not sv_own"/>
+                <field name="sv_stage" widget="statusbar"/>
+            </header>
+            <group id="visits" position="inside">
+                <field name="sv_views"/>
+                <field name="sv_time"/>
+                <field name="sv_landing" class="o_force_ltr"/>
+                <field name="sv_source_class"/>
+                <field name="sv_source_host" invisible="not sv_source_host"/>
+                <field name="sv_campaign" invisible="not sv_campaign"/>
+                <field name="sv_city" invisible="not sv_city"/>
+                <field name="sv_device"/>
+            </group>
+            <group id="general_info" position="after">
+                <field name="sv_known" invisible="1"/>
+                <field name="sv_own" invisible="1"/>
+                <group>
+                    <group string="Where the Person Stopped">
+                        <field name="sv_last_page"/>
+                        <field name="sv_service_id" readonly="1"/>
+                        <field name="sv_industry" invisible="not sv_industry"/>
+                        <field name="sv_project" invisible="not sv_project"/>
+                        <field name="sv_article" invisible="not sv_article"/>
+                        <field name="sv_contact_state" widget="badge" decoration-success="sv_contact_state == 'ok'" decoration-danger="sv_contact_state == 'stopped'"/>
+                    </group>
+                    <group string="Interest">
+                        <field name="sv_score"/>
+                        <field name="sv_level" widget="badge" decoration-danger="sv_level == 'hot'" decoration-warning="sv_level == 'warm'"/>
+                        <field name="sv_points" string="Why" invisible="not sv_points"/>
+                    </group>
+                </group>
+                <notebook>
+                    <page string="Timeline" name="sv_timeline">
+                        <field name="website_track_ids" readonly="1" nolabel="1">
+                            <list limit="80" default_order="visit_datetime desc, id desc">
+                                <field name="visit_datetime" string="When"/>
+                                <field name="sv_what"/>
+                                <field name="sv_title"/>
+                                <field name="sv_service_id" optional="show"/>
+                                <field name="sv_time"/>
+                                <field name="sv_depth" optional="show" invisible="sv_action"/>
+                                <field name="sv_action" column_invisible="True"/>
+                                <field name="sv_path" optional="hide"/>
+                            </list>
+                        </field>
+                    </page>
+                    <page string="Chat" name="sv_chat" invisible="not sv_chat"><field name="sv_chat" nolabel="1"/></page>
+                </notebook>
+            </group>
+        </field>
+    </record>
+
+    <record id="visitor_pivot" model="ir.ui.view">
+        <field name="name">website.visitor.visitor_pivot</field>
+        <field name="model">website.visitor</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <pivot string="Conversion">
+                <field name="sv_source_class" type="row"/>
+                <field name="sv_stage" type="col"/>
+            </pivot>
+        </field>
+    </record>
+
+    <record id="visitor_action" model="ir.actions.act_window">
+        <field name="name">Visitors</field>
+        <field name="res_model">website.visitor</field>
+        <field name="view_mode">list,kanban,form</field>
+        <field name="search_view_id" ref="visitor_search"/>
+        <field name="domain">[('sv_own', '=', False)]</field>
+        <field name="context">{'search_default_week': 1}</field>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'list', 'view_id': ref('visitor_list')}), (0, 0, {'view_mode': 'kanban', 'view_id': ref('visitor_kanban')}), (0, 0, {'view_mode': 'form', 'view_id': ref('website.website_visitor_view_form')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No visitors here yet</p>
+            <p>Visitors appear a moment after they open a page. Robots and your own visits are left out.</p>
+        </field>
+    </record>
+    <record id="follow_up_action" model="ir.actions.act_window">
+        <field name="name">Follow-up</field>
+        <field name="res_model">website.visitor</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="search_view_id" ref="visitor_search"/>
+        <field name="domain">[('sv_own', '=', False)]</field>
+        <field name="context">{'search_default_interested': 1}</field>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'kanban', 'view_id': ref('visitor_kanban')}), (0, 0, {'view_mode': 'list', 'view_id': ref('visitor_list')}), (0, 0, {'view_mode': 'form', 'view_id': ref('website.website_visitor_view_form')})]"/>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Nobody to follow up yet</p>
+            <p>Moving a card moves the lead in CRM. New and Interested follow the interest score.</p>
+        </field>
+    </record>
+    <record id="conversion_action" model="ir.actions.act_window">
+        <field name="name">Conversion</field>
+        <field name="res_model">website.visitor</field>
+        <field name="view_mode">pivot,list,form</field>
+        <field name="search_view_id" ref="visitor_search"/>
+        <field name="domain">[('sv_own', '=', False)]</field>
+        <field name="view_ids" eval="[(5, 0, 0), (0, 0, {'view_mode': 'pivot', 'view_id': ref('visitor_pivot')}), (0, 0, {'view_mode': 'list', 'view_id': ref('visitor_list')})]"/>
+    </record>
+</odoo>

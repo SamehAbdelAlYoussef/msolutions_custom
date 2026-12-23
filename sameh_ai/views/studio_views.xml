@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="studio_view_form" model="ir.ui.view">
+        <field name="name">sameh.ai.studio.form</field>
+        <field name="model">sameh.ai.studio</field>
+        <field name="arch" type="xml">
+            <form string="AI Studio">
+                <header>
+                    <button name="action_write" type="object" string="Write It" class="btn-primary" invisible="state != 'new' or not can_write"/>
+                    <button name="action_accept" type="object" class="btn-primary" string="Accept as Unpublished Draft" invisible="state != 'ready' or source_id"/>
+                    <button name="action_accept" type="object" class="btn-primary" string="Replace the Text" invisible="state != 'ready' or not source_id"/>
+                    <button name="action_review" type="object" string="Ask for a Second Opinion" invisible="state != 'ready' or not can_review"/>
+                    <button name="action_reviewed" type="object" string="Mark as Reviewed" class="btn-primary" invisible="not needs_review"/>
+                    <button name="action_open" type="object" string="Open the Page" invisible="not result_id and not source_id"/>
+                    <button name="action_restore" type="object" string="Put the Old Text Back" invisible="state != 'accepted' or not source_id"
+                            confirm="The text from before this improvement replaces the present one."/>
+                    <button name="action_discard" type="object" string="Discard" invisible="state not in ('new', 'ready')"/>
+                    <button name="action_reopen" type="object" string="Reopen" invisible="state != 'discarded'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="new,ready,accepted"/>
+                </header>
+                <sheet>
+                    <field name="can_write" invisible="1"/><field name="can_review" invisible="1"/><field name="can_draw" invisible="1"/>
+                    <field name="source_id" invisible="1"/><field name="result_id" invisible="1"/><field name="needs_review" invisible="1"/>
+                    <field name="source_published" invisible="1"/><field name="attachment_id" invisible="1"/><field name="draft" invisible="1"/>
+                    <div class="alert alert-warning" role="alert" invisible="can_write">
+                        There is no AI key yet. An administrator can add one in Settings, Website AI.
+                    </div>
+                    <div class="alert alert-warning" role="alert" invisible="not needs_review">
+                        This page cannot be published before you check it and press Mark as Reviewed.
+                    </div>
+                    <div class="oe_title" invisible="state == 'new'"><h1><field name="name" readonly="1"/></h1></div>
+                    <label for="request" class="fs-3"/>
+                    <field name="request" readonly="state != 'new'" class="fs-4"
+                           placeholder="In Arabic or English, for example: Write an article about stock valuation in Odoo. Create a service page for POS setup. Make an offer for Odoo support."/>
+                    <group>
+                        <group>
+                            <field name="kind" widget="radio" options="{'horizontal': true}" readonly="state != 'new' or source_id"/>
+                        </group>
+                        <group>
+                            <field name="blog_id" invisible="kind != 'blog.post' or source_id" readonly="state not in ('new', 'ready')"/>
+                            <field name="project_url" invisible="kind != 'sameh.case.study' or source_id" readonly="state not in ('new', 'ready')" placeholder="https://"/>
+                            <field name="service_id" invisible="kind != 'sameh.ad'" readonly="state not in ('new', 'ready')"/>
+                            <field name="website_id" groups="website.group_multi_website" readonly="state != 'new'"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="status" invisible="kind != 'sameh.case.study' or state != 'new' or source_id">
+                        Write what you did for this client. The AI uses only your words and the public title of the website. It invents no results and no quotes.
+                    </div>
+                    <group invisible="state != 'new' or source_id">
+                        <label for="improve_ref"/>
+                        <div class="d-flex gap-2">
+                            <field name="improve_ref" options="{'no_create': True}"/>
+                            <button name="action_improve_ref" type="object" string="Improve It" class="btn-secondary" invisible="not improve_ref"/>
+                        </div>
+                    </group>
+                    <div class="text-muted" invisible="state != 'new'">Writing takes one to three minutes. Keep this page open. Nothing is published.</div>
+
+                    <div invisible="not draft">
+                        <div class="alert alert-info" role="status">
+                            <strong>Please confirm before you publish</strong>
+                            <field name="claims"/>
+                            <div invisible="state != 'ready' or not source_published" class="mt-2">
+                                <field name="claims_checked"/> <label for="claims_checked"/>
+                            </div>
+                        </div>
+                        <div class="alert alert-warning" role="status" invisible="state != 'ready' or not source_id or not lost_note"><field name="lost_note"/></div>
+                        <div class="alert alert-secondary" role="status" invisible="not review_notes">
+                            <strong>Second opinion</strong>
+                            <field name="review_notes"/>
+                            <button name="action_use_notes" type="object" string="Change the Draft Like This" class="btn-secondary mt-2" invisible="state != 'ready'"/>
+                        </div>
+                        <div class="d-flex gap-2 align-items-end mb-3" invisible="state != 'ready'">
+                            <div class="flex-grow-1">
+                                <label for="change_request" class="fw-bold"/>
+                                <field name="change_request" placeholder="Shorter. More technical. Add a part about returns."/>
+                            </div>
+                            <button name="action_write" type="object" string="Change It" class="btn-secondary"/>
+                        </div>
+                    </div>
+                    <notebook>
+                        <page name="en" string="English" invisible="not draft and not source_id">
+                            <div class="row">
+                                <div class="col-lg-6" invisible="not source_id"><h3 class="text-muted">Now</h3><field name="old_en"/></div>
+                                <div class="col" invisible="not draft"><h3 class="text-muted" invisible="not source_id">New</h3><field name="preview_en"/></div>
+                            </div>
+                        </page>
+                        <page name="ar" string="Arabic" invisible="not draft and not source_id">
+                            <div class="row">
+                                <div class="col-lg-6" invisible="not source_id"><h3 class="text-muted">Now</h3><field name="old_ar"/></div>
+                                <div class="col" invisible="not draft"><h3 class="text-muted" invisible="not source_id">New</h3><field name="preview_ar"/></div>
+                            </div>
+                        </page>
+                        <page name="picture" string="Picture" invisible="kind == 'sameh.case.study'">
+                            <div class="alert alert-warning" role="status" invisible="can_draw">
+                                Only Google Gemini makes pictures here. Claude and DeepSeek cannot. An administrator can add a Gemini key only for pictures in
+                                Settings, Website AI. You can also add a picture by hand on the page itself.
+                            </div>
+                            <group>
+                                <group>
+                                    <field name="image_prompt"/>
+                                    <field name="image_ratio"/>
+                                    <field name="image_alt_en"/>
+                                    <field name="image_alt_ar"/>
+                                </group>
+                                <group>
+                                    <field name="image" widget="image" readonly="1" nolabel="1" colspan="2" invisible="not attachment_id" options="{'size': [480, 480]}"/>
+                                    <field name="image_accepted" invisible="not attachment_id"/>
+                                </group>
+                            </group>
+                            <button name="action_make_image" type="object" string="Make a Picture" class="btn-secondary me-2" invisible="not can_draw or attachment_id"/>
+                            <button name="action_make_image" type="object" string="Make Another One" class="btn-secondary me-2" invisible="not can_draw or not attachment_id"/>
+                            <button name="action_use_image" type="object" string="Use This Picture" class="btn-primary" invisible="not attachment_id or image_accepted"/>
+                            <p class="text-muted mt-2">A picture shows no real persons, logos or client screens. Google marks it invisibly as made by AI.</p>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="studio_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.studio.list</field>
+        <field name="model">sameh.ai.studio</field>
+        <field name="arch" type="xml">
+            <list decoration-muted="state == 'discarded'">
+                <field name="create_date" string="Date" widget="date"/>
+                <field name="name"/>
+                <field name="kind" string="Type"/>
+                <field name="create_uid" widget="many2one_avatar_user" optional="show"/>
+                <field name="state" widget="badge" decoration-info="state == 'ready'" decoration-success="state == 'accepted'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="studio_view_search" model="ir.ui.view">
+        <field name="name">sameh.ai.studio.search</field>
+        <field name="model">sameh.ai.studio</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter name="ready" string="To Review" domain="[('state', '=', 'ready')]"/>
+                <filter name="improvements" string="Improvements" domain="[('source_id', '!=', 0)]"/>
+                <group><filter name="group_kind" string="Type" context="{'group_by': 'kind'}"/></group>
+            </search>
+        </field>
+    </record>
+
+    <record id="studio_action_new" model="ir.actions.act_window">
+        <field name="name">Create</field>
+        <field name="res_model">sameh.ai.studio</field>
+        <field name="view_mode">form</field>
+    </record>
+    <record id="studio_action" model="ir.actions.act_window">
+        <field name="name">My Drafts</field>
+        <field name="res_model">sameh.ai.studio</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Tell the AI what you want</p><p>An article, a service page, an industry page, a project or an offer. You check it before anything is published.</p></field>
+    </record>
+
+    <!-- Buttons on the pages themselves -->
+    <record id="blog_post_view_form_improve" model="ir.ui.view">
+        <field name="name">blog.post.form.sameh.ai.improve</field>
+        <field name="model">blog.post</field>
+        <field name="inherit_id" ref="website_blog.view_blog_post_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <header>
+                    <button name="action_sa_improve" type="object" string="Improve with AI" groups="website.group_website_designer"/>
+                </header>
+            </xpath>
+        </field>
+    </record>
+    <record id="service_view_form_improve" model="ir.ui.view">
+        <field name="name">sameh.service.form.sameh.ai.improve</field>
+        <field name="model">sameh.service</field>
+        <field name="inherit_id" ref="sameh_seo.sameh_service_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <header>
+                    <button name="action_sa_improve" type="object" string="Improve with AI" groups="website.group_website_designer"/>
+                </header>
+            </xpath>
+        </field>
+    </record>
+    <menuitem id="menu_create" parent="menu_root" action="studio_action_new" sequence="1" groups="website.group_website_designer"/>
+    <menuitem id="menu_drafts" parent="menu_root" action="studio_action" sequence="2" groups="website.group_website_designer"/>
+    <record id="suggestion_view_form_studio" model="ir.ui.view">
+        <field name="name">sameh.ai.suggestion.form.studio</field>
+        <field name="model">sameh.ai.suggestion</field>
+        <field name="inherit_id" ref="suggestion_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/button[1]" position="after">
+                    <button name="action_write_draft" type="object" string="Write It in AI Studio"
+                            invisible="type not in ('gap', 'new_article', 'cluster', 'new_service_page')"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

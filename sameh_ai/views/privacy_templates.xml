@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Always true for the current settings, so nobody has to remember to edit it. -->
+    <template id="privacy_processing" name="Privacy: AI Assistant">
+        <t t-set="sa_providers" t-value="website._sa_chat_providers() if website._sa_assistant_ready() else []"/>
+        <section id="assistant" class="o_not_editable">
+            <h2>The AI assistant</h2>
+            <p t-if="not sa_providers">The AI assistant is switched off now. No question is sent to an AI service.</p>
+            <t t-else="">
+                <p>The chat on this website is answered by software, not by a person. Its answers can be wrong.</p>
+                <h3>Who processes your questions</h3>
+                <p t-if="'deepseek' in sa_providers">
+                    Your question is sent to DeepSeek, an AI company in China, which writes the answer. DeepSeek says in its policy that it processes and
+                    stores data in the People's Republic of China. We are responsible for what this chat sends there, so
+                    please ask us if you have a question about it.
+                    <a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" target="_blank" rel="noopener nofollow">Privacy policy of DeepSeek</a>
+                </p>
+                <p t-if="'gemini' in sa_providers">
+                    Your question is sent to Google (Gemini API) to write the answer. Google may process it in any country where it or its partners work.
+                    <a href="https://policies.google.com/privacy" target="_blank" rel="noopener nofollow">Privacy policy of Google</a>
+                </p>
+                <p t-if="'claude' in sa_providers">
+                    Your question is sent to Claude, the service of Anthropic, an AI company in the United States, to write the answer.
+                    <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener nofollow">Privacy policy of Anthropic</a>
+                </p>
+                <p t-if="len(sa_providers) > 1">Normally one of these services answers. Another one is asked only when it does not answer.</p>
+                <h3>What is sent</h3>
+                <p>Your question, up to six earlier messages of the same chat, and texts that are already public on this website. Email addresses and phone
+                    numbers that you type in the chat are removed first. Other personal details are not recognised, so please do not write passwords,
+                    keys, or personal or secret data in the chat.</p>
+                <p>If you write your phone number or email in the chat, or use its contact form, we save it with the chat in our customer system to answer you.
+                    It goes only to us, not to an AI service.</p>
+                <h3>How long it is kept</h3>
+                <p>We keep the chat in our own system for <t t-out="website._sa_retention_days()"/> days, then it is deleted automatically.
+                    We do not store your IP address with it, only a code made from it that changes every day and limits misuse.
+                    How long the AI service keeps what it receives depends on its own rules.</p>
+            </t>
+        </section>
+    </template>
+
+    <!-- Everything outside the block above can be edited on the website. -->
+    <template id="privacy_page" name="Privacy">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Privacy</t>
+            <div id="wrap" class="oe_structure oe_empty">
+                <section class="pt64 pb64">
+                    <div class="container">
+                        <h1>Privacy</h1>
+                        <p class="lead">What happens to the data you give us on this website.</p>
+                        <h2>When you contact us</h2>
+                        <p>What you write in a contact form, such as your name, email, phone number and request, is stored in our customer system.
+                            We use it to answer you and to work on your request.</p>
+                        <t t-call="sameh_ai.privacy_processing"/>
+                        <h2>Your questions and requests</h2>
+                        <p>You can ask what we store about you, have it corrected or have it deleted. <a href="/contactus">Contact us</a> and name the email
+                            address or phone number you used.</p>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+    <function model="website" name="_sa_create_privacy_page"/>
+</odoo>

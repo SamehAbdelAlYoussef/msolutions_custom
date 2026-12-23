@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="layout" inherit_id="website.layout" name="AI Assistant">
+        <!-- Inside wrapwrap: Odoo starts interactions only there. "editable" is true for
+             every signed-in website designer, so it must not hide the chat: the script
+             keeps it hidden while the page is being edited. -->
+        <xpath expr="//div[@id='wrapwrap']" position="inside">
+            <t t-if="website._sa_assistant_ready()" t-call="sameh_ai.assistant"/>
+        </xpath>
+    </template>
+
+    <!-- The owner's own picture. The line below the name says that the replies are automatic. -->
+    <template id="avatar" name="AI Assistant Avatar">
+        <img class="sa-avatar" src="/sameh_ai/static/src/img/sameh-face.webp?v=2" alt="" width="44" height="44" loading="lazy"/>
+    </template>
+
+    <template id="assistant" name="AI Assistant Panel">
+        <t t-set="sa_whatsapp" t-value="website._ss_whatsapp_url()"/>
+        <t t-set="sa_page" t-value="website._sa_page(main_object)"/>
+        <!-- d-none until the script runs: nothing shows without it or in the editor. data-nosnippet: not for search results. -->
+        <div class="sa-root o_not_editable d-none d-print-none" data-nosnippet="1" t-att-data-lang="request.env.lang" t-att-data-page="sa_page['token']"
+             t-att-data-quiet="'1' if sa_page['quiet'] else None" t-att-data-sound="'1' if sa_page['sound'] else None">
+            <!-- Phones: only this small message above the button, never the whole panel. -->
+            <div class="sa-invite d-none" role="status">
+                <button type="button" class="sa-invite-open"><span class="sa-typing d-none" aria-hidden="true"><i class="sa-dot"/><i class="sa-dot"/><i class="sa-dot"/></span><span class="sa-invite-text"><t t-out="sa_page.get('short') or ''"/></span></button>
+                <button type="button" class="sa-icon sa-invite-close" aria-label="Dismiss"><span aria-hidden="true">&#215;</span></button>
+            </div>
+            <button type="button" class="sa-launcher" aria-expanded="false" aria-controls="sa-panel">
+                <t t-call="sameh_ai.avatar"/>
+                <span class="sa-launcher-name">Ask me</span>
+                <svg class="sa-chat-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+            </button>
+            <section id="sa-panel" class="sa-panel d-none" role="dialog" aria-labelledby="sa-title">
+                <header class="sa-head">
+                    <t t-call="sameh_ai.avatar"/>
+                    <div class="sa-who">
+                        <h2 id="sa-title" class="sa-title">Sameh Abdelaal</h2>
+                        <p class="sa-note">Automatic reply <a href="/privacy#assistant" class="sa-privacy">Privacy</a></p>
+                    </div>
+                    <button t-if="sa_page['sound']" type="button" class="sa-icon sa-mute" aria-label="Sound" aria-pressed="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path class="sa-sound-on" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="sa-sound-off" d="M16 9.500l5 5M21 9.500l-5 5"/>
+                        </svg>
+                    </button>
+                    <button type="button" class="sa-icon sa-close" aria-label="Close"><span aria-hidden="true">&#215;</span></button>
+                </header>
+                <div class="sa-body">
+                    <div class="sa-greeting">
+                        <p class="sa-typing d-none" aria-hidden="true"><i class="sa-dot"/><i class="sa-dot"/><i class="sa-dot"/></p>
+                        <p t-if="sa_page['text']" class="sa-hello" t-out="sa_page['text']"/>
+                        <div class="sa-starters">
+                            <button t-if="sa_page.get('ask_label')" type="button" class="sa-chip sa-starter" t-att-data-question="sa_page['ask_question']" t-out="sa_page['ask_label']"/>
+                            <button t-if="sa_page.get('lead_label')" type="button" class="sa-chip sa-start-lead" t-out="sa_page['lead_label']"/>
+                        </div>
+                    </div>
+                    <div class="sa-log" role="log" aria-live="polite" aria-label="Conversation"/>
+                    <p class="sa-wait d-none" role="status">
+                        <span class="visually-hidden">The assistant is writing</span>
+                        <span class="sa-dot" aria-hidden="true"/><span class="sa-dot" aria-hidden="true"/><span class="sa-dot" aria-hidden="true"/>
+                    </p>
+                    <button type="button" class="sa-chip sa-call-me sa-start-lead">Leave your number and we will contact you</button>
+                    <!-- Has the panel for itself while it is open. These answers go to the owner only, never to the AI. -->
+                    <form id="sa-lead" class="sa-lead d-none" novalidate="novalidate">
+                        <label for="sa-need">What do you need?</label>
+                        <textarea id="sa-need" name="message" class="sa-input" rows="2" maxlength="1000"/>
+                        <label for="sa-phone">WhatsApp number</label>
+                        <input id="sa-phone" name="phone" type="tel" class="sa-input" autocomplete="tel" maxlength="20" dir="ltr"/>
+                        <label for="sa-email">or email</label>
+                        <input id="sa-email" name="email" type="email" class="sa-input" autocomplete="email" maxlength="200" dir="ltr"/>
+                        <label for="sa-name">Your name (optional)</label>
+                        <input id="sa-name" name="name" class="sa-input" autocomplete="name" maxlength="100"/>
+                        <label class="sa-consent"><input name="consent" type="checkbox"/>
+                            <span>I agree to be contacted and that you read this conversation.</span></label>
+                        <input name="company_site" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true"/>
+                        <div class="sa-row">
+                            <button type="submit" class="sa-main">Send</button>
+                            <button type="button" class="sa-quiet sa-back">Back to the chat</button>
+                        </div>
+                    </form>
+                    <p class="sa-feedback d-none" role="status"/>
+                </div>
+                <form class="sa-ask">
+                    <label class="visually-hidden" for="sa-question">Your question</label>
+                    <textarea id="sa-question" name="question" class="sa-input sa-question" rows="1" maxlength="500" placeholder="Your question"/>
+                    <button type="submit" class="sa-main sa-send">Send</button>
+                </form>
+                <div class="sa-row sa-actions">
+                    <button type="button" class="sa-quiet sa-show-lead" aria-expanded="false" aria-controls="sa-lead">Leave a message</button>
+                    <a t-if="sa_whatsapp" t-att-href="sa_whatsapp" class="sa-quiet" target="_blank" rel="noopener">WhatsApp</a>
+                </div>
+                <div class="d-none">
+                    <span class="sa-text-you">You:</span>
+                    <span class="sa-text-assistant">Assistant:</span>
+                    <span class="sa-text-service">Service</span>
+                    <span class="sa-text-offer">Offer</span>
+                    <span class="sa-text-page">Page</span>
+                    <span class="sa-text-industry">Industry</span>
+                    <span class="sa-text-see">See the service</span>
+                    <span class="sa-text-whatsapp">Continue on WhatsApp</span>
+                    <span class="sa-text-required">Write your WhatsApp number or your email.</span>
+                    <span class="sa-text-error">Something went wrong. Please try again or use the contact page.</span>
+                </div>
+            </section>
+        </div>
+    </template>
+</odoo>

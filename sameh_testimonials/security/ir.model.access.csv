@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+sameh_testimonial_public,sameh.testimonial public,model_sameh_testimonial,base.group_public,1,0,0,0
+sameh_testimonial_portal,sameh.testimonial portal,model_sameh_testimonial,base.group_portal,1,0,0,0
+sameh_testimonial_user,sameh.testimonial user,model_sameh_testimonial,base.group_user,1,0,0,0
+sameh_testimonial_designer,sameh.testimonial designer,model_sameh_testimonial,website.group_website_designer,1,1,1,1

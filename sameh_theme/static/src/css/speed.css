@@ -1,0 +1,15 @@
+/* Sections below the first screen are laid out and painted when the visitor gets near
+   them, and their moving parts rest until then. The numbers are their usual heights, so
+   the scroll bar stays honest; a browser remembers the real height once it has drawn one.
+   Never while editing: the website editor needs every section. */
+body:not(.editor_enable) .sh-home > :is(.sh-serv, .sh-map, .sh-work, .sh-prob, .sh-how, .sh-reel, .sh-end),
+body:not(.editor_enable) .ss-page > :is(.ss-faq, .ss-section-work, .ss-section-articles, .ss-section-services, .ss-section-countries, .ss-cta),
+body:not(.editor_enable) #wrapwrap > footer { content-visibility: auto; contain-intrinsic-size: auto none auto var(--tall, 650px); }
+.sh-home > .sh-serv { --tall: 1390px; } .sh-home > .sh-map { --tall: 930px; } .sh-home > .sh-work { --tall: 2430px; }
+.sh-home > .sh-reel { --tall: 405px; } .sh-home > .sh-end, #wrapwrap > footer { --tall: 760px; }
+.ss-page > .ss-section-articles { --tall: 1480px; } .ss-page > .ss-section-countries { --tall: 300px; }
+@media (max-width: 599px) {
+    .sh-home > .sh-serv { --tall: 3110px; } .sh-home > .sh-work { --tall: 2130px; } .sh-home > .sh-prob { --tall: 535px; }
+    .sh-home > .sh-how { --tall: 580px; } .sh-home > .sh-reel { --tall: 256px; } .sh-home > .sh-end { --tall: 290px; } #wrapwrap > footer { --tall: 900px; }
+    .ss-page > .ss-section-articles { --tall: 2080px; } .ss-page > .ss-section-services { --tall: 920px; } .ss-page > .ss-cta-form { --tall: 1220px; }
+}

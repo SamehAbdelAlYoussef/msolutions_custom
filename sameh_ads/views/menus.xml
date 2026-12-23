@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Offers" parent="website.menu_website_configuration" sequence="33" groups="website.group_website_designer"/>
+    <menuitem id="menu_offers" parent="menu_root" action="offer_action" sequence="1"/>
+    <menuitem id="menu_ai" name="Create with AI" parent="menu_root" action="offer_ai_action" sequence="2"/>
+    <menuitem id="menu_campaign" name="All Services with AI" parent="menu_root" action="campaign_action" sequence="2"/>
+    <menuitem id="menu_results" name="Results" parent="menu_root" action="stat_action" sequence="3"/>
+</odoo>

@@ -1,0 +1,163 @@
+{
+ "key": "non-profit",
+ "sequence": 40,
+ "published": true,
+ "icon": "heart",
+ "name": {
+  "en": "Non-profit and donations",
+  "ar": "الجمعيات والتبرعات"
+ },
+ "h1": {
+  "en": "Odoo for non-profits and donation platforms",
+  "ar": "أودو للجمعيات ومنصات التبرع"
+ },
+ "menu_text": {
+  "en": "Donations, receipts, donor portal",
+  "ar": "تبرعات وإيصالات وبوابة للمتبرع"
+ },
+ "summary": {
+  "en": "A website where people donate, a portal where they find their donations and receipts, and records your team can check.",
+  "ar": "موقع يتبرع الناس من خلاله، وبوابة يجد فيها المتبرع تبرعاته وإيصالاته، وسجلات يستطيع فريقك مراجعتها."
+ },
+ "meta_title": {
+  "en": "Odoo for Non-Profits: Donations and Receipts",
+  "ar": "أودو للجمعيات: التبرعات والإيصالات"
+ },
+ "meta_description": {
+  "en": "Online donations, a donor portal, receipts and NGO checks on Odoo: what is standard, what is custom, and a real bilingual platform.",
+  "ar": "التبرع عبر الإنترنت وبوابة المتبرعين والإيصالات والتحقق من الجمعيات على أودو: ما المتاح جاهزًا وما المخصص، مع منصة حقيقية."
+ },
+ "focus": {
+  "en": "odoo for non-profit",
+  "ar": "أودو للجمعيات الخيرية"
+ },
+ "alt": {
+  "en": "Emergencies page of the Relief Center website with development projects and urgent appeals",
+  "ar": "صفحة حالات الطوارئ في موقع Relief Center وفيها المشاريع التنموية والنداءات العاجلة"
+ },
+ "cta": {
+  "en": "Tell me the types of donation you receive, the countries you work in and the payment methods you are licensed to use.",
+  "ar": "أخبرني بأنواع التبرعات التي تستقبلها، والدول التي تعمل فيها، ووسائل الدفع المرخصة لك."
+ },
+ "services": [
+  "odoo-website-development",
+  "odoo-integration",
+  "odoo-development"
+ ],
+ "work": [
+  "relief-center"
+ ],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "<strong>The donor asks: did it arrive?</strong> The answer needs a search in bank messages and a spreadsheet.",
+   "ar": "<strong>المتبرع يسأل: هل وصل تبرعي؟</strong> وتحتاج الإجابة إلى بحث في رسائل البنك وملف Excel."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Receipts are written by hand.</strong> They are late, and numbers are repeated or missing.",
+   "ar": "<strong>الإيصالات تُكتب يدويًا.</strong> فتتأخر، وتتكرر أرقامها أو تنقص."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Money given for one purpose is mixed with the rest.</strong> Reporting on one campaign takes days.",
+   "ar": "<strong>المبالغ المخصصة لغرض محدد تختلط بغيرها.</strong> فيستغرق تقرير حملة واحدة أيامًا."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>People want proof that the organisation is real.</strong> A page of text is not enough.",
+   "ar": "<strong>يريد الناس دليلًا على أن الجهة حقيقية.</strong> ولا تكفي صفحة نصية لذلك."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "<strong>Website:</strong> a donation block with suggested amounts, connected to the payment providers you activate.",
+   "ar": "<strong>الموقع:</strong> قسم للتبرع بمبالغ مقترحة، مرتبط بوسائل الدفع التي تفعّلها."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Contacts:</strong> one record for each donor, with language, country and history.",
+   "ar": "<strong>جهات الاتصال:</strong> سجل واحد لكل متبرع يضم لغته وبلده وتاريخ تعامله."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Accounting:</strong> analytic accounts that separate the money of each project or campaign.",
+   "ar": "<strong>الحسابات:</strong> حسابات تحليلية تفصل أموال كل مشروع أو حملة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Access rights:</strong> volunteers can enter data without seeing the amounts or the private data of donors.",
+   "ar": "<strong>الصلاحيات:</strong> يستطيع المتطوعون إدخال البيانات دون رؤية المبالغ أو البيانات الخاصة بالمتبرعين."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Usually custom:</strong> a donation history in the portal, the receipt your regulator accepts, and the check of partner organisations.",
+   "ar": "<strong>مخصص غالبًا:</strong> سجل التبرعات في البوابة، وشكل الإيصال الذي تقبله الجهة المنظمة، والتحقق من الجمعيات الشريكة."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "Odoo gives a non-profit one system for its website, online donations, donor records and receipts. For Relief Center I built a bilingual donation platform on Odoo 17, where donors see their donations and receipts in a portal and an API verifies NGOs. Before starting, decide which receipts you must issue, in which languages, and who checks each donation record.",
+   "ar": "يوفر أودو للجمعية نظامًا واحدًا للموقع والتبرعات عبر الإنترنت وسجلات المتبرعين والإيصالات. بنيت لمنصة Relief Center موقع تبرعات بلغتين على أودو 17، يرى فيه المتبرع تبرعاته وإيصالاته في بوابة خاصة، وتتحقق واجهة API من الجمعيات. قبل البدء حدد الإيصالات التي يجب إصدارها ولغاتها ومن يراجع سجل كل تبرع."
+  },
+  {
+   "tag": "h2",
+   "en": "What I did in this industry",
+   "ar": "ما نفذته في هذا القطاع"
+  },
+  {
+   "tag": "p",
+   "en": "Relief Center is a bilingual donation platform on Odoo 17. It has a donor portal, receipts for donations and an API that verifies NGOs. The parts and the reasons behind them are on the <a href=\"{{work:relief-center}}\">Relief Center project page</a>.",
+   "ar": "Relief Center منصة تبرعات بلغتين على أودو 17، فيها بوابة للمتبرعين وإيصالات للتبرعات وواجهة API للتحقق من الجمعيات. تجد أجزاء المنصة وأسبابها في <a href=\"{{work:relief-center}}\">صفحة مشروع Relief Center</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "What to prepare",
+   "ar": "ما الذي تجهزه؟"
+  },
+  {
+   "tag": "p",
+   "en": "Three papers save a lot of time: the list of donation types and funds, a sample receipt that your regulator or auditor accepts, and the contract of your payment provider. Rules for collecting donations differ from one country to another, so confirm them with your legal adviser before the website goes live.",
+   "ar": "ثلاث أوراق توفر وقتًا كثيرًا: قائمة أنواع التبرع والصناديق، ونموذج إيصال تقبله الجهة المنظمة أو المدقق، وعقد مزود الدفع. تختلف قواعد جمع التبرعات من بلد إلى آخر، فراجعها مع مستشارك القانوني قبل إطلاق الموقع."
+  },
+  {
+   "tag": "p",
+   "en": "Payment gateways and other systems are described under <a href=\"{{service:odoo-integration}}\">Odoo integration</a>. The portal and the receipts belong to <a href=\"{{service:odoo-development}}\">Odoo development</a>.",
+   "ar": "ربط بوابات الدفع والأنظمة الأخرى موضح في <a href=\"{{service:odoo-integration}}\">تكامل أودو</a>. أما البوابة والإيصالات فضمن <a href=\"{{service:odoo-development}}\">تطوير أودو</a>."
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Can someone donate without creating an account?",
+    "ar": "هل يمكن التبرع دون إنشاء حساب؟"
+   },
+   "a": {
+    "en": "Yes. The standard donation form asks for name, email and country only. An account is needed for the history in the portal.",
+    "ar": "نعم. يطلب نموذج التبرع القياسي الاسم والبريد والدولة فقط. ويلزم الحساب لعرض سجل التبرعات في البوابة."
+   }
+  },
+  {
+   "q": {
+    "en": "Can a donor give every month?",
+    "ar": "هل يمكن للمتبرع التبرع شهريًا؟"
+   },
+   "a": {
+    "en": "A repeated payment depends on the payment provider, because the card must be stored safely on its side. This part is checked first and then built.",
+    "ar": "يعتمد الدفع المتكرر على مزود الدفع، لأن بيانات البطاقة يجب أن تُحفظ بأمان لديه. نتحقق من ذلك أولًا ثم نبنيه."
+   }
+  },
+  {
+   "q": {
+    "en": "Can we keep our present website and use Odoo behind it?",
+    "ar": "هل يمكن الإبقاء على موقعنا الحالي واستخدام أودو خلفه؟"
+   },
+   "a": {
+    "en": "Yes, if the website can send each donation to Odoo through an API. You then maintain two systems, so compare that cost with moving the pages to Odoo.",
+    "ar": "نعم، إذا كان الموقع يستطيع إرسال كل تبرع إلى أودو عبر API. لكنك ستدير نظامين معًا، فقارن هذه التكلفة بنقل الصفحات إلى أودو."
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- helpdesk_mgmt lets visitors who are not signed in write ticket stages.
+         Nothing on the site needs that: reading is enough. -->
+    <record id="helpdesk_mgmt.access_helpdesk_ticket_stage_public" model="ir.model.access">
+        <field name="perm_write" eval="False"/>
+    </record>
+</odoo>

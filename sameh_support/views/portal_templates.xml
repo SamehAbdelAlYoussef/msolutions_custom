@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Only a class to hang the colours on; OCA's markup stays as it is. -->
+    <template id="portal_my_tickets" inherit_id="helpdesk_mgmt.portal_my_tickets">
+        <xpath expr="//t[@t-call='helpdesk_mgmt.portal_ticket_list']" position="replace">
+            <div class="sp-portal">$0</div>
+        </xpath>
+    </template>
+    <template id="portal_ticket_page" inherit_id="helpdesk_mgmt.portal_helpdesk_ticket_page">
+        <!-- With an id on the call, Odoo 19 drops the values set inside it: the
+             ticket number, the close buttons and the contacts were missing. -->
+        <xpath expr="//t[@id='helpdesk_ticket_portal_sidebar']" position="attributes">
+            <attribute name="id"/>
+        </xpath>
+        <xpath expr="//div[hasclass('o_portal_helpdesk_sidebar')]" position="attributes">
+            <attribute name="class" add="sp-portal" separator=" "/>
+        </xpath>
+    </template>
+    <template id="portal_record_sidebar" inherit_id="portal.portal_record_sidebar">
+        <xpath expr="//div[@id='sidebar_content']/div[last()]/a" position="replace"><a href="/">Sameh</a></xpath>
+    </template>
+</odoo>

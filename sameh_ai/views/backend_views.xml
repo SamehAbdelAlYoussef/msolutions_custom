@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="chunk_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.chunk.list</field>
+        <field name="model">sameh.ai.chunk</field>
+        <field name="arch" type="xml">
+            <list create="0">
+                <header><button name="action_refresh" type="object" string="Refresh Now" display="always"/></header>
+                <field name="title"/><field name="url"/><field name="lang"/><field name="content"/>
+            </list>
+        </field>
+    </record>
+    <record id="chunk_action" model="ir.actions.act_window">
+        <field name="name">What the Assistant Reads</field>
+        <field name="res_model">sameh.ai.chunk</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="conversation_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.conversation.list</field>
+        <field name="model">sameh.ai.conversation</field>
+        <field name="arch" type="xml">
+            <list><field name="create_date" string="Date"/><field name="question"/><field name="lang"/><field name="lead_id"/></list>
+        </field>
+    </record>
+    <record id="conversation_view_form" model="ir.ui.view">
+        <field name="name">sameh.ai.conversation.form</field>
+        <field name="model">sameh.ai.conversation</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group><field name="create_date" string="Date"/><field name="lang"/><field name="lead_id"/></group>
+                    <field name="message_ids">
+                        <list><field name="role"/><field name="body"/><field name="status"/></list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="conversation_action" model="ir.actions.act_window">
+        <field name="name">Conversations</field>
+        <field name="res_model">sameh.ai.conversation</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="message_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.message.list</field>
+        <field name="model">sameh.ai.message</field>
+        <field name="arch" type="xml">
+            <list><field name="create_date" string="Date"/><field name="question"/><field name="body" string="Answer"/><field name="conversation_id"/></list>
+        </field>
+    </record>
+    <record id="message_action" model="ir.actions.act_window">
+        <field name="name">Unanswered Questions</field>
+        <field name="res_model">sameh.ai.message</field>
+        <field name="view_mode">list</field>
+        <field name="domain">[('status', '=', 'unknown')]</field>
+        <field name="help" type="html"><p>Questions of visitors that the website does not answer. Good subjects for new content.</p></field>
+    </record>
+
+    <record id="usage_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.usage.list</field>
+        <field name="model">sameh.ai.usage</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="create_date" string="Date"/><field name="purpose"/><field name="provider"/><field name="model"/><field name="state"/>
+                <field name="input_tokens" sum="Total"/><field name="output_tokens" sum="Total"/><field name="cost" sum="Total"/>
+            </list>
+        </field>
+    </record>
+    <record id="usage_action" model="ir.actions.act_window">
+        <field name="name">AI Usage</field>
+        <field name="res_model">sameh.ai.usage</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <record id="offer_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.offer.list</field>
+        <field name="model">sameh.ai.offer</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/><field name="name"/><field name="lang"/><field name="date_start"/>
+                <field name="date_end"/><field name="is_published" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="offer_view_form" model="ir.ui.view">
+        <field name="name">sameh.ai.offer.form</field>
+        <field name="model">sameh.ai.offer</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/><field name="text"/><field name="url"/><field name="lang"/>
+                        <field name="date_start"/><field name="date_end"/><field name="is_published"/>
+                        <field name="website_id" groups="website.group_multi_website"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="offer_action" model="ir.actions.act_window">
+        <field name="name">Offers</field>
+        <field name="res_model">sameh.ai.offer</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p>The assistant shows published offers between their dates. Without one it never speaks of an offer.</p></field>
+    </record>
+
+    <record id="model_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.model.list</field>
+        <field name="model">sameh.ai.model</field>
+        <field name="arch" type="xml">
+            <list editable="bottom" create="0" delete="0">
+                <field name="provider"/><field name="kind"/><field name="code"/>
+                <field name="price_input"/><field name="price_output"/><field name="price_image"/>
+            </list>
+        </field>
+    </record>
+    <record id="model_action" model="ir.actions.act_window">
+        <field name="name">Models and Prices</field>
+        <field name="res_model">sameh.ai.model</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html"><p>Prices are for the estimate behind the monthly limit. The invoice of the provider is the real figure.</p></field>
+    </record>
+
+    <record id="greeting_view_list" model="ir.ui.view">
+        <field name="name">sameh.ai.greeting.list</field>
+        <field name="model">sameh.ai.greeting</field>
+        <field name="arch" type="xml">
+            <list><field name="kind"/><field name="url_part"/><field name="text"/><field name="ask_label"/><field name="lead_label"/><field name="show_whatsapp"/></list>
+        </field>
+    </record>
+    <record id="greeting_view_form" model="ir.ui.view">
+        <field name="name">sameh.ai.greeting.form</field>
+        <field name="model">sameh.ai.greeting</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <group>
+                        <group><field name="kind"/><field name="url_part"/></group>
+                        <group><field name="show_whatsapp"/></group>
+                    </group>
+                    <group>
+                        <field name="text"/>
+                        <field name="short_text"/>
+                        <field name="ask_label"/><field name="ask_question"/><field name="lead_label"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="greeting_action" model="ir.actions.act_window">
+        <field name="name">Greetings</field>
+        <field name="res_model">sameh.ai.greeting</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html"><p>What the assistant says first on each kind of page. These lines cost nothing: no AI writes them.</p></field>
+    </record>
+
+    <record id="settings_action" model="ir.actions.act_window">
+        <field name="name">Settings</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="context">{'module': 'sameh_ai', 'bin_size': False}</field>
+    </record>
+
+    <menuitem id="menu_root" name="AI Studio" sequence="96" web_icon="sameh_ai,static/description/icon.png" groups="website.group_website_designer,sales_team.group_sale_manager"/>
+    <menuitem id="menu_suggestions" parent="menu_root" action="suggestion_action" sequence="3" groups="website.group_website_designer"/>
+    <menuitem id="menu_chat" name="Website Chat" parent="menu_root" sequence="4"/>
+    <menuitem id="menu_conversations" parent="menu_chat" action="conversation_action" sequence="1" groups="sales_team.group_sale_manager"/>
+    <menuitem id="menu_unanswered" parent="menu_chat" action="message_action" sequence="2" groups="sales_team.group_sale_manager"/>
+    <menuitem id="menu_greetings" parent="menu_chat" action="greeting_action" sequence="3" groups="website.group_website_designer"/>
+    <menuitem id="menu_offers" parent="menu_chat" action="offer_action" sequence="4" groups="website.group_website_designer"/>
+    <menuitem id="menu_chunks" parent="menu_chat" action="chunk_action" sequence="5" groups="website.group_website_designer"/>
+    <menuitem id="menu_configuration" name="Configuration" parent="menu_root" sequence="9" groups="base.group_system"/>
+    <menuitem id="menu_settings" parent="menu_configuration" action="settings_action" sequence="1"/>
+    <menuitem id="menu_models" parent="menu_configuration" action="model_action" sequence="2"/>
+    <menuitem id="menu_usage" parent="menu_configuration" action="usage_action" sequence="3"/>
+</odoo>

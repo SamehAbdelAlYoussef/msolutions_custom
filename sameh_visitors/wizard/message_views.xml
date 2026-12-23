@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="visitor_message_form" model="ir.ui.view">
+        <field name="name">sameh.visitor.message.visitor_message_form</field>
+        <field name="model">sameh.visitor.message</field>
+        <field name="arch" type="xml">
+            <form string="WhatsApp Message">
+                <field name="has_ai" invisible="1"/>
+                <field name="lead_id" invisible="1"/>
+                <group>
+                    <group><field name="person"/><field name="phone" class="o_force_ltr"/><field name="service_id" options="{'no_create': True, 'no_open': True}"/></group>
+                    <group><field name="lang" required="1"/><field name="template_id" options="{'no_create': True, 'no_open': True}"/></group>
+                </group>
+                <field name="body" nolabel="1"/>
+                <group>
+                    <group><field name="next_days"/></group>
+                    <group><field name="next_summary" invisible="next_days == 0"/></group>
+                </group>
+                <p class="text-muted mb-0">WhatsApp opens with this text. You press Send there. The text is noted on the lead.</p>
+                <footer>
+                    <button name="action_open" type="object" string="Open WhatsApp" class="btn-primary"/>
+                    <button name="action_reword" type="object" string="Reword with AI" invisible="not has_ai"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

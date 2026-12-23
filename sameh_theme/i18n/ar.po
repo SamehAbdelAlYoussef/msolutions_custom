@@ -1,0 +1,486 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Odoo support"
+msgstr "دعم أودو الفني"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Something is broken, slow or wrong. I find the cause and fix it."
+msgstr "عطل أو بطء أو أرقام غير صحيحة. أصل إلى السبب وأصلحه."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Start this service"
+msgstr "ابدأ هذه الخدمة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Odoo implementation"
+msgstr "تنفيذ أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Sales, purchase, inventory, accounting and CRM set up around how you work, and your team trained on it."
+msgstr "المبيعات والمشتريات والمخزون والمحاسبة وإدارة العملاء مضبوطة على طريقة عملك، مع تدريب فريقك."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Custom modules"
+msgstr "موديولات مخصصة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "The part standard Odoo does not cover, built so upgrades stay possible."
+msgstr "الجزء الذي لا يغطيه أودو القياسي، مبني بحيث تبقى الترقية ممكنة."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "ZATCA and ETA e-invoicing"
+msgstr "الفاتورة الإلكترونية في السعودية ومصر"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Invoices sent to the authority straight from Odoo."
+msgstr "فواتير تُرسل إلى الهيئة مباشرة من أودو."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Version upgrades"
+msgstr "ترقية إصدار أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Your data and custom modules on a newer Odoo, tested on a copy first."
+msgstr "بياناتك وموديولاتك على إصدار أحدث، بعد اختبارها على نسخة."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Speed and servers"
+msgstr "الأداء والسيرفرات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Slow screens traced and fixed. Hosting on Docker and Nginx."
+msgstr "معالجة بطء الشاشات، واستضافة عبر Docker وNginx."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "ERP consulting"
+msgstr "استشارات ERP"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo websites and stores"
+msgstr "مواقع ومتاجر أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Integrations"
+msgstr "ربط أودو بالأنظمة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "AI in Odoo"
+msgstr "الذكاء الاصطناعي في أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Apps and custom software"
+msgstr "تطبيقات وبرمجيات مخصصة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "See all services"
+msgstr "شاهد كل الخدمات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Saudi Arabia"
+msgstr "السعودية"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "More than 5 projects with Noptechs, an Odoo Gold Partner. ZATCA, Muqeem and Yaqeen connected to Odoo."
+msgstr "أكثر من 5 مشاريع مع Noptechs، الشريك الذهبي لأودو. ربط فاتورة ومقيم ويقين بأودو."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Egypt"
+msgstr "مصر"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Manager Solutions, a platform that gives each customer a separate Odoo. ETA e-invoice and e-receipt."
+msgstr "منصة Manager Solutions التي تمنح كل عميل نظام أودو منفصلًا. الفاتورة والإيصال الإلكتروني."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Iraq"
+msgstr "العراق"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Supplies Pack: moved from Odoo 17 to Odoo 19, and the work continues."
+msgstr "Supplies Pack: نُقل من أودو 17 إلى أودو 19، والعمل مستمر."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Qatar"
+msgstr "قطر"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Taqat Prop: property search on the website feeds the CRM."
+msgstr "Taqat Prop: البحث عن العقار في الموقع يصل إلى إدارة العملاء."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "United Arab Emirates"
+msgstr "الإمارات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "An HR mobile app, and a clinic platform for Al Dalil Medical Center in Sharjah."
+msgstr "تطبيق موارد بشرية للجوال، ومنصة لمركز الدليل الطبي في الشارقة."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Jordan"
+msgstr "الأردن"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo work for clients in Jordan."
+msgstr "أعمال أودو لعملاء في الأردن."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Syria"
+msgstr "سوريا"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo work for clients in Syria."
+msgstr "أعمال أودو لعملاء في سوريا."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Georgia"
+msgstr "جورجيا"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Silkway Tourism: CRM, sales, website, server and training."
+msgstr "Silkway Tourism: إدارة العملاء والمبيعات والموقع والسيرفر والتدريب."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Printing and packaging factory"
+msgstr "مصنع طباعة وتغليف"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "From sales to quality on one system, with 7 custom modules."
+msgstr "من المبيعات حتى الجودة على نظام واحد، مع 7 موديولات مخصصة."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Donation platform for NGOs"
+msgstr "منصة تبرعات للجمعيات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "A donor portal and automatic receipts, in two languages."
+msgstr "بوابة للمتبرعين وإيصالات تلقائية، بلغتين."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo as a service"
+msgstr "أودو كخدمة سحابية"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "A separate Odoo for every customer, built end to end."
+msgstr "نظام أودو منفصل لكل عميل، نفّذته بالكامل."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Real estate in Qatar"
+msgstr "عقارات في قطر"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Property requests reach the CRM without retyping."
+msgstr "طلبات العقار تصل إلى إدارة العملاء دون إعادة إدخال."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Travel company in Georgia"
+msgstr "شركة سياحة في جورجيا"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "CRM, sales, website, server and training."
+msgstr "إدارة العملاء والمبيعات والموقع والسيرفر والتدريب."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo is slow"
+msgstr "أودو بطيء"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Internal Server Error"
+msgstr "ظهور رسالة Internal Server Error"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Emails are not going out"
+msgstr "الرسائل لا تُرسل من أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Access rights error"
+msgstr "خطأ في صلاحيات المستخدم"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Stock value does not match accounting"
+msgstr "قيمة المخزون لا تطابق المحاسبة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "A short call"
+msgstr "مكالمة قصيرة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "You show me how you work and what is in the way."
+msgstr "تعرض لي طريقة عملك وما الذي يعطلك."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "A written plan"
+msgstr "خطة مكتوبة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Scope, stages, time and price before anything starts."
+msgstr "النطاق والمراحل والمدة والسعر قبل أي تنفيذ."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "A test system"
+msgstr "نظام تجريبي"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "You try each stage before it touches your real data."
+msgstr "تجرّب كل مرحلة قبل أن تصل إلى بياناتك الفعلية."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Go-live and after"
+msgstr "التشغيل وما بعده"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Recorded training, a user guide and follow-up."
+msgstr "تدريب مسجّل ودليل استخدام ومتابعة."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Sales"
+msgstr "المبيعات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Purchase"
+msgstr "المشتريات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Inventory"
+msgstr "المخزون"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Accounting"
+msgstr "المحاسبة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "CRM"
+msgstr "إدارة العملاء"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Manufacturing"
+msgstr "التصنيع"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Employees"
+msgstr "الموظفون"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Point of Sale"
+msgstr "نقاط البيع"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Website"
+msgstr "الموقع الإلكتروني"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Project"
+msgstr "المشاريع"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Odoo implementation, development and support"
+msgstr "تنفيذ وتطوير ودعم أنظمة أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Your sales, stock, invoices and customers in one system, with one person who answers for it before and after go-live."
+msgstr "مبيعاتك ومخزونك وفواتيرك وعملاؤك في نظام واحد، ومعك شخص واحد مسؤول عنه قبل التشغيل وبعده."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Message me on WhatsApp"
+msgstr "راسلني على واتساب"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "See the services"
+msgstr "شاهد الخدمات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Choose the service you need"
+msgstr "اختر الخدمة التي تحتاجها"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Clients in eight countries"
+msgstr "عملاء في ثماني دول"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Is something wrong in your Odoo right now?"
+msgstr "هل لديك مشكلة في أودو الآن؟"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "How we work together"
+msgstr "كيف نعمل معًا"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Tell me what you need from Odoo"
+msgstr "أخبرني بما تحتاجه من أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.home
+msgid "Write to me"
+msgstr "اكتب لي"
+
+#. module: sameh_theme
+#: model:ir.ui.view,website_meta_title:sameh_theme.home
+msgid "Odoo implementation, development and support | Sameh Abdelaal"
+msgstr "تنفيذ وتطوير ودعم أودو | سامح عبدالعال"
+
+#. module: sameh_theme
+#: model:ir.ui.view,website_meta_description:sameh_theme.home
+msgid "Odoo developer for companies in Saudi Arabia, Egypt, Iraq, Qatar and the UAE: implementation, custom modules, ZATCA and ETA, upgrades and support."
+msgstr "مطوّر أودو لشركات السعودية ومصر والعراق وقطر والإمارات: تنفيذ، موديولات مخصصة، ربط فاتورة والضرائب المصرية، تكاملات ودعم فني."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Services"
+msgstr "الخدمات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Custom development"
+msgstr "تطوير وتخصيص أودو"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "E-invoicing"
+msgstr "الفاتورة الإلكترونية"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "All services"
+msgstr "كل الخدمات"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Site"
+msgstr "الموقع"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Work"
+msgstr "الأعمال"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Blog"
+msgstr "المدونة"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "About"
+msgstr "من أنا"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Contact"
+msgstr "تواصل"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+msgid "Odoo developer in Cairo, working with companies across the Middle East."
+msgstr "مطوّر أودو من القاهرة، أعمل مع شركات في الشرق الأوسط."
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer_flash
+msgid "Sameh Abdelaal"
+msgstr "سامح عبدالعال"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.brand_promotion
+msgid "Powered by"
+msgstr "تنفيذ"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.brand_promotion
+msgid "Sameh"
+msgstr "سامح"
+
+#. module: sameh_theme
+#: model_terms:ir.ui.view,arch_db:sameh_theme.footer_name
+msgid "<span class=\"o_footer_copyright_name me-2 small\">Copyright © Sameh Abdelaal</span>"
+msgstr "<span class=\"o_footer_copyright_name me-2 small\">جميع الحقوق محفوظة © سامح عبدالعال</span>"
+

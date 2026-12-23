@@ -1,0 +1,279 @@
+{
+  "key": "dev-api-integration",
+  "pillar": "dev-guide",
+  "name": {
+    "en": "Odoo API integration guide: JSON-2 in Odoo 19",
+    "ar": "شرح واجهة API في أودو: استخدام JSON-2 في الإصدار 19"
+  },
+  "subtitle": {
+    "en": "API keys, a tested Python client, webhooks, and the rules that prevent duplicate orders",
+    "ar": "مفاتيح API، وكود Python مختبَر، وWebhook، والقواعد التي تمنع تكرار الطلبات"
+  },
+  "teaser": {
+    "en": "Odoo 19 has a new external API, and the old XML-RPC is on its way out. Here is how to connect safely, with a client you can copy.",
+    "ar": "في أودو 19 واجهة خارجية جديدة، بينما تقترب XML-RPC القديمة من نهايتها. إليك طريقة الربط الآمنة مع كود جاهز للنسخ."
+  },
+  "tags": [
+    {
+      "en": "Odoo development",
+      "ar": "تطوير أودو"
+    },
+    {
+      "en": "Integration",
+      "ar": "الربط والتكامل"
+    },
+    {
+      "en": "API",
+      "ar": "واجهة API"
+    }
+  ],
+  "meta_title": {
+    "en": "Odoo API Integration Guide: JSON-2 in Odoo 19",
+    "ar": "شرح واجهة API في أودو 19: دليل JSON-2 العملي"
+  },
+  "meta_description": {
+    "en": "Connect an app to Odoo 19 with the JSON-2 API: keys and expiry, a tested Python example, XML-RPC removal dates, webhooks and avoiding duplicates.",
+    "ar": "اربط تطبيقك مع أودو 19 عبر JSON-2: المفاتيح ومدتها، مثال Python مختبَر، موعد إزالة XML-RPC، استخدام Webhook، وتجنب التكرار."
+  },
+  "primary_keyword": {
+    "en": "Odoo API integration guide",
+    "ar": "شرح واجهة API في أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo external API",
+      "Odoo JSON-2 API",
+      "Odoo webhook"
+    ],
+    "ar": [
+      "واجهة أودو البرمجية",
+      "ربط تطبيق مع أودو عبر API"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-integration",
+    "custom-software"
+  ],
+  "related_posts": [
+    "dev-guide",
+    "dev-custom-module",
+    "erp-upgrade-18-to-19"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "In Odoo 19, connect external systems with the JSON-2 API. You send a <code>POST</code> request to <code>/json/2/&lt;model&gt;/&lt;method&gt;</code> with an API key in the header, and you get plain JSON back. Do not start new work on XML-RPC or JSON-RPC: both still answer, but they are deprecated.",
+      "ar": "في أودو 19، اربط الأنظمة الخارجية من خلال واجهة JSON-2. ترسل طلب <code>POST</code> إلى <code>/json/2/&lt;model&gt;/&lt;method&gt;</code> مع مفتاح API في الترويسة، فتعود إليك البيانات بصيغة JSON بسيطة. ولا تبدأ عملًا جديدًا على XML-RPC أو JSON-RPC، فهما تعملان لكنهما في طريقهما إلى الإلغاء."
+    },
+    {
+      "tag": "p",
+      "en": "This guide is for developers, and for managers who want to know what to ask before paying for a connection. It is part of the <a href=\"{{post:dev-guide}}\">Odoo development guide</a>.",
+      "ar": "هذا الشرح للمطورين، وللمديرين الذين يريدون معرفة ما يسألون عنه قبل دفع تكلفة الربط. وهو جزء من <a href=\"{{post:dev-guide}}\">دليل تطوير أودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Which API for which version?",
+      "ar": "أي واجهة لأي إصدار؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Odoo 18 and earlier:</strong> XML-RPC or JSON-RPC. JSON-2 does not exist there.",
+      "ar": "<strong>أودو 18 وما قبله:</strong> XML-RPC أو JSON-RPC، فواجهة JSON-2 غير موجودة هناك."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Odoo 19:</strong> JSON-2. The old endpoints work, and each call writes a deprecation notice in the server log.",
+      "ar": "<strong>أودو 19:</strong> JSON-2. المسارات القديمة تعمل، ويكتب كل طلب تنبيهًا في سجل السيرفر."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Removal:</strong> the Odoo 19 source and <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\">documentation</a> schedule it for Odoo 22, planned for autumn 2028, and earlier on Odoo Online. The date has moved once already, so check it when you plan.",
+      "ar": "<strong>الإزالة:</strong> يحددها الكود المصدري لأودو 19 و<a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\">الوثائق</a> في أودو 22 المتوقع في خريف 2028، وقبل ذلك على Odoo Online. وقد تغيّر هذا الموعد مرة من قبل، فتحقق منه عند التخطيط."
+    },
+    {
+      "tag": "note",
+      "en": "On Odoo's paid plans, the external API is available only with the Custom plan. Check your plan before you budget for an integration. A Community server that you host yourself has no such plan.",
+      "ar": "في باقات أودو المدفوعة، لا تتوفر الواجهة الخارجية إلا مع باقة Custom. راجع باقتك قبل أن ترصد ميزانية للربط. أما سيرفر Community الذي تستضيفه بنفسك فلا يخضع لهذه الباقات."
+    },
+    {
+      "tag": "h2",
+      "en": "Create a user and a key",
+      "ar": "إنشاء مستخدم ومفتاح"
+    },
+    {
+      "tag": "oli",
+      "en": "Create a separate user for the integration, with only the rights it needs. Everything it creates will carry that name, which makes problems easy to trace.",
+      "ar": "أنشئ مستخدمًا مستقلًا للربط بالصلاحيات التي يحتاجها فقط. كل ما ينشئه سيحمل اسمه، فيسهل تتبع المشكلات."
+    },
+    {
+      "tag": "oli",
+      "en": "Sign in as that user, open its preferences, and add an API key on the <strong>Security</strong> tab.",
+      "ar": "سجّل الدخول بهذا المستخدم، وافتح تفضيلاته، وأضف مفتاح API من تبويب <strong>Security</strong>."
+    },
+    {
+      "tag": "oli",
+      "en": "Copy the key at once, because Odoo shows it only one time. Keep it in an environment variable or a secret store, never in the code.",
+      "ar": "انسخ المفتاح فورًا لأن أودو يعرضه مرة واحدة. واحفظه في متغير بيئة أو مخزن أسرار، وليس في الكود أبدًا."
+    },
+    {
+      "tag": "p",
+      "en": "Keys expire. For a normal internal user the default limit in Odoo 19 is 90 days. Administrators can create longer ones, but an integration should not run as administrator. So put the renewal date in a calendar and give the task an owner. An expired key is a common reason for an integration that stops without any code change.",
+      "ar": "للمفاتيح تاريخ انتهاء. الحد الافتراضي للمستخدم الداخلي العادي في أودو 19 هو 90 يومًا. ويستطيع مدير النظام إنشاء مفاتيح أطول، لكن الربط لا ينبغي أن يعمل بحساب مدير النظام. لذلك سجّل موعد التجديد في التقويم وكلّف به شخصًا محددًا. والمفتاح المنتهي سبب شائع لتوقف الربط دون أي تغيير في الكود."
+    },
+    {
+      "tag": "h2",
+      "en": "A small Python client",
+      "ar": "كود Python صغير للاتصال"
+    },
+    {
+      "tag": "code",
+      "en": "import os\n\nimport requests\n\nBASE_URL = os.environ[\"ODOO_URL\"].rstrip(\"/\")\nsession = requests.Session()\nsession.headers.update({\n    \"Authorization\": f\"bearer {os.environ['ODOO_API_KEY']}\",\n    \"X-Odoo-Database\": os.environ[\"ODOO_DB\"],\n})\n\n\ndef call(model, method, **params):\n    response = session.post(\n        f\"{BASE_URL}/json/2/{model}/{method}\", json=params, timeout=30\n    )\n    if not response.ok:\n        error = response.json()\n        raise RuntimeError(f\"{response.status_code}: {error['message']}\")\n    return response.json()\n\n\n# Read\ncustomers = call(\n    \"res.partner\", \"search_read\",\n    domain=[[\"is_company\", \"=\", True]],\n    fields=[\"name\", \"email\"],\n    limit=5,\n)\n\n# Create: vals_list is a list, the answer is a list of ids\npartner_ids = call(\"res.partner\", \"create\", vals_list=[{\"name\": \"Test Co\"}])\n\n# Update: ids selects the records\ncall(\"res.partner\", \"write\", ids=partner_ids, vals={\"ref\": \"SHOP-1001\"})"
+    },
+    {
+      "tag": "p",
+      "en": "I ran this code against an Odoo 19 Community server. Four points explain most first-day errors:",
+      "ar": "شغّلت هذا الكود على سيرفر أودو 19 Community. وهناك أربع نقاط تفسر معظم أخطاء اليوم الأول:"
+    },
+    {
+      "tag": "li",
+      "en": "Parameters are named and must match the method in the Python source: <code>vals_list</code> for create, <code>vals</code> for write.",
+      "ar": "المعاملات تُرسل بأسمائها، ويجب أن تطابق الدالة في كود Python: ‏<code>vals_list</code> للإنشاء و<code>vals</code> للتعديل."
+    },
+    {
+      "tag": "li",
+      "en": "<code>ids</code> selects the records. Methods such as <code>search_read</code> and <code>create</code> refuse it.",
+      "ar": "تحدد <code>ids</code> السجلات المطلوبة، بينما ترفضها دوال مثل <code>search_read</code> و<code>create</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<code>X-Odoo-Database</code> is needed when the server holds more than one database.",
+      "ar": "ترويسة <code>X-Odoo-Database</code> مطلوبة عندما يحتوي السيرفر على أكثر من قاعدة بيانات."
+    },
+    {
+      "tag": "li",
+      "en": "Errors use real HTTP status codes, with a JSON body holding the message. A wrong key returns 401 and an unknown model or method returns 404.",
+      "ar": "تعود الأخطاء برموز HTTP حقيقية مع محتوى JSON يحمل الرسالة. المفتاح الخاطئ يعيد 401، والنموذج أو الدالة غير الموجودة تعيد 404."
+    },
+    {
+      "tag": "p",
+      "en": "Each Odoo 19 server can also describe itself: the <code>/doc</code> page lists its models, fields and methods, including those from your custom modules. It opens only for users who have been given access to the API documentation.",
+      "ar": "ويستطيع كل سيرفر أودو 19 أن يصف نفسه: تعرض صفحة <code>/doc</code> النماذج والحقول والدوال، ومنها ما يخص موديولاتك المخصصة. ولا تُفتح إلا للمستخدمين الذين مُنحوا صلاحية وثائق API."
+    },
+    {
+      "tag": "h2",
+      "en": "Each request stands alone",
+      "ar": "كل طلب مستقل بذاته"
+    },
+    {
+      "tag": "p",
+      "en": "Every JSON-2 call runs in its own database transaction. If you create an order in one call and confirm it in a second, and the second fails, the order stays as a draft. For steps that must succeed or fail together, write one method in a small Odoo module and call only that. Our <a href=\"{{post:dev-custom-module}}\">custom module example</a> shows how to build one.",
+      "ar": "يعمل كل طلب JSON-2 داخل معاملة مستقلة في قاعدة البيانات. إذا أنشأت أمر بيع في طلب وأكدته في طلب ثانٍ وفشل الثاني، فسيبقى الأمر مسودة. وللخطوات التي يجب أن تنجح معًا أو تفشل معًا، اكتب دالة واحدة في موديول أودو صغير واستدعها وحدها. ويوضح <a href=\"{{post:dev-custom-module}}\">مثال الموديول المخصص</a> طريقة بنائه."
+    },
+    {
+      "tag": "h2",
+      "en": "Webhooks: let the other system call Odoo",
+      "ar": "Webhook: دع النظام الآخر يتصل بأودو"
+    },
+    {
+      "tag": "p",
+      "en": "Asking \"anything new?\" every minute wastes requests. Odoo's automation rules have an <strong>On webhook</strong> trigger that gives you a URL. The other system calls it when something happens, and the rule finds or updates a record. This is in Community, through the <code>base_automation</code> module.",
+      "ar": "سؤال النظام كل دقيقة عن الجديد يهدر الطلبات. تتضمن قواعد الأتمتة في أودو مشغّلًا باسم <strong>On webhook</strong> يعطيك رابطًا، فيستدعيه النظام الآخر عند وقوع حدث، وتجد القاعدة السجل المطلوب أو تحدّثه. وهذا متاح في Community من خلال موديول <code>base_automation</code>."
+    },
+    {
+      "tag": "p",
+      "en": "The secret is only in the URL, so anyone who has it can call it. For payments and orders, use a custom controller that checks the sender's signature.",
+      "ar": "السر هنا موجود في الرابط فقط، فأي شخص يملكه يستطيع استدعاءه. وللمدفوعات والطلبات، استخدم Controller مخصصًا يتحقق من توقيع المرسل."
+    },
+    {
+      "tag": "h2",
+      "en": "Rules that keep the data clean",
+      "ar": "قواعد تحافظ على سلامة البيانات"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Store the external ID</strong> on the Odoo record, and search for it before you create. Networks time out and requests are repeated. This is what prevents a double order.",
+      "ar": "<strong>احفظ المعرّف الخارجي</strong> في سجل أودو، وابحث عنه قبل الإنشاء. فالشبكات تنقطع والطلبات تتكرر، وهذا ما يمنع ازدواج الطلب."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Name one owner for each field.</strong> If both systems can change the price, they will undo each other's changes.",
+      "ar": "<strong>حدّد مالكًا واحدًا لكل حقل.</strong> إذا كان النظامان يغيّران السعر، فسيلغي كل منهما تعديل الآخر."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Send in batches.</strong> <code>create</code> accepts a list, so one hundred records can be a single request.",
+      "ar": "<strong>أرسل على دفعات.</strong> تقبل <code>create</code> قائمة، فيمكن إرسال مئة سجل في طلب واحد."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Read only what you use.</strong> Always give <code>fields</code> and a <code>limit</code>.",
+      "ar": "<strong>اقرأ ما تستخدمه فقط.</strong> حدّد دائمًا <code>fields</code> و<code>limit</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Keep the failures.</strong> Save what was sent, the answer and a way to send it again, where a person will see it.",
+      "ar": "<strong>احتفظ بحالات الفشل.</strong> سجّل ما أُرسل والرد عليه وطريقة لإعادة إرساله، في مكان يراه شخص مسؤول."
+    },
+    {
+      "tag": "h2",
+      "en": "Moving an old XML-RPC integration",
+      "ar": "نقل ربط قديم يعمل بـ XML-RPC"
+    },
+    {
+      "tag": "oli",
+      "en": "Search the server log for the deprecation notice to find out which clients still use the old endpoints.",
+      "ar": "ابحث في سجل السيرفر عن تنبيه الإلغاء لتعرف الأنظمة التي ما زالت تستخدم المسارات القديمة."
+    },
+    {
+      "tag": "oli",
+      "en": "Replace the login step and the numeric user ID with a key in the header.",
+      "ar": "استبدل بخطوة تسجيل الدخول ورقم المستخدم مفتاحًا في الترويسة."
+    },
+    {
+      "tag": "oli",
+      "en": "Turn positional arguments into named ones.",
+      "ar": "حوّل المعاملات المرتبة إلى معاملات بأسمائها."
+    },
+    {
+      "tag": "oli",
+      "en": "Run both versions against a test database and compare the results.",
+      "ar": "شغّل النسختين على قاعدة اختبار وقارن النتائج."
+    },
+    {
+      "tag": "p",
+      "en": "Do this together with your version change where possible: <a href=\"{{post:erp-upgrade-18-to-19}}\">the 18 to 19 upgrade checklist</a> covers the fields that were renamed.",
+      "ar": "نفّذ ذلك مع تغيير الإصدار إن أمكن، وتوضح <a href=\"{{post:erp-upgrade-18-to-19}}\">قائمة فحص الترقية من 18 إلى 19</a> الحقول التي تغيرت أسماؤها."
+    },
+    {
+      "tag": "h2",
+      "en": "Questions to ask before you pay for an integration",
+      "ar": "أسئلة تطرحها قبل دفع تكلفة الربط"
+    },
+    {
+      "tag": "li",
+      "en": "Which system is the reference for products, prices, stock and customers?",
+      "ar": "أي نظام هو المرجع للمنتجات والأسعار والمخزون والعملاء؟"
+    },
+    {
+      "tag": "li",
+      "en": "What happens to an order if Odoo is offline for an hour?",
+      "ar": "ماذا يحدث للطلب إذا توقف أودو ساعة؟"
+    },
+    {
+      "tag": "li",
+      "en": "Who is told when something fails, and how can they send it again?",
+      "ar": "من يُبلَّغ عند حدوث خلل، وكيف يعيد الإرسال؟"
+    },
+    {
+      "tag": "li",
+      "en": "Is there already a maintained connector for this platform?",
+      "ar": "هل توجد بالفعل أداة ربط تحظى بصيانة مستمرة لهذه المنصة؟"
+    },
+    {
+      "tag": "p",
+      "en": "I have connected Odoo with online stores, payment gateways and a mobile app. See the <a href=\"{{service:odoo-integration}}\">Odoo integration service</a>, or <a href=\"{{page:contact}}\">send me a message</a> with the names of the two systems.",
+      "ar": "ربطت أودو مع متاجر إلكترونية وبوابات دفع وتطبيق جوال. راجع <a href=\"{{service:odoo-integration}}\">خدمة ربط أودو</a>، أو <a href=\"{{page:contact}}\">أرسل لي رسالة</a> واذكر اسمي النظامين."
+    }
+  ]
+}

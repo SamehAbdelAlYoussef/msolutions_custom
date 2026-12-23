@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Heading of every page. Needs: record -->
+    <template id="page_hero" name="Page Heading">
+        <header class="ss-hero py-5">
+            <div class="container">
+                <t t-call="sameh_seo.breadcrumbs"/>
+                <h1 t-if="record.h1" class="ss-hero-title" t-field="record.h1"/>
+                <h1 t-else="" class="ss-hero-title" t-field="record.name"/>
+                <p t-if="record.summary" class="ss-hero-summary lead" t-field="record.summary"/>
+                <t t-out="0"/>
+            </div>
+        </header>
+    </template>
+
+    <template id="services_index" name="Services">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-services-index">
+                <t t-if="page_record" t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <header t-else="" class="ss-hero py-5"><div class="container"><t t-call="sameh_seo.breadcrumbs"/><h1 class="ss-hero-title">Services</h1></div></header>
+                <section class="ss-section ss-section-list pb-5" aria-labelledby="ss-list">
+                    <div class="container">
+                        <h2 id="ss-list" class="visually-hidden">All services</h2>
+                        <div class="ss-grid row g-4">
+                            <div t-foreach="records" t-as="service" class="col-md-6 col-lg-4"><t t-call="sameh_seo.service_card"/></div>
+                        </div>
+                        <div t-if="pager['page_count'] &gt; 1" class="ss-pager d-flex justify-content-center mt-5"><t t-call="website.pager"/></div>
+                    </div>
+                </section>
+                <section t-if="page_record.body and pager['page']['num'] == 1" class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="page_record.body"/></div>
+                </section>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="work_index" name="Work">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-work-index">
+                <t t-if="page_record" t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <header t-else="" class="ss-hero py-5"><div class="container"><t t-call="sameh_seo.breadcrumbs"/><h1 class="ss-hero-title">Work</h1></div></header>
+                <section class="ss-section ss-section-list pb-5" aria-labelledby="ss-list">
+                    <div class="container">
+                        <h2 id="ss-list" class="visually-hidden">All projects</h2>
+                        <div class="ss-grid row g-4">
+                            <div t-foreach="records" t-as="work" class="col-md-6"><t t-call="sameh_seo.work_card"/></div>
+                        </div>
+                        <div t-if="pager['page_count'] &gt; 1" class="ss-pager d-flex justify-content-center mt-5"><t t-call="website.pager"/></div>
+                    </div>
+                </section>
+                <section t-if="page_record.body and pager['page']['num'] == 1" class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="page_record.body"/></div>
+                </section>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="service_page" name="Service Page">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-service" t-att-data-ss-icon="service.icon">
+                <t t-call="sameh_seo.page_hero">
+                    <t t-set="record" t-value="service"/>
+                    <div class="ss-hero-actions d-flex flex-wrap gap-2 mt-4">
+                        <t t-set="hero_wa" t-value="website.sudo()._ss_whatsapp_url(service.name)"/>
+                        <a class="ss-btn-contact btn btn-primary" t-attf-href="#ss-contact">Ask about this service</a>
+                        <a t-if="hero_wa" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="hero_wa" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                    </div>
+                </t>
+                <div t-if="service.image_1920" class="ss-cover container pb-5">
+                    <img class="img-fluid w-100" t-att-src="website.image_url(service, 'image_1024')" t-att-srcset="service._ss_srcset(512, 1024, 1920)" sizes="(max-width: 991px) 92vw, 46vw" t-att-alt="service.image_alt or service.name" loading="eager" fetchpriority="high"/>
+                </div>
+                <article class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="service.body"/></div>
+                </article>
+                <t t-call="sameh_seo.faq_section"><t t-set="faqs" t-value="service.faq_ids"/></t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'work'"/><t t-set="section_title">Related work</t>
+                    <t t-set="cards" t-value="case_studies"/><t t-set="card_name" t-value="'work'"/>
+                </t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'articles'"/><t t-set="section_title">Useful articles</t>
+                    <t t-set="cards" t-value="posts"/><t t-set="card_name" t-value="'post'"/>
+                </t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'services'"/><t t-set="section_title">Related services</t>
+                    <t t-set="cards" t-value="related_services"/><t t-set="card_name" t-value="'service'"/>
+                </t>
+                <t t-call="sameh_seo.country_links"/>
+                <t t-call="sameh_seo.service_form"><t t-set="form_record" t-value="service"/></t>
+            </div>
+        </t>
+    </template>
+
+    <template id="work_page" name="Case Study Page">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-work">
+                <t t-call="sameh_seo.page_hero">
+                    <t t-set="record" t-value="work"/>
+                    <dl class="ss-facts row mt-4 mb-0">
+                        <div t-if="work.client_sector" class="ss-fact col-6 col-md-3"><dt>Sector</dt><dd><span t-field="work.client_sector"/></dd></div>
+                        <div t-if="work.country" class="ss-fact col-6 col-md-3"><dt>Country</dt><dd><span t-field="work.country"/></dd></div>
+                        <div t-if="work.odoo_version" class="ss-fact col-6 col-md-3"><dt>Odoo version</dt><dd><span t-field="work.odoo_version"/></dd></div>
+                        <div t-if="work.url" class="ss-fact col-6 col-md-3"><dt>Website</dt><dd><a t-att-href="work.url" target="_blank" rel="noopener" dir="ltr" t-out="work.url.split('://')[-1].strip('/')"/></dd></div>
+                    </dl>
+                </t>
+                <div t-if="work.image_1920" class="ss-cover container pb-5">
+                    <img class="img-fluid w-100" t-att-src="website.image_url(work, 'image_1024')" t-att-srcset="work._ss_srcset(512, 1024, 1920)" sizes="(max-width: 991px) 92vw, 46vw" t-att-alt="work.image_alt or work.name" loading="eager" fetchpriority="high"/>
+                </div>
+                <article class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="work.body"/></div>
+                </article>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'services'"/><t t-set="section_title">Services in this project</t>
+                    <t t-set="cards" t-value="related_services"/><t t-set="card_name" t-value="'service'"/>
+                </t>
+                <t t-call="sameh_seo.country_links"/>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="about_page" name="About">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-about">
+                <t t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <article class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="page_record.body"/></div>
+                </article>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="faq_section" name="Questions">
+            <section t-if="faqs" class="ss-section ss-faq py-5" aria-labelledby="ss-faq-title">
+                <div class="container">
+                    <h2 id="ss-faq-title" class="ss-section-title">Common questions</h2>
+                    <details t-foreach="faqs" t-as="faq" class="ss-faq-item border-bottom py-3" t-att-open="faq_first or editable or None">
+                        <summary class="ss-faq-question fw-bold"><span t-field="faq.name"/></summary>
+                        <div class="ss-faq-answer pt-2" t-field="faq.answer"/>
+                    </details>
+                </div>
+            </section>
+    </template>
+
+    <template id="country_links" name="Country Links">
+        <section t-if="countries" class="ss-section ss-section-countries py-5" aria-labelledby="ss-countries">
+            <div class="container">
+                <h2 id="ss-countries" class="ss-section-title">Countries</h2>
+                <ul class="ss-country-list list-unstyled d-flex flex-wrap gap-3 mb-0">
+                    <li t-foreach="countries" t-as="country_page" class="ss-country-item">
+                        <a class="ss-country-link d-inline-flex align-items-center gap-2" t-att-href="country_page.website_url">
+                            <img t-if="country_page.flag_url" class="ss-flag" t-att-src="country_page.flag_url" alt="" width="24" loading="lazy"/>
+                            <span t-out="country_page.name"/>
+                        </a>
+                    </li>
+                    <li class="ss-country-item"><a class="ss-country-link d-inline-flex align-items-center gap-2" href="/countries">All countries</a></li>
+                </ul>
+            </div>
+        </section>
+    </template>
+
+    <template id="countries_index" name="Countries">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-countries-index">
+                <t t-if="page_record" t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <header t-else="" class="ss-hero py-5"><div class="container"><t t-call="sameh_seo.breadcrumbs"/><h1 class="ss-hero-title">Countries</h1></div></header>
+                <section class="ss-section ss-section-list pb-5" aria-labelledby="ss-list">
+                    <div class="container">
+                        <h2 id="ss-list" class="visually-hidden">All countries</h2>
+                        <div class="ss-grid row g-4">
+                            <div t-foreach="records" t-as="country_page" class="col-md-6 col-lg-4"><t t-call="sameh_seo.country_card"/></div>
+                        </div>
+                        <div t-if="pager['page_count'] &gt; 1" class="ss-pager d-flex justify-content-center mt-5"><t t-call="website.pager"/></div>
+                    </div>
+                </section>
+                <section t-if="page_record.body and pager['page']['num'] == 1" class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="page_record.body"/></div>
+                </section>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="country_page" name="Country Page">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-country">
+                <t t-call="sameh_seo.page_hero">
+                    <t t-set="record" t-value="country_page"/>
+                    <div class="ss-hero-actions d-flex flex-wrap align-items-center gap-2 mt-4">
+                        <img t-if="country_page.flag_url" class="ss-flag ss-flag-hero me-2" t-att-src="country_page.flag_url" t-att-alt="country_page.sudo().country_id.name" width="48"/>
+                        <t t-set="hero_wa" t-value="website.sudo()._ss_whatsapp_url(country_page.name)"/>
+                        <a class="ss-btn-contact btn btn-primary" t-attf-href="#ss-contact">Send your request</a>
+                        <a t-if="hero_wa" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="hero_wa" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                    </div>
+                </t>
+                <article class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="country_page.body"/></div>
+                </article>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'services'"/><t t-set="section_title">Related services</t>
+                    <t t-set="cards" t-value="related_services"/><t t-set="card_name" t-value="'service'"/>
+                </t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'work'"/><t t-set="section_title">Related work</t>
+                    <t t-set="cards" t-value="case_studies"/><t t-set="card_name" t-value="'work'"/>
+                </t>
+                <t t-call="sameh_seo.faq_section"><t t-set="faqs" t-value="country_page.faq_ids"/></t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'articles'"/><t t-set="section_title">Useful articles</t>
+                    <t t-set="cards" t-value="posts"/><t t-set="card_name" t-value="'post'"/>
+                </t>
+                <p class="ss-other-countries container pb-4 mb-0"><a href="/countries">Odoo in other countries</a></p>
+                <t t-call="sameh_seo.service_form"><t t-set="form_record" t-value="country_page"/></t>
+            </div>
+        </t>
+    </template>
+</odoo>

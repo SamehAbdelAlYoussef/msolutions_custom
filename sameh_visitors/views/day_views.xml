@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="day_search" model="ir.ui.view">
+        <field name="name">sameh.visitor.day.day_search</field>
+        <field name="model">sameh.visitor.day</field>
+        <field name="arch" type="xml">
+            <search string="Visits">
+                <field name="path"/>
+                <field name="service_id"/>
+                <field name="country_id"/>
+                <filter name="month" string="Last 30 Days" domain="[('date', '&gt;', '-30d')]"/>
+                <filter name="quarter" string="Last 90 Days" domain="[('date', '&gt;', '-90d')]"/>
+                <group>
+                    <filter name="by_country" string="Country" context="{'group_by': 'country_id'}"/>
+                    <filter name="by_source" string="Source" context="{'group_by': 'source_class'}"/>
+                    <filter name="by_page" string="Page" context="{'group_by': 'path'}"/>
+                    <filter name="by_device" string="Device" context="{'group_by': 'device'}"/>
+                    <filter name="by_date" string="Day" context="{'group_by': 'date:day'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="day_pivot" model="ir.ui.view">
+        <field name="name">sameh.visitor.day.day_pivot</field>
+        <field name="model">sameh.visitor.day</field>
+        <field name="arch" type="xml">
+            <pivot string="Countries and Sources">
+                <field name="country_id" type="row"/>
+                <field name="source_class" type="row"/>
+                <field name="visits" type="measure"/>
+                <field name="views" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="day_graph" model="ir.ui.view">
+        <field name="name">sameh.visitor.day.day_graph</field>
+        <field name="model">sameh.visitor.day</field>
+        <field name="arch" type="xml">
+            <graph string="Visits" type="line"><field name="date" interval="day"/><field name="visits" type="measure"/></graph>
+        </field>
+    </record>
+    <record id="day_action" model="ir.actions.act_window">
+        <field name="name">Countries and Sources</field>
+        <field name="res_model">sameh.visitor.day</field>
+        <field name="view_mode">pivot,graph</field>
+        <field name="context">{'search_default_month': 1}</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">No visits counted yet</p></field>
+    </record>
+</odoo>

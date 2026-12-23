@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="card" name="Certificate: card">
+        <div class="sc-top">
+            <img t-if="item.issuer_logo" class="sc-mark" t-att-src="item._logo_url()" alt="" width="44" height="44"/>
+            <span class="sc-kind">Certificate of completion</span>
+        </div>
+        <h3 class="sc-name" lang="en" dir="ltr" t-out="item.name"/>
+        <p class="sc-by">Issued by <bdi t-out="item.issuer"/><span t-if="item._date_label()" class="sc-date" t-out="item._date_label()"/></p>
+    </template>
+
+    <!-- Inside of the block, called for every s_sameh_credentials section -->
+    <template id="block" name="Certificates: cards">
+        <t t-set="items" t-value="env['sameh.credential']._visible(home=True)"/>
+        <div class="sc-wrap container-fluid sh-wide o_not_editable" contenteditable="false">
+            <h2 class="sc-title" t-out="items._heading()"/>
+            <ul class="sc-row list-unstyled">
+                <li t-foreach="items" t-as="item" class="sc-cell">
+                    <a class="sc-card" t-att-href="item.verify_url or None"
+                       t-att-target="'_blank' if item.verify_url else None" t-att-rel="'noopener' if item.verify_url else None">
+                        <t t-call="sameh_credentials.card"/>
+                        <span t-if="item.verify_url" class="sc-go">Verify certificate<span class="visually-hidden"> (opens in a new tab)</span></span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </template>
+
+    <template id="full_list" name="Certificates: full list">
+        <t t-set="items" t-value="env['sameh.credential']._visible()"/>
+        <section t-if="items" class="ss-section sc-list" id="certificates" aria-labelledby="sc-list-title">
+            <div class="container">
+                <h2 id="sc-list-title" class="ss-section-title" t-out="items._heading()"/>
+                <ul class="sc-full list-unstyled">
+                    <li t-foreach="items" t-as="item" class="sc-item">
+                        <div class="sc-main">
+                            <t t-call="sameh_credentials.card"/>
+                        </div>
+                        <div class="sc-more">
+                            <p t-if="item.covers" class="sc-covers" t-out="item.covers"/>
+                            <p t-if="item.credential_id" class="sc-id">Certificate number: <bdi t-out="item.credential_id"/></p>
+                            <t t-set="services" t-value="item._visible_services()"/>
+                            <p t-if="services" class="sc-serv">Related services:
+                                <a t-foreach="services" t-as="service" t-att-href="service.website_url" t-out="service.name"/>
+                            </p>
+                        </div>
+                        <a t-if="item.verify_url" class="sc-go" t-att-href="item.verify_url" target="_blank" rel="noopener">Verify certificate<span class="visually-hidden">: <t t-out="item.name"/> (opens in a new tab)</span></a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </template>
+
+    <template id="about_page" inherit_id="sameh_seo.about_page" name="About: certificates">
+        <xpath expr="//t[@t-call='sameh_seo.cta']" position="before">
+            <t t-call="sameh_credentials.full_list"/>
+        </xpath>
+    </template>
+
+    <!-- After the hero, or after the first block when the hero was removed in the editor -->
+    <template id="home" inherit_id="sameh_theme.home" name="Home: certificates">
+        <xpath expr="(//div[@id='wrap']/*[1] | //div[@id='wrap']/section[contains(concat(' ', @class, ' '), ' sh-hero ')])[last()]" position="after">
+            <section class="s_sameh_credentials o_cc o_cc1" id="certificates" data-snippet="s_sameh_credentials" data-name="Certificates"/>
+        </xpath>
+    </template>
+</odoo>

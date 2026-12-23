@@ -1,0 +1,51 @@
+/* Client reviews as chat messages. One accent (gold), used three times:
+   the line above a message, the active control and the focus ring. */
+.s_sameh_testimonials, .st-preview { --st-gold: var(--gold, #d4af61); --st-paper: var(--paper, #f2f0ed); --st-dim: var(--dim, #a3a19d); --st-line: var(--line, #2b2b2a); --st-bubble: var(--raise, #1a1a19); color: var(--st-paper); }
+.s_sameh_testimonials { background: var(--bg, #0b0b0b); padding-block: clamp(4rem, 9vw, 8rem); overflow: hidden; }
+.st-wrap { max-width: 1600px; margin-inline: auto; padding-inline: clamp(1.1rem, 3.6vw, 4rem); }
+.st-head { display: flex; align-items: end; justify-content: space-between; gap: 1.5rem; margin-block-end: clamp(1.8rem, 4vw, 3.5rem); }
+.s_sameh_testimonials .st-title { margin: 0; color: var(--st-paper); font-weight: 500; font-size: clamp(2rem, 4.4vw, 4.2rem); line-height: 1.05; letter-spacing: -.035em; text-wrap: balance; }
+[dir="rtl"] .s_sameh_testimonials .st-title { letter-spacing: 0; line-height: 1.35; }
+.s_sameh_testimonials .st-note { margin: 0 0 1.5rem; padding: .7rem 1rem; border: 1px dashed var(--st-dim); border-radius: 12px; color: var(--st-dim); }
+
+.st-track { display: flex; align-items: flex-start; gap: clamp(1rem, 2vw, 1.75rem); margin: 0; padding: 4px 4px .5rem; list-style: none; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline-start: 4px; scrollbar-width: none; }
+.st-track::-webkit-scrollbar { display: none; }
+.st-item { flex: 0 0 min(86%, 31rem); scroll-snap-align: start; }
+.st-slides .st-track { cursor: grab; }
+.st-drag .st-track { cursor: grabbing; scroll-snap-type: none; user-select: none; -webkit-user-select: none; }
+
+.st-bubble { position: relative; padding: clamp(1.3rem, 2vw, 1.8rem); background: var(--st-bubble); border: 1px solid var(--st-line); border-radius: 22px; border-end-start-radius: 5px; }
+.st-bubble::before { content: ""; position: absolute; inset-block-start: -1px; inset-inline-start: 22px; width: 2.4rem; height: 1px; background: var(--gold-fill, #d4af61); }
+.st-bubble .st-quote { margin: 0; padding: 0; border: 0; color: var(--st-paper); font-size: clamp(1.05rem, 1.3vw, 1.22rem); font-style: normal; line-height: 1.6; white-space: pre-line; overflow-wrap: anywhere; text-align: start; }
+.st-bubble .st-quote:lang(ar) { line-height: 1.95; }
+.st-sample { display: inline-block; margin-block-end: .7rem; padding: .1rem .6rem; border: 1px solid var(--st-dim); border-radius: 99px; color: var(--st-dim); font-size: .8rem; }
+
+.st-who { display: flex; align-items: center; gap: .85rem; margin-block-start: 1rem; padding-inline-start: .2rem; }
+.st-photo { flex: none; width: 52px; height: 52px; border-radius: 50%; object-fit: cover; filter: grayscale(1); }
+.st-letter { display: grid; place-items: center; background: var(--st-line); color: var(--st-dim); font-size: 1.2rem; }
+.st-id { display: grid; min-width: 0; line-height: 1.45; }
+.st-name { font-weight: 500; }
+.st-role { color: var(--st-dim); font-size: .94rem; overflow-wrap: anywhere; }
+.s_sameh_testimonials .st-link, .st-preview .st-link { justify-self: start; color: var(--st-paper); font-size: .94rem; text-decoration: underline; text-decoration-color: var(--st-dim); text-underline-offset: .25em; }
+.st-link:hover { text-decoration-color: currentColor; }
+.st-logo { width: auto; height: 36px; max-width: 110px; margin-inline-start: auto; object-fit: contain; filter: grayscale(1); }
+
+.st-controls { display: flex; gap: .5rem; }
+.st-controls[hidden], .st-btn[hidden] { display: none; }
+.st-btn { display: grid; place-items: center; width: 46px; height: 46px; padding: 0; background: transparent; border: 1px solid var(--st-line); border-radius: 50%; color: var(--st-paper); transition: border-color .25s, color .25s; }
+.st-btn:hover { border-color: var(--st-dim); }
+.st-btn:active, .st-btn.is-active { border-color: var(--st-gold); color: var(--st-gold); }
+.st-track:focus-visible, .st-btn:focus-visible, .st-link:focus-visible { outline: 2px solid var(--st-gold); outline-offset: 3px; border-radius: 12px; }
+.st-btn:focus-visible { border-radius: 50%; }
+/* Odoo mirrors this file for Arabic, arrows included */
+.st-arrow { width: 9px; height: 9px; border: solid currentColor; border-width: 1.5px 1.5px 0 0; transform: rotate(45deg); }
+.st-prev .st-arrow { transform: rotate(-135deg); }
+.st-bars { width: 10px; height: 12px; border: solid currentColor; border-width: 0 2.5px; }
+.is-active .st-bars { width: 0; height: 0; margin-left: 3px; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent currentColor; }
+
+.st-preview { max-width: 34rem; padding: 1.5rem; background: #0b0b0b; border-radius: 12px; }
+@media (max-width: 575px) { .st-btn { width: 44px; height: 44px; } .st-prev { display: none; } }
+@media (prefers-reduced-motion: reduce) { .st-btn { transition: none; } }
+
+/* No real review yet: only seen while the page is edited */
+body:not(.editor_enable) .s_sameh_testimonials:has(> .st-none) { display: none !important; }

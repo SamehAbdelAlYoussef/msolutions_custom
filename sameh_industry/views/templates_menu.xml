@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Odoo's own menu item. A menu with a picture panel gets its own branch in
+         front; every other menu keeps the standard rendering. The link keeps its
+         address: search engines follow it, and it works without scripts. -->
+    <template id="submenu" inherit_id="website.submenu" name="Menu with a Picture Panel">
+        <xpath expr="//li[1]" position="before">
+            <t t-set="si_records" t-value="submenu.sameh_dynamic and submenu.is_visible and submenu._si_records()"/>
+            <!-- Desktop: a wide panel under the header -->
+            <li t-if="si_records and not is_vertical_nav" t-attf-class="#{item_class or ''} si-item dropdown position-static" role="presentation">
+                <a t-att-href="submenu._clean_url()"
+                   t-attf-class="dropdown-toggle si-toggle #{link_class or ''} #{submenu._is_active() and 'active'}"
+                   data-bs-toggle="dropdown" data-bs-display="static" data-bs-auto-close="outside"
+                   aria-expanded="false" aria-haspopup="true" t-attf-aria-controls="si_panel_#{submenu.id}" role="menuitem">
+                    <span t-field="submenu.name"/>
+                </a>
+                <div t-attf-id="si_panel_#{submenu.id}" class="dropdown-menu si-panel o_not_editable" role="group"
+                     t-att-aria-label="submenu.name" t-ignore="true">
+                    <div class="si-inner">
+                        <div t-attf-class="si-tiles #{'si-few' if len(si_records) &lt; 6 else ''}" t-attf-style="--si-n: #{len(si_records)}">
+                            <a t-foreach="si_records" t-as="record" class="dropdown-item si-tile" role="menuitem" t-att-href="record.website_url"
+                               t-att-aria-current="'page' if request.httprequest.path == record.website_url else None">
+                                <span class="si-pic"><img t-if="record.image_menu" t-att-src="website.image_url(record, 'image_menu')" alt="" width="512" height="288" loading="lazy" decoding="async"/></span>
+                                <span class="si-name" t-out="record.name"/>
+                                <span class="si-text" t-out="submenu._si_short(record)"/>
+                            </a>
+                        </div>
+                        <div class="si-end">
+                            <a class="dropdown-item si-all" role="menuitem" t-att-href="submenu._clean_url()">
+                                <t t-if="submenu.sameh_dynamic == 'services'">All services</t><t t-else="">All industries</t>
+                            </a>
+                            <a class="dropdown-item si-ask" role="menuitem" t-att-href="website._ss_contact_url()" rel="nofollow">Send your request</a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <!-- Phones, and vertical headers: the same folding list Odoo uses for child menus -->
+            <li t-elif="si_records" t-attf-class="#{item_class or ''} si-item accordion accordion-flush" role="presentation">
+                <div class="accordion-item">
+                    <a t-att-href="submenu._clean_url()"
+                       t-attf-class="#{link_class or ''} accordion-button collapsed #{submenu._is_active() and 'active'}"
+                       data-bs-toggle="collapse" t-attf-data-bs-target=".si_target_#{submenu.id}" role="menuitem"
+                       aria-expanded="false" t-attf-aria-controls="si_list_#{submenu.id}">
+                        <span t-field="submenu.name"/>
+                    </a>
+                    <div t-attf-id="si_list_#{submenu.id}" t-attf-class="si_target_#{submenu.id} accordion-collapse collapse o_not_editable" t-ignore="true"
+                         t-attf-data-bs-parent="#{is_mobile and '#top_menu_collapse_mobile' or '#top_menu'}">
+                        <div class="si-rows" role="group" t-att-aria-label="submenu.name">
+                            <a t-foreach="si_records" t-as="record" class="si-row" role="menuitem" t-att-href="record.website_url"
+                               t-att-aria-current="'page' if request.httprequest.path == record.website_url else None">
+                                <span class="si-pic"><img t-if="record.image_menu" t-att-src="website.image_url(record, 'image_menu')" alt="" width="512" height="288" loading="lazy" decoding="async"/></span>
+                                <span class="si-name" t-out="record.name"/>
+                            </a>
+                            <a class="si-row si-all" role="menuitem" t-att-href="submenu._clean_url()">
+                                <t t-if="submenu.sameh_dynamic == 'services'">All services</t><t t-else="">All industries</t>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </li>
+        </xpath>
+        <xpath expr="//li[@t-if=&quot;submenu.is_visible and not (submenu.child_id or submenu.is_mega_menu)&quot;]" position="attributes">
+            <attribute name="t-if"/>
+            <attribute name="t-elif">submenu.is_visible and not (submenu.child_id or submenu.is_mega_menu)</attribute>
+        </xpath>
+    </template>
+</odoo>

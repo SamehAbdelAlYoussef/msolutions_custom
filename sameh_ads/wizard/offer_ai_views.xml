@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="offer_ai_view_form" model="ir.ui.view">
+        <field name="name">sameh.ad.ai.form</field>
+        <field name="model">sameh.ad.ai</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-info" role="status" invisible="not problem"><field name="problem"/></div>
+                <p class="text-muted">The AI writes the texts in English and Arabic from your facts and the page of the service. The result is a draft: nothing appears on the website before you approve it.</p>
+                <group>
+                    <field name="offer_id" invisible="not offer_id" readonly="1"/>
+                    <field name="goal" placeholder="e.g. Companies with an old Odoo version should ask me for an upgrade"/>
+                    <field name="service_id"/>
+                    <field name="can_draw" invisible="1"/>
+                    <field name="pictures" readonly="not can_draw"/>
+                </group>
+                <p class="text-muted" invisible="can_draw or problem">Pictures need a Gemini key in Settings. The draft gets no picture, you can add one by hand.</p>
+                <footer>
+                    <button name="action_create" type="object" string="Create Draft" class="btn-primary" invisible="problem"/>
+                    <button special="cancel" string="Close"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="offer_ai_action" model="ir.actions.act_window">
+        <field name="name">Create with AI</field>
+        <field name="res_model">sameh.ad.ai</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

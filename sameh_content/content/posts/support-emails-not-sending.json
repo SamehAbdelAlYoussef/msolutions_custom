@@ -1,0 +1,215 @@
+{
+ "key": "support-emails-not-sending",
+ "pillar": "support-guide",
+ "name": {
+  "en": "Odoo emails not sending: find where they stop and fix it",
+  "ar": "أودو لا يرسل البريد الإلكتروني: اعرف أين تتوقف الرسائل وكيف تحلها"
+ },
+ "subtitle": {
+  "en": "Quotations, invoices and password resets that never arrive, checked in the right order",
+  "ar": "عروض أسعار وفواتير ورسائل استعادة كلمة مرور لا تصل، نفحصها بالترتيب الصحيح"
+ },
+ "teaser": {
+  "en": "An Odoo email can stop in four places: before the queue, in the queue, at the mail server, or in the spam folder. One screen tells you which.",
+  "ar": "رسالة أودو قد تتوقف في أربعة مواضع: قبل قائمة الانتظار، أو داخلها، أو عند خادم البريد، أو في مجلد الرسائل غير المرغوبة. شاشة واحدة توضح لك أين."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Email",
+   "ar": "البريد الإلكتروني"
+  },
+  {
+   "en": "Errors",
+   "ar": "الأخطاء"
+  }
+ ],
+ "meta_title": {
+  "en": "Odoo emails not sending? Causes and fixes",
+  "ar": "أودو لا يرسل البريد الإلكتروني؟ الأسباب والحل"
+ },
+ "meta_description": {
+  "en": "Odoo emails not sending? Read the email queue, test the outgoing mail server, fix FROM filtering, and check SPF, DKIM and DMARC step by step.",
+  "ar": "أودو لا يرسل البريد؟ اقرأ قائمة انتظار الرسائل، واختبر خادم البريد الصادر، واضبط فلتر عنوان المرسل، وتحقق من SPF وDKIM وDMARC خطوة بخطوة."
+ },
+ "primary_keyword": {
+  "en": "Odoo emails not sending",
+  "ar": "أودو لا يرسل البريد الإلكتروني"
+ },
+ "secondary_keywords": {
+  "en": [
+   "Odoo outgoing mail server error",
+   "Odoo mail delivery failed",
+   "Odoo SPF DKIM"
+  ],
+  "ar": [
+   "إعداد خادم البريد الصادر في أودو",
+   "فشل إرسال البريد في أودو"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> in developer mode open <strong>Settings › Technical › Email › Emails</strong> and read the status. \"Delivery Failed\" means the mail server refused the message, and the reason is on the record. \"Outgoing\" means it is waiting in the queue. If the message left Odoo but never arrived, check the domain records, because the problem is outside Odoo.",
+   "ar": "<strong>الإجابة المختصرة:</strong> فعّل وضع المطور وافتح <strong>Settings › Technical › Email › Emails</strong>، ثم اقرأ الحالة. \"Delivery Failed\" تعني أن خادم البريد رفض الرسالة، والسبب مكتوب في السجل. و\"Outgoing\" تعني أنها تنتظر في قائمة الإرسال. وإذا غادرت الرسالة أودو ولم تصل، فراجع سجلات النطاق لأن المشكلة خارج أودو."
+  },
+  {
+   "tag": "note",
+   "en": "Odoo deletes many messages automatically after sending them successfully, so a message missing from this list was often sent. Check the conversation on the document itself: an envelope icon next to the message shows its delivery status.",
+   "ar": "يحذف أودو كثيرا من الرسائل تلقائيا بعد إرسالها بنجاح، فعدم وجود الرسالة في هذه القائمة يعني في الغالب أنها أرسلت. راجع المحادثة داخل المستند نفسه: أيقونة الظرف بجوار الرسالة توضح حالة تسليمها."
+  },
+  {
+   "tag": "h2",
+   "en": "Status \"Delivery Failed\": the mail server refused",
+   "ar": "الحالة \"Delivery Failed\": خادم البريد رفض الرسالة"
+  },
+  {
+   "tag": "p",
+   "en": "Open the email and read the failure reason. Then open <strong>Settings › Technical › Email › Outgoing Mail Servers</strong>, choose your server and press <strong>Test Connection</strong>. The test opens a real connection and checks the sender address without sending a message. Match the answer:",
+   "ar": "افتح الرسالة واقرأ سبب الفشل. ثم افتح <strong>Settings › Technical › Email › Outgoing Mail Servers</strong> واختر الخادم واضغط <strong>Test Connection</strong>. الاختبار يفتح اتصالا حقيقيا ويتحقق من عنوان المرسل دون إرسال رسالة. قارن النتيجة بما يلي:"
+  },
+  {
+   "tag": "li",
+   "en": "<strong>\"No response received. Check server address and port number\":</strong> wrong address or port, or your hosting provider blocks the port. Odoo Online and Odoo.sh block port 25, and some hosting companies block mail ports as well. Use 587 or 465.",
+   "ar": "<strong>\"No response received. Check server address and port number\":</strong> العنوان أو المنفذ خطأ، أو شركة الاستضافة تحجب المنفذ. Odoo Online وOdoo.sh يحجبان المنفذ 25، وبعض شركات الاستضافة تحجب منافذ البريد أيضا. استخدم 587 أو 465."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>\"An SSL exception occurred. Check connection security type\":</strong> the encryption does not suit the port. As a rule, 587 goes with TLS (STARTTLS) and 465 with SSL/TLS.",
+   "ar": "<strong>\"An SSL exception occurred. Check connection security type\":</strong> نوع التشفير لا يناسب المنفذ. القاعدة أن 587 مع TLS (STARTTLS) و465 مع SSL/TLS."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>An authentication error, often starting with 535:</strong> the user name or password was refused. Gmail and Microsoft 365 generally do not accept the normal mailbox password from an application. Connect them with OAuth instead, from <strong>Settings › General Settings › Emails</strong>, using \"Use a Gmail Server\" or \"Use an Outlook Server\".",
+   "ar": "<strong>خطأ في المصادقة يبدأ غالبا بالرقم 535:</strong> تم رفض اسم المستخدم أو كلمة المرور. لا يقبل Gmail وMicrosoft 365 عموما كلمة مرور صندوق البريد العادية من التطبيقات. اربطهما عبر OAuth من <strong>Settings › General Settings › Emails</strong> باختيار \"Use a Gmail Server\" أو \"Use an Outlook Server\"."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>\"The server refused the sender address\":</strong> the account may not send on behalf of this address. See FROM filtering below.",
+   "ar": "<strong>\"The server refused the sender address\":</strong> الحساب غير مسموح له بالإرسال باسم هذا العنوان. راجع فقرة عنوان المرسل بالأسفل."
+  },
+  {
+   "tag": "p",
+   "en": "After the fix, failed messages do not leave on their own, because the queue only takes messages in the \"Outgoing\" status. Press <strong>Retry</strong> on the ones that still matter. Do not retry a large old batch without reading it: customers would receive outdated messages.",
+   "ar": "بعد الإصلاح لا تخرج الرسائل الفاشلة وحدها، لأن قائمة الانتظار لا تأخذ إلا الرسائل ذات الحالة \"Outgoing\". اضغط <strong>Retry</strong> على الرسائل التي ما زالت مهمة. ولا تعد إرسال دفعة قديمة كبيرة دون مراجعتها حتى لا تصل إلى العملاء رسائل فات وقتها."
+  },
+  {
+   "tag": "h2",
+   "en": "Status \"Outgoing\": the queue is not moving",
+   "ar": "الحالة \"Outgoing\": قائمة الانتظار لا تتحرك"
+  },
+  {
+   "tag": "p",
+   "en": "The queue is sent by the scheduled action <strong>Mail: Email Queue Manager</strong>, which runs every hour by default. Waiting up to an hour is therefore normal for queued mail. If messages are older than that, open <strong>Settings › Technical › Automation › Scheduled Actions</strong> and check three things:",
+   "ar": "يرسل قائمة الانتظار الإجراء المجدول <strong>Mail: Email Queue Manager</strong>، ويعمل كل ساعة افتراضيا، فانتظار الرسالة حتى ساعة أمر طبيعي. إذا كانت الرسائل أقدم من ذلك فافتح <strong>Settings › Technical › Automation › Scheduled Actions</strong> وتحقق من ثلاثة أمور:"
+  },
+  {
+   "tag": "oli",
+   "en": "The action is active. Odoo 19 switches off a scheduled action that has failed at least five times in a row over at least seven days.",
+   "ar": "أن الإجراء نشط. يوقف أودو 19 الإجراء المجدول إذا فشل خمس مرات متتالية على الأقل خلال سبعة أيام على الأقل."
+  },
+  {
+   "tag": "oli",
+   "en": "Its next run time is in the future, not days ago. If all actions are late, scheduled jobs are not running on this server. Check that <code>max_cron_threads</code> is not 0.",
+   "ar": "أن موعد تشغيله القادم في المستقبل وليس قبل أيام. إذا كانت كل الإجراءات متأخرة فالمهام المجدولة لا تعمل على هذا السيرفر. تأكد من أن <code>max_cron_threads</code> ليس 0."
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Run Manually</strong> moves the messages. If it does, the server settings are fine and only the schedule was wrong.",
+   "ar": "أن الضغط على <strong>Run Manually</strong> يحرك الرسائل. إذا تحركت فإعدادات الخادم سليمة والمشكلة في الجدولة فقط."
+  },
+  {
+   "tag": "h2",
+   "en": "A server called \"neutralization - disable emails\"",
+   "ar": "خادم باسم \"neutralization - disable emails\""
+  },
+  {
+   "tag": "p",
+   "en": "If you find this name among the outgoing servers, you are working on a neutralized copy, usually made for testing. Odoo archives the real mail servers there and removes their saved user names and passwords on purpose. If this copy became your live system, enter the mail server again and switch the needed scheduled actions back on. Do not do this on a test copy, or it may email real customers.",
+   "ar": "إذا وجدت هذا الاسم بين خوادم البريد الصادر فأنت تعمل على نسخة محيّدة أنشئت غالبا للاختبار. يؤرشف أودو فيها خوادم البريد الحقيقية ويحذف أسماء المستخدمين وكلمات المرور المحفوظة عمدا. إذا أصبحت هذه النسخة هي نظامك الفعلي فأدخل خادم البريد من جديد وأعد تشغيل الإجراءات المجدولة المطلوبة. ولا تفعل ذلك على نسخة اختبار حتى لا ترسل إلى عملاء حقيقيين."
+  },
+  {
+   "tag": "h2",
+   "en": "The wrong sender address",
+   "ar": "عنوان المرسل غير صحيح"
+  },
+  {
+   "tag": "p",
+   "en": "Each outgoing server has a <strong>FROM Filtering</strong> field holding the domain or address it may send for. When a user's address matches, Odoo sends as that user. When it does not, Odoo replaces the sender with the default address, which is <code>notifications@</code> followed by your alias domain. Two common mistakes follow from this:",
+   "ar": "في كل خادم بريد صادر حقل <strong>FROM Filtering</strong> يحدد النطاق أو العنوان المسموح له بالإرسال باسمه. إذا طابق عنوان المستخدم أرسل أودو باسمه، وإذا لم يطابق استبدل أودو المرسل بالعنوان الافتراضي، وهو <code>notifications@</code> يليه نطاق الأسماء البديلة لديك. ومن هنا يأتي خطآن شائعان:"
+  },
+  {
+   "tag": "li",
+   "en": "The filter is empty while users have addresses on another domain, such as a personal mailbox, and the provider refuses them. Enter your company domain in the filter.",
+   "ar": "ترك الفلتر فارغا بينما عناوين المستخدمين على نطاق آخر، مثل بريد شخصي، فيرفضها مزود الخدمة. اكتب نطاق شركتك في الفلتر."
+  },
+  {
+   "tag": "li",
+   "en": "The mailbox may send only as itself, for example <code>info@yourcompany.com</code>. Enter that full address in the filter, and set the same address as Default From Alias under <strong>Settings › Technical › Email › Alias Domains</strong>.",
+   "ar": "صندوق البريد مسموح له بالإرسال باسمه فقط، مثل <code>info@yourcompany.com</code>. اكتب هذا العنوان كاملا في الفلتر، واجعله أيضا قيمة Default From Alias في <strong>Settings › Technical › Email › Alias Domains</strong>."
+  },
+  {
+   "tag": "h2",
+   "en": "Sent, but not received",
+   "ar": "خرجت الرسالة ولم تصل"
+  },
+  {
+   "tag": "p",
+   "en": "Look in the spam folder first, then check three DNS records of the sending domain. SPF lists the servers allowed to send for you, DKIM signs the message, and DMARC says what to do when the checks fail. Your mail provider gives you the exact values. The usual errors are two SPF records on one domain, where only one is allowed, or an SPF record that does not mention the provider Odoo sends through. To check, send a quotation to a Gmail address, open the message, choose \"Show original\", and read the SPF, DKIM and DMARC results.",
+   "ar": "ابحث في مجلد الرسائل غير المرغوبة أولا، ثم راجع ثلاثة سجلات DNS للنطاق المرسل. سجل SPF يحدد الخوادم المسموح لها بالإرسال باسمك، وDKIM يوقع الرسالة، وDMARC يحدد التصرف عند فشل التحقق. مزود البريد يعطيك القيم الدقيقة. والأخطاء المعتادة: وجود سجلي SPF لنطاق واحد والمسموح سجل واحد، أو سجل SPF لا يذكر المزود الذي يرسل أودو من خلاله. وللتأكد أرسل عرض سعر إلى عنوان Gmail، وافتح الرسالة واختر \"Show original\"، واقرأ نتائج SPF وDKIM وDMARC."
+  },
+  {
+   "tag": "h2",
+   "en": "The email was never created",
+   "ar": "الرسالة لم تنشأ أصلا"
+  },
+  {
+   "tag": "p",
+   "en": "If nothing appears in the list or in the conversation, check that the customer has an email address and has not been left out of the recipients. For automatic messages, check that the email template or automation rule still exists and is active. If the send button itself shows an error, it is often a permission problem, see <a href=\"{{post:support-access-rights-error}}\">Odoo access rights errors</a>.",
+   "ar": "إذا لم يظهر شيء في القائمة ولا في المحادثة فتأكد من أن للعميل عنوان بريد وأنه ضمن المستلمين. وفي الرسائل التلقائية تأكد من أن قالب البريد أو قاعدة الأتمتة ما زالت موجودة ونشطة. وإذا أظهر زر الإرسال نفسه خطأ فالمشكلة غالبا في الصلاحيات، راجع <a href=\"{{post:support-access-rights-error}}\">أخطاء صلاحيات الوصول في أودو</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "How to prevent it",
+   "ar": "كيف تمنع تكرارها"
+  },
+  {
+   "tag": "li",
+   "en": "Filter the Emails list by failed messages once a week, or ask someone to do it.",
+   "ar": "راجع الرسائل الفاشلة في قائمة Emails مرة كل أسبوع، أو كلف شخصا بذلك."
+  },
+  {
+   "tag": "li",
+   "en": "Use a dedicated sending account, not the mailbox of an employee who may leave or change the password.",
+   "ar": "استخدم حسابا مخصصا للإرسال وليس بريد موظف قد يترك العمل أو يغير كلمة المرور."
+  },
+  {
+   "tag": "li",
+   "en": "Send marketing campaigns through a separate server, so that a complaint about a campaign does not affect invoices.",
+   "ar": "أرسل الحملات التسويقية من خادم مستقل حتى لا تؤثر شكوى من حملة على وصول الفواتير."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "If the connection test succeeds but customers still receive nothing, or you are not comfortable changing DNS records, <a href=\"{{service:odoo-support}}\">Odoo technical support</a> can trace one message from end to end. Send the failure reason as text, the name of your mail provider, and one example address. Never send the password. If email is only one of several problems, start from the <a href=\"{{post:support-guide}}\">guide to common Odoo problems</a>.",
+   "ar": "إذا نجح اختبار الاتصال وما زالت الرسائل لا تصل، أو كنت لا تفضل تعديل سجلات DNS بنفسك، فيمكن لخدمة <a href=\"{{service:odoo-support}}\">الدعم الفني لأودو</a> تتبع رسالة واحدة من البداية إلى النهاية. أرسل نص سبب الفشل واسم مزود البريد وعنوانا واحدا كمثال، ولا ترسل كلمة المرور أبدا. وإذا كان البريد واحدا من عدة مشاكل فابدأ من <a href=\"{{post:support-guide}}\">دليل مشاكل أودو الشائعة</a>."
+  }
+ ],
+ "related_services": [
+  "odoo-support",
+  "odoo-performance"
+ ],
+ "related_posts": [
+  "support-guide",
+  "support-access-rights-error",
+  "support-internal-server-error"
+ ]
+}

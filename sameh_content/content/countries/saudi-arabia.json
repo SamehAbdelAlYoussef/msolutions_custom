@@ -1,0 +1,182 @@
+{
+  "key": "saudi-arabia",
+  "country_code": "SA",
+  "name": {
+    "en": "Odoo in Saudi Arabia",
+    "ar": "أودو في السعودية"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in Saudi Arabia",
+    "ar": "مطوّر أودو للشركات في السعودية"
+  },
+  "summary": {
+    "en": "ZATCA, residency and workforce data, Salla and Zid, instalment payments: the Saudi list is longer than sales and stock. I have worked on each of these connections.",
+    "ar": "زاتكا وبيانات الإقامات والعمالة وسلة وزد والدفع بالتقسيط: قائمة المتطلبات السعودية أطول من المبيعات والمخزون، وقد عملت على كل عمليات الربط هذه."
+  },
+  "icon": "map-pin",
+  "sequence": 20,
+  "meta_title": {
+    "en": "Odoo Developer in Saudi Arabia: ZATCA and More",
+    "ar": "مطوّر أودو في السعودية: زاتكا ومقيم وسلة"
+  },
+  "meta_description": {
+    "en": "Odoo for Saudi companies: ZATCA Wave 25 dates, Muqeem, Yaqeen and Saudization data, Salla, Zid, Tamara and Tabby, and what to plan first.",
+    "ar": "أودو للشركات السعودية: مواعيد الموجة 25 من زاتكا، وبيانات مقيم ويقين والسعودة، وسلة وزد وتمارا وتابي، وبماذا تبدأ."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Saudi Arabia",
+    "ar": "مطور أودو في السعودية"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo support Riyadh",
+      "Odoo Muqeem integration",
+      "Odoo Saudi company setup"
+    ],
+    "ar": [
+      "مطور أودو في الرياض",
+      "ربط أودو مع مقيم",
+      "أودو للشركات السعودية"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community includes 15% VAT, Arabic and English invoices and the ZATCA connection for companies in Saudi Arabia. <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">ZATCA's Wave 25</a> sets 1 February 2027 for VAT-taxable revenue above SAR 187,500 in any year from 2022 to 2025. I have worked on ZATCA, Muqeem, Yaqeen, Salla and Zid connections, and I work remotely from Cairo.",
+      "ar": "يتضمن أودو 19 Community للشركات في السعودية ضريبة القيمة المضافة 15% وفواتير بالعربية والإنجليزية والربط مع هيئة الزكاة والضريبة والجمارك. وحددت الهيئة <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">للمجموعة 25</a> موعد 1 فبراير 2027 لمن تجاوزت إيراداته الخاضعة للضريبة 187,500 ريال في أي سنة من 2022 إلى 2025. عملت على الربط مع الهيئة ومقيم ويقين وسلة وزد، وأعمل عن بُعد من القاهرة."
+    },
+    {
+      "tag": "h2",
+      "en": "Is your e-invoicing date close?",
+      "ar": "هل اقترب موعد ربط فواتيرك؟"
+    },
+    {
+      "tag": "p",
+      "en": "On 24 July 2026 ZATCA announced <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">Wave 25</a> of the integration phase. It covers taxpayers with VAT-taxable revenue above SAR 187,500 in any year from 2022 to 2025, with integration due by 1 February 2027. This was the latest wave I found on 22 December 2026. Check ZATCA's notice to your company and confirm with your accountant.",
+      "ar": "في 24 يوليو 2026 أعلنت زاتكا <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">الموجة 25</a> من مرحلة الربط. تشمل المكلفين الذين تجاوزت إيراداتهم الخاضعة لضريبة القيمة المضافة 187,500 ريال في أي سنة من 2022 إلى 2025، على أن يكتمل الربط في موعد أقصاه 1 فبراير 2027. وهي أحدث موجة وجدتها في 22 ديسمبر 2026. راجع إشعار زاتكا لشركتك وتأكد من محاسبك."
+    },
+    {
+      "tag": "p",
+      "en": "The technical side has its own page: <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing with ZATCA</a>. Here I only add one piece of advice: do not schedule a new system and the ZATCA deadline for the same week.",
+      "ar": "للجانب التقني صفحة مستقلة: <a href=\"{{service:odoo-e-invoicing}}\">الفوترة الإلكترونية مع زاتكا</a>. وأضيف هنا نصيحة واحدة: لا تجعل إطلاق نظام جديد وموعد زاتكا في الأسبوع نفسه."
+    },
+    {
+      "tag": "h2",
+      "en": "Other Saudi connections I have worked on",
+      "ar": "عمليات ربط سعودية أخرى عملت عليها"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Muqeem and Yaqeen,</strong> for residency and identity data. Access depends on your company's own subscription and permissions.",
+      "ar": "<strong>مقيم ويقين</strong> لبيانات الإقامة والهوية. ويعتمد الوصول على اشتراك شركتك وصلاحياتها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Saudization figures,</strong> built from employee records so HR can see them inside Odoo.",
+      "ar": "<strong>أرقام السعودة</strong> من سجلات الموظفين، لتراها إدارة الموارد البشرية داخل أودو."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Salla and Zid</strong> stores, and <strong>Moyasar, Tamara and Tabby</strong> payments. The questions to settle are on the <a href=\"{{service:odoo-integration}}\">integration page</a>.",
+      "ar": "متاجر <strong>سلة وزد</strong>، ومدفوعات <strong>ميسر وتمارا وتابي</strong>. والأسئلة التي يجب حسمها موجودة في <a href=\"{{service:odoo-integration}}\">صفحة الربط</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Already in Odoo 19 for Saudi Arabia",
+      "ar": "الموجود في أودو 19 للسعودية"
+    },
+    {
+      "tag": "p",
+      "en": "Community includes a Saudi chart of accounts, 15% VAT with the zero-rated and exempt cases as separate taxes, withholding tax, the ZATCA connection, and a version of it for point of sale. Invoices can show Arabic and English together. So a quote that charges for \"building\" these deserves a question.",
+      "ar": "تتضمن نسخة Community دليل حسابات سعوديًا، وضريبة قيمة مضافة 15% مع حالات النسبة الصفرية والإعفاء كضرائب منفصلة، وضريبة الاستقطاع، والربط مع زاتكا، ونسخة منه لنقاط البيع. ويمكن أن تعرض الفواتير العربية والإنجليزية معًا. لذلك فإن أي عرض سعر يحتسب \"بناء\" هذه الأجزاء يستحق السؤال."
+    },
+    {
+      "tag": "h2",
+      "en": "A sensible order",
+      "ar": "ترتيب منطقي للعمل"
+    },
+    {
+      "tag": "oli",
+      "en": "Correct company, tax and customer data, including national addresses.",
+      "ar": "تصحيح بيانات الشركة والضرائب والعملاء، بما فيها العناوين الوطنية."
+    },
+    {
+      "tag": "oli",
+      "en": "Sales, purchase and accounting running for daily work.",
+      "ar": "تشغيل المبيعات والمشتريات والحسابات للعمل اليومي."
+    },
+    {
+      "tag": "oli",
+      "en": "ZATCA in simulation, then production.",
+      "ar": "زاتكا في بيئة المحاكاة ثم الإنتاج."
+    },
+    {
+      "tag": "oli",
+      "en": "The online store and payment gateways.",
+      "ar": "المتجر الإلكتروني وبوابات الدفع."
+    },
+    {
+      "tag": "oli",
+      "en": "HR and government platform data.",
+      "ar": "بيانات الموارد البشرية والمنصات الحكومية."
+    },
+    {
+      "tag": "p",
+      "en": "If your ZATCA date is near, step three moves to the front and the rest waits.",
+      "ar": "وإن كان موعد زاتكا قريبًا، تتقدم الخطوة الثالثة وينتظر الباقي."
+    },
+    {
+      "tag": "h2",
+      "en": "My experience in the Saudi market",
+      "ar": "خبرتي في السوق السعودي"
+    },
+    {
+      "tag": "p",
+      "en": "I work with Noptechs, an Odoo Gold Partner in Saudi Arabia, on more than 5 projects. I work remotely from Cairo and have no office in the Kingdom. The working week, Sunday to Thursday, is the same.",
+      "ar": "أعمل مع Noptechs، وهي شريك ذهبي لأودو في السعودية، في أكثر من 5 مشاريع. أعمل عن بُعد من القاهرة وليس لديّ مكتب في المملكة. وأسبوع العمل واحد، من الأحد إلى الخميس."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Does the ZATCA connection require someone on site?",
+        "ar": "هل يحتاج ربط زاتكا إلى شخص في الموقع؟"
+      },
+      "a": {
+        "en": "No. It is done online. You need the person who can sign in to the Fatoora portal to generate the one-time password during the session.",
+        "ar": "لا، يتم عبر الإنترنت. تحتاج إلى الشخص الذي يملك الدخول إلى منصة فاتورة ليولّد الرمز المؤقت أثناء الجلسة."
+      }
+    },
+    {
+      "q": {
+        "en": "Can you work beside our current Odoo partner?",
+        "ar": "هل يمكنك العمل بجانب شريك أودو الحالي لدينا؟"
+      },
+      "a": {
+        "en": "Yes, if one side is responsible for each module and changes go through a shared test system. Otherwise two people will overwrite each other's work.",
+        "ar": "نعم، بشرط أن يكون لكل موديول جهة مسؤولة وأن تمر التغييرات عبر نظام اختبار مشترك. وإلا فسيلغي كل طرف عمل الآخر."
+      }
+    },
+    {
+      "q": {
+        "en": "We are setting up a new company. What comes first?",
+        "ar": "نؤسس شركة جديدة، فبماذا نبدأ؟"
+      },
+      "a": {
+        "en": "Start with the <a href=\"{{service:odoo-implementation}}\">implementation stages</a> and keep the first release to selling, buying and invoicing.",
+        "ar": "ابدأ من <a href=\"{{service:odoo-implementation}}\">مراحل التنفيذ</a>، واجعل الإصدار الأول مقتصرًا على البيع والشراء والفوترة."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-e-invoicing",
+    "odoo-integration",
+    "odoo-implementation"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Tell me your ZATCA date and systems",
+    "ar": "أخبرني بموعد زاتكا والأنظمة لديك"
+  }
+}

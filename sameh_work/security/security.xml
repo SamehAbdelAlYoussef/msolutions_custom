@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="case_study_image_public_rule" model="ir.rule">
+        <field name="name">sameh_case_study_image: visitors see screens of published projects only</field>
+        <field name="model_id" ref="model_sameh_case_study_image"/>
+        <field name="domain_force">[('case_study_id.is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="work_client_public_rule" model="ir.rule">
+        <field name="name">sameh_work_client: visitors see clients of published projects only</field>
+        <field name="model_id" ref="model_sameh_work_client"/>
+        <field name="domain_force">[("project_ids.is_published", "=", True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+</odoo>

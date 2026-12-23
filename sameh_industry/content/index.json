@@ -1,0 +1,34 @@
+{
+ "name": {
+  "en": "Industries",
+  "ar": "القطاعات"
+ },
+ "h1": {
+  "en": "Industries I work with",
+  "ar": "قطاعات أعمل معها"
+ },
+ "summary": {
+  "en": "Each page shows the usual problems of the sector, what Odoo covers for it, and a real project I worked on.",
+  "ar": "توضح كل صفحة المشكلات المعتادة في القطاع، وما يغطيه أودو منها، ومشروعًا حقيقيًا عملت عليه."
+ },
+ "meta_title": {
+  "en": "Industries: Odoo by Business Sector",
+  "ar": "القطاعات: أودو حسب نشاط شركتك"
+ },
+ "meta_description": {
+  "en": "Odoo for printing and packaging, real estate, travel, non-profits and SaaS companies: common problems, what Odoo covers and real projects.",
+  "ar": "أودو للطباعة والتغليف والعقارات والسياحة والجمعيات وشركات SaaS: المشكلات الشائعة وما يغطيه أودو ومشاريع حقيقية."
+ },
+ "blocks": [
+  {
+   "tag": "h2",
+   "en": "Your sector is not in the list?",
+   "ar": "قطاعك ليس في القائمة؟"
+  },
+  {
+   "tag": "p",
+   "en": "Odoo is not limited to these sectors. I list only the ones where I can show finished work. Send a short description of your company through the <a href=\"{{page:contact}}\">contact page</a>, or start with the <a href=\"{{page:services}}\">list of services</a>.",
+   "ar": "لا يقتصر أودو على هذه القطاعات، لكنني أذكر فقط ما أستطيع عرض عمل منجز فيه. أرسل وصفًا قصيرًا لشركتك من خلال <a href=\"{{page:contact}}\">صفحة التواصل</a>، أو ابدأ من <a href=\"{{page:services}}\">قائمة الخدمات</a>."
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="robots" inherit_id="website.robots" name="AI crawler groups">
+        <!-- After the owner's own rules: a group ends where the next one begins. -->
+        <xpath expr="//t[@t-out='request.website.sudo().robots_txt']" position="after">
+
+# AI crawlers. The general rules are repeated because a crawler reads one group only.
+<t t-out="website._sg_robots_groups(allowed_routes)"/>
+</xpath>
+    </template>
+
+    <template id="consultation" name="Request a Consultation" track="1">
+        <t t-call="website.layout">
+            <t t-set="pageName" t-value="'sg_consultation'"/>
+            <div id="wrap" class="sg-consultation">
+                <div class="oe_structure" id="sg_consultation_top"/>
+                <section class="sg-section pt48 pb48">
+                    <div class="container">
+                        <div class="mb-3"><t t-call="sameh_seo.breadcrumbs"/></div>
+                        <header class="sg-head">
+                            <h1 class="sg-title">Request a consultation</h1>
+                            <p class="sg-lead lead">Answer a few questions about your company and what you need. They help me prepare before we talk.</p>
+                        </header>
+                        <div class="row sg-layout">
+                            <div class="col-lg-8 sg-main">
+                                <section class="s_website_form sg-form" data-vcss="001" data-snippet="s_website_form">
+                    <form id="sg_consultation_form" action="/website/form/" method="post" enctype="multipart/form-data" class="o_mark_required" data-mark="*" data-model_name="crm.lead" data-success-mode="redirect" data-success-page="/contactus-thank-you" data-pre-fill="true">
+                        <div class="s_website_form_rows row s_col_no_bgcolor sg-fields">
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--service" data-type="many2one" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_service"><span class="s_website_form_label_content">Which service do you need?</span></label>
+                                <select id="sg_service" name="ss_service_id" class="form-select s_website_form_input sg-input">
+                                    <option value="">Not sure yet</option>
+                                    <option t-foreach="services" t-as="service" t-att-value="service.id" t-att-selected="service == chosen_service or None" t-out="service.name"/>
+                                </select>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--situation s_website_form_required" data-type="selection" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_situation"><span class="s_website_form_label_content">What is your situation today?</span><span class="s_website_form_mark"> *</span></label>
+                                <select id="sg_situation" name="sg_situation" class="form-select s_website_form_input sg-input" required="">
+                                    <option value="">Choose</option>
+                                    <option value="none">We do not use Odoo yet</option>
+                                    <option value="has_odoo">We use Odoo and want more from it</option>
+                                    <option value="problem">We have a problem now</option>
+                                </select>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--version" data-type="selection" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_odoo_version"><span class="s_website_form_label_content">Odoo version, if you have one</span></label>
+                                <select id="sg_odoo_version" name="sg_odoo_version" class="form-select s_website_form_input sg-input">
+                                    <option value="">Choose</option>
+                                    <option value="20">Odoo 20</option>
+                                    <option value="19">Odoo 19</option>
+                                    <option value="18">Odoo 18</option>
+                                    <option value="17">Odoo 17</option>
+                                    <option value="16">Odoo 16</option>
+                                    <option value="older">Odoo 15 or older</option>
+                                    <option value="unknown">I am not sure</option>
+                                </select>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--size" data-type="selection" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_company_size"><span class="s_website_form_label_content">How many people work in the company?</span></label>
+                                <select id="sg_company_size" name="sg_company_size" class="form-select s_website_form_input sg-input">
+                                    <option value="">Choose</option>
+                                    <option value="1-10">1 to 10</option>
+                                    <option value="11-50">11 to 50</option>
+                                    <option value="51-200">51 to 200</option>
+                                    <option value="201+">More than 200</option>
+                                </select>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--timing" data-type="selection" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_timing"><span class="s_website_form_label_content">When would you like to start?</span></label>
+                                <select id="sg_timing" name="sg_timing" class="form-select s_website_form_input sg-input">
+                                    <option value="">Choose</option>
+                                    <option value="now">As soon as possible</option>
+                                    <option value="month">Within a month</option>
+                                    <option value="quarter">Within three months</option>
+                                    <option value="later">I am only exploring</option>
+                                </select>
+                            </div>
+                            <div class="mb-3 col-12 s_website_form_field sg-field sg-field--description s_website_form_required" data-type="text" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_description"><span class="s_website_form_label_content">What should work better when we are done?</span><span class="s_website_form_mark"> *</span></label>
+                                <textarea id="sg_description" name="description" rows="5" required="" class="form-control s_website_form_input sg-input"></textarea>
+                                <div class="s_website_form_field_description small form-text text-muted sg-hint">Two or three sentences are enough. For a problem, write what you see on the screen and since when. Please do not send passwords.</div>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--name s_website_form_required" data-type="char" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_contact_name"><span class="s_website_form_label_content">Your name</span><span class="s_website_form_mark"> *</span></label>
+                                <input id="sg_contact_name" type="text" name="contact_name" class="form-control s_website_form_input sg-input" required="" data-fill-with="name" autocomplete="name"/>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--company" data-type="char" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_partner_name"><span class="s_website_form_label_content">Company</span></label>
+                                <input id="sg_partner_name" type="text" name="partner_name" class="form-control s_website_form_input sg-input" data-fill-with="commercial_company_name" autocomplete="organization"/>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--email s_website_form_required" data-type="email" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_email"><span class="s_website_form_label_content">Email</span><span class="s_website_form_mark"> *</span></label>
+                                <input id="sg_email" type="email" name="email_from" class="form-control s_website_form_input sg-input" required="" data-fill-with="email" autocomplete="email"  dir="ltr"/>
+                            </div>
+                            <div class="mb-3 col-md-6 s_website_form_field sg-field sg-field--phone" data-type="tel" data-name="Field">
+                                <label class="s_website_form_label sg-label" for="sg_phone"><span class="s_website_form_label_content">Phone or WhatsApp, with the country code</span></label>
+                                <input id="sg_phone" type="tel" name="phone" class="form-control s_website_form_input sg-input" data-fill-with="phone" autocomplete="tel"  dir="ltr"/>
+                            </div>
+                            <div class="mb-0 py-2 col-12 s_website_form_submit s_website_form_no_submit_label sg-submit" data-name="Submit Button">
+                                <a href="#" role="button" class="btn btn-primary btn-lg s_website_form_send sg-button">Send the request</a>
+                                <span id="s_website_form_result" class="sg-result"></span>
+                            </div>
+                        </div>
+                    </form>
+                                </section>
+                            </div>
+                            <aside class="col-lg-4 sg-aside">
+                                <h2 class="h4 sg-aside-title">What happens next</h2>
+                                <ol class="sg-steps">
+                                    <li>A short call about your company and the request.</li>
+                                    <li>A written plan with scope, stages, time and price.</li>
+                                    <li>Work on a test system, so you see it before it goes live.</li>
+                                    <li>Handover with recorded training and a guide.</li>
+                                </ol>
+                                <t t-if="whatsapp_url">
+                                    <p class="sg-alt">Would you rather write a message?</p>
+                                    <a t-att-href="whatsapp_url" target="_blank" rel="noopener" class="btn btn-outline-primary sg-whatsapp">Write on WhatsApp</a>
+                                </t>
+                                <p class="sg-privacy small text-muted">Your answers are used only to reply to this request.</p>
+                            </aside>
+                        </div>
+                    </div>
+                </section>
+                <div class="oe_structure" id="sg_consultation_bottom"/>
+            </div>
+        </t>
+    </template>
+    <record id="consultation" model="ir.ui.view">
+        <field name="website_meta_title">Request an Odoo consultation</field>
+        <field name="website_meta_description">Tell me about your company, your Odoo version and what you need. After a short call you receive a written plan with scope, stages, time and price.</field>
+    </record>
+</odoo>

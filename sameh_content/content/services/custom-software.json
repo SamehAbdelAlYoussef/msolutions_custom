@@ -1,0 +1,214 @@
+{
+  "key": "custom-software",
+  "name": {
+    "en": "Custom Software Development",
+    "ar": "تطوير برمجيات مخصصة"
+  },
+  "h1": {
+    "en": "Software built for a job that ready products do not fit",
+    "ar": "برنامج يُبنى لعمل لا تناسبه المنتجات الجاهزة"
+  },
+  "summary": {
+    "en": "Mobile apps connected to your ERP, web tools for one team, and platforms that serve many clients. Small first version, real users early, code that belongs to you.",
+    "ar": "تطبيقات جوال مرتبطة بنظامك، وأدوات ويب لفريق محدد، ومنصات تخدم عدة عملاء. نسخة أولى صغيرة، ومستخدمون حقيقيون مبكرًا، وكود تملكه أنت."
+  },
+  "icon": "layers",
+  "sequence": 110,
+  "meta_title": {
+    "en": "Custom Software Development: Apps, APIs and SaaS",
+    "ar": "تطوير برمجيات مخصصة: تطبيقات وAPI وSaaS"
+  },
+  "meta_description": {
+    "en": "Custom software for businesses: mobile apps on REST APIs, web tools and multi-tenant platforms. Two built examples, how scope is set and what you own.",
+    "ar": "برمجيات مخصصة للشركات: تطبيقات جوال عبر REST API وأدوات ويب ومنصات متعددة العملاء، مع مثالين منفذين وطريقة تحديد النطاق."
+  },
+  "primary_keyword": {
+    "en": "custom software development",
+    "ar": "تطوير برمجيات مخصصة"
+  },
+  "secondary_keywords": {
+    "en": [
+      "mobile app connected to Odoo",
+      "multi-tenant SaaS development",
+      "business web application"
+    ],
+    "ar": [
+      "تطبيق جوال مرتبط بأودو",
+      "تطوير منصة SaaS",
+      "برمجة نظام خاص للشركة"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Custom software is worth building when no ready product fits the job, such as an app for field staff or a platform with its own customers. I build business tools around Odoo: an HR mobile app connected through REST APIs, and Manager Solutions, where each client has a separate database and subdomain. Each stage has a written scope and price.",
+      "ar": "يستحق البرنامج المخصص التكلفة عندما لا يناسب أي منتج جاهز طبيعة العمل، مثل تطبيق لموظفي الميدان أو منصة لها عملاؤها. أبني أدوات أعمال حول أودو: تطبيق موارد بشرية للهاتف مرتبط عبر REST API، ومنصة Manager Solutions التي يحصل فيها كل عميل على قاعدة بيانات ونطاق فرعي مستقلين. ولكل مرحلة نطاق وسعر مكتوبان."
+    },
+    {
+      "tag": "h2",
+      "en": "Buy, extend or build?",
+      "ar": "تشتري أم توسّع أم تبني؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Buy</strong> when a product does most of what you need and you can live with the rest.",
+      "ar": "<strong>اشترِ</strong> حين يؤدي منتج جاهز معظم ما تحتاجه وتستطيع التعايش مع الباقي."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Extend</strong> when the data already lives in Odoo. A <a href=\"{{service:odoo-development}}\">custom module</a> gives you users, rights, reports and accounting without writing them again.",
+      "ar": "<strong>وسّع</strong> حين تكون البيانات في أودو أصلًا. يمنحك <a href=\"{{service:odoo-development}}\">الموديول المخصص</a> المستخدمين والصلاحيات والتقارير والحسابات دون كتابتها من جديد."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Build</strong> when users are outside the ERP, such as field staff on phones or customers with their own accounts, or when the product must stand alone.",
+      "ar": "<strong>ابنِ</strong> حين يكون المستخدمون خارج نظام ERP، مثل موظفي الميدان على الجوال أو عملاء لهم حسابات خاصة، أو حين يجب أن يعمل المنتج مستقلًا."
+    },
+    {
+      "tag": "h2",
+      "en": "Two examples of the third case",
+      "ar": "مثالان على الحالة الثالثة"
+    },
+    {
+      "tag": "h3",
+      "en": "An HR app for phones",
+      "ar": "تطبيق موارد بشرية للجوال"
+    },
+    {
+      "tag": "p",
+      "en": "Employees use a mobile app, and the app talks to Odoo through REST APIs. The HR records stay in one system; the phone is a simpler door to them.",
+      "ar": "يستخدم الموظفون تطبيق جوال يتواصل مع أودو عبر REST API. تبقى سجلات الموارد البشرية في نظام واحد، ويكون الجوال بابًا أبسط للوصول إليها."
+    },
+    {
+      "tag": "h3",
+      "en": "A platform for many clients",
+      "ar": "منصة لعدة عملاء"
+    },
+    {
+      "tag": "p",
+      "en": "<a href=\"{{work:manager-solutions}}\">Manager Solutions</a> is a multi-tenant service based on Odoo, where every client has a separate database and subdomain. I was its only developer.",
+      "ar": "<a href=\"{{work:manager-solutions}}\">Manager Solutions</a> خدمة متعددة العملاء مبنية على أودو، لكل عميل فيها قاعدة بيانات ونطاق فرعي مستقلان، وكنت مطوّرها الوحيد."
+    },
+    {
+      "tag": "h2",
+      "en": "How I keep the project small enough to finish",
+      "ar": "كيف أبقي المشروع بحجم يمكن إنجازه"
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>One sentence.</strong> We write who the user is and what they can do at the end that they cannot do now.",
+      "ar": "<strong>جملة واحدة.</strong> نكتب من هو المستخدم وما الذي سيستطيع فعله في النهاية ولا يستطيعه الآن."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>One path.</strong> The first version does that single thing from start to finish. Everything else goes on a \"later\" list.",
+      "ar": "<strong>مسار واحد.</strong> تؤدي النسخة الأولى هذا الشيء وحده من البداية إلى النهاية، وينتقل ما عداه إلى قائمة \"لاحقًا\"."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>Drawings before code.</strong> You click through simple screens and correct them while correcting is cheap.",
+      "ar": "<strong>رسوم قبل الكود.</strong> تتنقل بين شاشات بسيطة وتصححها ما دام التصحيح رخيصًا."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>Real people.</strong> A few users work with the first version before the second is planned.",
+      "ar": "<strong>مستخدمون حقيقيون.</strong> يعمل عدد منهم على النسخة الأولى قبل التخطيط للثانية."
+    },
+    {
+      "tag": "p",
+      "en": "Each stage has its own scope and price in writing, so you can stop after any of them and keep what was delivered.",
+      "ar": "لكل مرحلة نطاق وسعر مكتوبان، فيمكنك التوقف بعد أي منها والاحتفاظ بما استلمته."
+    },
+    {
+      "tag": "h2",
+      "en": "Agree on these points before anyone starts",
+      "ar": "نقاط نتفق عليها قبل أن يبدأ أحد"
+    },
+    {
+      "tag": "li",
+      "en": "Where the source code is kept and who can open it.",
+      "ar": "أين يُحفظ الكود المصدري ومن يستطيع الوصول إليه."
+    },
+    {
+      "tag": "li",
+      "en": "Which accounts are needed: servers, domain, app stores. They should be registered to your company.",
+      "ar": "الحسابات المطلوبة: السيرفرات والنطاق ومتاجر التطبيقات، ويجب أن تُسجَّل باسم شركتك."
+    },
+    {
+      "tag": "li",
+      "en": "What happens after launch: fixes, updates and running costs.",
+      "ar": "ما يحدث بعد الإطلاق: الإصلاحات والتحديثات وتكاليف التشغيل."
+    },
+    {
+      "tag": "li",
+      "en": "How another developer could take over. I write a handover guide for that reason.",
+      "ar": "كيف يمكن لمطوّر آخر أن يتسلم العمل. ولهذا أكتب دليل تسليم."
+    },
+    {
+      "tag": "h2",
+      "en": "Projects I am not the right person for",
+      "ar": "مشاريع لست الشخص المناسب لها"
+    },
+    {
+      "tag": "p",
+      "en": "I am one developer. Games, systems where a fault could injure someone, and products that need a full team from the first week should go to a company set up for them. For business tools, internal systems and products built around Odoo, one person who understands the whole picture is often an advantage.",
+      "ar": "أنا مطوّر واحد. الألعاب، والأنظمة التي قد يؤذي عطلها إنسانًا، والمنتجات التي تحتاج إلى فريق كامل من الأسبوع الأول، يجب أن تذهب إلى شركة مجهزة لها. أما أدوات الأعمال والأنظمة الداخلية والمنتجات المبنية حول أودو، فوجود شخص واحد يفهم الصورة كاملة ميزة في كثير من الأحيان."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Who owns the code?",
+        "ar": "من يملك الكود؟"
+      },
+      "a": {
+        "en": "You should, and the agreement must say so in writing. Open source parts keep their own licences, and I list which ones are used.",
+        "ar": "يجب أن يكون ملكك، وينبغي أن ينص الاتفاق على ذلك كتابةً. وتبقى للمكونات مفتوحة المصدر تراخيصها، وأوضح لك المستخدم منها."
+      }
+    },
+    {
+      "q": {
+        "en": "Can you continue an app that somebody else started?",
+        "ar": "هل يمكنك إكمال تطبيق بدأه شخص آخر؟"
+      },
+      "a": {
+        "en": "Possibly. I need to read the code first. If it is in a technology I do not work with, I will tell you instead of learning at your expense.",
+        "ar": "ربما. أحتاج إلى قراءة الكود أولًا. وإن كان بتقنية لا أعمل بها فسأخبرك بذلك بدل أن أتعلمها على حسابك."
+      }
+    },
+    {
+      "q": {
+        "en": "How do I explain my idea if I am not technical?",
+        "ar": "كيف أشرح فكرتي إن لم أكن تقنيًا؟"
+      },
+      "a": {
+        "en": "Tell the story of one user on one day. Who are they, what are they trying to finish, and where do they get stuck? That is enough for a first conversation.",
+        "ar": "احكِ قصة مستخدم واحد في يوم واحد: من هو، وماذا يحاول أن ينجز، وأين يتعثر؟ هذا يكفي للمحادثة الأولى."
+      }
+    },
+    {
+      "q": {
+        "en": "How will the app exchange data with Odoo?",
+        "ar": "كيف يتبادل التطبيق البيانات مع أودو؟"
+      },
+      "a": {
+        "en": "Through an API with its own user and limited rights. The <a href=\"{{post:dev-api-integration}}\">API integration guide</a> explains the options.",
+        "ar": "عبر واجهة API بمستخدم خاص وصلاحيات محدودة. يوضح <a href=\"{{post:dev-api-integration}}\">شرح الربط عبر API</a> الخيارات المتاحة."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-development",
+    "ai-solutions",
+    "odoo-performance"
+  ],
+  "related_work": [
+    "manager-solutions",
+    "relief-center"
+  ],
+  "cta": {
+    "en": "Describe the user and the problem",
+    "ar": "صف المستخدم والمشكلة"
+  }
+}

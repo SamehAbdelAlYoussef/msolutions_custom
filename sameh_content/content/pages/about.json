@@ -1,0 +1,126 @@
+{
+  "key": "about",
+  "h1": {
+    "en": "I am Sameh Abdelaal, an Odoo developer in Cairo",
+    "ar": "أنا سامح عبدالعال، مطوّر أودو من القاهرة"
+  },
+  "summary": {
+    "en": "I build, connect and repair Odoo systems for companies in Saudi Arabia, the UAE, Qatar, Iraq, Jordan, Syria and Egypt. You speak directly with the person who writes the code.",
+    "ar": "أبني أنظمة أودو وأربطها وأصلحها لشركات في السعودية والإمارات وقطر والعراق والأردن وسوريا ومصر. تتحدث مباشرة مع من يكتب الكود."
+  },
+  "meta_title": {
+    "en": "About Sameh Abdelaal, Odoo Developer in Cairo",
+    "ar": "سامح عبدالعال، مطوّر أودو من القاهرة"
+  },
+  "meta_description": {
+    "en": "Odoo developer and AI solutions engineer, Odoo versions 16 to 20. Experience, projects, education and how I work with clients.",
+    "ar": "مطوّر أودو ومهندس حلول ذكاء اصطناعي على إصدارات أودو من 16 إلى 20. الخبرات والمشاريع والدراسة وطريقة العمل."
+  },
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "I work on Odoo, with versions 16 to 20. Some of that work is complete implementations. Some of it is one stubborn error in a system that another person built. I work remotely from Cairo, in Arabic and English.",
+      "ar": "أعمل على أودو، على الإصدارات من 16 إلى 20. بعض هذا العمل تنفيذ كامل للنظام، وبعضه خطأ واحد عنيد في نظام بناه شخص آخر. أعمل عن بُعد من القاهرة، بالعربية والإنجليزية."
+    },
+    {
+      "tag": "h2",
+      "en": "What I do most",
+      "ar": "أكثر ما أعمل عليه"
+    },
+    {
+      "tag": "li",
+      "en": "<a href=\"{{service:odoo-support}}\">Support for running systems</a>: finding the cause of errors and wrong figures.",
+      "ar": "<a href=\"{{service:odoo-support}}\">دعم الأنظمة العاملة</a>: البحث عن سبب الأخطاء والأرقام غير الصحيحة."
+    },
+    {
+      "tag": "li",
+      "en": "<a href=\"{{service:odoo-implementation}}\">Implementation</a>: sales, purchase, inventory, accounting and CRM.",
+      "ar": "<a href=\"{{service:odoo-implementation}}\">تنفيذ النظام</a>: المبيعات والمشتريات والمخزون والحسابات وCRM."
+    },
+    {
+      "tag": "li",
+      "en": "<a href=\"{{service:odoo-development}}\">Custom modules</a> in Python and OWL, such as a commission engine with approvals and journal entries.",
+      "ar": "<a href=\"{{service:odoo-development}}\">موديولات مخصصة</a> بلغة Python وإطار OWL، مثل محرّك عمولات بموافقات وقيود محاسبية."
+    },
+    {
+      "tag": "li",
+      "en": "<a href=\"{{service:odoo-integration}}\">Connections</a> with stores, payment gateways and government platforms.",
+      "ar": "<a href=\"{{service:odoo-integration}}\">الربط</a> مع المتاجر وبوابات الدفع والمنصات الحكومية."
+    },
+    {
+      "tag": "li",
+      "en": "<a href=\"{{service:ai-solutions}}\">AI agents</a> inside Odoo and the CRM.",
+      "ar": "<a href=\"{{service:ai-solutions}}\">وكلاء ذكاء اصطناعي</a> داخل أودو وCRM."
+    },
+    {
+      "tag": "h2",
+      "en": "How I work with you",
+      "ar": "كيف أعمل معك؟"
+    },
+    {
+      "tag": "oli",
+      "en": "A short call. You explain the problem, and I say whether I can help.",
+      "ar": "مكالمة قصيرة. تشرح المشكلة، وأخبرك إن كنت أستطيع المساعدة."
+    },
+    {
+      "tag": "oli",
+      "en": "A written plan with scope, stages, time and price.",
+      "ar": "خطة مكتوبة بالنطاق والمراحل والوقت والسعر."
+    },
+    {
+      "tag": "oli",
+      "en": "Work on a test system, where you can see it and correct it.",
+      "ar": "العمل على نظام اختبار يمكنك رؤيته وتصحيحه."
+    },
+    {
+      "tag": "oli",
+      "en": "Handover: go-live, recorded training, a guide and follow-up.",
+      "ar": "التسليم: التشغيل الفعلي، وتدريب مسجل، ودليل، ومتابعة."
+    },
+    {
+      "tag": "h2",
+      "en": "Experience",
+      "ar": "الخبرات"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Noptechs, Saudi Arabia (current).</strong> Odoo Gold Partner. More than 5 projects.",
+      "ar": "<strong>Noptechs، السعودية (حاليًا).</strong> شريك ذهبي لأودو. أكثر من 5 مشاريع."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>TechRise, UAE (current).</strong> Freelance.",
+      "ar": "<strong>TechRise، الإمارات (حاليًا).</strong> عمل مستقل."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Taqat Techno, Qatar (previous).</strong> Odoo development.",
+      "ar": "<strong>Taqat Techno، قطر (سابقًا).</strong> تطوير أودو."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Manager Solutions, Egypt (previous).</strong> Freelance, sole developer of the platform.",
+      "ar": "<strong>Manager Solutions، مصر (سابقًا).</strong> عمل مستقل، المطوّر الوحيد للمنصة."
+    },
+    {
+      "tag": "h2",
+      "en": "Education and certificates",
+      "ar": "الدراسة والشهادات"
+    },
+    {
+      "tag": "p",
+      "en": "BSc in Information Systems, Obour University, 2024. Anthropic certificates, 2026.",
+      "ar": "بكالوريوس نظم المعلومات، جامعة العبور، 2024. شهادات من Anthropic، 2026."
+    },
+    {
+      "tag": "h2",
+      "en": "What you can check yourself",
+      "ar": "ما يمكنك التحقق منه بنفسك"
+    },
+    {
+      "tag": "p",
+      "en": "The <a href=\"{{page:work}}\">projects page</a> links to websites you can open. If you have a question about your own system, <a href=\"{{page:contact}}\">write to me</a>.",
+      "ar": "تضم <a href=\"{{page:work}}\">صفحة الأعمال</a> روابط لمواقع يمكنك فتحها. وإن كان لديك سؤال عن نظامك <a href=\"{{page:contact}}\">فراسلني</a>."
+    }
+  ]
+}

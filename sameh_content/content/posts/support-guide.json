@@ -1,0 +1,268 @@
+{
+ "key": "support-guide",
+ "pillar": null,
+ "name": {
+  "en": "Odoo problems and how to solve them: a practical support guide",
+  "ar": "مشاكل أودو الشائعة وحلولها: دليل عملي للدعم الفني"
+ },
+ "subtitle": {
+  "en": "Match your symptom to its cause, know what to check before calling anyone, and choose the right type of support",
+  "ar": "اربط العرض الذي تراه بسببه، واعرف ما تفحصه قبل الاتصال بأي شخص، واختر نوع الدعم المناسب"
+ },
+ "teaser": {
+  "en": "Most Odoo problems fall into five groups: speed, server errors, email, permissions and stock value. Start here to find yours and to see which kind of support it needs.",
+  "ar": "تقع معظم مشاكل أودو في خمس مجموعات: السرعة وأخطاء السيرفر والبريد والصلاحيات وقيمة المخزون. ابدأ من هنا لتحديد مشكلتك ونوع الدعم الذي تحتاجه."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Guide",
+   "ar": "دليل"
+  }
+ ],
+ "meta_title": {
+  "en": "Odoo problems and how to solve them: support guide",
+  "ar": "مشاكل أودو الشائعة وحلولها: دليل الدعم الفني"
+ },
+ "meta_description": {
+  "en": "A guide to common Odoo problems: slow system, error 500, emails, access rights and stock value. What to check first and which support you need.",
+  "ar": "دليل مشاكل أودو الشائعة: البطء وخطأ 500 والبريد والصلاحيات وتقييم المخزون. ما الذي تفحصه أولا وأي نوع من الدعم الفني تحتاج."
+ },
+ "primary_keyword": {
+  "en": "Odoo problems and how to solve them",
+  "ar": "مشاكل أودو الشائعة وحلولها"
+ },
+ "secondary_keywords": {
+  "en": [
+   "Odoo troubleshooting guide",
+   "what to check before calling support"
+  ],
+  "ar": [
+   "دليل حل مشاكل أودو",
+   "ماذا أفحص قبل طلب الدعم"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> most Odoo problems belong to one of five groups: speed, server errors, email, permissions or stock value. To find yours, note exactly what the screen says, who is affected and what changed just before it started. Then open the matching guide below, and change nothing on the live system until the cause is known.",
+   "ar": "<strong>الإجابة المختصرة:</strong> تنتمي معظم مشاكل أودو إلى واحدة من خمس مجموعات: السرعة، أو أخطاء الخادم، أو البريد الإلكتروني، أو الصلاحيات، أو قيمة المخزون. لتعرف مجموعتك سجّل ما تعرضه الشاشة بالضبط، ومن المتأثر، وما الذي تغير قبل ظهور المشكلة. ثم افتح الدليل المناسب أدناه، ولا تغيّر شيئًا في النظام الفعلي قبل معرفة السبب."
+  },
+  {
+   "tag": "h2",
+   "en": "If the business has stopped right now",
+   "ar": "إذا كان العمل متوقفا الآن"
+  },
+  {
+   "tag": "oli",
+   "en": "Write down the time and take a screenshot of the full message.",
+   "ar": "سجل الوقت والتقط صورة للرسالة كاملة."
+  },
+  {
+   "tag": "oli",
+   "en": "Try another user, then another device. This separates a problem in the system from a problem with one account or one computer.",
+   "ar": "جرب مستخدما آخر ثم جهازا آخر. هذا يفصل بين مشكلة في النظام ومشكلة في حساب واحد أو جهاز واحد."
+  },
+  {
+   "tag": "oli",
+   "en": "Stop any update or import that is in progress, and ask whoever has server access not to experiment.",
+   "ar": "أوقف أي تحديث أو استيراد جار، واطلب ممن يملك الوصول إلى السيرفر ألا يجرب حلولا عشوائية."
+  },
+  {
+   "tag": "oli",
+   "en": "Save the server log before restarting. A restart may bring the system back, and the log is what tells you why it stopped.",
+   "ar": "احفظ سجل السيرفر قبل إعادة التشغيل. قد تعيد إعادة التشغيل النظام إلى العمل، لكن السجل هو ما يوضح سبب التوقف."
+  },
+  {
+   "tag": "oli",
+   "en": "Make sure you know where the latest backup is, and do not restore it over the live database.",
+   "ar": "تأكد من مكان آخر نسخة احتياطية، ولا تستعدها فوق قاعدة البيانات الفعلية."
+  },
+  {
+   "tag": "h2",
+   "en": "Find your problem",
+   "ar": "ابحث عن مشكلتك"
+  },
+  {
+   "tag": "h3",
+   "en": "Screens take a long time to open",
+   "ar": "الشاشات تستغرق وقتا طويلا لتفتح"
+  },
+  {
+   "tag": "p",
+   "en": "One slow screen usually means code, and a slow system usually means server settings. The log shows the time of every request, and Odoo has a built-in profiler. Read: <a href=\"{{post:support-odoo-slow}}\">why Odoo is slow and how to find the cause</a>.",
+   "ar": "الشاشة الواحدة البطيئة تعني غالبا مشكلة في الكود، والنظام البطيء كله يعني غالبا مشكلة في إعدادات السيرفر. يعرض السجل زمن كل طلب، وفي أودو أداة قياس مدمجة. اقرأ: <a href=\"{{post:support-odoo-slow}}\">لماذا أودو بطيء وكيف تحدد السبب</a>."
+  },
+  {
+   "tag": "h3",
+   "en": "\"Internal Server Error\", or Odoo does not open",
+   "ar": "ظهور \"Internal Server Error\" أو أودو لا يفتح"
+  },
+  {
+   "tag": "p",
+   "en": "The page hides the reason and the server log shows it. The most frequent case is a module updated on disk but not upgraded in the database. Read: <a href=\"{{post:support-internal-server-error}}\">Odoo internal server error, causes and fixes</a>.",
+   "ar": "الصفحة تخفي السبب وسجل السيرفر يظهره. والحالة الأكثر تكرارا موديول تم تحديث ملفاته ولم تتم ترقيته في قاعدة البيانات. اقرأ: <a href=\"{{post:support-internal-server-error}}\">خطأ internal server error في أودو وأسبابه وحلوله</a>."
+  },
+  {
+   "tag": "h3",
+   "en": "Customers do not receive quotations or invoices",
+   "ar": "العملاء لا يستلمون عروض الأسعار أو الفواتير"
+  },
+  {
+   "tag": "p",
+   "en": "The email list inside Odoo shows whether the message failed, is waiting, or has left. After that the cause is the mail server, the queue, the sender address or the domain records. Read: <a href=\"{{post:support-emails-not-sending}}\">Odoo emails not sending</a>.",
+   "ar": "توضح قائمة الرسائل داخل أودو هل فشلت الرسالة أم تنتظر أم خرجت. بعدها يكون السبب خادم البريد أو قائمة الانتظار أو عنوان المرسل أو سجلات النطاق. اقرأ: <a href=\"{{post:support-emails-not-sending}}\">أودو لا يرسل البريد الإلكتروني</a>."
+  },
+  {
+   "tag": "h3",
+   "en": "A user cannot open or save a document",
+   "ar": "مستخدم لا يستطيع فتح مستند أو حفظه"
+  },
+  {
+   "tag": "p",
+   "en": "There are two different messages, one for a missing permission and one for a rule that hides a particular record. Making the user an administrator is not the solution. Read: <a href=\"{{post:support-access-rights-error}}\">Odoo access rights errors</a>.",
+   "ar": "هناك رسالتان مختلفتان: واحدة لصلاحية ناقصة، وأخرى لقاعدة تخفي سجلا محددا. وجعل المستخدم مديرا للنظام ليس هو الحل. اقرأ: <a href=\"{{post:support-access-rights-error}}\">أخطاء صلاحيات الوصول في أودو</a>."
+  },
+  {
+   "tag": "h3",
+   "en": "Stock value does not match accounting",
+   "ar": "قيمة المخزون لا تطابق الحسابات"
+  },
+  {
+   "tag": "p",
+   "en": "Odoo 19 changed the way stock value reaches the ledger, so part of the difference is normal until the closing entry. The rest comes from bills, costs, negative stock or manual entries. Read: <a href=\"{{post:support-stock-valuation-mismatch}}\">Odoo stock valuation mismatch</a>.",
+   "ar": "غيّر أودو 19 طريقة انتقال قيمة المخزون إلى دفتر الأستاذ، فجزء من الفرق طبيعي حتى قيد الإقفال. والباقي سببه الفواتير أو التكلفة أو المخزون السالب أو القيود اليدوية. اقرأ: <a href=\"{{post:support-stock-valuation-mismatch}}\">فرق تقييم المخزون في أودو</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "The four types of Odoo support",
+   "ar": "أنواع دعم أودو الأربعة"
+  },
+  {
+   "tag": "p",
+   "en": "People ask for \"support\" and mean different things. Knowing which one you need saves time and avoids paying the wrong person.",
+   "ar": "يطلب الناس \"الدعم\" ويقصدون أشياء مختلفة. معرفة النوع الذي تحتاجه توفر الوقت وتجنبك الدفع للشخص غير المناسب."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>User support:</strong> how to do something, such as registering a return or closing a period. It needs someone who knows the application and your way of working. If the same question comes back, you need training, not repairs.",
+   "ar": "<strong>دعم المستخدمين:</strong> كيف أنفذ عملية معينة، مثل تسجيل مرتجع أو إقفال فترة. يحتاج إلى شخص يعرف التطبيق وطريقة عملك. وإذا تكرر السؤال نفسه فالمطلوب تدريب وليس إصلاحا."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Corrective support:</strong> something that used to work is broken, or gives a wrong result. It needs access to the log and to the code of any custom module.",
+   "ar": "<strong>الدعم التصحيحي:</strong> شيء كان يعمل وتعطل، أو يعطي نتيجة خاطئة. يحتاج إلى الوصول إلى السجل وإلى كود الموديولات المخصصة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Server support:</strong> backups, updates, disk space, certificates, speed. If you host Odoo yourself, somebody must own this task by name.",
+   "ar": "<strong>دعم السيرفر:</strong> النسخ الاحتياطية والتحديثات ومساحة القرص والشهادات والسرعة. إذا كنت تستضيف أودو بنفسك فيجب أن يكون لهذه المهمة شخص مسؤول بالاسم."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Improvement:</strong> a new report, field or approval step. It is not a fault, so it deserves a short written scope and a test before going live.",
+   "ar": "<strong>التحسين:</strong> تقرير جديد أو حقل أو خطوة موافقة. ليس عطلا، ولذلك يستحق نطاقا مكتوبا قصيرا واختبارا قبل التشغيل الفعلي."
+  },
+  {
+   "tag": "h2",
+   "en": "Who can support you",
+   "ar": "من يستطيع دعمك"
+  },
+  {
+   "tag": "p",
+   "en": "<strong>Odoo itself</strong> gives standard support to each major version for three years, according to its <a href=\"https://www.odoo.com/documentation/20.0/administration/standard_extended_support.html\">published policy</a>. As of December 2026 this covers versions 18, 19 and 20, while standard support for version 17 ended in September 2026. What you are entitled to depends on your subscription, so check your contract, especially if you use the free Community edition or custom modules.",
+   "ar": "<strong>شركة أودو نفسها</strong> تقدم الدعم القياسي لكل إصدار رئيسي لمدة ثلاث سنوات وفق <a href=\"https://www.odoo.com/documentation/20.0/administration/standard_extended_support.html\">سياستها المنشورة</a>. حتى ديسمبر 2026 يشمل ذلك الإصدارات 18 و19 و20، وانتهى الدعم القياسي للإصدار 17 في سبتمبر 2026. ما يحق لك يعتمد على اشتراكك، فراجع عقدك، خصوصا إذا كنت تستخدم نسخة Community المجانية أو موديولات مخصصة."
+  },
+  {
+   "tag": "p",
+   "en": "<strong>A partner company</strong> suits you when you need several people, on-site work or a formal contract. <strong>An independent developer</strong> suits you when you want to speak directly to the person who reads the code. In both cases ask who will do the work, whether they test on a copy, and whether you receive the source code of what they change.",
+   "ar": "<strong>الشركة الشريكة</strong> تناسبك إذا احتجت إلى عدة أشخاص أو عمل في الموقع أو عقد رسمي. <strong>والمطور المستقل</strong> يناسبك إذا أردت الحديث مباشرة مع من يقرأ الكود. وفي الحالتين اسأل: من سينفذ العمل؟ وهل يختبر على نسخة؟ وهل ستستلم الكود المصدري لما يعدله؟"
+  },
+  {
+   "tag": "h2",
+   "en": "What to prepare before you ask",
+   "ar": "ما تجهزه قبل طلب الدعم"
+  },
+  {
+   "tag": "li",
+   "en": "The Odoo version and edition. You find them at the bottom of <strong>Settings › General Settings</strong>.",
+   "ar": "إصدار أودو ونسخته. تجدهما في أسفل <strong>Settings › General Settings</strong>."
+  },
+  {
+   "tag": "li",
+   "en": "Where it is hosted: Odoo Online, Odoo.sh or your own server.",
+   "ar": "مكان الاستضافة: Odoo Online أو Odoo.sh أو سيرفر خاص بك."
+  },
+  {
+   "tag": "li",
+   "en": "The full error text, not only a photo of part of it.",
+   "ar": "نص الخطأ كاملا وليس صورة لجزء منه."
+  },
+  {
+   "tag": "li",
+   "en": "The steps to repeat it, with one real document number as an example.",
+   "ar": "خطوات تكرار المشكلة مع رقم مستند حقيقي كمثال."
+  },
+  {
+   "tag": "li",
+   "en": "What changed recently: a module, an update, a new user, a moved server.",
+   "ar": "ما الذي تغير مؤخرا: موديول أو تحديث أو مستخدم جديد أو نقل سيرفر."
+  },
+  {
+   "tag": "note",
+   "en": "Do not send passwords in a chat or an email. Create a separate user for the support person, give it only the access it needs, and archive it when the work is finished.",
+   "ar": "لا ترسل كلمات المرور في محادثة أو بريد. أنشئ مستخدما مستقلا لمن يقدم الدعم، وامنحه الصلاحيات التي يحتاجها فقط، وأرشف الحساب عند انتهاء العمل."
+  },
+  {
+   "tag": "h2",
+   "en": "Four habits that prevent most of these problems",
+   "ar": "أربع عادات تمنع معظم هذه المشاكل"
+  },
+  {
+   "tag": "li",
+   "en": "A daily backup of the database and its files, kept outside the server, with a restore that you have actually tried.",
+   "ar": "نسخة احتياطية يومية لقاعدة البيانات وملفاتها محفوظة خارج السيرفر، مع تجربة استعادة تمت فعلا."
+  },
+  {
+   "tag": "li",
+   "en": "A test copy for every update and every new module.",
+   "ar": "نسخة اختبار لكل تحديث وكل موديول جديد."
+  },
+  {
+   "tag": "li",
+   "en": "A short change log: date, what changed, who did it.",
+   "ar": "سجل تغييرات قصير: التاريخ، وما الذي تغير، ومن نفذه."
+  },
+  {
+   "tag": "li",
+   "en": "A planned move to a newer version before yours leaves support, see <a href=\"{{service:odoo-migration}}\">Odoo migration</a>.",
+   "ar": "انتقال مخطط إلى إصدار أحدث قبل خروج إصدارك من الدعم، راجع <a href=\"{{service:odoo-migration}}\">ترقية أودو</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "If you matched your symptom and followed its guide, you either solved it or now have the exact information a developer needs. <a href=\"{{service:odoo-support}}\">Odoo technical support</a> also covers systems built by someone else. Describe the case through the <a href=\"{{page:contact}}\">contact page</a>: the message, who is affected and what changed. That is enough to start.",
+   "ar": "إذا حددت العرض واتبعت دليله فإما أنك حللت المشكلة أو أصبحت لديك المعلومات التي يحتاجها المطور بالضبط. تشمل خدمة <a href=\"{{service:odoo-support}}\">الدعم الفني لأودو</a> أيضا الأنظمة التي بناها غيري. صف الحالة من <a href=\"{{page:contact}}\">صفحة التواصل</a>: نص الرسالة، ومن المتأثر، وما الذي تغير. هذا يكفي للبداية."
+  }
+ ],
+ "related_services": [
+  "odoo-support",
+  "odoo-performance",
+  "odoo-migration"
+ ],
+ "related_posts": [
+  "support-odoo-slow",
+  "support-internal-server-error",
+  "support-emails-not-sending",
+  "support-access-rights-error",
+  "support-stock-valuation-mismatch"
+ ]
+}

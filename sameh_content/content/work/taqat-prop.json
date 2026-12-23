@@ -1,0 +1,77 @@
+{
+  "key": "taqat-prop",
+  "name": {
+    "en": "Taqat Prop",
+    "ar": "Taqat Prop"
+  },
+  "h1": {
+    "en": "Property search that fills the CRM by itself",
+    "ar": "بحث عقاري يغذي CRM تلقائيًا"
+  },
+  "summary": {
+    "en": "A property website on Odoo 16 where each enquiry goes into a CRM pipeline. It replaced entering leads by hand.",
+    "ar": "موقع عقاري على أودو 16 ينتقل فيه كل استفسار إلى مسار الفرص في CRM، وقد حل محل إدخال العملاء المحتملين يدويًا."
+  },
+  "sequence": 30,
+  "url": "https://www.taqatprop.com",
+  "meta_title": {
+    "en": "Taqat Prop: Real Estate Website With Odoo CRM",
+    "ar": "Taqat Prop: موقع عقاري مرتبط مع أودو CRM"
+  },
+  "meta_description": {
+    "en": "A property search on Odoo 16 connected to a CRM pipeline, replacing manual lead entry. What was built and what an agency should prepare.",
+    "ar": "بحث عقاري على أودو 16 مرتبط بمسار الفرص في CRM بدل الإدخال اليدوي. ما الذي بُني وما الذي تجهزه شركة عقارات مماثلة."
+  },
+  "related_services": [
+    "odoo-website-development",
+    "odoo-integration",
+    "ai-solutions"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "A visitor on a property site is interested in one property, right now. If the enquiry arrives as a plain email, someone has to type it into the CRM, and the details get lost or delayed on the way.",
+      "ar": "زائر الموقع العقاري مهتم بعقار محدد في هذه اللحظة. وإذا وصل الاستفسار كبريد عادي، فعلى أحدهم أن يكتبه في CRM، فتضيع التفاصيل أو تتأخر في الطريق."
+    },
+    {
+      "tag": "h2",
+      "en": "What was built",
+      "ar": "ما الذي تم بناؤه؟"
+    },
+    {
+      "tag": "li",
+      "en": "A property search on the public website.",
+      "ar": "بحث عن العقارات في الموقع العام."
+    },
+    {
+      "tag": "li",
+      "en": "A connection from the search to a CRM pipeline in Odoo 16.",
+      "ar": "ربط البحث بمسار الفرص في CRM على أودو 16."
+    },
+    {
+      "tag": "h2",
+      "en": "What changed",
+      "ar": "ما الذي تغيّر؟"
+    },
+    {
+      "tag": "p",
+      "en": "The manual entry step was replaced: enquiries from the site now start in the pipeline, where the sales team follows them.",
+      "ar": "استُبدلت خطوة الإدخال اليدوي، فأصبحت استفسارات الموقع تبدأ داخل مسار الفرص حيث يتابعها فريق المبيعات."
+    },
+    {
+      "tag": "h2",
+      "en": "For an agency considering the same",
+      "ar": "لشركة عقارية تفكر في الشيء نفسه"
+    },
+    {
+      "tag": "p",
+      "en": "Two decisions shape this kind of project: which search filters buyers really use, and who receives each enquiry. Settle them early. More on the website side is under <a href=\"{{service:odoo-website-development}}\">Odoo website development</a>; bringing WhatsApp and social media messages into the same pipeline is under <a href=\"{{service:ai-solutions}}\">AI solutions</a>.",
+      "ar": "قراران يحددان شكل هذا المشروع: ما خيارات البحث التي يستخدمها المشترون فعلًا، ومن يستلم كل استفسار. احسمهما مبكرًا. تفاصيل الموقع في صفحة <a href=\"{{service:odoo-website-development}}\">تطوير مواقع أودو</a>، أما إدخال رسائل واتساب ومواقع التواصل إلى المسار نفسه ففي صفحة <a href=\"{{service:ai-solutions}}\">حلول الذكاء الاصطناعي</a>."
+    }
+  ],
+  "client_sector": {
+    "en": "Real estate",
+    "ar": "العقارات"
+  },
+  "odoo_version": "16"
+}

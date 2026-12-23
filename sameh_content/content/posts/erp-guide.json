@@ -1,0 +1,275 @@
+{
+  "key": "erp-guide",
+  "pillar": null,
+  "name": {
+    "en": "ERP implementation guide for owners and finance managers",
+    "ar": "دليل تطبيق نظام ERP لأصحاب الأعمال والمديرين الماليين"
+  },
+  "subtitle": {
+    "en": "Seven stages, what you must decide in each, and the mistakes that cost the most",
+    "ar": "سبع مراحل، وما عليك أن تقرره في كل منها، والأخطاء الأعلى تكلفة"
+  },
+  "teaser": {
+    "en": "An ERP project succeeds or fails on scope, clean data and a decision maker who has time. This guide walks through the stages in order.",
+    "ar": "نجاح مشروع ERP أو فشله يتوقف على نطاق واضح وبيانات نظيفة وصاحب قرار لديه وقت. هذا الدليل يشرح المراحل بالترتيب."
+  },
+  "tags": [
+    {
+      "en": "ERP",
+      "ar": "نظام ERP"
+    },
+    {
+      "en": "Implementation",
+      "ar": "تطبيق الأنظمة"
+    }
+  ],
+  "meta_title": {
+    "en": "ERP Implementation Guide: Stages and Go-Live",
+    "ar": "دليل تطبيق نظام ERP: المراحل حتى التشغيل"
+  },
+  "meta_description": {
+    "en": "A practical ERP implementation guide: the seven stages, your role in each, data and opening balances, e-invoicing, a go-live checklist and common failures.",
+    "ar": "دليل عملي لتطبيق نظام ERP: المراحل السبع ودورك في كل منها، البيانات والأرصدة الافتتاحية، الفاتورة الإلكترونية، وقائمة فحص يوم التشغيل."
+  },
+  "primary_keyword": {
+    "en": "ERP implementation guide",
+    "ar": "دليل تطبيق نظام ERP"
+  },
+  "secondary_keywords": {
+    "en": [
+      "ERP implementation steps",
+      "ERP go-live checklist",
+      "why ERP projects fail"
+    ],
+    "ar": [
+      "خطوات تطبيق ERP",
+      "أسباب فشل مشاريع ERP"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-implementation",
+    "erp-consulting",
+    "odoo-e-invoicing",
+    "odoo-migration"
+  ],
+  "related_posts": [
+    "erp-zatca-odoo",
+    "erp-eta-odoo",
+    "erp-upgrade-18-to-19",
+    "dev-guide",
+    "support-guide"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Implementing an ERP system has seven stages: define the problem, choose the scope, set up standard features, prepare the data, test with real users, go live, and improve. The software is rarely the hardest part. Most trouble comes from unclear scope, poor data, or a company where nobody has time to decide.",
+      "ar": "يمر تطبيق نظام ERP بسبع مراحل: تحديد المشكلة، واختيار النطاق، وإعداد المزايا القياسية، وتجهيز البيانات، والاختبار مع المستخدمين الفعليين، والتشغيل، ثم التحسين. ونادرًا ما يكون البرنامج هو الجزء الأصعب. فمعظم المتاعب تأتي من نطاق غير واضح، أو بيانات ضعيفة، أو شركة لا يملك فيها أحد وقتًا لاتخاذ القرار."
+    },
+    {
+      "tag": "p",
+      "en": "This guide is written for the owner or finance manager. The examples use Odoo, but the stages are the same with any system.",
+      "ar": "كُتب هذا الدليل لصاحب العمل أو المدير المالي. الأمثلة من أودو، لكن المراحل نفسها تنطبق على أي نظام."
+    },
+    {
+      "tag": "h2",
+      "en": "Do you need an ERP yet?",
+      "ar": "هل تحتاج إلى نظام ERP الآن؟"
+    },
+    {
+      "tag": "p",
+      "en": "You probably do if the same order is typed into two or three places, if nobody trusts the stock figure, or if the monthly result arrives too late to act on. You may not need one yet if a good accounting program and one shared sheet still answer your questions without arguments.",
+      "ar": "على الأرجح نعم إذا كان الأمر الواحد يُكتب في مكانين أو ثلاثة، أو لم يعد أحد يثق في رقم المخزون، أو كانت نتيجة الشهر تصل متأخرة عن وقت التصرف. وربما لا تحتاج إليه بعد إذا كان برنامج محاسبة جيد وملف مشترك واحد يجيبان عن أسئلتك دون خلاف."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 1: write the problem, not the features",
+      "ar": "المرحلة 1: اكتب المشكلة وليس المزايا"
+    },
+    {
+      "tag": "p",
+      "en": "List five to ten problems with a cost you can recognise: late invoices, stock differences, discounts nobody approved. For each one, name the person who suffers from it. This page becomes the test for every request later. If a feature solves none of these problems, it can wait.",
+      "ar": "اكتب من خمس إلى عشر مشكلات لها تكلفة تلمسها: فواتير متأخرة، أو فروق مخزون، أو خصومات لم يعتمدها أحد. واذكر أمام كل منها الشخص الذي يعاني منها. تصبح هذه الصفحة معيارًا لكل طلب لاحق، فالميزة التي لا تحل أيًا من هذه المشكلات يمكن أن تنتظر."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 2: choose a first scope you can finish",
+      "ar": "المرحلة 2: اختر نطاقًا أول يمكن إنهاؤه"
+    },
+    {
+      "tag": "p",
+      "en": "Start with one complete cycle, for example sales, stock and invoicing. Add manufacturing, HR or the online store after the first cycle is stable. A smaller first stage gives you real use sooner, and what you learn from it improves the next one.",
+      "ar": "ابدأ بدورة كاملة واحدة، مثل المبيعات والمخزون والفوترة. وأضف التصنيع أو الموارد البشرية أو المتجر الإلكتروني بعد استقرار الدورة الأولى. المرحلة الأولى الأصغر تمنحك استخدامًا فعليًا أسرع، وما تتعلمه منها يحسّن ما بعدها."
+    },
+    {
+      "tag": "p",
+      "en": "Ask for a written plan that says what is included, what is <em>not</em> included, the stages, the time and the price. The second item saves the most arguments.",
+      "ar": "اطلب خطة مكتوبة تحدد ما يشمله العمل، وما <em>لا</em> يشمله، والمراحل، والمدة، والسعر. والبند الثاني هو الذي يمنع أكثر الخلافات."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 3: set up the standard features first",
+      "ar": "المرحلة 3: ابدأ بالمزايا القياسية"
+    },
+    {
+      "tag": "p",
+      "en": "Run your cycle in the standard system before you ask for changes. Many requests disappear when people see how the standard flow works. Those that remain are real needs, and worth paying for. The <a href=\"{{post:dev-guide}}\">Odoo development guide</a> explains how to choose between a setting and custom code.",
+      "ar": "نفّذ دورتك على النظام القياسي قبل أن تطلب تعديلات. تختفي طلبات كثيرة عندما يرى الموظفون كيف تعمل الدورة القياسية، وما يبقى بعدها حاجة حقيقية تستحق ثمنها. ويشرح <a href=\"{{post:dev-guide}}\">دليل تطوير أودو</a> كيف تختار بين الإعداد والكود المخصص."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 4: prepare the data",
+      "ar": "المرحلة 4: تجهيز البيانات"
+    },
+    {
+      "tag": "p",
+      "en": "Data preparation is your company's work, because only your team knows which of two similar customers is the real one. Start it early.",
+      "ar": "تجهيز البيانات عمل شركتك أنت، لأن فريقك وحده يعرف أي العميلين المتشابهين هو الصحيح. ابدأ به مبكرًا."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Products:</strong> one record per item, with a code, a unit and a category.",
+      "ar": "<strong>المنتجات:</strong> سجل واحد لكل صنف، بكود ووحدة وفئة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Customers and suppliers:</strong> no duplicates, tax numbers and full addresses. E-invoicing depends on them.",
+      "ar": "<strong>العملاء والموردون:</strong> دون تكرار، مع الأرقام الضريبية والعناوين الكاملة، فالفاتورة الإلكترونية تعتمد عليها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Opening balances:</strong> customers, suppliers, banks and stock on one agreed date, approved by your accountant.",
+      "ar": "<strong>الأرصدة الافتتاحية:</strong> العملاء والموردون والبنوك والمخزون في تاريخ واحد متفق عليه، وباعتماد المحاسب."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>History:</strong> bring open items, not ten years of closed ones. Keep the old system readable.",
+      "ar": "<strong>البيانات التاريخية:</strong> انقل العمليات المفتوحة، وليس عشر سنوات من العمليات المغلقة، وأبقِ النظام القديم متاحًا للقراءة."
+    },
+    {
+      "tag": "h2",
+      "en": "Tax and e-invoicing belong in the plan from the start",
+      "ar": "الضرائب والفاتورة الإلكترونية جزء من الخطة منذ البداية"
+    },
+    {
+      "tag": "p",
+      "en": "Adding e-invoicing at the end means correcting customer and product data twice. The requirements differ by country:",
+      "ar": "إضافة الفاتورة الإلكترونية في النهاية تعني تصحيح بيانات العملاء والمنتجات مرتين. وتختلف المتطلبات من بلد إلى آخر:"
+    },
+    {
+      "tag": "li",
+      "en": "Saudi Arabia: <a href=\"{{post:erp-zatca-odoo}}\">ZATCA phase 2 in Odoo</a> explains onboarding, testing and rejected invoices.",
+      "ar": "السعودية: يشرح مقال <a href=\"{{post:erp-zatca-odoo}}\">المرحلة الثانية من زاتكا في أودو</a> الربط والاختبار والفواتير المرفوضة."
+    },
+    {
+      "tag": "li",
+      "en": "Egypt: <a href=\"{{post:erp-eta-odoo}}\">the Egyptian e-invoice in Odoo</a> covers item codes, the USB signature and e-receipts.",
+      "ar": "مصر: يغطي مقال <a href=\"{{post:erp-eta-odoo}}\">الفاتورة الإلكترونية المصرية في أودو</a> أكواد الأصناف والتوقيع بمفتاح USB والإيصال الإلكتروني."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 5: test with the people who will use it",
+      "ar": "المرحلة 5: اختبر مع من سيستخدمه"
+    },
+    {
+      "tag": "p",
+      "en": "Give each department a list of its real cases, including the unpleasant ones: a partial delivery, a return, a wrong price on an invoice already sent. They should run them on a test copy without help. Write down every question. These questions are your training material.",
+      "ar": "أعطِ كل قسم قائمة بحالاته الحقيقية، ومنها المزعجة: تسليم جزئي، أو مرتجع، أو سعر خاطئ في فاتورة أُرسلت. ويجب أن ينفذوها على نسخة اختبار دون مساعدة. سجّل كل سؤال يطرحونه، فهذه الأسئلة هي مادة التدريب."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 6: the go-live checklist",
+      "ar": "المرحلة 6: قائمة فحص يوم التشغيل"
+    },
+    {
+      "tag": "li",
+      "en": "The opening balances match the old system, and the accountant has signed them.",
+      "ar": "الأرصدة الافتتاحية مطابقة للنظام القديم، ووقّع عليها المحاسب."
+    },
+    {
+      "tag": "li",
+      "en": "A physical stock count has been entered.",
+      "ar": "أُدخلت نتيجة الجرد الفعلي للمخزون."
+    },
+    {
+      "tag": "li",
+      "en": "Every user has signed in and sees only what they should.",
+      "ar": "سجّل كل مستخدم الدخول ويرى ما يخصه فقط."
+    },
+    {
+      "tag": "li",
+      "en": "Invoices print correctly, and e-invoicing has passed in its test environment.",
+      "ar": "تُطبع الفواتير بشكل صحيح، ونجحت الفاتورة الإلكترونية في بيئة الاختبار."
+    },
+    {
+      "tag": "li",
+      "en": "Backups run automatically, and one has been restored as a trial.",
+      "ar": "تعمل النسخ الاحتياطية تلقائيًا، وجُرّبت استعادة إحداها."
+    },
+    {
+      "tag": "li",
+      "en": "There is a named person to call in the first two weeks.",
+      "ar": "يوجد شخص محدد بالاسم للتواصل معه في أول أسبوعين."
+    },
+    {
+      "tag": "p",
+      "en": "Choose a quiet date, ideally the start of a month. Set a day after which nobody uses the old system for new entries. Two systems running for months means two sets of wrong numbers.",
+      "ar": "اختر وقتًا هادئًا، ويفضل بداية شهر. وحدّد يومًا لا يُستخدم النظام القديم بعده في أي إدخال جديد. فتشغيل نظامين معًا لأشهر يعني مجموعتين من الأرقام الخاطئة."
+    },
+    {
+      "tag": "h2",
+      "en": "Stage 7: improve and keep it healthy",
+      "ar": "المرحلة 7: التحسين والمحافظة على النظام"
+    },
+    {
+      "tag": "p",
+      "en": "After a month, return to the list from stage 1 and check which problems are gone. Then plan the second stage. Two things need attention over the years: daily problems, covered in <a href=\"{{post:support-guide}}\">Odoo problems and how to solve them</a>, and version changes, covered in <a href=\"{{post:erp-upgrade-18-to-19}}\">upgrading Odoo 18 to 19</a>.",
+      "ar": "بعد شهر، ارجع إلى قائمة المرحلة الأولى وانظر أي المشكلات اختفت، ثم خطط للمرحلة الثانية. وهناك أمران يحتاجان إلى متابعة على مر السنوات: المشكلات اليومية، وتجدها في <a href=\"{{post:support-guide}}\">مشاكل أودو الشائعة وحلولها</a>، وتغيير الإصدارات، وتجده في <a href=\"{{post:erp-upgrade-18-to-19}}\">الترقية من أودو 18 إلى 19</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Why ERP projects fail",
+      "ar": "لماذا تفشل مشاريع ERP؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>No decision maker.</strong> Questions wait for weeks. Give one manager the authority and the hours.",
+      "ar": "<strong>غياب صاحب القرار.</strong> تنتظر الأسئلة أسابيع. امنح مديرًا واحدًا الصلاحية والوقت."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Copying the old system.</strong> You pay to rebuild the habits that caused the problem.",
+      "ar": "<strong>نسخ النظام القديم.</strong> تدفع لإعادة بناء العادات التي سببت المشكلة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Too much custom code before anyone has used the system.</strong>",
+      "ar": "<strong>كثرة الكود المخصص قبل أن يستخدم أحد النظام.</strong>"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Training left to the last day.</strong> People return to their spreadsheets.",
+      "ar": "<strong>ترك التدريب لليوم الأخير.</strong> فيعود الموظفون إلى ملفاتهم القديمة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>No ownership of the code or the server.</strong> Make sure you receive the source code, the passwords and a backup.",
+      "ar": "<strong>عدم امتلاك الكود أو السيرفر.</strong> تأكد من استلام الكود المصدري وكلمات المرور ونسخة احتياطية."
+    },
+    {
+      "tag": "h2",
+      "en": "A real example",
+      "ar": "مثال واقعي"
+    },
+    {
+      "tag": "p",
+      "en": "In <a href=\"{{work:tatpack}}\">TatPack ERP</a>, a printing and packaging company, I worked on one Odoo system that covers sales, purchasing, stock, manufacturing, accounting and quality, with seven custom modules for what the standard system did not cover.",
+      "ar": "في <a href=\"{{work:tatpack}}\">مشروع TatPack ERP</a>، وهي شركة طباعة وتغليف، عملت على نظام أودو واحد يغطي المبيعات والمشتريات والمخزون والتصنيع والمحاسبة والجودة، مع سبعة موديولات مخصصة لما لم يغطه النظام القياسي."
+    },
+    {
+      "tag": "p",
+      "en": "If you are still deciding, <a href=\"{{service:erp-consulting}}\">ERP consulting</a> is the place to start. If you know what you need, see the <a href=\"{{service:odoo-implementation}}\">Odoo implementation service</a>.",
+      "ar": "إذا كنت ما زلت في مرحلة القرار، فابدأ من <a href=\"{{service:erp-consulting}}\">استشارات ERP</a>. وإذا كنت تعرف ما تحتاج إليه، فراجع <a href=\"{{service:odoo-implementation}}\">خدمة تنفيذ أودو</a>."
+    }
+  ]
+}

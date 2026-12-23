@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="item_form" model="ir.ui.view">
+        <field name="model">sameh.profile.item</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_take_picture" type="object" string="Take a New Picture" class="btn-primary" invisible="not url"/>
+                </header>
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title"><h1><field name="name" placeholder="Name of the company"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="active" invisible="1"/>
+                            <field name="text"/>
+                            <field name="url" widget="url" placeholder="example.com"/>
+                            <field name="show_address"/>
+                            <field name="open_link"/>
+                        </group>
+                        <group>
+                            <field name="is_published" widget="boolean_toggle"/>
+                            <field name="home_show" widget="boolean_toggle"/>
+                            <field name="case_study_id"/>
+                        </group>
+                    </group>
+                    <field name="picture" widget="image" options="{'size': [640, 0]}"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="item_list" model="ir.ui.view">
+        <field name="model">sameh.profile.item</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="text"/>
+                <field name="url" widget="url"/>
+                <field name="home_show" widget="boolean_toggle"/>
+                <field name="is_published" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="item_kanban" model="ir.ui.view">
+        <field name="model">sameh.profile.item</field>
+        <field name="arch" type="xml">
+            <kanban>
+                <templates>
+                    <t t-name="card">
+                        <div style="height: 11rem; overflow: hidden;" class="bg-200 rounded mb-2">
+                            <field name="picture_small" widget="image" options="{'img_class': 'w-100'}" class="d-block w-100"/>
+                        </div>
+                        <field name="name" class="fw-bold fs-5"/>
+                        <field name="text" class="text-muted"/>
+                        <footer>
+                            <field name="home_show" widget="boolean_toggle"/><span class="ms-1">Home page</span>
+                            <field name="is_published" widget="boolean_toggle" class="ms-auto"/><span class="ms-1">Published</span>
+                        </footer>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+    <record id="website_action" model="ir.actions.act_window">
+        <field name="name">Websites</field>
+        <field name="res_model">sameh.profile.item</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="help" type="html"><p class="o_view_nocontent_smiling_face">Add a website you built</p><p>Write the name and the link, then take the picture with one button.</p></field>
+    </record>
+    <record id="client_form" model="ir.ui.view">
+        <field name="model">sameh.work.client</field>
+        <field name="inherit_id" ref="sameh_work.client_view_form"/>
+        <field name="arch" type="xml">
+            <field name="country_id" position="after">
+                <field name="text"/>
+                <field name="logo_color" widget="color"/>
+                <field name="wall_show" widget="boolean_toggle"/>
+                <field name="home_show" widget="boolean_toggle" invisible="not wall_show"/>
+            </field>
+        </field>
+    </record>
+    <record id="client_list" model="ir.ui.view">
+        <field name="model">sameh.work.client</field>
+        <field name="inherit_id" ref="sameh_work.client_view_list"/>
+        <field name="arch" type="xml">
+            <field name="logo" position="before"><field name="sequence" widget="handle"/></field>
+            <field name="name" position="after"><field name="text"/></field>
+            <field name="project_count" position="after">
+                <field name="wall_show" widget="boolean_toggle"/>
+                <field name="home_show" widget="boolean_toggle"/>
+            </field>
+        </field>
+    </record>
+
+    <record id="offer_list" model="ir.ui.view">
+        <field name="model">sameh.profile.offer</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="text"/>
+                <field name="service_id"/>
+                <field name="is_published" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="offer_action" model="ir.actions.act_window">
+        <field name="name">What I Offer</field>
+        <field name="res_model">sameh.profile.offer</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <!-- One app for everything visitors read about the owner -->
+    <menuitem id="sameh_work.menu_root" name="Profile" web_icon="sameh_work,static/description/icon.png" sequence="96" groups="website.group_website_designer"/>
+    <menuitem id="menu_offers" name="What I Offer" parent="sameh_work.menu_root" action="offer_action" sequence="-3"/>
+    <menuitem id="menu_websites" name="Websites" parent="sameh_work.menu_root" action="website_action" sequence="-2"/>
+    <menuitem id="menu_certificates" name="Certificates" parent="sameh_work.menu_root" action="sameh_credentials.credential_action" sequence="5"/>
+    <menuitem id="menu_reviews" name="Client Reviews" parent="sameh_work.menu_root" action="sameh_testimonials.testimonial_action" sequence="6"/>
+</odoo>

@@ -1,0 +1,3044 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_ai
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:45+0000\n"
+"PO-Revision-Date: 2026-12-23 10:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/reviewed.py:0
+msgid ""
+"\"%s\" is an AI draft. Check it, then press \"Mark as Reviewed\" before you "
+"publish it."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "%s: connected"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "%s: not connected"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ". Pictures need a paid account."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+". The account needs credit. A Claude or Claude Code subscription does not "
+"work here: it has no API key. For the chat, claude-haiku-5-5 costs much less"
+" than the first model."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ". The account needs credit. DeepSeek makes no pictures."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ". The same key makes pictures, which need a paid account."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"<i class=\"fa fa-check text-success\" role=\"img\" title=\"Saved\"/> A key "
+"is saved. Paste a new one only to replace it."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "<span aria-hidden=\"true\">×</span>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"<span class=\"col-6 o_form_label\">Pictures</span><span "
+"class=\"col-6\">Google Gemini</span>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "<span class=\"sa-launcher-name\">Ask me</span>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid ""
+"<span class=\"sa-text-you\">You:</span>\n"
+"                    <span class=\"sa-text-assistant\">Assistant:</span>\n"
+"                    <span class=\"sa-text-service\">Service</span>\n"
+"                    <span class=\"sa-text-offer\">Offer</span>\n"
+"                    <span class=\"sa-text-page\">Page</span>\n"
+"                    <span class=\"sa-text-industry\">Industry</span>\n"
+"                    <span class=\"sa-text-see\">See the service</span>\n"
+"                    <span class=\"sa-text-whatsapp\">Continue on WhatsApp</span>\n"
+"                    <span class=\"sa-text-required\">Write your WhatsApp number or your email.</span>\n"
+"                    <span class=\"sa-text-error\">Something went wrong. Please try again or use the contact page.</span>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid ""
+"<span class=\"visually-hidden\">The assistant is writing</span>\n"
+"                        <span class=\"sa-dot\" aria-hidden=\"true\"/><span class=\"sa-dot\" aria-hidden=\"true\"/><span class=\"sa-dot\" aria-hidden=\"true\"/>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid ""
+"<span>I agree to be contacted and that you read this conversation.</span>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.blog_post_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.service_view_form
+msgid ""
+"<strong>AI draft: needs review.</strong>\n"
+"                    Check every statement below before you publish."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "<strong>Please confirm before you publish</strong>"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "<strong>Second opinion</strong>"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_offer__url
+msgid "A page of this website, for example /services/odoo-support."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"A picture shows no real persons, logos or client screens. Google marks it "
+"invisibly as made by AI."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "A problem in Odoo? Describe it to me."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "A question about Odoo? Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "A question about this article? Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__source__model
+msgid "AI"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__advice
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "AI Advice"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_blog_post__sa_needs_review
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_reviewed__sa_needs_review
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service__sa_needs_review
+msgid "AI Draft: Needs Review"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_model
+msgid "AI Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_provider
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_mode
+msgid "AI Providers"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_usage
+msgid "AI Request"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_studio
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__studio
+#: model:ir.ui.menu,name:sameh_ai.menu_root
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "AI Studio"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.usage_action
+#: model:ir.ui.menu,name:sameh_ai.menu_usage
+msgid "AI Usage"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/reviewed.py:0
+msgid "AI draft reviewed by %s."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "AI provider"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "API Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "Accept"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Accept as Unpublished Draft"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_studio__state__accepted
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__state__accepted
+msgid "Accepted"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__active
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__active
+msgid "Active"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__url
+msgid "Address"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__address_hash
+msgid "Address Hash"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Advanced"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "All AI work stops when one of the two is reached. 0 means the default."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.studio_action
+msgid ""
+"An article, a service page, an industry page, a project or an offer. You "
+"check it before anything is published."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.message_view_list
+msgid "Answer"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "Answer of the service: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__answered
+msgid "Answered"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/knowledge.py:0
+msgid "Anyone can verify it with the link on this website."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__preview_ar
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Arabic"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__old_ar
+msgid "Arabic Now"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.greeting_view_form
+msgid "Archived"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_service
+msgid ""
+"Are you looking at {page}? Tell me your situation in a sentence and I will "
+"tell you if it fits."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_upgrade
+msgid ""
+"Are you planning an Odoo upgrade? Tell me your version and I will show you "
+"the safe way."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_email
+msgid ""
+"Are your Odoo emails not arriving? Tell me what you see and I will point you"
+" to the fix, or we look at it with you."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Article"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__draft
+msgid "Article draft"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Article outside any topic: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__source__plan
+msgid "Article plan"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Articles that nobody reviewed for this long are listed."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_job_write
+msgid "Articles, Pages and Offers"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "Ask AI for Advice"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_list
+msgid "Ask AI for Ideas"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_fallback
+msgid "Ask Another Provider When One Does Not Answer"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_article
+msgid "Ask about it"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Ask for a Second Opinion"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_service
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_upgrade
+msgid "Ask for a consultation"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_email
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_slow
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_support
+msgid "Ask for support"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_article
+msgid "Ask us to do it"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__role__assistant
+msgid "Assistant"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_conversation
+msgid "Assistant Conversation"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_greeting
+msgid "Assistant Greeting"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_message
+msgid "Assistant Message"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_offer
+msgid "Assistant Offer"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_greeting__short_text
+msgid ""
+"At most about 45 characters. Empty: a ready line for this kind of page."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__attachment_id
+msgid "Attachment"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__source__rule
+msgid "Automatic check"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Automatic reply"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Back to the chat"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__blog_id
+msgid "Blog"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_blog_post
+msgid "Blog Post"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_usage__cost
+msgid ""
+"Calculated from the prices in the list of models. The invoice of the "
+"provider is the real figure."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__can_draw
+msgid "Can Draw"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__can_review
+msgid "Can Review"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__can_write
+msgid "Can Write"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__cards
+msgid "Cards"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_case_study
+msgid "Case Study"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/knowledge.py:0
+msgid "Certificate of completion of a course, issued by %s."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Change It"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Change the Draft Like This"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Check versions, steps and links, then set the review date."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "Choose a provider first."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Choose its main guide, or make it a guide with supporting articles."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Choose the page to improve."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_blog_post__sa_claims
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_reviewed__sa_claims
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service__sa_claims
+msgid "Claims to Confirm"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Claude"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_chat__claude
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_review__claude
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_write__claude
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_provider__claude
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_model__provider__claude
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__provider__claude
+msgid "Claude (Anthropic)"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Claude Console"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_claude_api_key
+msgid "Claude Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_claude_model_id
+msgid "Claude Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__project_url
+msgid "Client Website"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Close"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Common problems"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.ui.menu,name:sameh_ai.menu_configuration
+msgid "Configuration"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__test
+msgid "Connection test"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__lead_label
+msgid "Contact Button"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_country
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_home
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_industry
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_other
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid "Contact us"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__content
+msgid "Content"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_suggestion
+msgid "Content Suggestion"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.suggestion_action
+#: model:ir.ui.menu,name:sameh_ai.menu_suggestions
+msgid "Content Suggestions"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__gap
+msgid "Content gap"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__ideas
+msgid "Content ideas"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_reviewed
+msgid "Content that a person checks before it is published"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_indexed
+msgid "Content the assistant can read once published"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__conversation_id
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Conversation"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Conversation with the assistant"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.conversation_action
+#: model:ir.ui.menu,name:sameh_ai.menu_conversations
+msgid "Conversations"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"Copy them from the rate limit page of Google AI Studio. The last fifth of "
+"the day is kept for the chat. 0 means no limit."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_country_page
+msgid "Country Page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__country
+msgid "Country page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.studio_action_new
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__kind
+#: model:ir.ui.menu,name:sameh_ai.menu_create
+msgid "Create"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Create a blog first."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Create the key at"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Create the key in the"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__result_id
+msgid "Created Page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__create_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__create_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.conversation_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.conversation_view_list
+#: model_terms:ir.ui.view,arch_db:sameh_ai.message_view_list
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_list
+#: model_terms:ir.ui.view,arch_db:sameh_ai.usage_view_list
+msgid "Date"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_stale_days
+msgid "Days Until Outdated"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_retention_days
+msgid "Days to Keep Conversations"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_chat__deepseek
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_review__deepseek
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_write__deepseek
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_provider__deepseek
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_model__provider__deepseek
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__provider__deepseek
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "DeepSeek"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_deepseek_api_key
+msgid "DeepSeek Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_deepseek_model_id
+msgid "DeepSeek Model"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "Describe the picture first."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image_alt_ar
+msgid "Description (Arabic)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image_alt_en
+msgid "Description (English)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_email
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_slow
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_support
+msgid "Diagnose it"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Discard"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_studio__state__discarded
+msgid "Discarded"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_list
+msgid "Dismiss"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__state__dismissed
+msgid "Dismissed"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_blog_post__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_indexed__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_provider__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_reviewed__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_case_study__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_country_page__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_page__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service_faq__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_website__display_name
+#: model:ir.model.fields,field_description:sameh_ai.field_website_page__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_article
+msgid ""
+"Do you have a question about this article, or do you want this done for you?"
+" Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_country
+msgid ""
+"Do you need Odoo help here? Ask me about local requirements or services."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "Do you need Odoo help here? Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_project
+msgid "Do you want something like {page}? Tell me what your business needs."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "Do you want something similar? Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_industry
+msgid ""
+"Do you work in {page}? Tell me what costs you the most time and I will show "
+"you what Odoo can do about it."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_service
+msgid "Does it fit my case?"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Does not use Odoo yet."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "Does this service fit you? Ask me."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__state__done
+msgid "Done"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__draft
+msgid "Draft"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_images_enabled
+msgid "Draw Pictures"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Edit the Greetings"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_offer__website_id
+msgid "Empty: every website."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__preview_en
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "English"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__old_en
+msgid "English Now"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_studio__image_prompt
+msgid "English works best."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__cost
+msgid "Estimated Cost (USD)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__other
+msgid "Every other page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__detail
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "Explanation"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__state__failed
+msgid "Failed"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid ""
+"Fill in the title and description in Optimize SEO. They are what people read"
+" in the search results."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__fingerprint
+msgid "Fingerprint"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__ask_label
+msgid "First Button"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__question
+msgid "First Question"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__text
+msgid "First Words"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "First words"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_page
+msgid "Fixed Page Texts"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_greeting__url_part
+msgid ""
+"For one page or subject, for example odoo-slow. Empty: every page of this "
+"kind."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_list
+msgid "Found On"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Free account limits"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__date_start
+msgid "From"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_search
+msgid "From AI"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_gemini_api_key
+msgid "Gemini Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_gemini_model_id
+msgid "Gemini Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Gemini key for pictures"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid ""
+"Give each page its own subject, or join them and redirect one address. The "
+"other page: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_chat__gemini
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_review__gemini
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_job_write__gemini
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_provider__gemini
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_model__provider__gemini
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__provider__gemini
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Google Gemini"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_sound
+msgid "Greeting Sound"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.greeting_action
+#: model:ir.ui.menu,name:sameh_ai.menu_greetings
+msgid "Greetings"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_other
+msgid ""
+"Hello and welcome! What do you need in Odoo: a new system, a change, or help"
+" with a problem?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_home
+msgid ""
+"Hello and welcome! What do you want to run better in your business: sales, "
+"stock, invoices or something else?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__home
+msgid "Home page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_upgrade
+msgid "How do I upgrade Odoo safely?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "How long it is kept"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_project
+msgid "How was it done?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_service
+msgid ""
+"I am interested in {page}. What do you need to know to tell me if it fits?"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid ""
+"I can only help with our services, projects and the Odoo topics on this "
+"website. What do you need in Odoo?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__claims_checked
+msgid "I checked the new text and the statements to confirm"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid ""
+"I could not find this on the website. You can send a message and get an "
+"answer from a person."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid ""
+"I do not give a number of years. The projects and certificates on this "
+"website show the work."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_support
+msgid "I have a problem related to: {page}. Where do I start?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,lead_label:sameh_ai.greeting_project
+msgid "I want something similar"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_blog_post__id
+#: model:ir.model.fields,field_description:sameh_ai.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_indexed__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_provider__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_reviewed__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_case_study__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_country_page__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_page__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service__id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_service_faq__id
+#: model:ir.model.fields,field_description:sameh_ai.field_website__id
+#: model:ir.model.fields,field_description:sameh_ai.field_website_page__id
+msgid "ID"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"If you write your phone number or email in the chat, or use its contact form, we save it with the chat in our customer system to answer you.\n"
+"                    It goes only to us, not to an AI service."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Improve It"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__improve_ref
+msgid "Improve a Page Instead"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.blog_post_view_form_improve
+#: model_terms:ir.ui.view,arch_db:sameh_ai.service_view_form_improve
+msgid "Improve with AI"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__source_id
+msgid "Improved Page"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_search
+msgid "Improvements"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"In Arabic or English, for example: Write an article about stock valuation in"
+" Odoo. Create a service page for POS setup. Make an offer for Odoo support."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__industry
+msgid "Industry page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__price_input
+msgid "Input (USD per Million Tokens)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__input_tokens
+msgid "Input Tokens"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__internal_link
+msgid "Internal link"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_support
+msgid ""
+"Is something in Odoo not working? Describe it and I will point you to the "
+"fix, or we look at it with you."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,text:sameh_ai.greeting_slow
+msgid ""
+"Is your Odoo slow? Tell me what is slow and I will point you to the fix, or "
+"we look at it with you."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/knowledge.py:0
+msgid "Issued: %s."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "It answers visitors in the chat and helps with the content."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_studio__project_url
+msgid ""
+"Its public title and description are read. Nothing else is taken from it."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Keep conversations"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__kind
+msgid "Kind"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_known_facts
+msgid "Known Facts"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Known facts"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__lang
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__lang
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__lang
+msgid "Language"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__write_uid
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__write_date
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__lead_id
+msgid "Lead"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__lead_hash
+msgid "Lead Hash"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Leave a message"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Leave your number and we will contact you"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Limits, known facts and storage time."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__url
+msgid "Link"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Link to the related service, case study or article inside the text."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__lost_note
+msgid "Lost Note"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Make Another One"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Make a Picture"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Make this page clearer and more useful for a possible client: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.blog_post_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.service_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Mark as Reviewed"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__res_model
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__code
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__model
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.model_action
+#: model:ir.ui.menu,name:sameh_ai.menu_models
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Models and Prices"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Monthly limit"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.studio_action
+#: model:ir.ui.menu,name:sameh_ai.menu_drafts
+msgid "My Drafts"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_slow
+msgid "My Odoo is slow. How do I find the reason?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__needs_review
+msgid "Needs Review"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_res_config_settings__sa_images_enabled
+msgid "Needs a paid Gemini account."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "New"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__new_article
+msgid "New article"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__new_service_page
+msgid "New service page"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "No article supports the service: %s"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "No links to other pages: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.suggestion_action
+msgid "No suggestions yet"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Nobody"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"Normally one of these services answers. Another one is asked only when it "
+"does not answer."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__unknown
+msgid "Not on the website"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Not reviewed since %(date)s: %(page)s"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Not translated to %(language)s: %(page)s"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Now"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_email
+msgid "Odoo does not send my emails. What do I check first?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"Odoo's message sound when the assistant greets a visitor. Browsers allow it "
+"only after the first click. Visitors can mute it."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__off_topic
+msgid "Off topic"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Off: the AI writes texts only. A free Gemini account cannot draw."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__service_id
+msgid "Offered Service"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.offer_action
+#: model:ir.ui.menu,name:sameh_ai.menu_offers
+msgid "Offers"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Older conversations are deleted every day. Leads stay in CRM."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_mode__one
+msgid "One provider"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "One provider is the simple way. Together, each does what you choose."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid ""
+"Only %(count)s words. Check that it answers the questions of a client. "
+"Length alone is not a goal."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"Only Gemini makes pictures here. Claude and DeepSeek cannot. With this key "
+"they keep writing the texts and Gemini makes only the pictures. Without it "
+"everything else works."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"Only Google Gemini makes pictures here. Claude and DeepSeek cannot. An administrator can add a Gemini key only for pictures in\n"
+"                                Settings, Website AI. You can also add a picture by hand on the page itself."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__url_part
+msgid "Only When the Address Contains"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Only comparing now."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "Open"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Open the Page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_greeting__lead_label
+msgid "Opens the short contact form."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__original
+msgid "Original"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__article
+msgid "Other article"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__other
+msgid "Other module"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__outdated
+msgid "Outdated"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Outdated content"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__price_output
+msgid "Output (USD per Million Tokens)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__output_tokens
+msgid "Output Tokens"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__overlap
+msgid "Overlap"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_website_page
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__kind
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__page_url
+msgid "Page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__advice
+msgid "Page advice"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__page_improvement
+msgid "Page improvement"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Page: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Paste the key here"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__image
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Picture"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image_accepted
+msgid "Picture Accepted"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_image_model_id
+msgid "Picture Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Picture model"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_model__kind__image
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Pictures"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"Pictures need a Gemini key: Claude and DeepSeek cannot make pictures. An "
+"administrator can add one in Settings, only for pictures."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_upgrade
+msgid "Plan my upgrade"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__claims
+msgid "Please Confirm"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Please accept the contact line first."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid "Please wait a moment, then ask again."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Please write a correct WhatsApp number or email address."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image
+msgid "Preview"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__guarded
+msgid "Price or time removed"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.model_action
+msgid ""
+"Prices are for the estimate behind the monthly limit. The invoice of the "
+"provider is the real figure."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid "Privacy"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "Privacy policy of Anthropic"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "Privacy policy of DeepSeek"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "Privacy policy of Google"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Project"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__project
+msgid "Project page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_provider
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__provider
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__provider
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Provider"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__is_published
+msgid "Published"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_ai_chunk
+msgid "Published Text"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__purpose
+msgid "Purpose"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Put the Old Text Back"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__question
+msgid "Question"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__ask_question
+msgid "Question It Sends"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__clarify
+msgid "Question back"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_service_faq
+msgid "Question on a Service or Country Page"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Questions"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.message_action
+msgid ""
+"Questions of visitors that the website does not answer. Good subjects for "
+"new content."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid "Recommended: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__res_id
+msgid "Record"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.chunk_view_list
+msgid "Refresh Now"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Remove"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Remove the saved key?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form
+msgid "Reopen"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Replace the Text"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_studio__state__new
+msgid "Request"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_daily_requests
+msgid "Requests per Day"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_minute_requests
+msgid "Requests per Minute"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_monthly_requests
+msgid "Requests per Month"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__res_id
+msgid "Res"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__res_model
+msgid "Res Model"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__role
+msgid "Role"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_list
+msgid "Run Checks"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.suggestion_action
+msgid "Run Checks works without an AI key. Nothing is ever published for you."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__state__pending
+msgid "Running"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_has_claude_key
+msgid "Sa Has Claude Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_has_deepseek_key
+msgid "Sa Has Deepseek Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_has_gemini_key
+msgid "Sa Has Gemini Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_use_claude
+msgid "Sa Use Claude"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_use_deepseek
+msgid "Sa Use Deepseek"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_use_gemini
+msgid "Sa Use Gemini"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.server,name:sameh_ai.ir_cron_refresh_ir_actions_server
+msgid "Sameh AI: refresh published texts"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Sameh Abdelaal"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"Saves this page, then sends one very small request to the chosen model."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__focus_keyword
+msgid "Search Phrase"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Search phrase: %s"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Search result"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Search title or description is missing: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__review_notes
+msgid "Second Opinion"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_job_review
+msgid "Second Opinion on Drafts"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__review
+msgid "Second opinion"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Send"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__sequence
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__sequence
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__sequence
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_sameh_service
+msgid "Service Page"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__service
+msgid "Service page"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__status__error
+msgid "Service problem"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.settings_action
+#: model:ir.ui.menu,name:sameh_ai.menu_settings
+msgid "Settings"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image_ratio
+msgid "Shape"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__short_text
+msgid "Short Line on Phones"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Short page: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Shorter. More technical. Add a part about returns."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_advanced
+msgid "Show Advanced Settings"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_assistant_enabled
+msgid "Show the Assistant"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_offer__text
+msgid "Shown as written. Only what you really offer."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_studio__improve_ref
+msgid "Shows the old and the new text side by side."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Sound"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__source
+msgid "Source"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__source_published
+msgid "Source Published"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__state
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__state
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_usage__state
+msgid "State"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__status
+msgid "Status"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__name
+msgid "Subject"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_greeting__kind__support
+msgid "Support article or support page"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.studio_action
+msgid "Tell the AI what you want"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Test Connection"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Test Picture Key"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_message__body
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__text
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_model__kind__text
+msgid "Text"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid "Thank you, we have it. We will get in touch with you there."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Thank you. Your message was sent."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "The AI assistant"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"The AI assistant is switched off now. No question is sent to an AI service."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "The AI listed none. Check every statement."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service cannot be reached. Check the internet connection of the "
+"server."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The AI service declined this request."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The AI service did not answer in time. Please try again."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service does not know this model. Choose another one in Settings."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The AI service is not available now. Please try again later."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service is not configured. An administrator can add an API key in "
+"Settings."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service made no picture. Describe it in another way and try again."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The AI service refused the API key. Check it in Settings."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service refused the request (status %s). Check the key, the model and"
+" the account."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The AI service refuses more requests now: too many at once, or the quota or "
+"credit of the account is used up."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The AI service sent an answer that cannot be read."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "The AI service sent an incomplete text. Please try again."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The account at the AI service has no credit left. Add credit there, then try"
+" again."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The answer was too long and was cut. Please try again with a smaller "
+"subject."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid "The assistant cannot answer now. You can still send a message."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "The assistant is busy. Please try again in a minute."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.offer_action
+msgid ""
+"The assistant shows published offers between their dates. Without one it "
+"never speaks of an offer."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"The chat on this website is answered by software, not by a person. Its "
+"answers can be wrong."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The daily limit of the AI service is reached. It goes on tomorrow, or raise "
+"the limit in Settings."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_studio__blog_id
+msgid "The first blog is used when empty."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/offer.py:0
+msgid "The link must be a page of this website and start with one slash."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "The list of models is up to date."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid ""
+"The monthly limit of the AI service is reached. Raise it in Settings or wait"
+" for next month."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/offer.py:0
+msgid "The offer ends before it starts."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"The only facts about you that the AI may use besides your published pages."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "The page does not exist any more."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "The page shows the text of the default language to these visitors."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid ""
+"The page text now has %(images)s pictures and %(links)s links inside. The "
+"new text replaces them."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid ""
+"The price and the delivery time come in writing after we have seen your "
+"case. Send a short message to start."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"The sales assistant on public pages. It answers only from published pages. "
+"The privacy page tells visitors who processes their questions."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "The second AI found nothing to change."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "The settings are saved and the model %s answers."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid ""
+"The settings are saved. The key knows the picture model %s. Pictures need a "
+"paid Google account."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "The test is free and makes no picture. A picture itself is never free."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "The text from before this improvement replaces the present one."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "The text is too long."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid ""
+"The text names a number of years. Your rule is to leave that out: ask for a "
+"change."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "The visitor agreed to be contacted on %s (UTC)."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "The visitor wrote the contact details into the chat on %s (UTC)."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"There is no AI key yet. An administrator can add one in Settings, Website "
+"AI."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "There is no API key yet. Paste it first."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "There is no draft to accept."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "There is no draft to check."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "There is no earlier text to put back."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/provider.py:0
+msgid "This API key has no permission for this model or service."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "This does not look like an API key."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/res_config_settings.py:0
+msgid "This is a Claude key. Choose Claude, then paste it there."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "This item is finished. Create a new one."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.constraint,message:sameh_ai.constraint_sameh_ai_model_code_uniq
+msgid "This model is already in the list."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"This page cannot be published before you check it and press Mark as "
+"Reviewed."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid ""
+"This page is an AI draft. Check it, then open it in AI Studio and press "
+"\"Mark as Reviewed\" before you publish it."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "This suggestion is not about a published page."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__title
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__name
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__name
+msgid "Title"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_studio__state__ready
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__state__new
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_search
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_search
+msgid "To Review"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__tokens
+msgid "Tokens"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_suggestion__type__cluster
+msgid "Topic cluster"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.usage_view_list
+msgid "Total"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid "Two pages for the same search: %(one)s / %(two)s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__type
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_list
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_search
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_search
+msgid "Type"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "USD (estimate)"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_monthly_spend
+msgid "USD per Month"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_model__price_image
+msgid "USD per Picture"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.message_action
+#: model:ir.ui.menu,name:sameh_ai.menu_unanswered
+msgid "Unanswered Questions"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__date_end
+msgid "Until"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Update the List"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Use This Picture"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Uses Odoo and has a problem now."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Uses Odoo and wants more."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_ir_ui_view
+msgid "View"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_message__role__user
+msgid "Visitor"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid "Visitor: %s"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid ""
+"Visitors see this page now. Tick that you checked the new text before it "
+"replaces the old one."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Wants to start as soon as possible."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Wants to start within three months."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "We keep the chat in our own system for"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model,name:sameh_ai.model_website
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_chunk__website_id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_conversation__website_id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_offer__website_id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__website_id
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_suggestion__website_id
+msgid "Website"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Website AI"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_res_config_settings__sa_job_chat
+#: model:ir.ui.menu,name:sameh_ai.menu_chat
+msgid "Website Chat"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Website assistant: %s"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__sameh_ai_usage__purpose__chat
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Website chat"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Website offer"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__request
+msgid "What Do You Want?"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "What Odoo covers"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__change_request
+msgid "What Should Change?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_industry
+msgid "What can Odoo do for a business in {page}?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_industry
+msgid "What can Odoo do for me?"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "What can Odoo do for your business?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "What do you need?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_country
+msgid "What do you offer here?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid "What happens to the data you give us on this website."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "What is sent"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_article
+msgid ""
+"What is the most important point of the article {page} for my business?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.actions.act_window,name:sameh_ai.chunk_action
+#: model:ir.ui.menu,name:sameh_ai.menu_chunks
+msgid "What the Assistant Reads"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_studio__image_prompt
+msgid "What the Picture Shows"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid ""
+"What the assistant says first on each kind of page. No AI is used for it."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.actions.act_window,help:sameh_ai.greeting_action
+msgid ""
+"What the assistant says first on each kind of page. These lines cost "
+"nothing: no AI writes them."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_studio__image_alt_en
+msgid "What the picture shows, for people who cannot see it."
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_project
+msgid "What was done in the project {page}?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid ""
+"What you write in a contact form, such as your name, email, phone number and request, is stored in our customer system.\n"
+"                            We use it to answer you and to work on your request."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "WhatsApp"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,field_description:sameh_ai.field_sameh_ai_greeting__show_whatsapp
+msgid "WhatsApp Button"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "WhatsApp number"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid "When you contact us"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/greeting.py:0
+msgid "Which Odoo service fits your business?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_home
+#: model:sameh.ai.greeting,ask_label:sameh_ai.greeting_other
+msgid "Which service fits me?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_home
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_other
+msgid "Which service fits my business?"
+msgstr ""
+
+#. module: sameh_ai
+#: model:sameh.ai.greeting,ask_question:sameh_ai.greeting_country
+msgid "Which services do you offer for {page}?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Who does the work?"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "Who does what"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid "Who processes your questions"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields.selection,name:sameh_ai.selection__res_config_settings__sa_mode__together
+msgid "Work together"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "Write It"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.suggestion_view_form_studio
+msgid "Write It in AI Studio"
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Write a new offer instead: it needs your approval anyway."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Write a question of up to %s characters."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/suggestion.py:0
+msgid ""
+"Write an article that answers a common question of clients who need this "
+"service."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/studio.py:0
+msgid "Write what the picture shows, in English and in Arabic."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"Write what you did for this client. The AI uses only your words and the "
+"public title of the website. It invents no results and no quotes."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid ""
+"Writing takes one to three minutes. Keep this page open. Nothing is "
+"published."
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_blog_post__sa_needs_review
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_reviewed__sa_needs_review
+#: model:ir.model.fields,help:sameh_ai.field_sameh_service__sa_needs_review
+msgid "Written by AI. It cannot be published before a person has checked it."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid ""
+"You can ask what we store about you, have it corrected or have it deleted."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/models/conversation.py:0
+msgid ""
+"You have reached the number of questions for now. You can still send a "
+"message."
+msgstr ""
+
+#. module: sameh_ai
+#. odoo-python
+#: code:addons/sameh_ai/controllers/main.py:0
+msgid "Your message was already sent. You can also use WhatsApp."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Your name (optional)"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "Your question"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"Your question is sent to Claude, the service of Anthropic, an AI company in "
+"the United States, to write the answer."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"Your question is sent to DeepSeek, an AI company in China, which writes the answer. DeepSeek says in its policy that it processes and\n"
+"                    stores data in the People's Republic of China. We are responsible for what this chat sends there, so\n"
+"                    please ask us if you have a question about it."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"Your question is sent to Google (Gemini API) to write the answer. Google may"
+" process it in any country where it or its partners work."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"Your question, up to six earlier messages of the same chat, and texts that are already public on this website. Email addresses and phone\n"
+"                    numbers that you type in the chat are removed first. Other personal details are not recognised, so please do not write passwords,\n"
+"                    keys, or personal or secret data in the chat."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid "Your questions and requests"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "aistudio.google.com"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_page
+msgid ""
+"and name the email\n"
+"                            address or phone number you used."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "days"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.privacy_processing
+msgid ""
+"days, then it is deleted automatically.\n"
+"                    We do not store your IP address with it, only a code made from it that changes every day and limits misuse.\n"
+"                    How long the AI service keeps what it receives depends on its own rules."
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.studio_view_form
+msgid "https://"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.assistant
+msgid "or email"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "platform.deepseek.com"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "requests"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "requests per day"
+msgstr ""
+
+#. module: sameh_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ai.res_config_settings_view_form
+msgid "requests per minute"
+msgstr ""
+
+#. module: sameh_ai
+#: model:ir.model.fields,help:sameh_ai.field_sameh_ai_greeting__text
+msgid "{page} is replaced by the name of the page."
+msgstr ""

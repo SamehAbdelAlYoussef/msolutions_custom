@@ -1,0 +1,181 @@
+/* Sameh: black, warm white and one gold. Any other colour comes from
+   photographs, app icons and real screens of finished work. */
+:root { --bg: #0b0b0b; --paper: #f2f0ed; --soft: #cfcdc8; --dim: #a3a19d; --gold: #d4af61; --lit: #f6e3b4; --line: #2b2b2a; --d: 1; --ease: cubic-bezier(.16, 1, .3, 1); }
+[dir="rtl"] { --d: -1; }
+.sh-wide { max-width: 1600px; padding-inline: clamp(1.1rem, 3.6vw, 4rem) !important; }
+.sh-wide::before, .sh-wide::after { display: none !important; } /* clearfix boxes would take a grid cell */
+.sh-home h1, .sh-home h2, .sh-home h3, .sh-home h4 { margin: 0; font-weight: 500; text-wrap: balance; }
+.sh-home p { margin: 0; text-wrap: pretty; }
+.sh-home a { text-decoration: none; }
+.sh-home h2 { font-size: clamp(2.2rem, 4.9vw, 5rem); line-height: 1.02; letter-spacing: -.04em; max-width: 15ch; }
+[dir="rtl"] .sh-home :is(h1, h2, h3, h4) { letter-spacing: 0; }
+[dir="rtl"] .sh-home h2 { font-size: clamp(1.9rem, 4vw, 4rem); line-height: 1.3; }
+.sh-home :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+.sh-home > section { scroll-margin-top: 4rem; }
+
+/* Odoo's own header, restyled only */
+#wrapwrap > header .navbar { box-shadow: none !important; border: 0; }
+#wrapwrap > header .o_main_nav, #wrapwrap > header .o_header_mobile > div { max-width: 1600px; padding-inline: clamp(1.1rem, 3.6vw, 4rem); }
+/* Only the mark is seen; the name stays in the link for screen readers and search */
+#wrapwrap > header .navbar-brand { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; font-size: 0; color: transparent !important; }
+#wrapwrap > header .navbar-brand::before { content: ""; flex: none; width: 2.1rem; height: 2.4rem; background: url("/sameh_theme/static/src/img/logo-mark.svg") center / contain no-repeat; }
+#wrapwrap > header { border-block-end: 1px solid var(--line); }
+#wrapwrap > header .nav-link { color: var(--soft); }
+#wrapwrap > header .nav-link:hover, #wrapwrap > header .nav-link.active { color: var(--paper); }
+
+/* Hero: the portrait stands at the end side, its wall fading into the page */
+.sh-hero { position: relative; overflow: hidden; }
+.sh-hero > .sh-wide { display: grid; align-items: center; min-height: min(calc(100svh - 5rem), 58rem); padding-block: clamp(1.5rem, 4vh, 3rem) clamp(2rem, 6vh, 4.5rem); }
+.sh-say { position: relative; z-index: 1; max-width: 62%; }
+.sh-hero h1 { font-size: clamp(2.7rem, min(5.9vw, 12vh), 7.2rem); line-height: .97; letter-spacing: -.05em; }
+[dir="rtl"] .sh-hero h1 { font-size: clamp(2.3rem, min(4.9vw, 10vh), 5.7rem); line-height: 1.24; }
+.sh-home .sh-hero .lead { max-width: 33rem; margin-block: clamp(1.2rem, 3.4vh, 2.1rem); font-size: clamp(1.08rem, 1.35vw, 1.3rem); font-weight: 400; line-height: 1.5; color: var(--soft); }
+[dir="rtl"] .sh-home .sh-hero .lead { line-height: 1.85; }
+/* The frame follows the height, so head and shoulders are always whole */
+.sh-face { position: absolute; inset-block: 0; inset-inline-end: 0; aspect-ratio: .9; max-width: 46%; }
+.sh-face img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; -webkit-mask: linear-gradient(to right, transparent, #000 34%), linear-gradient(#000 82%, transparent); mask: linear-gradient(to right, transparent, #000 34%), linear-gradient(#000 82%, transparent); -webkit-mask-composite: source-in; mask-composite: intersect; }
+/* The portrait stands close to the text and melts away on both sides */
+@media (min-width: 992px) {
+    .sh-face { inset-inline-end: 3%; }
+    [dir="rtl"] .sh-face { inset-inline-end: 12%; }
+    .sh-face img { -webkit-mask-image: linear-gradient(to right, transparent, #000 26%, #000 74%, transparent), linear-gradient(#000 82%, transparent); mask-image: linear-gradient(to right, transparent, #000 26%, #000 74%, transparent), linear-gradient(#000 82%, transparent); }
+    [dir="rtl"] .sh-hero h1 { font-size: clamp(2.3rem, min(5.5vw, 11vh), 6.2rem); }
+}
+.sh-act { display: flex; flex-wrap: wrap; gap: .7rem; }
+.sh-home .btn-lg { font-size: 1.05rem; font-weight: 500; padding: .95rem 1.7rem; }
+.sh-ghost { color: var(--paper); border: 1px solid var(--rim, #5a5955); }
+.sh-ghost:hover { background: var(--paper); color: var(--bg); }
+
+/* Handed over by the loader: the portrait is already in place, words rise */
+
+/* The apps, with Odoo's own icons */
+.sh-apps { overflow: hidden; padding-block: 1.5rem; border-block: 1px solid var(--line); }
+.sh-apps .sh-track { animation-duration: 48s; } .sh-apps:hover .sh-track { animation-play-state: paused; }
+.sh-apps .sh-run { gap: 3.4rem; padding-inline-end: 3.4rem; }
+.sh-app { display: flex; align-items: center; gap: .9rem; font-size: 1.3rem; font-weight: 500; white-space: nowrap; color: var(--paper); }
+.sh-home .sh-app img { width: 2.7rem; height: 2.7rem; border-radius: 0; filter: none; }
+
+/* Screens of finished work, always moving; they stop under the pointer */
+.sh-reel { overflow: hidden; padding-block: clamp(2.5rem, 5vw, 5rem) 0; }
+.sh-track { display: flex; width: max-content; direction: ltr; animation: sh-run 70s linear infinite; }
+.sh-run { display: flex; gap: 1.1rem; padding-inline-end: 1.1rem; }
+.sh-run img { height: clamp(15rem, 25vw, 25rem); width: auto; border-radius: 12px; filter: grayscale(1) brightness(.8); transition: filter .5s; }
+.sh-run img:hover { filter: none; } .sh-reel:hover .sh-track { animation-play-state: paused; }
+@keyframes sh-run { to { transform: translateX(-50%); } }
+
+/* Services: every card is one link, with its own picture and a visible way in */
+.sh-serv > .sh-wide { padding-block: clamp(4.5rem, 9vw, 8rem) clamp(3rem, 6vw, 6rem); }
+.sh-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-block-start: clamp(2.2rem, 4vw, 3.6rem); }
+.sh-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: var(--card, #121211); color: var(--paper); transition: border-color .3s, background .3s; }
+.sh-card img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-block-end: 1px solid var(--line); }
+.sh-card h3 { padding: 1.4rem 1.5rem 0; font-size: clamp(1.25rem, 1.6vw, 1.55rem); letter-spacing: -.02em; line-height: 1.3; }
+.sh-card p { padding: .5rem 1.5rem 1.3rem; color: var(--soft); font-size: 1.02rem; line-height: 1.6; }
+.sh-go { display: flex; align-items: center; justify-content: space-between; margin: auto 1.5rem 1.5rem; padding: .8rem 1.2rem; border: 1px solid var(--rim-gold, #6d5c38); border-radius: 99px; color: var(--gold); font-weight: 600; transition: background .3s, color .3s; }
+.sh-go::after { content: ""; width: .6rem; height: .6rem; border-block-start: 2px solid; border-inline-end: 2px solid; rotate: 45deg; }
+.sh-card:hover, .sh-card:focus-visible { border-color: var(--gold); background: var(--raise, #171715); color: var(--paper); }
+.sh-card:hover .sh-go, .sh-card:focus-visible .sh-go { background: var(--gold-fill, #d4af61); color: var(--on-gold, #0b0b0b); }
+.sh-more { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; margin-block-start: 1.6rem; }
+.sh-more a:not(.btn) { padding: .8rem 1.3rem; border: 1px solid var(--rim-2, #4a4945); border-radius: 99px; color: var(--paper); transition: border-color .3s, color .3s; }
+.sh-more a:not(.btn):hover { border-color: var(--gold); color: var(--gold); }
+.sh-more .btn { margin-inline-start: auto; }
+
+/* Countries */
+.sh-map { overflow: hidden; }
+.sh-map > .sh-wide { position: relative; display: grid; grid-template-columns: 1fr 1.9fr; gap: 1rem 3rem; min-height: min(58rem, 100svh); align-items: center; padding-block: 3rem; }
+.sh-map canvas { position: absolute; inset-block: 0; inset-inline-end: -4%; width: 76%; height: 100%; -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent); mask-image: radial-gradient(closest-side, #000 62%, transparent); }
+.sh-lands { position: relative; }
+.sh-lands ul { list-style: none; padding: 0; margin: clamp(1.6rem, 3vw, 2.8rem) 0 0; }
+.sh-land { padding-block: .28rem; cursor: pointer; max-width: 25rem; }
+.sh-land h3 { font-size: clamp(1.3rem, 1.75vw, 1.7rem); line-height: 1.35; letter-spacing: -.02em; color: var(--faint, #7b7974); transition: color .3s; }
+.sh-land h3 { display: flex; align-items: center; gap: .8rem; }
+.sh-home .sh-land h3 img { width: 2.1rem; height: 1.4rem; object-fit: cover; border-radius: 3px; filter: none; }
+.sh-land p { display: grid; max-height: 0; overflow: hidden; color: var(--soft); opacity: 0; transition: max-height .6s var(--ease), opacity .4s; }
+.sh-land.is-on h3, .sh-land:hover h3 { color: var(--gold); }
+.sh-land.is-on p { max-height: 7rem; opacity: 1; padding-block-end: .6rem; }
+.sh-lands ul { min-height: 27rem; }
+
+/* Work */
+.sh-work > .sh-wide { padding-block: clamp(5rem, 11vw, 10rem); }
+.sh-jobs { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2.6rem, 5.4vw, 5.4rem) clamp(1rem, 2vw, 2rem); margin-block-start: clamp(2.2rem, 4.4vw, 4.4rem); }
+.sh-job { grid-column: span 6; color: var(--paper) !important; }
+.sh-job:first-child { grid-column: 1 / -1; }
+.sh-frame { overflow: hidden; border-radius: 10px; background: var(--shade, #161616); }
+.sh-frame img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.04) brightness(.86); transition: filter .7s, transform 1.2s var(--ease); }
+.sh-job:first-child .sh-frame img { aspect-ratio: 16 / 7.4; object-fit: cover; object-position: top; }
+.sh-job:hover img, .sh-job:focus-visible img { filter: none; transform: scale(1.025); }
+.sh-jhead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .1rem 1.5rem; margin-block: 1.2rem .4rem; }
+.sh-job h3 { font-size: clamp(1.5rem, 2.3vw, 2.3rem); letter-spacing: -.035em; line-height: 1.2; }
+.sh-kind { color: var(--soft); } .sh-job p { color: var(--dim); max-width: 40rem; }
+
+/* Problems: the one light section */
+.sh-prob { background: var(--paper); color: var(--bg); }
+.sh-prob > .sh-wide { padding-block: clamp(4.5rem, 9vw, 8.5rem); display: grid; grid-template-columns: 1fr 1.25fr; gap: 2rem 4rem; }
+.sh-prob h2 { color: var(--bg); max-width: 10ch; }
+.sh-plist a { display: block; padding-block: 1.35rem; border-block-end: 1px solid #b9b6b0; color: var(--bg) !important; }
+.sh-plist a:first-child { padding-block-start: .4rem; }
+.sh-plist h3 { font-size: clamp(1.35rem, 2.3vw, 2.2rem); letter-spacing: -.03em; line-height: 1.2; transition: transform .6s var(--ease); }
+[dir="rtl"] .sh-plist h3 { font-size: clamp(1.2rem, 1.9vw, 1.85rem); line-height: 1.5; }
+.sh-plist a:hover h3 { transform: translateX(1.1rem); }
+
+/* Process and end */
+.sh-how > .sh-wide { padding-block: clamp(5rem, 11vw, 10rem) clamp(3rem, 6vw, 5rem); }
+.sh-how ol { list-style: none; counter-reset: s; margin: clamp(2.2rem, 4.4vw, 4.4rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.sh-how li { counter-increment: s; }
+.sh-how li::before { color: var(--gold); content: counter(s); display: block; font-size: clamp(3.4rem, 6.4vw, 6.4rem); font-weight: 400; line-height: 1; letter-spacing: -.05em; margin-block-end: 1.2rem; }
+.sh-how h3 { font-size: 1.4rem; line-height: 1.45; } .sh-how p { color: var(--dim); margin-block-start: .25rem; max-width: 19rem; }
+.sh-end > .sh-wide { padding-block: clamp(5rem, 11vw, 11rem); }
+.sh-home .sh-end h2 { font-size: clamp(3rem, 9.6vw, 10.4rem); line-height: .92; letter-spacing: -.06em; max-width: 11ch; margin-block-end: 2.6rem; }
+[dir="rtl"] .sh-home .sh-end h2 { font-size: clamp(2.4rem, 7.4vw, 7.8rem); line-height: 1.2; letter-spacing: 0; }
+
+#wrapwrap .o_brand_promotion a { color: var(--gold); text-decoration: none; }
+/* Footer: Odoo's default footer with our content */
+.sh-foot { padding-block: 4rem 1.5rem; }
+.sh-foot h5, .sh-fname { font-size: 1.06rem; font-weight: 500; margin: 0 0 .7rem; color: var(--paper); }
+.sh-foot p:not(.sh-fname) { max-width: 24rem; color: var(--dim); }
+.sh-foot li { padding-block: .2rem; }
+#footer .sh-foot a { color: var(--soft); text-decoration: none; } #footer .sh-foot a:hover { color: #fff; text-decoration: underline; text-underline-offset: .3em; }
+#footer.oe_structure { border: 0 !important; border-block-start: 1px solid var(--line) !important; }
+
+/* Gold light: over the name at the very end of the page, and over the header button */
+.sh-glow { overflow: hidden; padding-block: 0 clamp(1rem, 2.5vw, 2.5rem); background: var(--bg); }
+.sh-big { display: grid; text-align: center; white-space: nowrap; font-weight: 700; font-size: 12.6vw; line-height: 1.15; letter-spacing: -.03em; }
+[dir="rtl"] .sh-big { letter-spacing: 0; line-height: 1.55; font-size: 13.5vw; }
+.sh-big > * { grid-area: 1 / 1; }
+/* An opaque fill over the stroke hides the overlaps inside each letter */
+.sh-out { color: var(--bg); -webkit-text-stroke: 2px #4a3f28; paint-order: stroke fill; }
+.sh-lit { color: transparent; background: linear-gradient(100deg, transparent 38%, rgba(212, 175, 97, .55) 46%, var(--lit) 50%, rgba(212, 175, 97, .55) 54%, transparent 62%) 130% 0 / 260% 100% no-repeat; -webkit-background-clip: text; background-clip: text; animation: sh-sweep 5s ease-in-out infinite; }
+@keyframes sh-sweep { from { background-position: 130% 0; } 75%, to { background-position: -30% 0; } }
+#wrapwrap > header .btn-primary, .sh-home .btn-primary { position: relative; overflow: hidden; color: var(--on-gold, #0b0b0b); font-weight: 600; }
+#wrapwrap > header .btn-primary::after { content: ""; position: absolute; inset: 0; background: linear-gradient(105deg, transparent 40%, rgba(255, 250, 235, .85) 50%, transparent 60%); transform: translateX(-110%); animation: sh-flash 3.6s ease-in-out infinite; pointer-events: none; }
+@keyframes sh-flash { 45%, to { transform: translateX(110%); } }
+#wrapwrap > header .btn-primary { box-shadow: 0 0 26px -6px rgba(212, 175, 97, .65); }
+@media (prefers-reduced-motion: reduce) { .sh-lit { animation: none; background-position: 50% 0; } #wrapwrap > header .btn-primary::after { animation: none; } .sh-track { animation: none !important; } }
+
+/* Sections rise a little as they enter; only where the browser does it alone */
+@supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+        .sh-home > section h2, .sh-card, .sh-job, .sh-how li, .sh-plist a { animation: sh-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 75%; }
+    }
+}
+@keyframes sh-rise { from { opacity: .12; translate: 0 3rem; } }
+
+@media (max-width: 991px) {
+    .sh-hero > .sh-wide { min-height: 0; padding-block: 0 2.5rem; }
+    .sh-say { max-width: none; margin-block-start: -4.5rem; }
+    .sh-face { position: static; width: auto; aspect-ratio: auto; max-width: none; height: min(52svh, 30rem); margin-inline: calc(-1 * clamp(1.1rem, 3.6vw, 4rem)); order: -1; }
+    .sh-face img, [dir="rtl"] .sh-face img { object-position: 50% 8%; -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
+    .sh-hero h1 { font-size: clamp(2.6rem, 12.4vw, 5rem); } [dir="rtl"] .sh-hero h1 { font-size: clamp(2.1rem, 10vw, 4.4rem); }
+    .sh-prob > .sh-wide { grid-template-columns: 1fr; } .sh-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .sh-map > .sh-wide { grid-template-columns: 1fr; min-height: 0; padding-block-start: 25rem; }
+    .sh-map canvas { inset-block: 0 auto; inset-inline: 0; width: 100%; height: 27rem; }
+    .sh-job { grid-column: 1 / -1; }
+    .sh-job:first-child .sh-frame img { aspect-ratio: 16 / 10; }
+    .sh-how ol { grid-template-columns: 1fr 1fr; }
+}
+@media (hover: none) { .sh-frame img { filter: none; } }
+@media (max-width: 480px) { .sh-hero .sh-act { flex-wrap: nowrap; } .sh-home .sh-act .btn { flex: 1 1 auto; padding: .85rem .8rem; font-size: 1rem; } .sh-how li { display: grid; grid-template-columns: 3.4rem 1fr; } .sh-how li::before { grid-row: 1 / 3; font-size: 3rem; } .sh-how ol { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .sh-home * { transition: none !important; animation: none !important; } }
+@media (min-width: 992px) {
+    .sh-map h2 { font-size: clamp(2.2rem, 3.9vw, 4rem); } .sh-lands ul { margin-block-start: 1.6rem; min-height: 25rem; }
+    .sh-land { padding-block: .12rem; } .sh-land h3 { font-size: clamp(1.2rem, 1.55vw, 1.55rem); }
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="profile_item_public_rule" model="ir.rule">
+        <field name="name">sameh_profile_item: visitors see published items only</field>
+        <field name="model_id" ref="model_sameh_profile_item"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="client_wall_rule" model="ir.rule">
+        <field name="name">sameh_work_client: visitors also see the clients of the wall</field>
+        <field name="model_id" ref="sameh_work.model_sameh_work_client"/>
+        <field name="domain_force">[('wall_show', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="profile_offer_public_rule" model="ir.rule">
+        <field name="name">sameh_profile_offer: visitors see published offers only</field>
+        <field name="model_id" ref="model_sameh_profile_offer"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+</odoo>

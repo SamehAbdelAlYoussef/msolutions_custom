@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="rule_problem" model="sameh.lead.score.rule">
+        <field name="name">Has a problem now</field>
+        <field name="sequence">10</field>
+        <field name="domain">[('sg_situation', '=', 'problem')]</field>
+        <field name="points">25</field>
+    </record>
+    <record id="rule_has_odoo" model="sameh.lead.score.rule">
+        <field name="name">Already uses Odoo</field>
+        <field name="sequence">11</field>
+        <field name="domain">[('sg_situation', '=', 'has_odoo')]</field>
+        <field name="points">15</field>
+    </record>
+    <record id="rule_now" model="sameh.lead.score.rule">
+        <field name="name">Wants to start as soon as possible</field>
+        <field name="sequence">20</field>
+        <field name="domain">[('sg_timing', '=', 'now')]</field>
+        <field name="points">20</field>
+    </record>
+    <record id="rule_month" model="sameh.lead.score.rule">
+        <field name="name">Wants to start within a month</field>
+        <field name="sequence">21</field>
+        <field name="domain">[('sg_timing', '=', 'month')]</field>
+        <field name="points">15</field>
+    </record>
+    <record id="rule_exploring" model="sameh.lead.score.rule">
+        <field name="name">Only exploring</field>
+        <field name="sequence">22</field>
+        <field name="domain">[('sg_timing', '=', 'later')]</field>
+        <field name="points">-5</field>
+    </record>
+    <record id="rule_size_medium" model="sameh.lead.score.rule">
+        <field name="name">Company of 11 to 200 people</field>
+        <field name="sequence">30</field>
+        <field name="domain">[('sg_company_size', 'in', ['11-50', '51-200'])]</field>
+        <field name="points">15</field>
+    </record>
+    <record id="rule_size_large" model="sameh.lead.score.rule">
+        <field name="name">Company of more than 200 people</field>
+        <field name="sequence">31</field>
+        <field name="domain">[('sg_company_size', '=', '201+')]</field>
+        <field name="points">20</field>
+    </record>
+    <record id="rule_service" model="sameh.lead.score.rule">
+        <field name="name">Chose a service</field>
+        <field name="sequence">40</field>
+        <field name="domain">[('ss_service_id', '!=', False)]</field>
+        <field name="points">10</field>
+    </record>
+    <record id="rule_phone" model="sameh.lead.score.rule">
+        <field name="name">Left a phone number</field>
+        <field name="sequence">41</field>
+        <field name="domain">[('phone', '!=', False)]</field>
+        <field name="points">10</field>
+    </record>
+    <record id="rule_company" model="sameh.lead.score.rule">
+        <field name="name">Named the company</field>
+        <field name="sequence">42</field>
+        <field name="domain">[('partner_name', '!=', False)]</field>
+        <field name="points">10</field>
+    </record>
+</odoo>

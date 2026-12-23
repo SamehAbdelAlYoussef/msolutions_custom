@@ -1,0 +1,6 @@
+[
+ {"en": ["Planning", "I study your work and write what we build first, and at what price."], "ar": ["التخطيط", "أدرس عملك وأكتب ما نبنيه أولًا وبأي سعر."], "service": "erp-consulting"},
+ {"en": ["Building the system", "Your departments work on one system instead of separate files."], "ar": ["بناء النظام", "أقسام شركتك تعمل على نظام واحد بدل ملفات متفرقة."], "service": "odoo-implementation"},
+ {"en": ["Fitting it to you", "Screens, reports and connections made for the way you work."], "ar": ["تخصيصه لعملك", "شاشات وتقارير وربط حسب طريقة عملك."], "service": "odoo-development"},
+ {"en": ["Training and support", "Your team uses it alone, and I stay when something stops."], "ar": ["التدريب والدعم", "فريقك يستخدمه بنفسه، وأنا موجود إذا توقف شيء."], "service": "odoo-support"}
+]

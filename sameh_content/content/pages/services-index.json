@@ -1,0 +1,101 @@
+{
+  "key": "services-index",
+  "h1": {
+    "en": "Odoo services: choose by what you need",
+    "ar": "خدمات أودو: اختر حسب ما تحتاجه"
+  },
+  "summary": {
+    "en": "Support for the system you have, a new implementation, or one missing piece. Each page says what is included, what I need from you and what is not covered.",
+    "ar": "دعم للنظام الذي لديك، أو تنفيذ جديد، أو جزء واحد ناقص. توضح كل صفحة ما تشمله الخدمة وما أحتاجه منك وما لا تغطيه."
+  },
+  "meta_title": {
+    "en": "Odoo Services: Support, Setup, Development",
+    "ar": "خدمات أودو: دعم وتنفيذ وتطوير وربط"
+  },
+  "meta_description": {
+    "en": "Find the right Odoo service: technical support, implementation, custom modules, integration, e-invoicing, migration, performance, websites and AI.",
+    "ar": "اختر خدمة أودو المناسبة: دعم فني، وتنفيذ، وموديولات مخصصة، وربط، وفوترة إلكترونية، وترقية، وأداء، ومواقع، وذكاء اصطناعي."
+  },
+  "blocks": [
+    {
+      "tag": "h2",
+      "en": "You already use Odoo",
+      "ar": "تستخدم أودو بالفعل"
+    },
+    {
+      "tag": "li",
+      "en": "Something is broken or a figure is wrong: <a href=\"{{service:odoo-support}}\">technical support</a>.",
+      "ar": "هناك عطل أو رقم غير صحيح: <a href=\"{{service:odoo-support}}\">الدعم الفني</a>."
+    },
+    {
+      "tag": "li",
+      "en": "It works, but slowly, or the server has no owner: <a href=\"{{service:odoo-performance}}\">performance and hosting</a>.",
+      "ar": "يعمل لكن ببطء، أو لا أحد مسؤول عن السيرفر: <a href=\"{{service:odoo-performance}}\">الأداء والاستضافة</a>."
+    },
+    {
+      "tag": "li",
+      "en": "A step is missing and the team finishes it in Excel: <a href=\"{{service:odoo-development}}\">custom development</a>.",
+      "ar": "خطوة ناقصة يكملها الفريق في Excel: <a href=\"{{service:odoo-development}}\">التطوير والتخصيص</a>."
+    },
+    {
+      "tag": "li",
+      "en": "Your version is getting old: <a href=\"{{service:odoo-migration}}\">migration and upgrade</a>.",
+      "ar": "إصدارك أصبح قديمًا: <a href=\"{{service:odoo-migration}}\">الترقية والترحيل</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "You are starting or choosing",
+      "ar": "تبدأ من جديد أو تختار نظامًا"
+    },
+    {
+      "tag": "li",
+      "en": "You are not sure which system or scope you need: <a href=\"{{service:erp-consulting}}\">ERP consulting</a>.",
+      "ar": "لست متأكدًا من النظام أو النطاق المناسب: <a href=\"{{service:erp-consulting}}\">استشارات ERP</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You chose Odoo and want it running: <a href=\"{{service:odoo-implementation}}\">implementation</a>.",
+      "ar": "اخترت أودو وتريد تشغيله: <a href=\"{{service:odoo-implementation}}\">تنفيذ النظام</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "You want to connect or add something",
+      "ar": "تريد ربط شيء أو إضافته"
+    },
+    {
+      "tag": "li",
+      "en": "A store, a payment gateway or another platform: <a href=\"{{service:odoo-integration}}\">integration</a>.",
+      "ar": "متجر أو بوابة دفع أو منصة أخرى: <a href=\"{{service:odoo-integration}}\">خدمات الربط</a>."
+    },
+    {
+      "tag": "li",
+      "en": "ZATCA in Saudi Arabia or the Egyptian Tax Authority: <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing</a>.",
+      "ar": "زاتكا في السعودية أو مصلحة الضرائب المصرية: <a href=\"{{service:odoo-e-invoicing}}\">الفوترة الإلكترونية</a>."
+    },
+    {
+      "tag": "li",
+      "en": "A website in Arabic and English: <a href=\"{{service:odoo-website-development}}\">website development</a>.",
+      "ar": "موقع بالعربية والإنجليزية: <a href=\"{{service:odoo-website-development}}\">تطوير المواقع</a>."
+    },
+    {
+      "tag": "li",
+      "en": "Help with repeated messages and typing: <a href=\"{{service:ai-solutions}}\">AI solutions</a>.",
+      "ar": "مساعدة في الرسائل والكتابة المتكررة: <a href=\"{{service:ai-solutions}}\">حلول الذكاء الاصطناعي</a>."
+    },
+    {
+      "tag": "li",
+      "en": "A mobile app or a product of its own: <a href=\"{{service:custom-software}}\">custom software</a>.",
+      "ar": "تطبيق جوال أو منتج مستقل: <a href=\"{{service:custom-software}}\">البرمجيات المخصصة</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Not sure which one?",
+      "ar": "لست متأكدًا أي خدمة تناسبك؟"
+    },
+    {
+      "tag": "p",
+      "en": "Describe the problem in your own words and <a href=\"{{page:contact}}\">send it to me</a>. You do not need to know the technical name.",
+      "ar": "صف المشكلة بكلماتك و<a href=\"{{page:contact}}\">أرسلها إليّ</a>. لا تحتاج إلى معرفة اسمها التقني."
+    }
+  ]
+}

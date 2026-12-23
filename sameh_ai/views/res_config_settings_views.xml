@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.form.sameh.ai</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Website AI" string="Website AI" name="sameh_ai" groups="base.group_system" logo="/sameh_ai/static/description/icon.png">
+                    <block title="AI provider">
+                        <setting string="Who does the work?" help="One provider is the simple way. Together, each does what you choose.">
+                            <field name="sa_mode" widget="radio" required="1"/>
+                        </setting>
+                        <setting string="Provider" help="It answers visitors in the chat and helps with the content." invisible="sa_mode != 'one'">
+                            <field name="sa_provider" widget="radio" required="1"/>
+                        </setting>
+                        <setting string="Who does what" invisible="sa_mode != 'together'">
+                            <div class="row mt-2"><label for="sa_job_chat" class="col-6"/><field name="sa_job_chat" class="col-6" required="sa_mode == 'together'"/></div>
+                            <div class="row mt-2"><label for="sa_job_write" class="col-6"/><field name="sa_job_write" class="col-6" required="sa_mode == 'together'"/></div>
+                            <div class="row mt-2"><label for="sa_job_review" class="col-6"/><field name="sa_job_review" class="col-6" placeholder="Nobody"/></div>
+                            <div class="row mt-2"><span class="col-6 o_form_label">Pictures</span><span class="col-6">Google Gemini</span></div>
+                            <div class="mt-3"><field name="sa_fallback"/> <label for="sa_fallback"/></div>
+                        </setting>
+                        <setting string="Google Gemini" invisible="not sa_use_gemini">
+                            <field name="sa_use_gemini" invisible="1"/>
+                            <field name="sa_has_gemini_key" invisible="1"/>
+                            <div class="mt-2">
+                                <label for="sa_gemini_model_id" string="Model" class="fw-bold"/>
+                                <div><field name="sa_gemini_model_id" widget="selection" class="oe_inline"/>
+                                    <button name="action_sa_refresh_models" type="object" string="Update the List" class="btn-link" icon="fa-refresh"
+                                            noSaveDialog="true" context="{'sa_provider': 'gemini'}" invisible="not sa_has_gemini_key"/></div>
+                            </div>
+                            <div class="mt-2">
+                                <label for="sa_gemini_api_key" string="API Key" class="fw-bold"/>
+                                <div invisible="not sa_has_gemini_key">
+                                    <i class="fa fa-check text-success" role="img" title="Saved"/> A key is saved. Paste a new one only to replace it.
+                                    <button name="action_sa_remove_key" type="object" string="Remove" class="btn-link p-0" noSaveDialog="true"
+                                            context="{'sa_provider': 'gemini'}" confirm="Remove the saved key?"/>
+                                </div>
+                                <field name="sa_gemini_api_key" password="True" autocomplete="new-password" placeholder="Paste the key here"/>
+                                <div class="text-muted">Create the key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a>. The same key makes pictures, which need a paid account.</div>
+                            </div>
+                            <button name="action_sa_test" type="object" string="Test Connection" class="btn-primary mt-3" noSaveDialog="true"
+                                    context="{'sa_provider': 'gemini'}"/>
+                            <div class="text-muted mt-1">Saves this page, then sends one very small request to the chosen model.</div>
+                        </setting>
+                        <setting string="Claude" invisible="not sa_use_claude">
+                            <field name="sa_use_claude" invisible="1"/>
+                            <field name="sa_has_claude_key" invisible="1"/>
+                            <div class="mt-2">
+                                <label for="sa_claude_model_id" string="Model" class="fw-bold"/>
+                                <div><field name="sa_claude_model_id" widget="selection" class="oe_inline"/>
+                                    <button name="action_sa_refresh_models" type="object" string="Update the List" class="btn-link" icon="fa-refresh"
+                                            noSaveDialog="true" context="{'sa_provider': 'claude'}" invisible="not sa_has_claude_key"/></div>
+                            </div>
+                            <div class="mt-2">
+                                <label for="sa_claude_api_key" string="API Key" class="fw-bold"/>
+                                <div invisible="not sa_has_claude_key">
+                                    <i class="fa fa-check text-success" role="img" title="Saved"/> A key is saved. Paste a new one only to replace it.
+                                    <button name="action_sa_remove_key" type="object" string="Remove" class="btn-link p-0" noSaveDialog="true"
+                                            context="{'sa_provider': 'claude'}" confirm="Remove the saved key?"/>
+                                </div>
+                                <field name="sa_claude_api_key" password="True" autocomplete="new-password" placeholder="Paste the key here"/>
+                                <div class="text-muted">Create the key in the <a href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener">Claude Console</a>. The account needs credit. A Claude or Claude Code subscription does not work here: it has no API key. For the chat, claude-haiku-5-5 costs much less than the first model.</div>
+                            </div>
+                            <button name="action_sa_test" type="object" string="Test Connection" class="btn-primary mt-3" noSaveDialog="true"
+                                    context="{'sa_provider': 'claude'}"/>
+                            <div class="text-muted mt-1">Saves this page, then sends one very small request to the chosen model.</div>
+                        </setting>
+                        <setting string="DeepSeek" invisible="not sa_use_deepseek">
+                            <field name="sa_use_deepseek" invisible="1"/>
+                            <field name="sa_has_deepseek_key" invisible="1"/>
+                            <div class="mt-2">
+                                <label for="sa_deepseek_model_id" string="Model" class="fw-bold"/>
+                                <div><field name="sa_deepseek_model_id" widget="selection" class="oe_inline"/>
+                                    <button name="action_sa_refresh_models" type="object" string="Update the List" class="btn-link" icon="fa-refresh"
+                                            noSaveDialog="true" context="{'sa_provider': 'deepseek'}" invisible="not sa_has_deepseek_key"/></div>
+                            </div>
+                            <div class="mt-2">
+                                <label for="sa_deepseek_api_key" string="API Key" class="fw-bold"/>
+                                <div invisible="not sa_has_deepseek_key">
+                                    <i class="fa fa-check text-success" role="img" title="Saved"/> A key is saved. Paste a new one only to replace it.
+                                    <button name="action_sa_remove_key" type="object" string="Remove" class="btn-link p-0" noSaveDialog="true"
+                                            context="{'sa_provider': 'deepseek'}" confirm="Remove the saved key?"/>
+                                </div>
+                                <field name="sa_deepseek_api_key" password="True" autocomplete="new-password" placeholder="Paste the key here"/>
+                                <div class="text-muted">Create the key at <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener">platform.deepseek.com</a>. The account needs credit. DeepSeek makes no pictures.</div>
+                            </div>
+                            <button name="action_sa_test" type="object" string="Test Connection" class="btn-primary mt-3" noSaveDialog="true"
+                                    context="{'sa_provider': 'deepseek'}"/>
+                            <div class="text-muted mt-1">Saves this page, then sends one very small request to the chosen model.</div>
+                        </setting>
+                    </block>
+                    <block title="Pictures">
+                        <setting string="Gemini key for pictures" invisible="sa_use_gemini"
+                                 help="Only Gemini makes pictures here. Claude and DeepSeek cannot. With this key they keep writing the texts and Gemini makes only the pictures. Without it everything else works.">
+                            <div class="mt-2">
+                                <div invisible="not sa_has_gemini_key">
+                                    <i class="fa fa-check text-success" role="img" title="Saved"/> A key is saved. Paste a new one only to replace it.
+                                    <button name="action_sa_remove_key" type="object" string="Remove" class="btn-link p-0" noSaveDialog="true"
+                                            context="{'sa_provider': 'gemini'}" confirm="Remove the saved key?"/>
+                                </div>
+                                <field name="sa_gemini_api_key" password="True" autocomplete="new-password" placeholder="Paste the key here"/>
+                                <div class="text-muted">Create the key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com</a>. Pictures need a paid account.</div>
+                            </div>
+                        </setting>
+                        <setting string="Picture model" help="The test is free and makes no picture. A picture itself is never free.">
+                            <div><field name="sa_image_model_id" widget="selection"/></div>
+                            <button name="action_sa_test_image" type="object" string="Test Picture Key" class="btn-secondary mt-2" noSaveDialog="true"/>
+                        </setting>
+                    </block>
+                    <block title="Website chat">
+                        <setting help="The sales assistant on public pages. It answers only from published pages. The privacy page tells visitors who processes their questions.">
+                            <field name="sa_assistant_enabled"/>
+                        </setting>
+                        <setting help="Odoo's message sound when the assistant greets a visitor. Browsers allow it only after the first click. Visitors can mute it." invisible="not sa_assistant_enabled">
+                            <field name="sa_sound"/>
+                        </setting>
+                        <setting string="First words" help="What the assistant says first on each kind of page. No AI is used for it." invisible="not sa_assistant_enabled">
+                            <button name="%(sameh_ai.greeting_action)d" type="action" string="Edit the Greetings" class="btn-link" icon="oi-arrow-right"/>
+                        </setting>
+                        <setting help="Limits, known facts and storage time.">
+                            <field name="sa_advanced"/>
+                        </setting>
+                    </block>
+                    <block title="Advanced" invisible="not sa_advanced">
+                        <setting string="Free account limits" help="Copy them from the rate limit page of Google AI Studio. The last fifth of the day is kept for the chat. 0 means no limit.">
+                            <div><field name="sa_daily_requests" class="oe_inline"/> requests per day</div>
+                            <div><field name="sa_minute_requests" class="oe_inline"/> requests per minute</div>
+                        </setting>
+                        <setting help="Off: the AI writes texts only. A free Gemini account cannot draw.">
+                            <field name="sa_images_enabled"/>
+                        </setting>
+                        <setting string="Monthly limit" help="All AI work stops when one of the two is reached. 0 means the default.">
+                            <div><field name="sa_monthly_requests" class="oe_inline"/> requests</div>
+                            <div><field name="sa_monthly_spend" class="oe_inline"/> USD (estimate)</div>
+                            <button name="%(sameh_ai.model_action)d" type="action" string="Models and Prices" class="btn-link" icon="oi-arrow-right"/>
+                        </setting>
+                        <setting string="Known facts" help="The only facts about you that the AI may use besides your published pages.">
+                            <field name="sa_known_facts"/>
+                        </setting>
+                        <setting string="Keep conversations" help="Older conversations are deleted every day. Leads stay in CRM.">
+                            <field name="sa_retention_days" class="oe_inline"/> days
+                        </setting>
+                        <setting string="Outdated content" help="Articles that nobody reviewed for this long are listed.">
+                            <field name="sa_stale_days" class="oe_inline"/> days
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

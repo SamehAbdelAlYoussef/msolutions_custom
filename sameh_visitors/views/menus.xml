@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_root" name="Visitors" web_icon="sameh_visitors,static/description/icon.png" sequence="95" groups="sales_team.group_sale_salesman">
+        <menuitem id="menu_overview" name="Overview" action="dashboard_action" sequence="1"/>
+        <menuitem id="menu_visitors" name="Visitors" action="visitor_action" sequence="2"/>
+        <menuitem id="menu_follow_up" name="Follow-up" action="follow_up_action" sequence="3"/>
+        <menuitem id="menu_reports" name="Reports" sequence="4">
+            <menuitem id="menu_services" name="Services by Interest" action="service_interest_action" sequence="1"/>
+            <menuitem id="menu_exits" name="Where Visitors Leave" action="exit_action" sequence="2"/>
+            <menuitem id="menu_countries" name="Countries and Sources" action="day_action" sequence="3"/>
+            <menuitem id="menu_conversion" name="Conversion" action="conversion_action" sequence="4"/>
+        </menuitem>
+        <menuitem id="menu_config" name="Configuration" sequence="9" groups="sales_team.group_sale_manager">
+            <menuitem id="menu_templates" name="WhatsApp Messages" action="message_template_action" sequence="1"/>
+        </menuitem>
+    </menuitem>
+</odoo>

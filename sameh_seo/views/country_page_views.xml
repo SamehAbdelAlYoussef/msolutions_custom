@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sameh_country_page_view_form" model="ir.ui.view">
+        <field name="name">sameh.country.page.form</field>
+        <field name="model">sameh.country.page</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="oe_button_box" name="button_box" invisible="not active">
+                        <field name="is_published" widget="website_redirect_button"/>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <field name="active" invisible="1"/>
+                    <field name="website_url" invisible="1"/>
+                    <field name="image_1920" widget="image" class="oe_avatar" options="{'preview_image': 'image_128'}"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="slug" required="0"/>
+                            <field name="h1"/>
+                            <field name="country_id" options="{'no_create': true}"/>
+                            <field name="cta_text"/>
+                        </group>
+                        <group>
+                            <field name="sequence"/>
+                            <field name="website_id" groups="website.group_multi_website"/>
+                        </group>
+                        <field name="image_alt"/>
+                        <field name="summary" colspan="2"/>
+                    </group>
+                    <notebook>
+                        <page name="body" string="Page Text">
+                            <field name="body" options="{'codeview': true}"/>
+                        </page>
+                        <page name="faq" string="Questions">
+                            <field name="faq_ids">
+                                <list>
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="name"/>
+                                </list>
+                                <form>
+                                    <group>
+                                        <field name="name"/>
+                                        <field name="answer"/>
+                                    </group>
+                                </form>
+                            </field>
+                        </page>
+                        <page name="links" string="Related Pages">
+                            <group>
+                                <field name="related_service_ids" widget="many2many_tags"/>
+                                <field name="case_study_ids" widget="many2many_tags"/>
+                                <field name="blog_post_ids" widget="many2many_tags"/>
+                            </group>
+                        </page>
+                        <page name="seo" string="Search">
+                            <group>
+                                <field name="focus_keyword"/>
+                                <field name="secondary_keywords"/>
+                                <field name="search_intent"/>
+                                <field name="website_meta_title" string="Search Title"/>
+                                <field name="website_meta_description" string="Search Description"/>
+                                <field name="website_meta_keywords" string="Meta Keywords"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="sameh_country_page_view_form_add" model="ir.ui.view">
+        <field name="name">sameh.country.page.form.add</field>
+        <field name="model">sameh.country.page</field>
+        <field name="priority">99</field>
+        <field name="arch" type="xml">
+            <form js_class="website_new_content_form">
+                <group>
+                    <field name="website_url" invisible="1"/>
+                    <field name="name"/>
+                    <field name="country_id" options="{'no_create': true}"/>
+                </group>
+            </form>
+        </field>
+    </record>
+
+    <record id="sameh_country_page_view_list" model="ir.ui.view">
+        <field name="name">sameh.country.page.list</field>
+        <field name="model">sameh.country.page</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="website_url"/>
+                <field name="focus_keyword" optional="show"/>
+                <field name="search_intent" optional="hide"/>
+                <field name="is_seo_optimized" optional="show"/>
+                <field name="is_published" widget="boolean_toggle"/>
+                <field name="website_id" groups="website.group_multi_website"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="sameh_country_page_view_search" model="ir.ui.view">
+        <field name="name">sameh.country.page.search</field>
+        <field name="model">sameh.country.page</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name" filter_domain="['|', ('name', 'ilike', self), ('focus_keyword', 'ilike', self)]"/>
+                <filter name="published" string="Published" domain="[('is_published', '=', True)]"/>
+                <filter name="unpublished" string="Not Published" domain="[('is_published', '=', False)]"/>
+                <separator/>
+                <filter name="inactive" string="Archived" domain="[('active', '=', False)]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="sameh_country_page_action" model="ir.actions.act_window">
+        <field name="name">Country Pages</field>
+        <field name="res_model">sameh.country.page</field>
+        <field name="view_mode">list,form</field>
+        <field name="view_ids" eval="[(5, 0, 0),
+            (0, 0, {'view_mode': 'list', 'view_id': ref('sameh_country_page_view_list')}),
+            (0, 0, {'view_mode': 'form', 'view_id': ref('sameh_country_page_view_form')})]"/>
+    </record>
+
+    <record id="sameh_country_page_action_add" model="ir.actions.act_window">
+        <field name="name">New Country Page</field>
+        <field name="res_model">sameh.country.page</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="view_id" ref="sameh_country_page_view_form_add"/>
+    </record>
+
+    <menuitem id="menu_sameh_country_page" parent="website.menu_content" sequence="25"
+              name="Country Pages" action="sameh_country_page_action"/>
+</odoo>

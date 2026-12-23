@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="campaign_view_form" model="ir.ui.view">
+        <field name="name">sameh.ad.campaign.form</field>
+        <field name="model">sameh.ad.campaign</field>
+        <field name="arch" type="xml">
+            <form>
+                <div class="alert alert-warning" role="status" invisible="not problem"><field name="problem"/></div>
+                <p>One offer for each service: text in Arabic and English, a set of pictures and the words visitors search for. You approve them before anyone sees them.</p>
+                <group>
+                    <field name="service_ids" widget="many2many_tags" options="{'no_create': True}"/>
+                    <field name="pictures"/>
+                    <field name="goal" placeholder="e.g. Shops in Egypt and Iraq that still work with Excel"/>
+                </group>
+                <p class="text-muted"><field name="note"/></p>
+                <footer>
+                    <button name="action_create" type="object" string="Start" class="btn-primary" invisible="problem"/>
+                    <button special="cancel" string="Close"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="campaign_action" model="ir.actions.act_window">
+        <field name="name">Offers for All Services with AI</field>
+        <field name="res_model">sameh.ad.campaign</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

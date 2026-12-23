@@ -1,0 +1,205 @@
+{
+  "key": "odoo-website-development",
+  "name": {
+    "en": "Odoo Website Development",
+    "ar": "تصميم وتطوير مواقع أودو"
+  },
+  "h1": {
+    "en": "A website whose enquiries arrive inside Odoo",
+    "ar": "موقع تصل استفساراته مباشرة إلى أودو"
+  },
+  "summary": {
+    "en": "I build Odoo websites in Arabic and English that your team can edit, with forms, portals and product or property pages connected to the data you already manage.",
+    "ar": "أبني مواقع أودو بالعربية والإنجليزية يستطيع فريقك تعديلها، مع نماذج وبوابات وصفحات منتجات أو عقارات مرتبطة بالبيانات التي تديرها بالفعل."
+  },
+  "icon": "globe",
+  "sequence": 80,
+  "meta_title": {
+    "en": "Odoo Website Development in Arabic and English",
+    "ar": "تصميم موقع أودو بالعربية والإنجليزية"
+  },
+  "meta_description": {
+    "en": "Odoo websites your team can edit: Arabic and English, leads in the CRM, portals and custom pages. Three live examples and when Odoo is not the best fit.",
+    "ar": "مواقع أودو يعدّلها فريقك: عربي وإنجليزي، والاستفسارات في CRM، وبوابات وصفحات مخصصة. مع ثلاثة أمثلة، ومتى لا يكون أودو الأنسب."
+  },
+  "primary_keyword": {
+    "en": "Odoo website development",
+    "ar": "تصميم موقع أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "bilingual Odoo website",
+      "Odoo Arabic RTL website",
+      "Odoo website CRM"
+    ],
+    "ar": [
+      "تطوير موقع Odoo",
+      "موقع أودو عربي وإنجليزي",
+      "متجر أودو"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An Odoo website runs on the same system as your CRM, sales and stock, so an enquiry from a form opens as a CRM opportunity without copying. Three examples of my work: a bilingual donation platform on Odoo 17, a property search on Odoo 16 and a travel company website. Your team can edit text and images without a developer.",
+      "ar": "يعمل موقع أودو على النظام نفسه الذي يضم إدارة العملاء والمبيعات والمخزون، فيتحول الاستفسار من النموذج إلى فرصة بيع دون نسخ. ومن أعمالي ثلاثة أمثلة: منصة تبرعات بلغتين على أودو 17، وبحث عن العقارات على أودو 16، وموقع لشركة سياحة. ويستطيع فريقك تعديل النصوص والصور دون الحاجة إلى مطور."
+    },
+    {
+      "tag": "h2",
+      "en": "Three sites, three different jobs",
+      "ar": "ثلاثة مواقع بثلاث مهام مختلفة"
+    },
+    {
+      "tag": "h3",
+      "en": "Relief Center: donations",
+      "ar": "Relief Center: التبرعات"
+    },
+    {
+      "tag": "p",
+      "en": "A bilingual donation platform on Odoo 17 with a donor portal, receipts and an API that verifies NGOs. <a href=\"{{work:relief-center}}\">See the project</a>.",
+      "ar": "منصة تبرعات بلغتين على أودو 17، فيها بوابة للمتبرعين وإيصالات وواجهة API للتحقق من الجمعيات. <a href=\"{{work:relief-center}}\">اطّلع على المشروع</a>."
+    },
+    {
+      "tag": "h3",
+      "en": "Taqat Prop: property search",
+      "ar": "Taqat Prop: البحث عن العقارات"
+    },
+    {
+      "tag": "p",
+      "en": "A property search on Odoo 16 that feeds a CRM pipeline and replaced manual entry. <a href=\"{{work:taqat-prop}}\">Read about the property site</a>.",
+      "ar": "بحث عقاري على أودو 16 يغذي مسار الفرص في CRM وحلّ محل الإدخال اليدوي. <a href=\"{{work:taqat-prop}}\">اقرأ عن الموقع العقاري</a>."
+    },
+    {
+      "tag": "h3",
+      "en": "Silkway Tourism: a travel company",
+      "ar": "Silkway Tourism: شركة سياحة"
+    },
+    {
+      "tag": "p",
+      "en": "A website theme together with CRM and sales, the server and team training, for a company in Georgia. <a href=\"{{work:silkway-tourism}}\">View the tourism project</a>.",
+      "ar": "قالب للموقع مع CRM والمبيعات والسيرفر وتدريب الفريق، لشركة في جورجيا. <a href=\"{{work:silkway-tourism}}\">شاهد مشروع السياحة</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "You can edit it without me",
+      "ar": "يمكنك تعديله من دوني"
+    },
+    {
+      "tag": "p",
+      "en": "Pages are built so they stay open in Odoo's website editor. Your team changes text, images and sections by clicking on them. I keep Odoo's standard header, menu and footer structure and style it, instead of replacing it, because replaced parts are the ones that stop being editable or break at the next upgrade.",
+      "ar": "تُبنى الصفحات بحيث تبقى قابلة للتعديل في محرر مواقع أودو، فيغيّر فريقك النصوص والصور والأقسام بالنقر عليها. أحافظ على البنية القياسية للرأس والقائمة والتذييل وأنسّقها بدل استبدالها، لأن الأجزاء المستبدلة هي التي تفقد قابلية التعديل أو تتعطل عند الترقية التالية."
+    },
+    {
+      "tag": "h2",
+      "en": "Arabic that reads as Arabic",
+      "ar": "عربية تُقرأ كأنها كُتبت بالعربية"
+    },
+    {
+      "tag": "p",
+      "en": "Switching direction to right-to-left is the easy half. Icons, sliders, numbers, forms and line spacing need checking too, and headings need to be written for an Arabic reader, not translated word by word. I check both languages on a phone before delivery.",
+      "ar": "قلب الاتجاه من اليمين إلى اليسار هو النصف السهل. فالأيقونات والشرائح والأرقام والنماذج وتباعد الأسطر تحتاج أيضًا إلى مراجعة، والعناوين يجب أن تُكتب للقارئ العربي لا أن تُترجم كلمة بكلمة. أفحص اللغتين على الجوال قبل التسليم."
+    },
+    {
+      "tag": "h2",
+      "en": "What the basic scope covers",
+      "ar": "ما يشمله النطاق الأساسي"
+    },
+    {
+      "tag": "li",
+      "en": "Page structure, design and build for desktop and phone.",
+      "ar": "هيكل الصفحات وتصميمها وبناؤها للحاسوب والجوال."
+    },
+    {
+      "tag": "li",
+      "en": "Forms that create CRM opportunities and tell the right person.",
+      "ar": "نماذج تنشئ فرصًا في CRM وتنبّه الشخص المناسب."
+    },
+    {
+      "tag": "li",
+      "en": "Page titles, descriptions, sitemap, redirects from your old addresses, and links between the two languages.",
+      "ar": "عناوين الصفحات وأوصافها وخريطة الموقع وإعادة توجيه الروابط القديمة والربط بين اللغتين."
+    },
+    {
+      "tag": "li",
+      "en": "Connection to Google Analytics and Search Console, using your own accounts.",
+      "ar": "الربط مع Google Analytics وSearch Console باستخدام حساباتك أنت."
+    },
+    {
+      "tag": "li",
+      "en": "A short lesson on editing pages and publishing blog posts.",
+      "ar": "درس قصير في تعديل الصفحات ونشر المقالات."
+    },
+    {
+      "tag": "p",
+      "en": "A shop, a customer portal, booking or a custom search is added as its own item, so you see what each part costs. Payment gateways and delivery systems fall under <a href=\"{{service:odoo-integration}}\">integration</a>.",
+      "ar": "يُضاف المتجر أو بوابة العملاء أو الحجز أو البحث المخصص كبند مستقل لتعرف تكلفة كل جزء. وتدخل بوابات الدفع وأنظمة التوصيل ضمن <a href=\"{{service:odoo-integration}}\">خدمات الربط</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "When I would not use Odoo for your site",
+      "ar": "متى لا أنصح بأودو لموقعك؟"
+    },
+    {
+      "tag": "p",
+      "en": "If you only need a small brochure site and use nothing else from Odoo, a simpler tool costs less to run. If your business depends on a very large online magazine or an unusual visual experience, a specialised platform fits better. Odoo makes sense when the website and the daily work share data.",
+      "ar": "إن كنت تحتاج إلى موقع تعريفي صغير ولا تستخدم شيئًا آخر من أودو، فأداة أبسط أقل تكلفة في التشغيل. وإن كان عملك يعتمد على مجلة إلكترونية ضخمة أو تجربة بصرية غير معتادة، فمنصة متخصصة أنسب. يكون أودو منطقيًا حين يتشارك الموقع والعمل اليومي البيانات نفسها."
+    },
+    {
+      "tag": "h2",
+      "en": "Content is a shared task",
+      "ar": "المحتوى مسؤولية مشتركة"
+    },
+    {
+      "tag": "p",
+      "en": "You know your customers' questions; I know how to turn them into pages. I need your logo, real photos, a list of services and someone who approves text in each language. I do not guarantee a position in Google. I build the technical base correctly and leave you able to publish.",
+      "ar": "أنت تعرف أسئلة عملائك، وأنا أعرف كيف أحوّلها إلى صفحات. أحتاج إلى الشعار وصور حقيقية وقائمة الخدمات وشخص يعتمد النص في كل لغة. لا أضمن ترتيبًا في Google، بل أبني الأساس التقني بشكل صحيح وأتركك قادرًا على النشر."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you improve our current Odoo website instead of starting again?",
+        "ar": "هل يمكنك تحسين موقع أودو الحالي بدل البدء من جديد؟"
+      },
+      "a": {
+        "en": "Yes. Send the address and tell me what bothers you. Often the structure can stay and only some sections and the theme change.",
+        "ar": "نعم. أرسل رابط الموقع واذكر ما لا يعجبك. كثيرًا ما تبقى البنية وتتغير بعض الأقسام والقالب فقط."
+      }
+    },
+    {
+      "q": {
+        "en": "Will we lose our Google results if we move to Odoo?",
+        "ar": "هل نخسر نتائجنا في Google إذا انتقلنا إلى أودو؟"
+      },
+      "a": {
+        "en": "There is always some risk in a move. Listing the old addresses and redirecting each to its new page reduces it, so that list is made before launch.",
+        "ar": "في كل انتقال قدر من المخاطرة. حصر الروابط القديمة وتوجيه كل منها إلى صفحته الجديدة يقلل ذلك، لهذا نُعدّ القائمة قبل الإطلاق."
+      }
+    },
+    {
+      "q": {
+        "en": "Does it need Odoo Enterprise?",
+        "ar": "هل يحتاج الموقع إلى Odoo Enterprise؟"
+      },
+      "a": {
+        "en": "No. Website, blog, shop and CRM exist in Community.",
+        "ar": "لا. الموقع والمدونة والمتجر وCRM موجودة في نسخة Community."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-integration",
+    "odoo-development",
+    "ai-solutions"
+  ],
+  "related_work": [
+    "relief-center",
+    "taqat-prop",
+    "silkway-tourism"
+  ],
+  "cta": {
+    "en": "Send your current site and its goal",
+    "ar": "أرسل رابط موقعك الحالي وهدفه"
+  }
+}

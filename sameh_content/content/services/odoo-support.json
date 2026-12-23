@@ -1,0 +1,245 @@
+{
+  "key": "odoo-support",
+  "name": {
+    "en": "Odoo Technical Support",
+    "ar": "الدعم الفني لنظام أودو"
+  },
+  "h1": {
+    "en": "Odoo technical support for a system you already use",
+    "ar": "دعم فني لنظام أودو الذي تعمل عليه الآن"
+  },
+  "summary": {
+    "en": "An error is blocking your team, a number looks wrong, or the person who built the system is gone. Send me the screen and I will find the cause before changing anything.",
+    "ar": "رسالة خطأ توقف فريقك، أو رقم غير صحيح، أو مطوّر سابق لم يعد متاحًا. أرسل لي صورة الشاشة، وسأبحث عن السبب قبل أن أغيّر أي شيء."
+  },
+  "icon": "lifebuoy",
+  "sequence": 10,
+  "meta_title": {
+    "en": "Odoo Technical Support: Errors Fixed at the Cause",
+    "ar": "دعم فني أودو: حل الأخطاء من جذورها"
+  },
+  "meta_description": {
+    "en": "Odoo support for systems already in use: server errors, wrong stock or accounting figures, emails, access rights. See what to send and how the work goes.",
+    "ar": "دعم فني لأنظمة أودو العاملة: أخطاء السيرفر، أرقام المخزون والحسابات، البريد، والصلاحيات. تعرّف على ما ترسله وكيف يسير العمل."
+  },
+  "primary_keyword": {
+    "en": "Odoo technical support",
+    "ar": "دعم فني أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "fix Odoo errors",
+      "Odoo support for an existing system",
+      "Odoo support Saudi Arabia",
+      "take over an Odoo system"
+    ],
+    "ar": [
+      "حل مشاكل أودو",
+      "إصلاح أخطاء Odoo",
+      "دعم أودو السعودية",
+      "صيانة نظام أودو"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo technical support finds and fixes a problem in a system you already use: server errors, emails that do not send, wrong access rights, or stock value that does not match the accounts. I reproduce the problem, tell you the cause, scope, time and price, and try the fix on a test copy before it reaches your live system.",
+      "ar": "الدعم الفني لأودو يحدد المشكلة ويصلحها في نظام تستخدمه بالفعل: أخطاء الخادم، أو رسائل بريد لا تُرسل، أو صلاحيات خاطئة، أو قيمة مخزون لا تطابق الحسابات. أكرر المشكلة لأراها بنفسي، ثم أوضح لك السبب والنطاق والوقت والسعر، وأجرب الحل على نسخة تجريبية قبل أن يصل إلى نظامك الفعلي."
+    },
+    {
+      "tag": "h2",
+      "en": "Which of these sounds like your problem?",
+      "ar": "أي هذه المشكلات تشبه مشكلتك؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>\"Internal Server Error\" or a page that will not open.</strong> Often it follows an update, a new module or a server change. If you want to check first, read <a href=\"{{post:support-internal-server-error}}\">what the error means</a>.",
+      "ar": "<strong>تظهر رسالة Internal Server Error أو لا تفتح الصفحة.</strong> كثيرًا ما يحدث ذلك بعد تحديث أو موديول جديد أو تغيير في السيرفر. إن أردت الفحص بنفسك أولًا، فاقرأ <a href=\"{{post:support-internal-server-error}}\">معنى هذا الخطأ</a>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>\"Customers say they never received the invoice.\"</strong> The message may be stuck in Odoo, refused by the mail server or sitting in spam. Here is <a href=\"{{post:support-emails-not-sending}}\">how to tell which one it is</a>.",
+      "ar": "<strong>العملاء يقولون إن الفاتورة لم تصل.</strong> قد تكون الرسالة عالقة في أودو، أو رفضها خادم البريد، أو وصلت إلى الرسائل المزعجة. إليك <a href=\"{{post:support-emails-not-sending}}\">طريقة التمييز بين هذه الحالات</a>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>\"The stock value does not match the accounts.\"</strong> Usually this comes from dates, product category settings or manual entries. See <a href=\"{{post:support-stock-valuation-mismatch}}\">how the gap is traced</a>.",
+      "ar": "<strong>قيمة المخزون لا تطابق الحسابات.</strong> يرجع السبب غالبًا إلى التواريخ أو إعدادات فئات المنتجات أو القيود اليدوية. اطّلع على <a href=\"{{post:support-stock-valuation-mismatch}}\">طريقة تتبّع الفرق</a>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>\"An employee cannot open a record, or sees too much.\"</strong> Groups and record rules overlap, and <a href=\"{{post:support-access-rights-error}}\">the error text names the rule or the group</a> to look at.",
+      "ar": "<strong>موظف لا يستطيع فتح سجل، أو يرى أكثر مما ينبغي.</strong> تتداخل المجموعات مع قواعد السجلات، و<a href=\"{{post:support-access-rights-error}}\">نص الخطأ يذكر القاعدة أو المجموعة</a> التي يجب فحصها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>\"The developer who built it left.\"</strong> You have custom modules, no documentation, and nobody wants to touch them.",
+      "ar": "<strong>المطوّر الذي بنى النظام لم يعد موجودًا.</strong> لديك موديولات مخصصة بلا توثيق، ولا أحد يريد الاقتراب منها."
+    },
+    {
+      "tag": "p",
+      "en": "If the system works but everyone waits for it, that is a different job: see <a href=\"{{service:odoo-performance}}\">performance and servers</a>.",
+      "ar": "أما إذا كان النظام يعمل لكن الجميع ينتظره، فهذه مهمة مختلفة: راجع صفحة <a href=\"{{service:odoo-performance}}\">الأداء والسيرفرات</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "What to send in the first message",
+      "ar": "ماذا ترسل في الرسالة الأولى؟"
+    },
+    {
+      "tag": "p",
+      "en": "These five things save a day of questions. Send what you have; missing items can follow.",
+      "ar": "هذه النقاط الخمس توفّر كثيرًا من الأسئلة. أرسل المتاح منها الآن، والباقي يمكن إكماله لاحقًا."
+    },
+    {
+      "tag": "oli",
+      "en": "A screenshot of the whole screen, including the address bar, or the full error text copied from the details button.",
+      "ar": "صورة للشاشة كاملة مع شريط العنوان، أو نص الخطأ الكامل منسوخًا من زر التفاصيل."
+    },
+    {
+      "tag": "oli",
+      "en": "The steps that lead to it, using one real document number as an example.",
+      "ar": "الخطوات التي تؤدي إلى المشكلة، مع رقم مستند حقيقي كمثال."
+    },
+    {
+      "tag": "oli",
+      "en": "Your Odoo version, and whether it runs on Odoo Online, Odoo.sh or your own server.",
+      "ar": "إصدار أودو، وهل يعمل على Odoo Online أم Odoo.sh أم على سيرفر خاص بك."
+    },
+    {
+      "tag": "oli",
+      "en": "When it started and what changed just before: an update, a new app, a new user, an import.",
+      "ar": "متى بدأت المشكلة وما الذي تغيّر قبلها مباشرة: تحديث، أو تطبيق جديد، أو مستخدم جديد، أو استيراد بيانات."
+    },
+    {
+      "tag": "oli",
+      "en": "Who is affected: one person, one department or everybody.",
+      "ar": "من المتأثر: شخص واحد، أم قسم، أم الجميع."
+    },
+    {
+      "tag": "note",
+      "en": "Do not send passwords in the first message, and hide customer data in screenshots. If I need access, a separate user with limited rights is enough to begin with, and you can disable it when the work ends.",
+      "ar": "لا ترسل كلمات المرور في الرسالة الأولى، وأخفِ بيانات العملاء في الصور. إن احتجتُ إلى الدخول فيكفي في البداية مستخدم منفصل بصلاحيات محدودة، ويمكنك إيقافه بعد انتهاء العمل."
+    },
+    {
+      "tag": "h2",
+      "en": "What happens after that",
+      "ar": "ما الذي يحدث بعد ذلك؟"
+    },
+    {
+      "tag": "p",
+      "en": "<strong>I reproduce the problem.</strong> If I cannot see it happen, I am guessing. I read the log, the settings and the code of the module involved.",
+      "ar": "<strong>أعيد إظهار المشكلة أولًا.</strong> ما لم أرها تحدث أمامي فأنا أخمّن. أقرأ سجل السيرفر والإعدادات وكود الموديول المعني."
+    },
+    {
+      "tag": "p",
+      "en": "<strong>I tell you the cause in plain words.</strong> You get what is wrong, what it affects, and the scope, time and price of the fix. You decide before I touch anything.",
+      "ar": "<strong>أشرح لك السبب بلغة واضحة.</strong> تعرف ما الخلل، وما الذي يتأثر به، ونطاق الإصلاح ووقته وتكلفته، ثم تقرر أنت قبل أن أغيّر شيئًا."
+    },
+    {
+      "tag": "p",
+      "en": "<strong>The fix is tried on a test copy.</strong> You check it with your own example, then it moves to the live system.",
+      "ar": "<strong>أجرّب الإصلاح على نسخة اختبار.</strong> تراجعه بمثالك أنت، ثم ينتقل إلى النظام الفعلي."
+    },
+    {
+      "tag": "p",
+      "en": "<strong>You get a short note.</strong> It says what changed and how to notice if it comes back.",
+      "ar": "<strong>تستلم ملاحظة مختصرة.</strong> توضّح ما الذي تغيّر وكيف تلاحظ المشكلة إن عادت."
+    },
+    {
+      "tag": "h2",
+      "en": "Taking over a system someone else built",
+      "ar": "استلام نظام بناه شخص آخر"
+    },
+    {
+      "tag": "p",
+      "en": "I start by listing the custom modules, what each one does and which are really used. Then we agree what to keep, what to repair and what standard Odoo can now do instead. I have built modules for sales commissions, approvals and dashboards, so reading somebody else's code is part of the job.",
+      "ar": "أبدأ بحصر الموديولات المخصصة، ووظيفة كل منها، وما يُستخدم منها فعلًا. ثم نتفق على ما يبقى، وما يُصلَح، وما يمكن أن تؤديه وظائف أودو القياسية بدلًا منه. بنيتُ موديولات للعمولات والموافقات ولوحات المتابعة، وقراءة كود الآخرين جزء من هذا العمل."
+    },
+    {
+      "tag": "h2",
+      "en": "What this service does not cover",
+      "ar": "ما لا تشمله هذه الخدمة"
+    },
+    {
+      "tag": "li",
+      "en": "Billing, subscription and account questions for Odoo Online. Those belong to Odoo S.A.",
+      "ar": "أسئلة الفواتير والاشتراك والحساب في Odoo Online، فهذه تختص بها شركة Odoo S.A."
+    },
+    {
+      "tag": "li",
+      "en": "Accounting or tax advice. I fix how the system calculates; your accountant decides what is correct.",
+      "ar": "الاستشارات المحاسبية والضريبية. أصلح طريقة احتساب النظام، ومحاسبك هو من يحدد الصواب."
+    },
+    {
+      "tag": "li",
+      "en": "Changing figures straight in the database to make a report match. If the numbers are wrong, we correct the source.",
+      "ar": "تعديل الأرقام مباشرة في قاعدة البيانات ليتطابق التقرير. إن كانت الأرقام خاطئة فنصحح مصدرها."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you support an Odoo system built by another company?",
+        "ar": "هل تدعم نظام أودو بنته شركة أخرى؟"
+      },
+      "a": {
+        "en": "Yes. I need the source code of the custom modules and a way to work on a copy of the database. If the previous company holds the code, ask them for it first.",
+        "ar": "نعم. أحتاج إلى الكود المصدري للموديولات المخصصة وإلى طريقة للعمل على نسخة من قاعدة البيانات. إن كان الكود لدى الشركة السابقة فاطلبه منها أولًا."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you work on Community and Enterprise?",
+        "ar": "هل تعمل على نسختي Community وEnterprise؟"
+      },
+      "a": {
+        "en": "Yes. Tell me which one you have, because some features, and therefore some fixes, exist only in Enterprise.",
+        "ar": "نعم. أخبرني بالنسخة التي لديك، لأن بعض الميزات، وبالتالي بعض الحلول، موجودة في Enterprise فقط."
+      }
+    },
+    {
+      "q": {
+        "en": "Can I fix it myself first?",
+        "ar": "هل يمكنني محاولة الإصلاح بنفسي أولًا؟"
+      },
+      "a": {
+        "en": "Often you can narrow it down safely. The <a href=\"{{post:support-guide}}\">Odoo problems guide</a> lists checks that change nothing. Stop before reinstalling modules or restarting an update on the live system.",
+        "ar": "يمكنك غالبًا تضييق نطاق المشكلة بأمان. يضم <a href=\"{{post:support-guide}}\">دليل مشاكل أودو</a> فحوصات لا تغيّر شيئًا. لكن توقّف قبل إعادة تثبيت أي موديول أو تكرار التحديث على النظام الفعلي."
+      }
+    },
+    {
+      "q": {
+        "en": "How much does a fix cost?",
+        "ar": "كم يكلف الإصلاح؟"
+      },
+      "a": {
+        "en": "It depends on the cause, which is why I look first. You receive the scope and price in writing before the work starts.",
+        "ar": "يعتمد ذلك على السبب، ولهذا أفحص أولًا. تستلم النطاق والسعر كتابةً قبل بدء العمل."
+      }
+    },
+    {
+      "q": {
+        "en": "Is ongoing support possible, or only single problems?",
+        "ar": "هل الدعم المستمر ممكن أم لمشكلة واحدة فقط؟"
+      },
+      "a": {
+        "en": "Both can be discussed. Starting with one problem is a good way to see how I work.",
+        "ar": "يمكن مناقشة الخيارين. والبدء بمشكلة واحدة طريقة جيدة لتتعرّف على أسلوب عملي."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-performance",
+    "odoo-development",
+    "odoo-migration"
+  ],
+  "related_work": [
+    "silkway-tourism"
+  ],
+  "cta": {
+    "en": "Send a screenshot of the problem",
+    "ar": "أرسل صورة المشكلة"
+  }
+}

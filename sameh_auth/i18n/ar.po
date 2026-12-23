@@ -1,0 +1,37 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.login
+msgid "Log in"
+msgstr "تسجيل الدخول"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.signup
+msgid "Create your account"
+msgstr "أنشئ حسابك"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.reset_password
+msgid "Reset your password"
+msgstr "إعادة تعيين كلمة المرور"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.login_layout
+msgid "<strong>Sameh Abdelaal</strong><span>Odoo developer and AI solutions engineer</span>"
+msgstr "<strong>سامح عبدالعال</strong><span>مطوّر أودو ومهندس حلول ذكاء اصطناعي</span>"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.login_layout
+msgid "Sameh Abdelaal"
+msgstr "سامح عبدالعال"
+
+#. module: sameh_auth
+#: model_terms:ir.ui.view,arch_db:sameh_auth.login_layout
+msgid "Odoo developer and AI solutions engineer"
+msgstr "مطوّر أودو ومهندس حلول ذكاء اصطناعي"

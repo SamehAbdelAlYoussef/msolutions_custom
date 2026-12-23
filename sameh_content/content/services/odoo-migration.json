@@ -1,0 +1,214 @@
+{
+  "key": "odoo-migration",
+  "name": {
+    "en": "Odoo Migration and Upgrade",
+    "ar": "ترقية أودو وترحيله"
+  },
+  "h1": {
+    "en": "Move to a newer Odoo version without losing your custom work",
+    "ar": "انتقل إلى إصدار أحدث من أودو دون أن تفقد تعديلاتك"
+  },
+  "summary": {
+    "en": "The upgrade happens on a copy first. We compare the figures, repair the custom modules, rehearse the switch, and only then move the live system.",
+    "ar": "تتم الترقية على نسخة أولًا. نقارن الأرقام، ونصلح الموديولات المخصصة، ونجري تجربة للانتقال، ثم ننقل النظام الفعلي."
+  },
+  "icon": "refresh",
+  "sequence": 60,
+  "meta_title": {
+    "en": "Odoo Migration Services: Data and Custom Modules",
+    "ar": "ترقية أودو إلى إصدار أحدث: البيانات والموديولات"
+  },
+  "meta_description": {
+    "en": "Odoo version upgrades on a test copy, including 18 to 19: module review, data comparison, rehearsal, switch day and a way back if a check fails.",
+    "ar": "ترقية أودو على نسخة اختبار، ومنها من 18 إلى 19: مراجعة الموديولات ومقارنة البيانات وتجربة الانتقال وخطة رجوع عند فشل أي فحص."
+  },
+  "primary_keyword": {
+    "en": "Odoo migration services",
+    "ar": "ترقية أودو إلى إصدار أحدث"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo version upgrade service",
+      "migrate Odoo custom modules",
+      "upgrade to Odoo 19"
+    ],
+    "ar": [
+      "ترحيل أودو",
+      "تحديث إصدار أودو",
+      "ترقية الموديولات المخصصة"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An Odoo migration moves your database and custom modules to a newer version. A copy is converted first, while your team keeps working. Figures are compared and users test a normal day before the live system switches. I work with versions 16 to 20. My migrations include 18 to 19, and a client in Iraq moved from 17 to 19.",
+      "ar": "ترقية أودو تنقل قاعدة بياناتك وموديولاتك المخصصة إلى إصدار أحدث. نحوّل نسخة أولًا بينما يواصل فريقك العمل، ثم نقارن الأرقام القديمة بالجديدة، ويجرب المستخدمون يوم عمل عاديًا، وبعد ذلك فقط ينتقل النظام الفعلي. أعمل على الإصدارات من 16 إلى 20، ومن أعمالي الترقية من 18 إلى 19، ونقل عميل في العراق من 17 إلى 19."
+    },
+    {
+      "tag": "h2",
+      "en": "Should you upgrade now?",
+      "ar": "هل تُرقّي الآن؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Good reasons:</strong> your version no longer receives fixes, a legal requirement needs newer modules, or a standard feature could replace custom code.",
+      "ar": "<strong>أسباب وجيهة:</strong> إصدارك لم يعد يتلقى إصلاحات، أو متطلب قانوني يحتاج إلى موديولات أحدث، أو وظيفة قياسية يمكن أن تحل محل كود مخصص."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Weak reasons:</strong> a slow system or a messy process. A new version carries both along. Look at <a href=\"{{service:odoo-performance}}\">performance</a> first.",
+      "ar": "<strong>أسباب ضعيفة:</strong> نظام بطيء أو إجراءات غير منظمة، فالإصدار الجديد يحمل المشكلتين معه. انظر في <a href=\"{{service:odoo-performance}}\">الأداء</a> أولًا."
+    },
+    {
+      "tag": "h2",
+      "en": "What I check before giving a price",
+      "ar": "ما أفحصه قبل تحديد السعر"
+    },
+    {
+      "tag": "oli",
+      "en": "Every installed module: standard, bought, or written for you.",
+      "ar": "كل موديول مثبت: قياسي، أو مشترى، أو مكتوب خصيصًا لك."
+    },
+    {
+      "tag": "oli",
+      "en": "Which of them people actually use. Unused ones are removed instead of upgraded.",
+      "ar": "أي هذه الموديولات يُستخدم فعلًا. فغير المستخدم يُزال بدل ترقيته."
+    },
+    {
+      "tag": "oli",
+      "en": "Whether each bought app has a release for the target version.",
+      "ar": "هل لكل تطبيق مشترى إصدار متوافق مع الإصدار المستهدف."
+    },
+    {
+      "tag": "oli",
+      "en": "Database size, attachments and where the system is hosted.",
+      "ar": "حجم قاعدة البيانات والمرفقات ومكان استضافة النظام."
+    },
+    {
+      "tag": "p",
+      "en": "The result is a list with one decision per module: keep, replace with a standard feature, rewrite or drop. That list is where the cost comes from.",
+      "ar": "النتيجة قائمة فيها قرار واحد لكل موديول: إبقاء، أو استبدال بوظيفة قياسية، أو إعادة كتابة، أو حذف. ومن هذه القائمة تأتي التكلفة."
+    },
+    {
+      "tag": "h2",
+      "en": "The upgrade itself",
+      "ar": "الترقية نفسها"
+    },
+    {
+      "tag": "h3",
+      "en": "Copy and convert",
+      "ar": "النسخ والتحويل"
+    },
+    {
+      "tag": "p",
+      "en": "A copy of the database is converted to the new version while your team keeps working on the old one. The route depends on your edition and hosting. Odoo's own upgrade service converts standard data for subscribers; it does not rewrite custom code. Community systems can use the open source OpenUpgrade project, whose coverage differs by version and app.",
+      "ar": "تُحوَّل نسخة من قاعدة البيانات إلى الإصدار الجديد بينما يواصل فريقك العمل على القديم. يعتمد المسار على نسختك واستضافتك. خدمة الترقية من أودو تحوّل البيانات القياسية للمشتركين ولا تعيد كتابة الكود المخصص. ويمكن لأنظمة Community استخدام مشروع OpenUpgrade مفتوح المصدر، وتختلف تغطيته بحسب الإصدار والتطبيق."
+    },
+    {
+      "tag": "h3",
+      "en": "Compare",
+      "ar": "المقارنة"
+    },
+    {
+      "tag": "p",
+      "en": "We put old and new side by side: trial balance, open invoices, stock quantity and value, open orders. A difference must have an explanation before we continue.",
+      "ar": "نضع القديم والجديد جنبًا إلى جنب: ميزان المراجعة، والفواتير المفتوحة، وكميات المخزون وقيمته، والطلبات المفتوحة. ولا نتابع قبل تفسير أي فرق."
+    },
+    {
+      "tag": "h3",
+      "en": "Rehearse",
+      "ar": "التجربة"
+    },
+    {
+      "tag": "p",
+      "en": "Your users do a normal day's work on the copy: sell, receive, invoice, print. We time the conversion, so the length of the stop is measured and not guessed.",
+      "ar": "ينفذ المستخدمون عمل يوم عادي على النسخة: بيع، واستلام، وفوترة، وطباعة. ونقيس زمن التحويل، لتكون مدة التوقف معلومة لا تخمينًا."
+    },
+    {
+      "tag": "h3",
+      "en": "Switch",
+      "ar": "الانتقال"
+    },
+    {
+      "tag": "p",
+      "en": "On an agreed evening or weekend the final copy is converted and checked against the same list. The old system stays untouched. If a check fails, you open the next morning on the old version and we choose another date.",
+      "ar": "في مساء أو عطلة نتفق عليها تُحوَّل النسخة النهائية وتُراجع بالقائمة نفسها. ويبقى النظام القديم دون تغيير. فإن فشل أي فحص، تفتح صباح اليوم التالي على الإصدار القديم ونختار موعدًا آخر."
+    },
+    {
+      "tag": "h2",
+      "en": "My experience with this",
+      "ar": "خبرتي في هذا المجال"
+    },
+    {
+      "tag": "p",
+      "en": "I work with versions 16 to 20 and have done version migrations including 18 to 19, on a test copy first. The specific changes in that step are in <a href=\"{{post:erp-upgrade-18-to-19}}\">upgrading from Odoo 18 to 19</a>. A longer jump, from 17 to 19, is the subject of <a href=\"{{work:supplies-pack}}\">Supplies Pack</a>, a client in Iraq.",
+      "ar": "أعمل على الإصدارات من 16 إلى 20، ونفذت ترقيات منها الانتقال من 18 إلى 19، على نسخة اختبار أولًا. والتغييرات الخاصة بهذه الخطوة موضحة في مقال <a href=\"{{post:erp-upgrade-18-to-19}}\">الترقية من أودو 18 إلى 19</a>. أما الانتقال الأطول من 17 إلى 19 فهو موضوع مشروع <a href=\"{{work:supplies-pack}}\">Supplies Pack</a>، وهو عميل من العراق."
+    },
+    {
+      "tag": "h2",
+      "en": "What you prepare",
+      "ar": "ما تجهزه أنت"
+    },
+    {
+      "tag": "p",
+      "en": "A recent backup, the source code of all custom modules, the licences of bought apps, and two or three people who will test. Please also hold new customization requests until the switch is complete; a moving target is the usual reason an upgrade drags on.",
+      "ar": "نسخة احتياطية حديثة، والكود المصدري لكل الموديولات المخصصة، وتراخيص التطبيقات المشتراة، وشخصان أو ثلاثة للاختبار. ويُرجى تأجيل طلبات التخصيص الجديدة حتى يكتمل الانتقال، فتغيّر المطلوب أثناء العمل من أسباب التأخير المعتادة."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can we skip versions, for example from 16 straight to 19?",
+        "ar": "هل يمكن تخطي إصدارات، مثلًا من 16 إلى 19 مباشرة؟"
+      },
+      "a": {
+        "en": "For you it is one switch. Behind the scenes the data passes through each version in order, and the custom modules only need to be ready for the last one.",
+        "ar": "بالنسبة إليك هو انتقال واحد. أما في الخلفية فتمر البيانات بكل إصدار بالترتيب، ويكفي أن تكون الموديولات المخصصة جاهزة للإصدار الأخير."
+      }
+    },
+    {
+      "q": {
+        "en": "Is it better to start with a clean database?",
+        "ar": "هل الأفضل أن نبدأ بقاعدة بيانات جديدة؟"
+      },
+      "a": {
+        "en": "Sometimes. If the old data is unreliable or the process has changed completely, moving opening balances and master data can be cheaper than an upgrade. We compare both.",
+        "ar": "أحيانًا. إن كانت البيانات القديمة غير موثوقة أو تغيّرت الإجراءات بالكامل، فقد يكون نقل الأرصدة الافتتاحية والبيانات الأساسية أقل تكلفة من الترقية. نقارن الخيارين."
+      }
+    },
+    {
+      "q": {
+        "en": "What if we do not have the source code of our modules?",
+        "ar": "ماذا لو لم يكن لدينا الكود المصدري للموديولات؟"
+      },
+      "a": {
+        "en": "On your own server it can usually be copied from there. On other hosting, ask whoever installed it. We need it before planning.",
+        "ar": "إن كان النظام على سيرفرك فيمكن عادةً نسخه منه. وفي الاستضافات الأخرى اسأل من ثبّته. نحتاج إليه قبل التخطيط."
+      }
+    },
+    {
+      "q": {
+        "en": "Can you move us from Community to Enterprise?",
+        "ar": "هل يمكنك نقلنا من Community إلى Enterprise؟"
+      },
+      "a": {
+        "en": "Yes, that is a separate decision from the version. You need an Enterprise subscription from Odoo, and custom modules must be checked against the Enterprise apps.",
+        "ar": "نعم، وهو قرار منفصل عن الإصدار. تحتاج إلى اشتراك Enterprise من أودو، ويجب فحص الموديولات المخصصة مع تطبيقات Enterprise."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-development",
+    "odoo-performance",
+    "odoo-support"
+  ],
+  "related_work": [
+    "supplies-pack",
+    "manager-solutions"
+  ],
+  "cta": {
+    "en": "Send your version and module list",
+    "ar": "أرسل إصدارك وقائمة الموديولات"
+  }
+}

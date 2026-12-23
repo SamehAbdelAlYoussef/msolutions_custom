@@ -1,0 +1,151 @@
+{
+  "key": "erp-odoo-cost",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "How much does Odoo cost? What decides the price",
+    "ar": "كم تكلفة نظام أودو؟ ما الذي يحدد السعر"
+  },
+  "subtitle": {
+    "en": "The five parts of the bill, and how to keep each one small",
+    "ar": "خمسة أجزاء للفاتورة، وكيف تقلل كل جزء"
+  },
+  "teaser": {
+    "en": "There is no single price for Odoo. The total is licences, hosting, setup, changes and support, and you control most of them.",
+    "ar": "لا يوجد سعر واحد لأودو. الإجمالي هو الترخيص والاستضافة والإعداد والتعديلات والدعم، وأنت تتحكم في أغلبها."
+  },
+  "tags": [
+    {
+      "en": "ERP",
+      "ar": "نظام ERP"
+    },
+    {
+      "en": "Cost",
+      "ar": "التكلفة"
+    }
+  ],
+  "meta_title": {
+    "en": "How Much Does Odoo Cost? The Five Parts",
+    "ar": "كم تكلفة نظام أودو؟ 5 أجزاء تحدد السعر"
+  },
+  "meta_description": {
+    "en": "What you really pay for in an Odoo project: Community or Enterprise licence, hosting, setup, customization and support, with ways to lower each one.",
+    "ar": "ما الذي تدفع مقابله فعلًا في مشروع أودو: نسخة Community أو Enterprise، والاستضافة، والإعداد، والتخصيص، والدعم، مع طرق لتقليل كل جزء."
+  },
+  "primary_keyword": {
+    "en": "Odoo cost",
+    "ar": "تكلفة نظام أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo implementation cost",
+      "Odoo Community vs Enterprise price",
+      "is Odoo free"
+    ],
+    "ar": [
+      "سعر برنامج أودو",
+      "تكلفة تنفيذ أودو",
+      "هل أودو مجاني",
+      "الفرق بين Community و Enterprise"
+    ]
+  },
+  "search_intent": "commercial",
+  "related_services": [
+    "erp-consulting",
+    "odoo-implementation",
+    "odoo-performance",
+    "odoo-support"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-company-system",
+    "erp-choose-odoo-partner",
+    "dev-guide"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "The cost of Odoo has five parts: the licence, the hosting, the setup, the changes made for you, and support after the start. The licence can be zero with the Community edition or a price per user with Enterprise. For most companies the setup and the changes decide the total, so the scope matters more than the licence.",
+      "ar": "تتكون تكلفة أودو من خمسة أجزاء: الترخيص، والاستضافة، والإعداد، والتعديلات الخاصة بك، والدعم بعد التشغيل. قد يكون الترخيص مجانيًا مع نسخة Community أو بسعر لكل مستخدم مع Enterprise. وفي أغلب الشركات يحدد الإعداد والتعديلات الإجمالي، لذلك نطاق العمل أهم من الترخيص."
+    },
+    {
+      "tag": "h2",
+      "en": "1. The licence: Community or Enterprise",
+      "ar": "1. الترخيص: Community أم Enterprise"
+    },
+    {
+      "tag": "p",
+      "en": "Community is open source and has no licence fee. It covers sales, purchases, stock, invoicing, point of sale, website and more. Enterprise is a subscription for each user and adds, among other things, the full accounting app, Studio and Odoo's own upgrade service. Prices differ by country and change, so read them on <a href=\"https://www.odoo.com/pricing\">Odoo's official pricing page</a>.",
+      "ar": "نسخة Community مفتوحة المصدر ودون رسوم ترخيص، وتشمل المبيعات والمشتريات والمخزون والفوترة ونقطة البيع والموقع وغيرها. أما Enterprise فاشتراك لكل مستخدم، ويضيف أشياء منها تطبيق المحاسبة الكامل وStudio وخدمة الترقية من أودو. تختلف الأسعار حسب الدولة وتتغير، فاقرأها من <a href=\"https://www.odoo.com/pricing\">صفحة الأسعار الرسمية لأودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "2. Hosting",
+      "ar": "2. الاستضافة"
+    },
+    {
+      "tag": "p",
+      "en": "You can use Odoo Online, Odoo.sh or your own server. Your own server is often cheaper each month, but someone must look after backups, updates and security. Count that person's time too.",
+      "ar": "يمكنك استخدام Odoo Online أو Odoo.sh أو سيرفر خاص بك. السيرفر الخاص غالبًا أرخص شهريًا، لكن لا بد من شخص يتابع النسخ الاحتياطي والتحديثات والحماية. احسب وقت هذا الشخص أيضًا."
+    },
+    {
+      "tag": "h2",
+      "en": "3. Setup and data",
+      "ar": "3. الإعداد والبيانات"
+    },
+    {
+      "tag": "p",
+      "en": "This is the work of turning Odoo into your company's system: products, prices, warehouses, taxes, users, printed forms and training. It grows with the number of departments, branches and companies. Clean data makes it shorter.",
+      "ar": "هذا هو العمل الذي يحوّل أودو إلى نظام شركتك: المنتجات والأسعار والمخازن والضرائب والمستخدمون والنماذج المطبوعة والتدريب. ويزيد مع عدد الأقسام والفروع والشركات. البيانات النظيفة تختصره."
+    },
+    {
+      "tag": "h2",
+      "en": "4. Changes and connections",
+      "ar": "4. التعديلات والربط"
+    },
+    {
+      "tag": "p",
+      "en": "A new report is small. A connection with a shop, a bank or a tax authority is larger. Every change is also paid for again at each upgrade, so ask of each one: what happens if we work without it for three months?",
+      "ar": "التقرير الجديد عمل صغير. والربط مع متجر أو بنك أو جهة ضريبية أكبر. وكل تعديل تدفع مقابله مرة أخرى مع كل ترقية، فاسأل عن كل واحد: ماذا يحدث إذا عملنا من دونه ثلاثة أشهر؟"
+    },
+    {
+      "tag": "h2",
+      "en": "5. Support after the start",
+      "ar": "5. الدعم بعد التشغيل"
+    },
+    {
+      "tag": "p",
+      "en": "The first weeks bring the most questions. Agree before the start how they are answered and what counts as a new request.",
+      "ar": "الأسابيع الأولى فيها أكثر الأسئلة. اتفق قبل التشغيل على طريقة الرد، وعلى ما يُعد طلبًا جديدًا."
+    },
+    {
+      "tag": "h2",
+      "en": "How to pay less",
+      "ar": "كيف تدفع أقل؟"
+    },
+    {
+      "tag": "li",
+      "en": "Start with one cycle, not with the whole company.",
+      "ar": "ابدأ بدورة عمل واحدة وليس بالشركة كلها."
+    },
+    {
+      "tag": "li",
+      "en": "Prepare the product and customer lists yourself.",
+      "ar": "جهّز قوائم المنتجات والعملاء بنفسك."
+    },
+    {
+      "tag": "li",
+      "en": "Work with the standard screens for a month before asking for changes.",
+      "ar": "اعمل بالشاشات القياسية شهرًا قبل طلب التعديلات."
+    },
+    {
+      "tag": "li",
+      "en": "Ask for a price for each stage, and for what is not included.",
+      "ar": "اطلب سعرًا لكل مرحلة، واطلب كتابة ما لا يشمله السعر."
+    },
+    {
+      "tag": "p",
+      "en": "A number given before anyone asks about your work is a guess. Send me your activity, the number of users and what bothers you today through the <a href=\"{{page:contact}}\">contact page</a>, and you get a written scope and price.",
+      "ar": "أي رقم يصلك قبل السؤال عن عملك هو تخمين. أرسل نشاطك وعدد المستخدمين وما يزعجك اليوم من <a href=\"{{page:contact}}\">صفحة التواصل</a>، وتصلك خطة مكتوبة بالنطاق والسعر."
+    }
+  ]
+}

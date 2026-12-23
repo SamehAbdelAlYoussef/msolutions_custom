@@ -1,0 +1,172 @@
+{
+  "key": "united-arab-emirates",
+  "country_code": "AE",
+  "name": {
+    "en": "Odoo in the UAE",
+    "ar": "أودو في الإمارات"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in the UAE",
+    "ar": "مطوّر أودو للشركات في الإمارات"
+  },
+  "summary": {
+    "en": "E-invoicing begins to be mandatory on 1 January 2027 for the largest businesses and on 1 July 2027 for the rest. Here is what that means for an Odoo system, and what I can do about it.",
+    "ar": "تصبح الفوترة الإلكترونية إلزامية للشركات الأكبر من 1 يناير 2027، وللبقية من 1 يوليو 2027. إليك ما يعنيه ذلك لنظام أودو وما أستطيع تقديمه."
+  },
+  "icon": "map-pin",
+  "sequence": 40,
+  "meta_title": {
+    "en": "Odoo Developer in the UAE: Ready for E-Invoicing",
+    "ar": "مطوّر أودو في الإمارات والفوترة الإلكترونية"
+  },
+  "meta_description": {
+    "en": "Odoo for UAE companies: the 2027 e-invoicing dates, VAT by emirate, several companies in one database, and what to clean up in your data now.",
+    "ar": "أودو للشركات في الإمارات: مواعيد الفوترة الإلكترونية في 2027، والضريبة حسب الإمارة، وعدة شركات في قاعدة واحدة، وما ترتبه الآن."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in the UAE",
+    "ar": "مطور أودو في الإمارات"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo developer Dubai",
+      "Odoo UAE e-invoicing preparation",
+      "Odoo multi-company UAE"
+    ],
+    "ar": [
+      "مطور أودو في دبي",
+      "تجهيز أودو للفوترة الإلكترونية في الإمارات",
+      "أودو لعدة شركات"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "The UAE model is different from the Saudi one. You do not connect to a government portal yourself. Your invoice goes in a structured format to an accredited service provider, which exchanges it and reports the data. So you have two choices to make: a provider, and a system that can produce the right data.",
+      "ar": "يختلف النموذج الإماراتي عن السعودي، فأنت لا ترتبط بمنصة حكومية بنفسك. تُرسل فاتورتك بصيغة منظمة إلى مزود خدمة معتمد يتولى تبادلها وإبلاغ بياناتها. لذلك أمامك اختياران: مزود الخدمة، ونظام يستطيع إنتاج البيانات الصحيحة."
+    },
+    {
+      "tag": "h2",
+      "en": "The dates, as of 22 December 2026",
+      "ar": "المواعيد حتى 22 ديسمبر 2026"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Annual revenue of AED 50 million or more:</strong> provider appointed by 30 October 2026, live from 1 January 2027.",
+      "ar": "<strong>إيرادات سنوية 50 مليون درهم أو أكثر:</strong> تعيين المزود حتى 30 أكتوبر 2026، والتطبيق من 1 يناير 2027."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Below AED 50 million:</strong> provider appointed by 31 March 2027, live from 1 July 2027.",
+      "ar": "<strong>أقل من 50 مليون درهم:</strong> تعيين المزود حتى 31 مارس 2027، والتطبيق من 1 يوليو 2027."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Government entities:</strong> live from 1 October 2027.",
+      "ar": "<strong>الجهات الحكومية:</strong> التطبيق من 1 أكتوبر 2027."
+    },
+    {
+      "tag": "p",
+      "en": "The Ministry of Finance has already changed one of these deadlines, so read its <a href=\"https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/\">announcement on the amendments</a> and confirm your position with your tax adviser. The duty does not depend only on VAT registration, and some transactions are excluded.",
+      "ar": "سبق أن عدّلت وزارة المالية أحد هذه المواعيد، فاقرأ <a href=\"https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/\">إعلانها عن التعديلات</a> وتأكد من وضعك مع مستشارك الضريبي. ولا يتوقف الالتزام على التسجيل في ضريبة القيمة المضافة وحده، كما تُستثنى بعض المعاملات."
+    },
+    {
+      "tag": "h2",
+      "en": "What Odoo 19 has ready",
+      "ar": "ما هو جاهز في أودو 19"
+    },
+    {
+      "tag": "p",
+      "en": "The Community code includes a module for the UAE invoice format, based on the Peppol PINT standard. It adds the transaction types and extra fields for customers, products and payment terms. Producing the format is only half of the job: the invoice still has to travel through an accredited provider, and whether yours works with your Odoo version is the first question to ask them.",
+      "ar": "يتضمن كود Community موديولًا لصيغة الفاتورة الإماراتية المبنية على معيار Peppol PINT، ويضيف أنواع المعاملات وحقولًا للعملاء والمنتجات وشروط الدفع. وإنتاج الصيغة نصف المهمة فقط، إذ يجب أن تمر الفاتورة عبر مزود معتمد، وتوافق مزودك مع إصدار أودو لديك هو أول سؤال تطرحه عليه."
+    },
+    {
+      "tag": "p",
+      "en": "I have not taken a UAE client live on e-invoicing. My finished connections are with ZATCA and the Egyptian Tax Authority. What I can do now is the data review and the test invoices.",
+      "ar": "لم أُطلق بعد الفوترة الإلكترونية لعميل في الإمارات. فعمليات الربط المنجزة لديّ هي مع زاتكا ومصلحة الضرائب المصرية. وما أستطيع تقديمه الآن هو مراجعة البيانات والفواتير التجريبية."
+    },
+    {
+      "tag": "h2",
+      "en": "Clean these before the deadline",
+      "ar": "رتّب هذه البيانات قبل الموعد"
+    },
+    {
+      "tag": "li",
+      "en": "Legal names, tax numbers and full addresses of business customers.",
+      "ar": "الأسماء القانونية والأرقام الضريبية والعناوين الكاملة لعملاء الشركات."
+    },
+    {
+      "tag": "li",
+      "en": "Units of measure and product descriptions that are still free text.",
+      "ar": "وحدات القياس وأوصاف المنتجات التي ما زالت نصًا حرًا."
+    },
+    {
+      "tag": "li",
+      "en": "The emirate on each sale. Odoo has a separate 5% tax for each of the seven, and the VAT return depends on choosing the right one.",
+      "ar": "الإمارة في كل عملية بيع. ففي أودو ضريبة 5% منفصلة لكل إمارة من السبع، ويعتمد الإقرار الضريبي على اختيار الصحيح منها."
+    },
+    {
+      "tag": "h2",
+      "en": "Several licences, one database",
+      "ar": "عدة رخص وقاعدة بيانات واحدة"
+    },
+    {
+      "tag": "p",
+      "en": "An owner with a mainland company and a free zone company can run both in one Odoo database, with separate books and shared products. Decide early which staff may see both, and how one company invoices the other. Ask your adviser how sales between them are taxed.",
+      "ar": "يستطيع مالك شركة في البر الرئيسي وأخرى في منطقة حرة تشغيل الاثنتين في قاعدة بيانات أودو واحدة، بدفاتر منفصلة ومنتجات مشتركة. حدّد مبكرًا من يرى الشركتين، وكيف تصدر إحداهما فاتورة للأخرى. واسأل مستشارك عن المعاملة الضريبية للمبيعات بينهما."
+    },
+    {
+      "tag": "h2",
+      "en": "How we would work",
+      "ar": "كيف نعمل معًا؟"
+    },
+    {
+      "tag": "p",
+      "en": "I work with TechRise in the UAE as a freelancer. I am in Cairo, one or two hours behind Dubai depending on the season, and I have no office in the UAE. Calls can be in Arabic or English, and the written plan can be in the language your finance team prefers.",
+      "ar": "أعمل مع TechRise في الإمارات بشكل مستقل. أنا في القاهرة، متأخرًا عن دبي ساعة أو ساعتين بحسب الموسم، وليس لديّ مكتب في الإمارات. يمكن أن تكون المكالمات بالعربية أو الإنجليزية، وأن تُكتب الخطة باللغة التي يفضلها فريقك المالي."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you recommend an accredited service provider?",
+        "ar": "هل ترشّح مزود خدمة معتمدًا؟"
+      },
+      "a": {
+        "en": "Choose from the Ministry of Finance's list. I can prepare technical questions for two or three of them about your Odoo version and invoice volume.",
+        "ar": "اختر من قائمة وزارة المالية. ويمكنني إعداد أسئلة تقنية لمزودين أو ثلاثة عن إصدار أودو لديك وحجم فواتيرك."
+      }
+    },
+    {
+      "q": {
+        "en": "We are on an older Odoo version. Is that a problem?",
+        "ar": "نستخدم إصدارًا أقدم من أودو، فهل هذه مشكلة؟"
+      },
+      "a": {
+        "en": "It may be. Check whether your provider supports it before July. If not, plan the <a href=\"{{service:odoo-migration}}\">upgrade</a> first, not in the same month.",
+        "ar": "ربما. تحقق من دعم مزودك له قبل يوليو. وإن لم يدعمه فخطط <a href=\"{{service:odoo-migration}}\">للترقية</a> أولًا، لا في الشهر نفسه."
+      }
+    },
+    {
+      "q": {
+        "en": "Our team speaks English only. Is Arabic needed on invoices?",
+        "ar": "فريقنا يتحدث الإنجليزية فقط، فهل نحتاج إلى العربية في الفواتير؟"
+      },
+      "a": {
+        "en": "Odoo's Gulf layout can print both, so you do not have to choose. Your adviser can tell you what the authority may request.",
+        "ar": "يمكن للنموذج الخليجي في أودو طباعة اللغتين، فلا تحتاج إلى الاختيار. ويوضح لك مستشارك ما قد تطلبه الجهة المختصة."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-e-invoicing",
+    "odoo-migration",
+    "odoo-integration"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Send your Odoo version and e-invoicing date",
+    "ar": "أرسل إصدار أودو وموعد الفوترة الإلكترونية لديك"
+  }
+}

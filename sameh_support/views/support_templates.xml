@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The page: every text here can be edited in the website editor. -->
+    <template id="support" name="Support">
+        <t t-call="website.layout">
+            <div id="wrap" class="sp">
+                <section class="sp-top">
+                    <div class="container">
+                        <h1>Odoo support, from one error to ongoing care</h1>
+                        <p class="lead">Choose what you need. The form opens a ticket and gives you its number.</p>
+                        <p class="sp-account">
+                            <a class="btn btn-primary btn-lg" href="#ticket">Start support</a>
+                            <a class="btn btn-lg sp-ghost" href="https://wa.me/201017729427" target="_blank" rel="noopener"><i class="fa fa-whatsapp" aria-hidden="true"/> WhatsApp</a>
+                        </p>
+                        <t t-call="sameh_support.account"/>
+                    </div>
+                </section>
+                <section class="sp-offers" id="offers" data-name="Support services">
+                    <div class="container">
+                        <h2>What I take care of</h2>
+                        <div class="sh-cards">
+                            <a class="sh-card" href="/support?problem=service#ticket"><img src="/sameh_content/static/src/img/support/continuing-support-800.webp" srcset="/sameh_content/static/src/img/support/continuing-support-800.webp 800w, /sameh_content/static/src/img/support/continuing-support.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Continuing support</h3><p>After go-live, by agreement: questions, corrections and follow-up as your work changes.</p><div class="sh-go">Ask for continuing support</div></a>
+                            <a class="sh-card" href="/support?problem=error#ticket"><img src="/sameh_content/static/src/img/support/error-fix-800.webp" srcset="/sameh_content/static/src/img/support/error-fix-800.webp 800w, /sameh_content/static/src/img/support/error-fix.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Fixing errors</h3><p>I find the cause, try the fix on a test copy, then move it to your live system.</p><div class="sh-go">Report an error</div></a>
+                            <a class="sh-card" href="/support?problem=server#ticket"><img src="/sameh_content/static/src/img/support/server-care-800.webp" srcset="/sameh_content/static/src/img/support/server-care-800.webp 800w, /sameh_content/static/src/img/support/server-care.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Server care</h3><p>Docker, Nginx, HTTPS and updates, with alerts for disk, memory and services when we agree on them.</p><div class="sh-go">Ask for server care</div></a>
+                            <a class="sh-card" href="/support?problem=server#ticket"><img src="/sameh_content/static/src/img/support/backup-800.webp" srcset="/sameh_content/static/src/img/support/backup-800.webp 800w, /sameh_content/static/src/img/support/backup.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Backups you can restore</h3><p>Scheduled backups, and a restore test that proves they work.</p><div class="sh-go">Set up backups</div></a>
+                            <a class="sh-card" href="/support?problem=slow#ticket"><img src="/sameh_content/static/src/img/support/speed-800.webp" srcset="/sameh_content/static/src/img/support/speed-800.webp 800w, /sameh_content/static/src/img/support/speed.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Slow screens</h3><p>I measure the slow actions, treat the cause, then measure again.</p><div class="sh-go">Report a slow screen</div></a>
+                            <a class="sh-card" href="/support?problem=access#ticket"><img src="/sameh_content/static/src/img/support/access-rights-800.webp" srcset="/sameh_content/static/src/img/support/access-rights-800.webp 800w, /sameh_content/static/src/img/support/access-rights.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Users and access rights</h3><p>Each person sees and edits what the job needs, and no more.</p><div class="sh-go">Fix access rights</div></a>
+                            <a class="sh-card" href="/support?problem=change#ticket"><img src="/sameh_content/static/src/img/support/small-changes-800.webp" srcset="/sameh_content/static/src/img/support/small-changes-800.webp 800w, /sameh_content/static/src/img/support/small-changes.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Small changes and reports</h3><p>A field, a printed form, a report or an approval step.</p><div class="sh-go">Ask for a change</div></a>
+                            <a class="sh-card" href="/support?problem=service#ticket"><img src="/sameh_content/static/src/img/support/training-800.webp" srcset="/sameh_content/static/src/img/support/training-800.webp 800w, /sameh_content/static/src/img/support/training.webp 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" width="1600" height="900"/><h3>Team training</h3><p>Recorded training and a written guide for the people who use the system.</p><div class="sh-go">Ask for training</div></a>
+                        </div>
+                    </div>
+                </section>
+                <section class="sp-row">
+                    <div class="container">
+                        <h2>How the work goes</h2>
+                        <ul class="sp-list">
+                            <li><strong>The cause first.</strong> You hear what is wrong in plain words.</li>
+                            <li><strong>You decide.</strong> Scope, time and price come in writing before the work starts.</li>
+                            <li><strong>Tested on a copy.</strong> You check it with your own example, then it goes live.</li>
+                            <li><strong>A short note at the end.</strong> What changed, and how to notice if the problem returns.</li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="sp-row">
+                    <div class="container">
+                        <h2>What to send</h2>
+                        <ul class="sp-list">
+                            <li><strong>The full message.</strong> A screenshot, or the text under "See details".</li>
+                            <li><strong>The steps.</strong> The page you opened, what you clicked, what you expected.</li>
+                            <li><strong>Who and since when.</strong> One user or everyone, and what changed before it began.</li>
+                            <li><strong>No passwords.</strong> Not in the text and not in the files.</li>
+                        </ul>
+                    </div>
+                </section>
+                <section class="sp-row" id="ticket">
+                    <div class="container">
+                        <h2>Open a ticket</h2>
+                        <t t-call="sameh_support.form"/>
+                    </div>
+                </section>
+                <t t-call="sameh_support.service_link"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="account" name="Support: account links">
+        <p class="sp-account" t-if="user_id._is_public()">
+            <a class="sp-link" href="/web/login?redirect=/my/tickets">Sign in to see your tickets</a>
+        </p>
+        <p class="sp-account" t-else="">
+            <a class="sp-link" href="/my/tickets">See my tickets</a>
+        </p>
+    </template>
+
+    <template id="service_link" name="Support: link to the service">
+        <t t-set="services" t-value="website.support_service_links()"/>
+        <section class="sp-row" t-if="services">
+            <div class="container">
+                <h2>A bigger job?</h2>
+                <div class="sp-more">
+                    <p>A project has its own page, with what it covers and how it goes.</p>
+                    <a t-foreach="services" t-as="service" t-att-href="service['url']" t-out="service['name']"/>
+                </div>
+            </div>
+        </section>
+    </template>
+
+    <template id="error" name="Support: field error">
+        <p t-if="errors.get(field)" class="sp-error" role="alert" t-attf-id="sp-#{field}-error" t-out="errors[field]"/>
+    </template>
+
+    <template id="form" name="Support: ticket form">
+        <t t-set="values" t-value="sp_values or {}"/>
+        <t t-set="errors" t-value="sp_errors or {}"/>
+        <t t-set="public" t-value="user_id._is_public()"/>
+        <t t-set="problem" t-value="request.params.get('problem')"/>
+        <t t-set="types" t-value="website.support_problem_types()"/>
+        <form class="sp-form" action="/support/ticket" method="post" enctype="multipart/form-data">
+            <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+            <input type="hidden" name="recaptcha_token_response" value=""/>
+            <div class="sp-trap" aria-hidden="true">
+                <label for="sp-fax">Leave this empty</label>
+                <input id="sp-fax" type="text" name="fax" tabindex="-1" autocomplete="off"/>
+            </div>
+            <p t-if="errors" class="sp-error sp-error-top" role="alert">
+                <t t-if="errors.get('form')" t-out="errors['form']"/>
+                <t t-else="">The ticket was not sent. Please correct the marked fields and attach your files again.</t>
+            </p>
+
+            <fieldset>
+                <legend>What do you need?</legend>
+                <div class="sp-picks">
+                    <label t-foreach="types" t-as="type">
+                        <input type="radio" name="category" required="required" t-att-value="type['id']" t-att-data-key="type['key']" t-att-checked="values.get('category') == str(type['id']) if values else problem and problem == type['key']"/>
+                        <span t-out="type['name']"/>
+                    </label>
+                </div>
+                <t t-call="sameh_support.error"><t t-set="field" t-value="'category'"/></t>
+                <t t-foreach="types" t-as="type">
+                    <div t-if="type['articles']" class="sp-articles" t-att-data-category="type['id']">
+                        <p>This may solve it now:</p>
+                        <a t-foreach="type['articles']" t-as="article" t-att-href="article['url']" target="_blank" t-out="article['name']"/>
+                    </div>
+                </t>
+            </fieldset>
+
+            <fieldset>
+                <legend>How urgent is it?</legend>
+                <div class="sp-picks">
+                    <label><input type="radio" name="urgency" value="3" required="required" t-att-checked="values.get('urgency') == '3'"/><span>Work has stopped</span></label>
+                    <label><input type="radio" name="urgency" value="2" t-att-checked="values.get('urgency') == '2'"/><span>Part of the work is affected</span></label>
+                    <label><input type="radio" name="urgency" value="1" t-att-checked="values.get('urgency') == '1'"/><span>It can wait</span></label>
+                </div>
+                <t t-call="sameh_support.error"><t t-set="field" t-value="'urgency'"/></t>
+            </fieldset>
+
+            <div class="sp-pair" t-if="public">
+                <div>
+                    <label for="sp-name">Your name</label>
+                    <input id="sp-name" class="form-control" name="name" required="required" maxlength="120" autocomplete="name" t-att-value="values.get('name')" t-att-aria-invalid="'true' if errors.get('name') else None"/>
+                    <t t-call="sameh_support.error"><t t-set="field" t-value="'name'"/></t>
+                </div>
+                <div>
+                    <label for="sp-email">Email for the reply</label>
+                    <input id="sp-email" class="form-control" type="email" dir="ltr" name="email" required="required" maxlength="254" autocomplete="email" t-att-value="values.get('email')" t-att-aria-invalid="'true' if errors.get('email') else None"/>
+                    <t t-call="sameh_support.error"><t t-set="field" t-value="'email'"/></t>
+                </div>
+            </div>
+            <div class="sp-pair">
+                <div t-if="public">
+                    <label for="sp-company">Company <small>(optional)</small></label>
+                    <input id="sp-company" class="form-control" name="company" maxlength="120" autocomplete="organization" t-att-value="values.get('company')"/>
+                    <t t-call="sameh_support.error"><t t-set="field" t-value="'company'"/></t>
+                </div>
+                <div>
+                    <label for="sp-version">Odoo version</label>
+                    <select id="sp-version" class="form-select" name="odoo_version" required="required">
+                        <option value="">Choose</option>
+                        <option t-foreach="request.env['helpdesk.ticket']._fields['odoo_version']._description_selection(request.env)" t-as="version" t-att-value="version[0]" t-att-selected="values.get('odoo_version') == version[0]" t-out="version[1]"/>
+                    </select>
+                    <t t-call="sameh_support.error"><t t-set="field" t-value="'odoo_version'"/></t>
+                </div>
+            </div>
+            <div>
+                <label for="sp-subject">Subject</label>
+                <input id="sp-subject" class="form-control" name="subject" required="required" maxlength="150" t-att-value="values.get('subject')" t-att-aria-invalid="'true' if errors.get('subject') else None"/>
+                <t t-call="sameh_support.error"><t t-set="field" t-value="'subject'"/></t>
+            </div>
+            <div>
+                <label for="sp-description">What happens, step by step</label>
+                <textarea id="sp-description" class="form-control" name="description" rows="7" required="required" maxlength="5000" t-att-aria-invalid="'true' if errors.get('description') else None"><t t-out="values.get('description')"/></textarea>
+                <t t-call="sameh_support.error"><t t-set="field" t-value="'description'"/></t>
+            </div>
+            <div>
+                <label for="sp-files">Screenshots or files <small>(optional)</small></label>
+                <div class="sp-file">
+                <input id="sp-files" class="form-control" type="file" name="attachment" multiple="multiple" aria-describedby="sp-files-help"
+                       accept=".png,.jpg,.jpeg,.webp,.gif,.pdf,.txt,.log,.csv,.zip,.xlsx,.docx" data-files="5" data-each="10" data-total="25"/>
+                <span class="sp-file-text" aria-hidden="true"><b>Choose files</b> <span>or drop them here</span></span>
+                </div>
+                <p id="sp-files-help" class="sp-hint">Up to 5 files, 10 MB each and 25 MB together: images, PDF, TXT, LOG, CSV, ZIP, XLSX or DOCX.</p>
+                <t t-call="sameh_support.error"><t t-set="field" t-value="'attachment'"/></t>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send the ticket</button>
+        </form>
+    </template>
+
+    <template id="received" name="Support: ticket received">
+        <t t-call="website.layout">
+            <t t-set="additional_title">Ticket received</t>
+            <div id="wrap" class="sp sp-done">
+                <section class="sp-top">
+                    <div class="container">
+                        <h1>Your message was sent</h1>
+                        <p t-if="number" class="sp-number">Ticket number <strong dir="ltr" t-out="number"/></p>
+                        <p class="lead">The reply comes to your email, with a link to open the ticket and answer in it. If you already have an account with the same address, the ticket is in your tickets too.</p>
+                        <p class="sp-account">
+                            <a class="btn btn-primary" href="/my/tickets">See my tickets</a>
+                            <a class="btn sp-ghost" href="/support">Back to support</a>
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </t>
+    </template>
+</odoo>

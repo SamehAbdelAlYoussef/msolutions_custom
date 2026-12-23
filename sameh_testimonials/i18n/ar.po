@@ -1,0 +1,481 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_testimonials
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 20:32+0000\n"
+"PO-Revision-Date: 2026-12-22 20:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "/work/... or https://..."
+msgstr ""
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+msgid "A link can only be made for a real review that is not approved yet."
+msgstr "يمكن إنشاء الرابط لرأي حقيقي لم يُعتمد بعد فقط."
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,help:sameh_testimonials.field_sameh_testimonial__project_url
+msgid "A page of this site (/work/...) or a full http(s) address."
+msgstr "صفحة من هذا الموقع (/work/...) أو عنوان كامل يبدأ بـ http أو https."
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__access_token
+msgid "Access Token"
+msgstr "رمز الوصول"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sameh_testimonials
+#: model_terms:ir.actions.act_window,help:sameh_testimonials.testimonial_action
+msgid "Add a client review"
+msgstr "أضف رأي عميل"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields.selection,name:sameh_testimonials.selection__sameh_testimonial__state__approved
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields.selection,name:sameh_testimonials.selection__sameh_testimonial__original_lang__ar
+msgid "Arabic"
+msgstr "العربية"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Back to Received"
+msgstr "إرجاع إلى مستلم"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Cancel Link"
+msgstr "إلغاء الرابط"
+
+#. module: sameh_testimonials
+#: model:ir.actions.act_window,name:sameh_testimonials.testimonial_action
+#: model:ir.ui.menu,name:sameh_testimonials.menu_testimonial
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.snippets
+msgid "Client Reviews"
+msgstr "آراء العملاء"
+
+#. module: sameh_testimonials
+#: model:ir.model,name:sameh_testimonials.model_sameh_testimonial
+msgid "Client Testimonial"
+msgstr "رأي عميل"
+
+#. module: sameh_testimonials
+#: model:sameh.testimonial,name:sameh_testimonials.sample_1
+#: model:sameh.testimonial,name:sameh_testimonials.sample_2
+#: model:sameh.testimonial,name:sameh_testimonials.sample_3
+msgid "Client name"
+msgstr "اسم العميل"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "Client reviews"
+msgstr "آراء العملاء"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Client's name"
+msgstr "اسم العميل"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__company
+#: model:sameh.testimonial,company:sameh_testimonials.sample_1
+#: model:sameh.testimonial,company:sameh_testimonials.sample_2
+#: model:sameh.testimonial,company:sameh_testimonials.sample_3
+msgid "Company"
+msgstr "الشركة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__logo
+msgid "Company Logo"
+msgstr "شعار الشركة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__consent_date
+msgid "Consent Given On"
+msgstr "تاريخ الموافقة على النشر"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid ""
+"Copy this private link and send it to the client yourself. It works once, "
+"until"
+msgstr ""
+"انسخ هذا الرابط الخاص وأرسله إلى العميل بنفسك. يعمل مرة واحدة، وصالح حتى"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__country_id
+msgid "Country"
+msgstr "الدولة"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Create Review Link"
+msgstr "إنشاء رابط للرأي"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_qweb__display_name
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_qweb_field_html__display_name
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields.selection,name:sameh_testimonials.selection__sameh_testimonial__original_lang__en
+msgid "English"
+msgstr "الإنجليزية"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_qweb__id
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_qweb_field_html__id
+#: model:ir.model.fields,field_description:sameh_testimonials.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Internal Note"
+msgstr "ملاحظة داخلية"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,help:sameh_testimonials.field_sameh_testimonial__source_note
+msgid "Internal: where this review comes from."
+msgstr "داخلي: مصدر هذا الرأي."
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__token_expiry
+msgid "Link Valid Until"
+msgstr "الرابط صالح حتى"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "Next review"
+msgstr "الرأي التالي"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "No approved reviews yet. Visitors do not see this block."
+msgstr "لا توجد آراء معتمدة بعد. الزوار لا يرون هذا القسم."
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+#: model:ir.model.constraint,message:sameh_testimonials.constraint_sameh_testimonial_published_is_real
+msgid "Only an approved, real review can be published. Samples never can."
+msgstr "يمكن نشر رأي حقيقي معتمد فقط. النماذج لا تُنشر أبدا."
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__original_lang
+msgid "Original Language"
+msgstr "لغة النص الأصلية"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "Pause movement"
+msgstr "إيقاف الحركة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__name
+msgid "Person"
+msgstr "الشخص"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__photo
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_kanban
+msgid "Photo"
+msgstr "الصورة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,help:sameh_testimonials.field_sameh_testimonial__is_sample
+msgid "Placeholder text, only ever shown to website editors."
+msgstr "نص نموذجي لا يظهر إلا لمحرري الموقع."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Preview"
+msgstr "معاينة"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__preview_html
+msgid "Preview Html"
+msgstr "المعاينة"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "Previous review"
+msgstr "الرأي السابق"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__project_url
+msgid "Project Link"
+msgstr "رابط المشروع"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Publish"
+msgstr "نشر"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__is_published
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_kanban
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "Published"
+msgstr "منشور"
+
+#. module: sameh_testimonials
+#: model:ir.model,name:sameh_testimonials.model_ir_qweb
+msgid "Qweb"
+msgstr "Qweb"
+
+#. module: sameh_testimonials
+#: model:ir.model,name:sameh_testimonials.model_ir_qweb_field_html
+msgid "Qweb Field HTML"
+msgstr "حقل Qweb من النوع HTML"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields.selection,name:sameh_testimonials.selection__sameh_testimonial__state__received
+msgid "Received"
+msgstr "مستلم"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Renew Link"
+msgstr "تجديد الرابط"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields.selection,name:sameh_testimonials.selection__sameh_testimonial__state__requested
+msgid "Requested"
+msgstr "مطلوب"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__quote
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Review"
+msgstr "الرأي"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__request_url
+msgid "Review Link"
+msgstr "رابط الرأي"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.review_page
+msgid "Review | رأيك"
+msgstr "Review | رأيك"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__role
+#: model:sameh.testimonial,role:sameh_testimonials.sample_1
+#: model:sameh.testimonial,role:sameh_testimonials.sample_2
+#: model:sameh.testimonial,role:sameh_testimonials.sample_3
+msgid "Role"
+msgstr "المسمى الوظيفي"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__is_sample
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.bubble
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_kanban
+msgid "Sample"
+msgstr "نموذج"
+
+#. module: sameh_testimonials
+#: model:sameh.testimonial,quote:sameh_testimonials.sample_2
+msgid ""
+"Sample text: a longer review looks like this. It takes a few lines, so you "
+"can check how the message grows and how the slider keeps every message "
+"readable."
+msgstr ""
+"نص نموذجي: هكذا يبدو الرأي الأطول. يمتد على عدة أسطر لتتأكد من شكل الرسالة "
+"عندما تكبر، ومن بقاء كل رسالة مقروءة أثناء الحركة."
+
+#. module: sameh_testimonials
+#: model:sameh.testimonial,quote:sameh_testimonials.sample_3
+msgid ""
+"Sample text: send a review link to a client, approve the answer, and it "
+"replaces these samples."
+msgstr ""
+"نص نموذجي: أرسل رابط الرأي إلى عميل، ثم اعتمد ما كتبه وانشره، فيحل محل هذه "
+"النماذج."
+
+#. module: sameh_testimonials
+#: model:sameh.testimonial,quote:sameh_testimonials.sample_1
+msgid "Sample text: the client's own words will appear here."
+msgstr "نص نموذجي: ستظهر هنا كلمات العميل نفسه."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid ""
+"Sample texts, shown to website editors only. Visitors see this block once a "
+"real review is published."
+msgstr ""
+"نصوص نموذجية تظهر لمحرري الموقع فقط. يرى الزوار هذا القسم بعد نشر أول رأي "
+"حقيقي."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.bubble
+msgid "See the project"
+msgstr "شاهد المشروع"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__source_note
+msgid "Source Note"
+msgstr "ملاحظة المصدر"
+
+#. module: sameh_testimonials
+#: model:ir.model.fields,field_description:sameh_testimonials.field_sameh_testimonial__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "The client's own words"
+msgstr "كلمات العميل نفسه"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.preview
+msgid ""
+"The preview appears once there is a review text and the record is saved."
+msgstr "تظهر المعاينة بعد كتابة نص الرأي وحفظ السجل."
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+msgid ""
+"The project link must be a page of this site (/work/...) or start with "
+"http:// or https://."
+msgstr ""
+"يجب أن يكون رابط المشروع صفحة من هذا الموقع (/work/...) أو أن يبدأ بـ "
+"http:// أو https://."
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+msgid "There is no review text to approve yet."
+msgstr "لا يوجد نص رأي لاعتماده بعد."
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+msgid "There is no review text to publish yet."
+msgstr "لا يوجد نص رأي لنشره بعد."
+
+#. module: sameh_testimonials
+#. odoo-python
+#: code:addons/sameh_testimonials/models/sameh_testimonial.py:0
+msgid "This is sample text. Add a new record for a real review."
+msgstr "هذا نص نموذجي. أضف سجلا جديدا للرأي الحقيقي."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "To Approve"
+msgstr "بانتظار الاعتماد"
+
+#. module: sameh_testimonials
+#: model_terms:ir.actions.act_window,help:sameh_testimonials.testimonial_action
+msgid ""
+"Type it in, or save the client's name and create a private link for them to "
+"write it."
+msgstr "اكتب الرأي بنفسك، أو احفظ اسم العميل وأنشئ رابطا خاصا ليكتبه هو."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Unpublish"
+msgstr "إلغاء النشر"
+
+#. module: sameh_testimonials
+#: model:ir.model,name:sameh_testimonials.model_ir_ui_view
+msgid "View"
+msgstr "أداة العرض"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "Waiting for the Client"
+msgstr "بانتظار العميل"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.slider
+msgid "What clients say"
+msgstr "ماذا يقول العملاء"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_form
+msgid "Where this review comes from: WhatsApp message, email, call..."
+msgstr "مصدر هذا الرأي: رسالة واتساب، بريد إلكتروني، مكالمة..."
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.testimonial_view_search
+msgid "Without Samples"
+msgstr "بدون النماذج"
+
+#. module: sameh_testimonials
+#: model_terms:ir.ui.view,arch_db:sameh_testimonials.snippets
+msgid "testimonials, reviews, clients, quotes, slider"
+msgstr "آراء, عملاء, تقييمات, شهادات, سلايدر"

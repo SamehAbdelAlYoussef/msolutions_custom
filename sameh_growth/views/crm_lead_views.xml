@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="crm_lead_list" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_list</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_case_tree_view_leads"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='tag_ids']" position="before">
+                <field name="sg_score" optional="show"/>
+                <field name="ss_service_id" optional="show"/>
+                <field name="sg_source_class" optional="show"/>
+                <field name="sg_situation" optional="hide"/>
+                <field name="sg_timing" optional="hide"/>
+                <field name="sg_company_size" optional="hide"/>
+                <field name="sg_landing_page" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="crm_opportunity_list" model="ir.ui.view">
+        <field name="name">crm.lead.crm_opportunity_list</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_case_tree_view_oppor"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='tag_ids']" position="before">
+                <field name="sg_score" optional="show"/>
+                <field name="ss_service_id" optional="show"/>
+                <field name="sg_source_class" optional="show"/>
+                <field name="sg_situation" optional="hide"/>
+                <field name="sg_timing" optional="hide"/>
+                <field name="sg_company_size" optional="hide"/>
+                <field name="sg_landing_page" optional="hide"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="crm_lead_search" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_search</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.view_crm_case_leads_filter"/>
+        <field name="arch" type="xml">
+            <filter name="unassigned_leads" position="after">
+                <separator/>
+                <filter string="From an AI Assistant" name="sg_ai" domain="[('sg_source_class', '=', 'ai')]"/>
+                <filter string="From a Search Engine" name="sg_organic" domain="[('sg_source_class', '=', 'organic')]"/>
+                <filter string="Has a Problem Now" name="sg_problem" domain="[('sg_situation', '=', 'problem')]"/>
+            </filter>
+            <filter name="source" position="after">
+                <filter string="Visit Source" name="sg_group_source" context="{'group_by': 'sg_source_class'}"/>
+                <filter string="Service of Interest" name="sg_group_service" context="{'group_by': 'ss_service_id'}"/>
+                <filter string="First Page" name="sg_group_landing" context="{'group_by': 'sg_landing_page'}"/>
+            </filter>
+        </field>
+    </record>
+    <record id="crm_opportunity_search" model="ir.ui.view">
+        <field name="name">crm.lead.crm_opportunity_search</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.view_crm_case_opportunities_filter"/>
+        <field name="arch" type="xml">
+            <filter name="open_opportunities" position="after">
+                <separator/>
+                <filter string="From an AI Assistant" name="sg_ai" domain="[('sg_source_class', '=', 'ai')]"/>
+                <filter string="From a Search Engine" name="sg_organic" domain="[('sg_source_class', '=', 'organic')]"/>
+                <filter string="Has a Problem Now" name="sg_problem" domain="[('sg_situation', '=', 'problem')]"/>
+            </filter>
+            <filter name="source" position="after">
+                <filter string="Visit Source" name="sg_group_source" context="{'group_by': 'sg_source_class'}"/>
+                <filter string="Service of Interest" name="sg_group_service" context="{'group_by': 'ss_service_id'}"/>
+                <filter string="First Page" name="sg_group_landing" context="{'group_by': 'sg_landing_page'}"/>
+            </filter>
+        </field>
+    </record>
+    <record id="crm_lead_form" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_form</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="Request" name="sg_request">
+                    <group>
+                        <group string="Answers" name="sg_answers">
+                            <field name="sg_situation"/>
+                            <field name="sg_odoo_version"/>
+                            <field name="sg_company_size"/>
+                            <field name="sg_timing"/>
+                        </group>
+                        <group string="Where the Visit Came From" name="sg_origin">
+                            <field name="sg_source_class"/>
+                            <field name="sg_referrer_host" invisible="not sg_referrer_host"/>
+                            <field name="sg_landing_page" invisible="not sg_landing_page"/>
+                            <field name="sg_form_page" invisible="not sg_form_page"/>
+                        </group>
+                        <group string="Fit Score" name="sg_score">
+                            <field name="sg_score"/>
+                            <field name="sg_score_reasons" string="Reasons"/>
+                        </group>
+                    </group>
+                </page>
+            </notebook>
+        </field>
+    </record>
+    <record id="crm_lead_pivot" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_pivot</field>
+        <field name="model">crm.lead</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <pivot string="Leads by Source" sample="1">
+                <field name="sg_source_class" type="row"/>
+                <field name="ss_service_id" type="row"/>
+                <field name="create_date" interval="month" type="col"/>
+                <field name="sg_score" type="measure"/>
+                <field name="color" invisible="1"/>
+                <field name="message_bounce" invisible="1"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="crm_lead_graph" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_graph</field>
+        <field name="model">crm.lead</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <graph string="Leads by Source" type="bar" sample="1">
+                <field name="create_date" interval="month"/>
+                <field name="sg_source_class"/>
+            </graph>
+        </field>
+    </record>
+    <record id="lead_source_action" model="ir.actions.act_window">
+        <field name="name">Lead Sources</field>
+        <field name="res_model">crm.lead</field>
+        <field name="view_mode">pivot,graph,list,form</field>
+        <field name="context">{'active_test': False, 'pivot_measures': ['__count', 'sg_score']}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No requests yet</p>
+            <p>Requests from the website appear here with the source of the visit.</p>
+        </field>
+    </record>
+    <record id="lead_source_action_pivot" model="ir.actions.act_window.view">
+        <field name="sequence">1</field>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="crm_lead_pivot"/>
+        <field name="act_window_id" ref="lead_source_action"/>
+    </record>
+    <record id="lead_source_action_graph" model="ir.actions.act_window.view">
+        <field name="sequence">2</field>
+        <field name="view_mode">graph</field>
+        <field name="view_id" ref="crm_lead_graph"/>
+        <field name="act_window_id" ref="lead_source_action"/>
+    </record>
+</odoo>

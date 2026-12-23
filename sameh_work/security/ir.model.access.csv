@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+case_study_image_public,sameh.case.study.image public,model_sameh_case_study_image,base.group_public,1,0,0,0
+case_study_image_portal,sameh.case.study.image portal,model_sameh_case_study_image,base.group_portal,1,0,0,0
+case_study_image_user,sameh.case.study.image user,model_sameh_case_study_image,base.group_user,1,0,0,0
+case_study_image_designer,sameh.case.study.image designer,model_sameh_case_study_image,website.group_website_designer,1,1,1,1
+work_client_public,sameh.work.client public,model_sameh_work_client,base.group_public,1,0,0,0
+work_client_portal,sameh.work.client portal,model_sameh_work_client,base.group_portal,1,0,0,0
+work_client_user,sameh.work.client user,model_sameh_work_client,base.group_user,1,0,0,0
+work_client_designer,sameh.work.client designer,model_sameh_work_client,website.group_website_designer,1,1,1,1

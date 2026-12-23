@@ -1,0 +1,12 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+rule_salesman,rule salesman,model_sameh_lead_score_rule,sales_team.group_sale_salesman,1,0,0,0
+rule_manager,rule manager,model_sameh_lead_score_rule,sales_team.group_sale_manager,1,1,1,1
+event_designer,event designer,model_sameh_growth_event,website.group_website_designer,1,0,0,0
+metric_designer,metric designer,model_sameh_search_metric,website.group_website_designer,1,1,1,1
+platform_designer,platform designer,model_sameh_visibility_platform,website.group_website_designer,1,1,1,1
+competitor_designer,competitor designer,model_sameh_visibility_competitor,website.group_website_designer,1,1,1,1
+question_designer,question designer,model_sameh_visibility_question,website.group_website_designer,1,1,1,1
+check_designer,check designer,model_sameh_visibility_check,website.group_website_designer,1,1,1,1
+recommendation_designer,recommendation designer,model_sameh_growth_recommendation,website.group_website_designer,1,1,0,0
+dashboard_designer,dashboard designer,model_sameh_growth_dashboard,website.group_website_designer,1,1,1,1
+import_designer,import designer,model_sameh_growth_import,website.group_website_designer,1,1,1,1

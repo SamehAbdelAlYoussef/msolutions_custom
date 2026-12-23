@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="bubble" name="Testimonial: one message">
+        <div class="st-bubble">
+            <span t-if="item.is_sample" class="st-sample">Sample</span>
+            <blockquote class="st-quote" dir="auto" t-att-lang="item._quote_lang()" t-out="item.quote"/>
+        </div>
+        <div class="st-who">
+            <img t-if="item.photo" class="st-photo" t-att-src="'/web/image/sameh.testimonial/%s/photo/160x160?unique=%s' % (item.id, int(item.write_date.timestamp()))"
+                 t-att-alt="item.name" width="52" height="52" loading="lazy" draggable="false"/>
+            <span t-else="" class="st-photo st-letter" aria-hidden="true" t-out="(item.name or ' ')[0]"/>
+            <div class="st-id">
+                <strong class="st-name" dir="auto" t-out="item.name"/>
+                <span t-if="item.role or item.company" class="st-role" dir="auto" t-out="', '.join(p for p in (item.role, item.company) if p)"/>
+                <span t-if="item.country_id" class="st-role" t-out="item.country_id.sudo().name"/>
+                <a t-if="item.project_url" class="st-link" t-att-href="item.project_url" rel="noopener">See the project</a>
+            </div>
+            <img t-if="item.logo" class="st-logo" t-att-src="'/web/image/sameh.testimonial/%s/logo/240x96?unique=%s' % (item.id, int(item.write_date.timestamp()))"
+                 t-att-alt="item.company or 'Company logo'" height="36" loading="lazy" draggable="false"/>
+        </div>
+    </template>
+
+    <template id="preview" name="Testimonial: backend preview">
+        <div class="st-preview" t-if="item.quote"><t t-call="sameh_testimonials.bubble"/></div>
+        <p t-else="" class="text-muted">The preview appears once there is a review text and the record is saved.</p>
+    </template>
+
+    <!-- Inside of the block, called for every s_sameh_testimonials section -->
+    <template id="slider" name="Testimonial: slider">
+        <t t-set="items" t-value="env['sameh.testimonial']._slider_items()"/>
+        <!-- Without a real review the block is hidden, also for the owner; it shows only while the page is edited. -->
+        <div t-attf-class="st-wrap o_not_editable #{'' if items and not items[0].is_sample else 'st-none'}" contenteditable="false">
+            <div class="st-head">
+                <h2 class="st-title">What clients say</h2>
+                <div class="st-controls" hidden="hidden">
+                    <button type="button" class="st-btn st-prev" aria-label="Previous review"><i class="st-arrow"/></button>
+                    <button type="button" class="st-btn st-next" aria-label="Next review"><i class="st-arrow"/></button>
+                    <button type="button" class="st-btn st-pause" aria-label="Pause movement"><i class="st-bars"/></button>
+                </div>
+            </div>
+            <p t-if="not items" class="st-note">No approved reviews yet. Visitors do not see this block.</p>
+            <p t-elif="items[0].is_sample" class="st-note">Sample texts, shown to website editors only. Visitors see this block once a real review is published.</p>
+            <ul t-if="items" class="st-track" tabindex="0" aria-label="Client reviews">
+                <li t-foreach="items" t-as="item" class="st-item"><t t-call="sameh_testimonials.bubble"/></li>
+            </ul>
+        </div>
+    </template>
+
+    <!-- Page behind the private link. Both languages at once: the client's
+         language is not known. No site layout, so no analytics see the link. -->
+    <template id="review_page" name="Testimonial: review page">
+        <t t-call="web.layout">
+            <t t-set="title">Review | رأيك</t>
+            <t t-set="html_data" t-value="{'lang': 'en'}"/>
+            <t t-set="body_classname" t-value="'sr-body'"/>
+            <t t-set="head">
+                <meta name="viewport" content="width=device-width, initial-scale=1"/>
+                <meta name="robots" content="noindex, nofollow"/>
+                <link rel="stylesheet" href="/sameh_testimonials/static/src/css/review_page.css"/>
+            </t>
+            <main class="sr-main" t-translation="off">
+                <t t-if="status == 'done'">
+                    <h1>Thank you. Your review has been received.</h1>
+                    <h1 lang="ar" dir="rtl">شكرا لك. وصل رأيك.</h1>
+                    <p>It will be read before it is published.</p>
+                    <p lang="ar" dir="rtl">ستتم قراءته قبل نشره.</p>
+                </t>
+                <t t-elif="status == 'invalid'">
+                    <h1>This link is no longer valid.</h1>
+                    <h1 lang="ar" dir="rtl">هذا الرابط لم يعد صالحا.</h1>
+                    <p>It may have expired or been used already. Please ask for a new one.</p>
+                    <p lang="ar" dir="rtl">ربما انتهت مدته أو استخدم من قبل. يرجى طلب رابط جديد.</p>
+                </t>
+                <t t-elif="status == 'busy'">
+                    <h1>Too many attempts. Please try again in a few minutes.</h1>
+                    <h1 lang="ar" dir="rtl">محاولات كثيرة. يرجى المحاولة بعد بضع دقائق.</h1>
+                </t>
+                <t t-else="">
+                    <h1>Your review of the work</h1>
+                    <h1 lang="ar" dir="rtl">رأيك في العمل</h1>
+                    <p>Write in English or Arabic, in your own words.</p>
+                    <p lang="ar" dir="rtl">اكتب بالعربية أو الإنجليزية، وبكلماتك أنت.</p>
+                    <div t-if="errors" class="sr-errors" role="alert">
+                        <p t-foreach="errors" t-as="error"><t t-out="error[0]"/><br/><span lang="ar" dir="rtl" t-out="error[1]"/></p>
+                    </div>
+                    <form method="post" enctype="multipart/form-data">
+                        <input type="hidden" name="csrf_token" t-att-value="request.csrf_token()"/>
+                        <label><span>Your name <b lang="ar">الاسم</b></span>
+                            <input name="name" required="required" maxlength="100" autocomplete="name" dir="auto" t-att-value="form.get('name')"/></label>
+                        <label><span>Your role <b lang="ar">المسمى الوظيفي</b></span>
+                            <input name="role" maxlength="100" autocomplete="organization-title" dir="auto" t-att-value="form.get('role')"/></label>
+                        <label><span>Company <b lang="ar">الشركة</b></span>
+                            <input name="company" maxlength="100" autocomplete="organization" dir="auto" t-att-value="form.get('company')"/></label>
+                        <label><span>Your review <b lang="ar">رأيك</b></span>
+                            <textarea name="quote" required="required" maxlength="1500" rows="7" dir="auto" t-out="form.get('quote') or ''"/></label>
+                        <label><span>Language of the review <b lang="ar">لغة النص</b></span>
+                            <select name="lang">
+                                <option value="en" t-att-selected="form.get('lang') != 'ar' or None">English</option>
+                                <option value="ar" t-att-selected="form.get('lang') == 'ar' or None">العربية</option>
+                            </select></label>
+                        <label><span>Your photo, optional <b lang="ar">صورتك، اختياري</b></span>
+                            <input type="file" name="photo" accept="image/png,image/jpeg,image/webp"/></label>
+                        <label><span>Company logo, optional <b lang="ar">شعار الشركة، اختياري</b></span>
+                            <input type="file" name="logo" accept="image/png,image/jpeg,image/webp"/></label>
+                        <small>PNG, JPG or WebP, up to 4 MB each. <span lang="ar" dir="rtl">حتى 4 ميجابايت لكل صورة.</span></small>
+                        <label class="sr-check"><input type="checkbox" name="consent" value="1" required="required"/>
+                            <span>I agree that my review, name, role, company and the images I upload are published on this website.
+                                <b lang="ar" dir="rtl">أوافق على نشر رأيي واسمي ووظيفتي وشركتي والصور التي أرفعها على هذا الموقع.</b></span></label>
+                        <button type="submit">Send <b lang="ar">إرسال</b></button>
+                    </form>
+                </t>
+            </main>
+        </t>
+    </template>
+</odoo>

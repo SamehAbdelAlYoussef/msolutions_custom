@@ -1,0 +1,83 @@
+{
+ "key": "trade-distribution",
+ "sequence": 60,
+ "published": false,
+ "icon": "truck",
+ "name": {
+  "en": "Trade and distribution",
+  "ar": "التجارة والتوزيع"
+ },
+ "h1": {
+  "en": "Odoo for trading and distribution companies",
+  "ar": "أودو لشركات التجارة والتوزيع"
+ },
+ "menu_text": {
+  "en": "Purchase, stock and deliveries",
+  "ar": "المشتريات والمخزون والتسليم"
+ },
+ "summary": {
+  "en": "Purchase, warehouses, price lists and customer balances in one system.",
+  "ar": "المشتريات والمستودعات وقوائم الأسعار وأرصدة العملاء في نظام واحد."
+ },
+ "alt": {
+  "en": "",
+  "ar": ""
+ },
+ "cta": {
+  "en": "Tell me how many warehouses and price lists you have.",
+  "ar": "أخبرني كم مستودعًا وقائمة أسعار لديك."
+ },
+ "services": [
+  "odoo-implementation",
+  "odoo-integration",
+  "odoo-e-invoicing"
+ ],
+ "work": [],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "The stock in the system differs from the stock in the warehouse.",
+   "ar": "يختلف المخزون في النظام عن المخزون في المستودع."
+  },
+  {
+   "tag": "li",
+   "en": "Each customer has a special price that only one salesperson knows.",
+   "ar": "لكل عميل سعر خاص لا يعرفه إلا موظف مبيعات واحد."
+  },
+  {
+   "tag": "li",
+   "en": "Orders are accepted from customers who have not paid earlier invoices.",
+   "ar": "تُقبل طلبات من عملاء لم يسددوا فواتير سابقة."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "Purchase orders, reordering rules and several warehouses.",
+   "ar": "أوامر الشراء وقواعد إعادة الطلب وعدة مستودعات."
+  },
+  {
+   "tag": "li",
+   "en": "Price lists for each customer or group.",
+   "ar": "قوائم أسعار لكل عميل أو مجموعة."
+  },
+  {
+   "tag": "li",
+   "en": "Barcodes, lots and expiry dates.",
+   "ar": "الباركود والتشغيلات وتواريخ الصلاحية."
+  },
+  {
+   "tag": "li",
+   "en": "Customer statements and payment follow-up.",
+   "ar": "كشوف حساب العملاء ومتابعة السداد."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "note",
+   "en": "Draft for the owner: this page is not published. Add a real project or delete it.",
+   "ar": "مسودة لصاحب الموقع: هذه الصفحة غير منشورة. أضف مشروعًا حقيقيًا أو احذفها."
+  }
+ ],
+ "faq": []
+}

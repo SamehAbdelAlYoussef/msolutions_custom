@@ -1,0 +1,137 @@
+{
+  "key": "syria",
+  "country_code": "SY",
+  "name": {
+    "en": "Odoo in Syria",
+    "ar": "أودو في سوريا"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in Syria",
+    "ar": "مطوّر أودو للشركات في سوريا"
+  },
+  "summary": {
+    "en": "Odoo has no Syrian accounting package, and the currency lost two zeros in 2026. Both are manageable if you deal with them at the start.",
+    "ar": "لا توجد في أودو حزمة محاسبة سورية، وحُذف صفران من العملة في 2026. ويمكن التعامل مع الأمرين إن عالجتهما من البداية."
+  },
+  "icon": "map-pin",
+  "sequence": 70,
+  "meta_title": {
+    "en": "Odoo Developer in Syria: Accounts and Currency",
+    "ar": "مطوّر أودو في سوريا: الحسابات والعملة"
+  },
+  "meta_description": {
+    "en": "Odoo for companies in Syria: building a chart of accounts without a local package, handling the new pound, and working remotely in Arabic.",
+    "ar": "أودو للشركات في سوريا: بناء دليل حسابات دون حزمة محلية، والتعامل مع الليرة الجديدة، والعمل عن بُعد بالعربية."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Syria",
+    "ar": "مطور أودو في سوريا"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo support Syria",
+      "Odoo new Syrian pound",
+      "Odoo Damascus"
+    ],
+    "ar": [
+      "دعم أودو في سوريا",
+      "أودو والليرة السورية الجديدة",
+      "أودو في دمشق"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community has no accounting package for Syria, so your accountant supplies the chart of accounts and tax rates and we import them. Old figures also need a decision: from 1 January 2026 the Central Bank of Syria <a href=\"https://www.euronews.com/2025/12/30/syria-assad-currency\">issued a new pound worth 100 old ones</a>. I work remotely from Cairo, in Arabic, testing any conversion on a copy.",
+      "ar": "لا يتضمن أودو 19 Community حزمة محاسبية لسوريا، لذلك يقدم محاسبك شجرة الحسابات ونسب الضرائب ونستوردها. وتحتاج الأرقام القديمة إلى قرار أيضًا، فمنذ 1 يناير 2026 <a href=\"https://www.euronews.com/2025/12/30/syria-assad-currency\">أصدر مصرف سوريا المركزي ليرة جديدة تعادل 100 ليرة قديمة</a>. أعمل عن بُعد من القاهرة وباللغة العربية، وأجرب أي تحويل على نسخة قبل النظام الفعلي."
+    },
+    {
+      "tag": "h2",
+      "en": "The new pound in an old database",
+      "ar": "الليرة الجديدة في قاعدة بيانات قديمة"
+    },
+    {
+      "tag": "p",
+      "en": "From 1 January 2026 the Central Bank of Syria issued a new currency in which 100 old pounds equal 1 new pound. According to press reports of its statements, the old notes stopped being legal tender after 30 July 2026, with a later date in some eastern provinces. In Odoo the currency is still one record called SYP. It does not know whether a figure from last year is old or new.",
+      "ar": "اعتبارًا من 1 يناير 2026 أصدر مصرف سوريا المركزي عملة جديدة تعادل فيها كل 100 ليرة قديمة ليرة جديدة واحدة. وبحسب ما نقلته الصحف عن بياناته، فقدت الأوراق القديمة قوتها الإبرائية بعد 30 يوليو 2026، مع موعد لاحق في بعض المحافظات الشرقية. أما في أودو فما زالت العملة سجلًا واحدًا باسم SYP، ولا يعرف النظام هل رقم السنة الماضية بالليرة القديمة أم الجديدة."
+    },
+    {
+      "tag": "p",
+      "en": "If your system has figures from before the change, do not simply divide prices by 100 and continue. Stock value, open customer balances and old invoices must follow the same rule, or the reports will mix two scales. Usually the choice is between two routes:",
+      "ar": "إن كانت في نظامك أرقام سابقة للتغيير، فلا تكتفِ بقسمة الأسعار على 100 والمتابعة. يجب أن تتبع قيمة المخزون وأرصدة العملاء المفتوحة والفواتير القديمة القاعدة نفسها، وإلا اختلط مقياسان في التقارير. والاختيار عادةً بين طريقين:"
+    },
+    {
+      "tag": "oli",
+      "en": "Close the old books on an agreed date and open a new company or database with balances in the new pound.",
+      "ar": "إقفال الدفاتر القديمة في تاريخ متفق عليه، وفتح شركة أو قاعدة بيانات جديدة بأرصدة بالليرة الجديدة."
+    },
+    {
+      "tag": "oli",
+      "en": "Convert the history in a test copy, compare every total with the accountant, then repeat it on the live system.",
+      "ar": "تحويل السجلات السابقة على نسخة اختبار، ومقارنة كل إجمالي مع المحاسب، ثم تكرار ذلك على النظام الفعلي."
+    },
+    {
+      "tag": "p",
+      "en": "The first is simpler and keeps the past readable. The decision belongs to your accountant.",
+      "ar": "الأول أبسط ويُبقي الماضي قابلًا للقراءة، والقرار لمحاسبك."
+    },
+    {
+      "tag": "h2",
+      "en": "Accounts without a ready package",
+      "ar": "حسابات دون حزمة جاهزة"
+    },
+    {
+      "tag": "p",
+      "en": "I checked the Odoo 19 Community code: there is no accounting package for Syria, so no local chart of accounts or taxes appear when you install Accounting. Your accountant gives us the chart you already use, we import it, then create the taxes with the rates they confirm. Allow time for this in the plan. Arabic (Syria) does exist as a separate language in Odoo.",
+      "ar": "راجعتُ كود Odoo 19 Community فلم أجد حزمة محاسبة لسوريا، لذلك لا يظهر دليل حسابات محلي ولا ضرائب عند تثبيت المحاسبة. يزودنا محاسبك بالدليل المستخدم لديكم فنستورده، ثم ننشئ الضرائب بالنسب التي يؤكدها. خصص لذلك وقتًا في الخطة. أما العربية (سوريا) فموجودة كلغة مستقلة في أودو."
+    },
+    {
+      "tag": "p",
+      "en": "I also searched for a general e-invoicing requirement in Syria on 22 December 2026 and found no clear official answer. Tax rules there are being revised, so ask your accountant before assuming either way.",
+      "ar": "بحثت كذلك عن إلزام عام بالفوترة الإلكترونية في سوريا في 22 ديسمبر 2026، ولم أجد إجابة رسمية واضحة. والقواعد الضريبية هناك قيد المراجعة، فاسأل محاسبك قبل افتراض أي شيء."
+    },
+    {
+      "tag": "h2",
+      "en": "Check access before you choose hosting",
+      "ar": "تحقق من الوصول قبل اختيار الاستضافة"
+    },
+    {
+      "tag": "p",
+      "en": "Some international hosting, payment and software companies limit service by country. Confirm that yours accepts a customer in Syria before paying for a year. I can compare the technical side of the options under <a href=\"{{service:odoo-performance}}\">servers and hosting</a>, but not the legal side.",
+      "ar": "تقيّد بعض شركات الاستضافة والدفع والبرمجيات العالمية خدماتها حسب الدولة. تأكد من أن شركتك تقبل عميلًا في سوريا قبل الدفع لسنة كاملة. يمكنني مقارنة الخيارات تقنيًا ضمن <a href=\"{{service:odoo-performance}}\">السيرفرات والاستضافة</a>، لا قانونيًا."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can we keep dollars and pounds together in Odoo?",
+        "ar": "هل يمكن استخدام الدولار والليرة معًا في أودو؟"
+      },
+      "a": {
+        "en": "Yes. Turn on multiple currencies and enter a rate for each date. Make sure every rate after the change is for the new pound.",
+        "ar": "نعم. فعّل تعدد العملات وأدخل سعرًا لكل تاريخ، وتأكد من أن كل سعر بعد التغيير يخص الليرة الجديدة."
+      }
+    },
+    {
+      "q": {
+        "en": "We already changed the prices and the reports look wrong. Can it be repaired?",
+        "ar": "غيّرنا الأسعار بالفعل وأصبحت التقارير غير صحيحة، فهل يمكن إصلاحها؟"
+      },
+      "a": {
+        "en": "Often, yes, starting from a backup taken before the change. Stop further corrections and <a href=\"{{service:odoo-support}}\">send me an example</a>.",
+        "ar": "غالبًا نعم، بدءًا من نسخة احتياطية سابقة للتغيير. أوقف أي تصحيح إضافي و<a href=\"{{service:odoo-support}}\">أرسل لي مثالًا</a>."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-implementation",
+    "odoo-support",
+    "odoo-performance"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Tell me when your records started",
+    "ar": "أخبرني متى بدأت سجلاتك في النظام"
+  }
+}

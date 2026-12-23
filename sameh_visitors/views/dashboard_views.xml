@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="dashboard_table" name="Visitors Overview Table">
+        <h3 class="h5 mb-2" t-out="title"/>
+        <table t-if="rows" class="table table-sm mb-0">
+            <thead><tr><th t-out="heads[0]"/><th t-foreach="heads[1:]" t-as="head" class="text-end" t-out="head"/></tr></thead>
+            <tbody><tr t-foreach="rows" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td t-foreach="row[1:]" t-as="cell" class="text-end text-nowrap" t-out="cell"/></tr></tbody>
+        </table>
+        <p t-else="" class="text-muted">Nothing recorded in this period.</p>
+    </template>
+    <template id="dashboard_content" name="Visitors Overview Content">
+        <table class="table mb-4">
+            <thead><tr><th/><th class="text-end">Today</th><th class="text-end">This week</th><th class="text-end">This month</th></tr></thead>
+            <tbody>
+                <tr t-foreach="cards" t-as="card"><td t-out="card[0]"/><td t-foreach="card[1]" t-as="number" t-attf-class="text-end fs-4 #{'fw-bold' if number_first else ''}"><t t-out="number"/></td></tr>
+            </tbody>
+        </table>
+        <div class="row">
+            <div class="col-lg-6 mb-4"><t t-call="sameh_visitors.dashboard_table"><t t-set="title">Services by interest</t><t t-set="h1">Service</t><t t-set="h2">Views</t><t t-set="h3">First page</t><t t-set="heads" t-value="[h1, h2, h3]"/><t t-set="rows" t-value="services"/></t></div>
+            <div class="col-lg-6 mb-4"><t t-call="sameh_visitors.dashboard_table"><t t-set="title">Where visitors leave</t><t t-set="h1">Page</t><t t-set="h2">Visits ended</t><t t-set="heads" t-value="[h1, h2]"/><t t-set="rows" t-value="exits"/></t></div>
+            <div class="col-lg-4 mb-4"><t t-call="sameh_visitors.dashboard_table"><t t-set="title">Countries</t><t t-set="h1">Country</t><t t-set="h2">Visits</t><t t-set="heads" t-value="[h1, h2]"/><t t-set="rows" t-value="countries"/></t>
+                <p t-if="not has_geo" class="text-muted small mt-2">The server has no GeoIP database yet, so countries are not known.</p></div>
+            <div class="col-lg-4 mb-4"><t t-call="sameh_visitors.dashboard_table"><t t-set="title">Sources</t><t t-set="h1">Source</t><t t-set="h2">Visits</t><t t-set="heads" t-value="[h1, h2]"/><t t-set="rows" t-value="sources"/></t></div>
+            <div class="col-lg-4 mb-4"><t t-call="sameh_visitors.dashboard_table"><t t-set="title">Conversion</t><t t-set="h1">Follow-up</t><t t-set="h2">Visitors</t><t t-set="heads" t-value="[h1, h2]"/><t t-set="rows" t-value="stages"/></t></div>
+        </div>
+        <p class="text-muted small mb-0">Visits and page views count everybody except robots and you. The other numbers know only visitors who may be remembered.</p>
+    </template>
+    <record id="dashboard_form" model="ir.ui.view">
+        <field name="name">sameh.visitor.dashboard.dashboard_form</field>
+        <field name="model">sameh.visitor.dashboard</field>
+        <field name="arch" type="xml">
+            <form string="Visitors Overview" create="0" delete="0">
+                <header>
+                    <button name="%(follow_up_action)d" type="action" string="Follow-up" class="btn-primary"/>
+                    <button name="%(visitor_action)d" type="action" string="Hot Now" context="{'search_default_hot_now': 1, 'search_default_week': 0}"/>
+                </header>
+                <sheet>
+                    <group><field name="days" widget="radio" options="{'horizontal': true}"/></group>
+                    <field name="content" nolabel="1" readonly="1"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="dashboard_action" model="ir.actions.server">
+        <field name="name">Visitors Overview</field>
+        <field name="model_id" ref="model_sameh_visitor_dashboard"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+        <field name="group_ids" eval="[(4, ref('sales_team.group_sale_salesman'))]"/>
+    </record>
+</odoo>

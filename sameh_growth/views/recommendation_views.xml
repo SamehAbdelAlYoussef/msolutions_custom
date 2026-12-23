@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="recommendation_list" model="ir.ui.view">
+        <field name="name">sameh.growth.recommendation.recommendation_list</field>
+        <field name="model">sameh.growth.recommendation</field>
+        <field name="arch" type="xml">
+            <list create="0" edit="0" delete="0" action="action_open_record" type="object">
+                <field name="score"/>
+                <field name="name"/>
+                <field name="reason"/>
+                <field name="evidence"/>
+                <field name="category" optional="hide"/>
+                <field name="state" optional="show"/>
+                <button name="action_open_record" type="object" string="Open" icon="fa-arrow-right"/>
+                <button name="action_done" type="object" string="Done" icon="fa-check" invisible="state != 'open'"/>
+                <button name="action_dismiss" type="object" string="Not Needed" icon="fa-times" invisible="state != 'open'"/>
+                <button name="action_reopen" type="object" string="Reopen" icon="fa-undo" invisible="state == 'open'"/>
+            </list>
+        </field>
+    </record>
+    <record id="recommendation_search" model="ir.ui.view">
+        <field name="name">sameh.growth.recommendation.recommendation_search</field>
+        <field name="model">sameh.growth.recommendation</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter string="To Do" name="open" domain="[('state', '=', 'open')]"/>
+                <filter string="Done" name="done" domain="[('state', '=', 'done')]"/>
+                <filter string="Not Needed" name="dismissed" domain="[('state', '=', 'dismissed')]"/>
+                <group>
+                    <filter string="Type" name="group_category" context="{'group_by': 'category'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="recommendation_action" model="ir.actions.act_window">
+        <field name="name">To Do</field>
+        <field name="res_model">sameh.growth.recommendation</field>
+        <field name="view_mode">list</field>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Nothing to do</p>
+            <p>The list is refreshed every day and each time the dashboard opens.</p>
+        </field>
+    </record>
+</odoo>

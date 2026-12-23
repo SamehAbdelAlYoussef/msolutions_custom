@@ -1,0 +1,42 @@
+/* Header menus with pictures. Colours come from home.css (sameh_theme). */
+.si-item .si-pic { display: block; aspect-ratio: 16 / 9; overflow: hidden; background: var(--shade, #161616); }
+.si-item .si-pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+
+/* ---------- Wide panel ---------- */
+.navbar .dropdown-menu.si-panel { inset-block-start: 100%; inset-inline: 0; width: 100%; max-height: calc(100vh - 4.2rem); margin: 0; padding: 0; border: 0; border-block-end: 1px solid var(--line); border-radius: 0; background: #0b0b0b; color: var(--paper); box-shadow: 0 2.5rem 4rem rgba(0, 0, 0, .7); overflow-y: auto; overscroll-behavior: contain; }
+.si-panel.show { animation: si-in .28s var(--ease); }
+@keyframes si-in { from { opacity: 0; } }
+.si-inner { max-width: 1600px; margin-inline: auto; padding: 1.4rem clamp(1.1rem, 3.6vw, 4rem) 1.3rem; }
+.si-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; }
+#wrapwrap > header .dropdown-item.si-tile { display: flex; flex-direction: column; padding: 0 0 .85rem; overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--card, #121211); color: var(--paper); white-space: normal; text-decoration: none; transition: border-color .2s, background .2s; }
+.si-tile .si-pic { border-block-end: 1px solid var(--line); }
+.si-tile .si-name { display: flex; justify-content: space-between; align-items: start; gap: .6rem; padding: .7rem .9rem 0; font-weight: 600; font-size: 1rem; line-height: 1.3; transition: color .2s; }
+/* Odoo mirrors "rotate" itself in the Arabic stylesheet */
+.si-name::after { content: ""; flex: none; width: .45rem; height: .45rem; margin-block-start: .4em; border-block-start: 2px solid var(--gold); border-inline-end: 2px solid var(--gold); rotate: 45deg; }
+.si-tile .si-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin: .25rem .9rem 0; font-size: .875rem; line-height: 1.45; color: var(--dim); }
+#wrapwrap > header .dropdown-item.si-tile:is(:hover, :focus, :active, [aria-current]) { border-color: var(--gold); background: var(--raise, #1a1916); color: var(--paper); }
+.si-tile:is(:hover, :focus) .si-name { color: var(--gold); } .si-tile:is(:hover, :focus) .si-text { color: var(--soft); }
+.si-panel :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.si-end { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-block-start: 1.1rem; }
+#wrapwrap > header .si-end .dropdown-item { display: inline-flex; align-items: center; width: auto; min-height: 2.9rem; padding: .5rem 1.4rem; border: 1px solid var(--rim-gold, #6d5c38); border-radius: 99px; background: none; color: var(--gold) !important; font-weight: 600; transition: background .2s, color .2s; }
+#wrapwrap > header .si-end .dropdown-item:is(:hover, :focus) { background: var(--paper); border-color: var(--paper); color: #0b0b0b !important; }
+#wrapwrap > header .si-end .dropdown-item.si-ask { background: var(--gold-fill, #d4af61); border-color: var(--gold); color: var(--on-gold, #0b0b0b) !important; }
+#wrapwrap > header .si-end .dropdown-item.si-ask:is(:hover, :focus) { background: var(--lit-fill, #f6e3b4); border-color: var(--lit); }
+@media (min-width: 1200px) { .si-tiles { grid-template-columns: repeat(6, minmax(0, 1fr)); } .si-tiles.si-few { grid-template-columns: repeat(var(--si-n), minmax(0, 19rem)); } }
+
+/* !important above: Odoo sets the text colour of every dropdown item that way */
+/* In the "+" menu of a header without room: a plain link */
+.navbar .o_extra_menu_items .dropdown-menu.si-panel { display: none; }
+.navbar .o_extra_menu_items > .show > li > a.si-toggle { pointer-events: auto; background: none; }
+.o_extra_menu_items .si-toggle::after { display: none; }
+
+/* ---------- List in the phone menu ---------- */
+.si-rows { padding: 0 1rem 1rem; }
+.si-row { display: flex; align-items: center; gap: .9rem; min-height: 3.5rem; padding-block: .45rem; border-block-end: 1px solid var(--line); color: var(--paper); text-decoration: none; }
+.si-row .si-pic { flex: none; width: 4.6rem; border-radius: 6px; }
+.si-row .si-name { flex: 1; display: flex; justify-content: space-between; align-items: center; gap: .8rem; font-weight: 500; line-height: 1.35; }
+.si-row .si-name::after { margin: 0 .3rem; }
+.si-row:is(:hover, :focus-visible, [aria-current]) { color: var(--gold); }
+.si-row:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.si-row.si-all { justify-content: center; min-height: 3rem; margin-block-start: 1rem; border: 1px solid var(--rim-gold, #6d5c38); border-radius: 99px; color: var(--gold); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .si-panel.show { animation: none; } .si-item * { transition: none !important; } }

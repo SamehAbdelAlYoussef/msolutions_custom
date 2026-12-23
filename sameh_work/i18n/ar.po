@@ -1,0 +1,678 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_work
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 22:43+0000\n"
+"PO-Revision-Date: 2026-12-22 22:43+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/case_study.py:0
+msgid "%(old)s to %(new)s"
+msgstr "%(old)s إلى %(new)s"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.preview
+msgid "<span class=\"sw-odoo\">Odoo</span>"
+msgstr "<span class=\"sw-odoo\">Odoo</span>"
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__preview_image
+msgid ""
+"A picture of the whole page. It moves slowly in the frame while the website "
+"itself cannot be shown."
+msgstr ""
+"صورة للصفحة كاملة، تتحرك ببطء داخل الإطار ما دام عرض الموقع نفسه غير ممكن."
+
+#. module: sameh_work
+#: model_terms:ir.actions.act_window,help:sameh_work.project_action
+msgid "Add your first project"
+msgstr "أضف أول مشروع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.home_section
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_index
+msgid "All projects"
+msgstr "كل المشاريع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Ask about a similar project"
+msgstr "اسأل عن مشروع مشابه"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__name
+msgid "Caption"
+msgstr "الوصف"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_sameh_case_study
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__case_study_id
+msgid "Case Study"
+msgstr "دراسة حالة"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_sameh_case_study_image
+msgid "Case Study Screen"
+msgstr "شاشة من مشروع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Check Link"
+msgstr "افحص الرابط"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__client_id
+#: model_terms:ir.ui.view,arch_db:sameh_work.client_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Client"
+msgstr "العميل"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__country_id
+msgid "Client Country"
+msgstr "بلد العميل"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__client_name
+msgid "Client Name"
+msgstr "اسم العميل"
+
+#. module: sameh_work
+#: model:ir.actions.act_window,name:sameh_work.client_action
+#: model:ir.ui.menu,name:sameh_work.menu_clients
+#: model_terms:ir.ui.view,arch_db:sameh_work.client_view_list
+msgid "Clients"
+msgstr "العملاء"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__country_id
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Country"
+msgstr "الدولة"
+
+#. module: sameh_work
+#: model:ir.model,website_form_label:sameh_work.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "إنشاء فرصة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__create_uid
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__create_date
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sameh_work.field_ir_qweb__display_name
+#: model:ir.model.fields,field_description:sameh_work.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__display_name
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__display_name
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Do you need something similar?"
+msgstr "هل تحتاج إلى شيء مشابه؟"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Filled from the link, or write it"
+msgstr "يُملأ من الرابط، أو اكتبه"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "Filled from the page. Read it and change what does not fit."
+msgstr "تم الملء من الصفحة. راجعه وعدّل ما لا يناسب."
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_index
+msgid "Filter projects"
+msgstr "تصفية المشاريع"
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__country_id
+msgid "Gives the flag, the country name on the page and the country filter."
+msgstr "يحدد العلم واسم الدولة في الصفحة وتصفية المشاريع حسب الدولة."
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_crm_lead__id
+#: model:ir.model.fields,field_description:sameh_work.field_ir_qweb__id
+#: model:ir.model.fields,field_description:sameh_work.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__id
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__id
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__image_1920
+msgid "Image"
+msgstr "صورة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__image_1024
+msgid "Image 1024"
+msgstr "صورة 1024"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__image_128
+msgid "Image 128"
+msgstr "صورة 128"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__image_256
+msgid "Image 256"
+msgstr "صورة 256"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__image_512
+msgid "Image 512"
+msgstr "صورة 512"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Improve with AI"
+msgstr "تحسين بالذكاء الاصطناعي"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__write_uid
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__write_date
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_crm_lead
+msgid "Lead"
+msgstr "عميل محتمل"
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__client_id
+msgid "Leave it empty when the client must stay unnamed."
+msgstr "اتركه فارغًا إن كان العميل لا يريد ذكر اسمه."
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_checked
+msgid "Link Checked"
+msgstr "تاريخ فحص الرابط"
+
+#. module: sameh_work
+#: model:ir.model.fields.selection,name:sameh_work.selection__sameh_case_study__preview_state__live
+msgid "Live"
+msgstr "مباشر"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.preview
+msgid "Live website"
+msgstr "الموقع مباشرة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__logo
+msgid "Logo"
+msgstr "الشعار"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Meta Keywords"
+msgstr "كلمات البحث"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__gallery_ids
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "More Screens"
+msgstr "شاشات أخرى"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "More screens"
+msgstr "شاشات أخرى"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Next project:"
+msgstr "المشروع التالي:"
+
+#. module: sameh_work
+#: model:ir.model.fields.selection,name:sameh_work.selection__sameh_case_study__preview_state__unreachable
+msgid "No answer"
+msgstr "لا يستجيب"
+
+#. module: sameh_work
+#: model:ir.model.fields.selection,name:sameh_work.selection__sameh_case_study__preview_state__none
+msgid "Not checked"
+msgstr "لم يُفحص"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_item
+msgid "Not published, only you see it"
+msgstr "غير منشور، لا يراه غيرك"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid ""
+"Nothing new to fill: the page has no other text, or the fields are already "
+"written."
+msgstr ""
+"لا يوجد جديد للملء: الصفحة لا تحتوي على نص آخر، أو الحقول مكتوبة بالفعل."
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Odoo version"
+msgstr "إصدار أودو"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid ""
+"One or two plain sentences: who the client is and what the system does for "
+"them"
+msgstr "جملة أو جملتان: من هو العميل وماذا يفعل له النظام"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_item
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Open the website"
+msgstr "افتح الموقع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_image
+msgid "Page Picture"
+msgstr "صورة الصفحة"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Page Text"
+msgstr "نص الصفحة"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.preview
+msgid "Page on"
+msgstr "الصفحة بتاريخ"
+
+#. module: sameh_work
+#: model:ir.model.fields.selection,name:sameh_work.selection__sameh_case_study__preview_state__refused
+msgid "Picture"
+msgstr "صورة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_date
+msgid "Picture Taken"
+msgstr "تاريخ الصورة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_note
+msgid "Preview Note"
+msgstr "ملاحظة العرض"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_reason
+msgid "Preview Reason"
+msgstr "سبب حالة العرض"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Project"
+msgstr "المشروع"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_sameh_work_client
+msgid "Project Client"
+msgstr "عميل المشروع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__project_count
+msgid "Project Count"
+msgstr "عدد المشاريع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_item
+msgid "Project details"
+msgstr "تفاصيل المشروع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_crm_lead__sw_case_study_id
+#: model_terms:ir.ui.view,arch_db:sameh_work.crm_lead_view_search
+msgid "Project of Origin"
+msgstr "المشروع الذي جاء منه"
+
+#. module: sameh_work
+#: model:ir.actions.act_window,name:sameh_work.project_action
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_work_client__project_ids
+#: model:ir.ui.menu,name:sameh_work.menu_projects
+#: model:ir.ui.menu,name:sameh_work.menu_root
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_list
+#: model_terms:ir.ui.view,arch_db:sameh_work.snippets
+msgid "Projects"
+msgstr "المشاريع"
+
+#. module: sameh_work
+#: model:ir.actions.server,name:sameh_work.cron_check_links_ir_actions_server
+msgid "Projects: check which websites can be shown live"
+msgstr "المشاريع: فحص المواقع التي يمكن عرضها مباشرة"
+
+#. module: sameh_work
+#: model:ir.actions.server,name:sameh_work.cron_refresh_previews_ir_actions_server
+msgid "Projects: refresh page pictures"
+msgstr "المشاريع: تحديث صور الصفحات"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.client_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_list
+msgid "Published"
+msgstr "منشور"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_ir_qweb
+msgid "Qweb"
+msgstr "Qweb"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Read from Link"
+msgstr "اقرأ من الرابط"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Refresh Preview"
+msgstr "حدّث الصورة"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Related services"
+msgstr "خدمات ذات صلة"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__scope
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Scope"
+msgstr "نطاق العمل"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Search Description"
+msgstr "وصف البحث"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Search Title"
+msgstr "عنوان البحث"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Search and Sharing"
+msgstr "البحث والمشاركة"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Sector"
+msgstr "القطاع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__sequence
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study_image__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Sharing Picture"
+msgstr "صورة المشاركة"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.home_section
+msgid "Show more"
+msgstr "عرض المزيد"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__home_show
+msgid "Show on Home Page"
+msgstr "العرض في الصفحة الرئيسية"
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study_image__name
+msgid "Shown under the picture and read by search engines."
+msgstr "يظهر تحت الصورة وتقرؤه محركات البحث."
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__sw_has_ai
+msgid "Sw Has Ai"
+msgstr "الذكاء الاصطناعي متاح"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.home_section
+msgid "Systems I built that are running today"
+msgstr "أنظمة نفّذتها وتعمل الآن"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The link was not checked yet."
+msgstr "لم يُفحص الرابط بعد."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The new picture is ready."
+msgstr "الصورة الجديدة جاهزة."
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__home_show
+msgid "The others stay one click away, behind \"Show more\"."
+msgstr "تظهر بقية المشاريع بعد الضغط على \"عرض المزيد\"."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The page could not be captured. The last picture is still in place."
+msgstr "تعذر تصوير الصفحة. الصورة السابقة ما زالت معروضة."
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_crm_lead__sw_case_study_id
+msgid "The project the visitor was reading before sending the form."
+msgstr "المشروع الذي كان الزائر يقرؤه قبل إرسال النموذج."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The website could not be read (%s)."
+msgstr "تعذرت قراءة الموقع (%s)."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The website did not answer (%s)."
+msgstr "الموقع لم يستجب (%s)."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "The website itself is shown in the page."
+msgstr "الموقع نفسه معروض في الصفحة."
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__preview_own
+msgid "The weekly refresh leaves this picture alone."
+msgstr "التحديث الأسبوعي لا يغيّر هذه الصورة."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid ""
+"There is no Chrome on this server, so the picture cannot be made here. "
+"Upload a picture of the whole page instead, or install Chrome and set the "
+"system parameter %s."
+msgstr ""
+"لا يوجد Chrome على هذا الخادم، لذلك لا يمكن إنشاء الصورة هنا. ارفع صورة "
+"للصفحة كاملة، أو ثبّت Chrome واضبط معامل النظام %s."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "This is your own website, it is not loaded inside itself."
+msgstr "هذا موقعك أنت، ولا يُعرض داخل نفسه."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid ""
+"This website does not let other websites show it (%(header)s). To make it "
+"live, its owner sets the header Content-Security-Policy: frame-ancestors "
+"'self' https://%(host)s"
+msgstr ""
+"هذا الموقع لا يسمح لمواقع أخرى بعرضه (%(header)s). ليظهر مباشرة، يضبط صاحبه "
+"الترويسة Content-Security-Policy: frame-ancestors 'self' https://%(host)s"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid ""
+"This website has no https, so browsers do not show it inside another page."
+msgstr "هذا الموقع بدون https، لذلك لا تعرضه المتصفحات داخل صفحة أخرى."
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_own
+msgid "Uploaded by Hand"
+msgstr "مرفوعة يدويًا"
+
+#. module: sameh_work
+#: model:ir.model,name:sameh_work.model_ir_ui_view
+msgid "View"
+msgstr "عرض"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "Visitors see a moving picture of the page."
+msgstr "يرى الزوار صورة متحركة للصفحة."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "Visitors see the name of the website until there is a picture."
+msgstr "يرى الزوار اسم الموقع حتى تتوفر صورة."
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "Website"
+msgstr "الموقع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__site_lang
+msgid "Website Language"
+msgstr "لغة الموقع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Website Link"
+msgstr "رابط الموقع"
+
+#. module: sameh_work
+#: model:ir.model.fields,field_description:sameh_work.field_sameh_case_study__preview_state
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "Website Preview"
+msgstr "عرض الموقع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.case_study_image_view_form
+msgid "What the screen shows"
+msgstr "ما الذي تعرضه الشاشة"
+
+#. module: sameh_work
+#: model:ir.model.fields,help:sameh_work.field_sameh_case_study__scope
+msgid "What was delivered, in one line: apps, modules, website, server."
+msgstr "ما تم تسليمه في سطر واحد: تطبيقات وموديولات وموقع وخادم."
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.work_page
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: sameh_work
+#: model_terms:ir.actions.act_window,help:sameh_work.project_action
+msgid ""
+"Write the website link and press \"Read from Link\". Drag the rows to change"
+" the order on the website."
+msgstr ""
+"اكتب رابط الموقع واضغط \"اقرأ من الرابط\". اسحب الصفوف لتغيير الترتيب في "
+"الموقع."
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "Write the website link first."
+msgstr "اكتب رابط الموقع أولًا."
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "e.g. 18, or 17 to 19"
+msgstr "مثال: 18، أو 17 to 19"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "e.g. Printing and packaging"
+msgstr "مثال: الطباعة والتغليف"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "e.g. Sales, purchase, inventory, accounting, website"
+msgstr "مثال: المبيعات والمشتريات والمخزون والحسابات والموقع"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.project_view_form
+msgid "https://example.com"
+msgstr "https://example.com"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "not a full web address"
+msgstr "ليس عنوانًا كاملًا"
+
+#. module: sameh_work
+#. odoo-python
+#: code:addons/sameh_work/models/preview.py:0
+msgid "not a public address"
+msgstr "ليس عنوانًا عامًا"
+
+#. module: sameh_work
+#: model_terms:ir.ui.view,arch_db:sameh_work.snippets
+msgid "projects, work, clients, websites"
+msgstr "مشاريع، أعمال، عملاء، مواقع"

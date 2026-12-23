@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+visitor_salesman,website.visitor salesman,website.model_website_visitor,sales_team.group_sale_salesman,1,1,0,0
+visitor_manager,website.visitor manager,website.model_website_visitor,sales_team.group_sale_manager,1,1,0,1
+day_salesman,sameh.visitor.day salesman,model_sameh_visitor_day,sales_team.group_sale_salesman,1,0,0,0
+template_salesman,sameh.visitor.template salesman,model_sameh_visitor_template,sales_team.group_sale_salesman,1,0,0,0
+template_manager,sameh.visitor.template manager,model_sameh_visitor_template,sales_team.group_sale_manager,1,1,1,1
+message_salesman,sameh.visitor.message salesman,model_sameh_visitor_message,sales_team.group_sale_salesman,1,1,1,0
+dashboard_salesman,sameh.visitor.dashboard salesman,model_sameh_visitor_dashboard,sales_team.group_sale_salesman,1,1,1,0

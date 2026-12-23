@@ -1,0 +1,193 @@
+{
+  "posts": {
+    "support-guide": {
+      "file": "posts/support-guide.webp",
+      "alt_en": "Odoo project board with support tasks tagged speed, server error, email, permissions and stock value",
+      "alt_ar": "لوحة مشروع في أودو تعرض مهام دعم مصنفة: السرعة وخطأ السيرفر والبريد والصلاحيات وقيمة المخزون"
+    },
+    "support-odoo-slow": {
+      "file": "posts/support-odoo-slow.webp",
+      "alt_en": "Odoo server log where the last numbers show how long each request took, with a slow request outlined",
+      "alt_ar": "سجل سيرفر أودو وتظهر في آخر كل سطر مدة الطلب، مع إبراز طلب بطيء"
+    },
+    "support-internal-server-error": {
+      "file": "posts/support-internal-server-error.webp",
+      "alt_en": "Odoo page showing 500 Internal Server Error",
+      "alt_ar": "صفحة أودو تعرض الخطأ 500 Internal Server Error"
+    },
+    "support-emails-not-sending": {
+      "file": "posts/support-emails-not-sending.webp",
+      "alt_en": "Odoo email queue with messages in Delivery Failed status",
+      "alt_ar": "قائمة رسائل البريد في أودو وفيها رسائل بحالة فشل الإرسال"
+    },
+    "support-access-rights-error": {
+      "file": "posts/support-access-rights-error.webp",
+      "alt_en": "Odoo access error message naming the groups that are allowed to open the record",
+      "alt_ar": "رسالة خطأ صلاحيات في أودو تذكر المجموعات المسموح لها بفتح السجل"
+    },
+    "support-stock-valuation-mismatch": {
+      "file": "posts/support-stock-valuation-mismatch.webp",
+      "alt_en": "Odoo 19 Inventory Valuation report with the stock value and the accounting balance",
+      "alt_ar": "تقرير تقييم المخزون في أودو 19 ويعرض قيمة المخزون ورصيد الحسابات"
+    },
+    "dev-guide": {
+      "file": "posts/dev-guide.webp",
+      "alt_en": "Python code of a small Odoo module that adds a rule before a sales order is confirmed",
+      "alt_ar": "كود Python لموديول صغير في أودو يضيف شرطًا قبل تأكيد أمر البيع"
+    },
+    "dev-custom-module": {
+      "file": "posts/dev-custom-module.webp",
+      "alt_en": "Odoo sales order with a Site visits tab added by a custom module",
+      "alt_ar": "أمر بيع في أودو وفيه تبويب زيارات الموقع الذي أضافه موديول مخصص"
+    },
+    "dev-owl-framework": {
+      "file": "posts/dev-owl-framework.webp",
+      "alt_en": "Odoo contact form with a WhatsApp link added to the phone field by an OWL component",
+      "alt_ar": "نموذج جهة اتصال في أودو وبجانب حقل الهاتف رابط واتساب أضافه مكوّن OWL"
+    },
+    "dev-api-integration": {
+      "file": "posts/dev-api-integration.webp",
+      "alt_en": "Request to the Odoo 19 JSON-2 API and the sales orders it returns",
+      "alt_ar": "طلب إلى واجهة JSON-2 في أودو 19 وأوامر البيع التي تعود منه"
+    },
+    "erp-eta-odoo": {
+      "file": "posts/erp-eta-odoo.webp",
+      "alt_en": "Odoo product form with the ETA item code used on Egyptian e-invoices",
+      "alt_ar": "نموذج منتج في أودو وفيه كود الصنف المستخدم في الفاتورة الإلكترونية المصرية"
+    },
+    "erp-guide": {
+      "file": "posts/erp-guide.webp",
+      "alt_en": "ERP implementation plan in Odoo with the stages scope, data, testing and go-live",
+      "alt_ar": "خطة تطبيق ERP في أودو بمراحل النطاق والبيانات والاختبار وبدء التشغيل"
+    },
+    "erp-upgrade-18-to-19": {
+      "file": "posts/erp-upgrade-18-to-19.webp",
+      "alt_en": "Code changes made by the Odoo upgrade_code command when a module moves to version 19",
+      "alt_ar": "التغييرات التي يجريها أمر upgrade_code في كود موديول عند نقله إلى أودو 19"
+    },
+    "erp-zatca-odoo": {
+      "file": "posts/erp-zatca-odoo.webp",
+      "alt_en": "Odoo sales journal, ZATCA tab, with the Onboard button",
+      "alt_ar": "دفتر يومية المبيعات في أودو، تبويب زاتكا، ويظهر زر الربط Onboard"
+    },
+    "erp-company-system": {
+      "file": "posts/erp-company-system.webp",
+      "alt_en": "Six business areas connected to one gold centre",
+      "alt_ar": "ستة أقسام في الشركة متصلة بمركز واحد"
+    },
+    "erp-excel-to-erp": {
+      "file": "posts/erp-excel-to-erp.webp",
+      "alt_en": "A spreadsheet turning into an organised system screen",
+      "alt_ar": "جدول Excel يتحول إلى شاشة نظام مرتبة"
+    },
+    "erp-odoo-cost": {
+      "file": "posts/erp-odoo-cost.webp",
+      "alt_en": "Five columns for the five parts of the Odoo cost, setup is the tallest",
+      "alt_ar": "خمسة أعمدة لأجزاء تكلفة أودو وأعلاها الإعداد"
+    },
+    "erp-choose-odoo-partner": {
+      "file": "posts/erp-choose-odoo-partner.webp",
+      "alt_en": "Three candidates side by side, the complete one in gold",
+      "alt_ar": "ثلاثة مرشحين متجاورين، والمكتمل بينهم باللون الذهبي"
+    }
+  },
+  "services": {
+    "ai-solutions": {
+      "file": "services/ai-solutions.webp",
+      "alt_en": "Odoo app tile with a gold chat bubble answering beside it",
+      "alt_ar": "أيقونة تطبيق أودو وبجانبها فقاعة محادثة ذهبية ترد على العميل"
+    },
+    "custom-software": {
+      "file": "services/custom-software.webp",
+      "alt_en": "One system shown on a screen, a tablet and a phone, joined by a gold line",
+      "alt_ar": "نظام واحد يظهر على شاشة وجهاز لوحي وهاتف يربط بينها خط ذهبي"
+    },
+    "erp-consulting": {
+      "file": "services/erp-consulting.webp",
+      "alt_en": "Plan board with a gold route between Odoo apps that ends at a flag",
+      "alt_ar": "لوحة خطة يمر عليها مسار ذهبي بين تطبيقات أودو وينتهي عند راية"
+    },
+    "odoo-development": {
+      "file": "services/odoo-development.webp",
+      "alt_en": "Gold block sliding into the last gap of a wall of dark blocks",
+      "alt_ar": "قطعة ذهبية تدخل في الفراغ الأخير داخل جدار من القطع الداكنة"
+    },
+    "odoo-e-invoicing": {
+      "file": "services/odoo-e-invoicing.webp",
+      "alt_en": "Invoice with a QR code passing through a gold gate with an approved seal",
+      "alt_ar": "فاتورة عليها رمز QR تمر عبر بوابة ذهبية وعليها ختم الموافقة"
+    },
+    "odoo-implementation": {
+      "file": "services/odoo-implementation.webp",
+      "alt_en": "Odoo app tiles placed on one board, with one tile going into its lit place",
+      "alt_ar": "أيقونات تطبيقات أودو على لوحة واحدة، وإحداها تنزل في مكانها المضيء"
+    },
+    "odoo-integration": {
+      "file": "services/odoo-integration.webp",
+      "alt_en": "Website and sales system joined by a glowing gold cable",
+      "alt_ar": "موقع إلكتروني ونظام مبيعات يربط بينهما كابل ذهبي مضيء"
+    },
+    "odoo-migration": {
+      "file": "services/odoo-migration.webp",
+      "alt_en": "Three rising steps marked 17, 18 and 19 with a gold path to the top",
+      "alt_ar": "ثلاث درجات صاعدة بأرقام 17 و18 و19 ومسار ذهبي يصل إلى القمة"
+    },
+    "odoo-performance": {
+      "file": "services/odoo-performance.webp",
+      "alt_en": "Server racks with gold lights and a rising gold arrow",
+      "alt_ar": "خوادم بأضواء ذهبية وسهم ذهبي صاعد"
+    },
+    "odoo-support": {
+      "file": "services/odoo-support.webp",
+      "alt_en": "Gold and white lifebuoy in front of a business system screen",
+      "alt_ar": "طوق نجاة ذهبي وأبيض أمام شاشة نظام أعمال"
+    },
+    "odoo-website-development": {
+      "file": "services/odoo-website-development.webp",
+      "alt_en": "The same online shop open on a computer screen and a phone",
+      "alt_ar": "متجر إلكتروني واحد مفتوح على شاشة كمبيوتر وهاتف"
+    }
+  },
+  "support": {
+    "continuing-support": {
+      "file": "support/continuing-support.webp",
+      "alt_en": "Calendar with a gold check on each day of support",
+      "alt_ar": "تقويم عليه علامة صح ذهبية على كل يوم دعم"
+    },
+    "error-fix": {
+      "file": "support/error-fix.webp",
+      "alt_en": "System window with a broken gold line and the missing piece moving into place",
+      "alt_ar": "نافذة نظام فيها خط ذهبي مقطوع والقطعة الناقصة تعود إلى مكانها"
+    },
+    "server-care": {
+      "file": "support/server-care.webp",
+      "alt_en": "Server racks protected by a gold shield with a check mark",
+      "alt_ar": "خوادم يحميها درع ذهبي عليه علامة صح"
+    },
+    "backup": {
+      "file": "support/backup.webp",
+      "alt_en": "Dark database with an identical gold copy beside it",
+      "alt_ar": "قاعدة بيانات داكنة وبجانبها نسخة ذهبية مطابقة"
+    },
+    "speed": {
+      "file": "support/speed.webp",
+      "alt_en": "Speed gauge with its needle in the bright gold area",
+      "alt_ar": "عداد سرعة ومؤشره في المنطقة الذهبية المضيئة"
+    },
+    "access-rights": {
+      "file": "support/access-rights.webp",
+      "alt_en": "Dark padlock with a gold shackle and a gold key",
+      "alt_ar": "قفل داكن بحلقة ذهبية ومفتاح ذهبي"
+    },
+    "small-changes": {
+      "file": "support/small-changes.webp",
+      "alt_en": "Control panel with three gold sliders set to different values",
+      "alt_ar": "لوحة تحكم بثلاثة مؤشرات ذهبية على قيم مختلفة"
+    },
+    "training": {
+      "file": "support/training.webp",
+      "alt_en": "Graduation cap on two books",
+      "alt_ar": "قبعة تخرج فوق كتابين"
+    }
+  }
+}

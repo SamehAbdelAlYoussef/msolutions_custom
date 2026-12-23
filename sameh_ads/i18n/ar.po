@@ -1,0 +1,1205 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_ads
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:45+0000\n"
+"PO-Revision-Date: 2026-12-23 10:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "%s (copy)"
+msgstr "%s (نسخة)"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "/contactus"
+msgstr "/contactus"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "<b>Check before you approve</b>"
+msgstr "<b>راجع قبل الاعتماد</b>"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "<span>Related services</span>"
+msgstr "<span>خدمات مرتبطة</span>"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "<span>WhatsApp</span>"
+msgstr "<span>واتساب</span>"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__link
+msgid ""
+"A page such as /contactus, or a full address that starts with https://."
+msgstr "صفحة مثل ‎/contactus، أو عنوان كامل يبدأ بـ https://."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__ai_step
+msgid "AI Is Writing"
+msgstr "الذكاء الاصطناعي يكتب"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__ai_error
+msgid "AI Stopped"
+msgstr "توقف الذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "AI is writing this offer. Reload the page in a minute."
+msgstr "يُكتب هذا العرض الآن. حدّث الصفحة بعد دقيقة."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "AI is writing:"
+msgstr "يُكتب الآن:"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__link
+msgid "Address"
+msgstr "العنوان"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__ai_goal
+msgid "Ai Goal"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__ai_pictures
+msgid "Ai Pictures"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.ui.menu,name:sameh_ads.menu_campaign
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "All Services with AI"
+msgstr "كل الخدمات بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__on_posts
+msgid "All articles"
+msgstr "كل المقالات"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__target__all
+msgid "All pages"
+msgstr "كل الصفحات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__on_projects
+msgid "All projects"
+msgstr "كل المشاريع"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "An approved offer needs a picture and a description of the picture."
+msgstr "العرض المعتمد يحتاج إلى صورة ووصف للصورة."
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__link_type__page
+msgid "Another page of this website"
+msgstr "صفحة أخرى في هذا الموقع"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__show_available
+msgid ""
+"Appears only while Available Now is switched on in the website settings."
+msgstr "تظهر فقط عند تفعيل «متاح الآن» في إعدادات الموقع."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_list
+msgid "Approve"
+msgstr "اعتماد"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__state__approved
+msgid "Approved"
+msgstr "معتمد"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_res_config_settings__sd_available
+#: model:ir.model.fields,field_description:sameh_ads.field_website__sd_available
+msgid "Available Now"
+msgstr "متاح الآن"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "Available now"
+msgstr "متاح الآن"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__show_side
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Beside the text"
+msgstr "بجانب النص"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Beside the text on wide screens"
+msgstr "بجانب النص على الشاشات العريضة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__button_label
+msgid "Button"
+msgstr "الزر"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__link_type
+msgid "Button Opens"
+msgstr "الزر يفتح"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__can_draw
+msgid "Can Draw"
+msgstr "يمكنه إنشاء صور"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Card at the corner"
+msgstr "بطاقة في الزاوية"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/wizard/campaign.py:0
+#: code:addons/sameh_ads/wizard/offer_ai.py:0
+msgid "Choose between 0 and %s pictures."
+msgstr "اختر من 0 إلى %s صور."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "Choose the offered service, or another target for the button."
+msgstr "اختر الخدمة المعروضة، أو وجهة أخرى للزر."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.s_sd_offer
+msgid "Chosen for this page from Website, Offers."
+msgstr "يُختار لهذه الصفحة من الموقع، ثم العروض."
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__target__chosen
+msgid "Chosen places"
+msgstr "أماكن محددة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__clicks
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__clicks
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.stat_view_list
+msgid "Clicks"
+msgstr "النقرات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__click_rate
+msgid "Clicks per 100 Views"
+msgstr "النقرات لكل 100 مشاهدة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.campaign_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_ai_view_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Continue with AI"
+msgstr "أكمل بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Corner"
+msgstr "الزاوية"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__country_ids
+msgid "Country Pages"
+msgstr "صفحات الدول"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_ai_view_form
+msgid "Create Draft"
+msgstr "إنشاء مسودة"
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_sameh_ad_ai
+msgid "Create an Offer with AI"
+msgstr "إنشاء عرض بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model,website_form_label:sameh_ads.model_crm_lead
+msgid "Create an Opportunity"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.actions.act_window,name:sameh_ads.offer_ai_action
+#: model:ir.ui.menu,name:sameh_ads.menu_ai
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Create with AI"
+msgstr "إنشاء بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__create_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__create_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__create_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__create_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__create_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__create_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__create_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__create_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.stat_view_search
+msgid "Day"
+msgstr "اليوم"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Delete"
+msgstr "حذف"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__alt
+msgid "Description"
+msgstr "الوصف"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__prompt
+msgid "Description for the AI"
+msgstr "وصف للذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__display_name
+#: model:ir.model.fields,field_description:sameh_ads.field_website__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__state__draft
+msgid "Draft"
+msgstr "مسودة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__website_id
+msgid "Empty: every website."
+msgstr "فارغ: كل المواقع."
+
+#. module: sameh_ads
+#. odoo-javascript
+#: code:addons/sameh_ads/static/src/website_builder/offer_option.xml:0
+msgid "Empty: the offer that fits the page best."
+msgstr "فارغ: العرض الأنسب للصفحة."
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__priority__3
+msgid "First"
+msgstr "الأول"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__date_start
+msgid "From"
+msgstr "من"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.layout
+#: model_terms:ir.ui.view,arch_db:sameh_ads.slot
+#: model_terms:ir.ui.view,arch_db:sameh_ads.tile
+msgid "From my services"
+msgstr "من خدماتي"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/wizard/campaign.py:0
+msgid "Gemini writes %(offers)s offers and draws %(pictures)s pictures."
+msgstr "يكتب Gemini ‏%(offers)s عرضًا ويرسم %(pictures)s صورة."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__goal
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__goal
+msgid "Goal"
+msgstr "الهدف"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__headline
+msgid "Headline"
+msgstr "العنوان الرئيسي"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "Hide this offer"
+msgstr "إخفاء هذا العرض"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__priority__2
+msgid "High"
+msgstr "مرتفعة"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__priority__1
+msgid "Higher"
+msgstr "أعلى"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_crm_lead__id
+#: model:ir.model.fields,field_description:sameh_ads.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__id
+#: model:ir.model.fields,field_description:sameh_ads.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_1024
+msgid "Image 1024"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_128
+msgid "Image 128"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_256
+msgid "Image 256"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_512
+msgid "Image 512"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__visitor_limit
+msgid "In seven days, counted in the browser of the visitor. 0: no limit."
+msgstr "خلال سبعة أيام، ويُحسب في متصفح الزائر. 0: بلا حد."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__whatsapp_too
+msgid "In the offer beside the text and in the chat."
+msgstr "في العرض بجانب النص وفي المحادثة."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__industry_slugs
+msgid "Industry Pages"
+msgstr "صفحات القطاعات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__name
+msgid "Internal Name"
+msgstr "الاسم الداخلي"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It guarantees something. Can you keep it?"
+msgstr "يحتوي على ضمان. هل يمكنك الالتزام به؟"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It mentions a discount or a percentage. Is it real?"
+msgstr "يذكر خصمًا أو نسبة. هل هي حقيقية؟"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It names a number of years."
+msgstr "يذكر عدد سنوات."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It puts the visitor under time pressure."
+msgstr "يضغط على الزائر بعامل الوقت."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It says something is free. Is it?"
+msgstr "يذكر أن شيئًا ما مجاني. هل هو كذلك؟"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "It says you are the best. Can you prove it?"
+msgstr "يقول إنك الأفضل. هل يمكنك إثبات ذلك؟"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_ai__service_id
+msgid "Its page is what the AI may say about the offer."
+msgstr "صفحتها هي ما يمكن للذكاء الاصطناعي قوله عن العرض."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__write_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__write_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__write_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__write_uid
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__write_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__write_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__write_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__write_date
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__date_end
+msgid "Last day. Empty: no end."
+msgstr "آخر يوم. فارغ: بلا نهاية."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__industry_slugs
+msgid ""
+"Last part of the page address, separated by commas, for example: retail, "
+"clinics."
+msgstr "الجزء الأخير من عنوان الصفحة، مفصولًا بفواصل، مثل: retail, clinics."
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_crm_lead
+msgid "Lead"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__leads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__leads
+msgid "Leads"
+msgstr "الطلبات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__made_with_ai
+msgid "Made With Ai"
+msgstr "أُنشئ بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__picture_ids
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "More Pictures"
+msgstr "صور إضافية"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "No translation yet, so visitors do not see it in: %s"
+msgstr "لا توجد ترجمة بعد، لذلك لا يراه الزوار في: %s"
+
+#. module: sameh_ads
+#: model_terms:ir.actions.act_window,help:sameh_ads.stat_action
+msgid "No views yet"
+msgstr "لا مشاهدات بعد"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__priority__0
+msgid "Normal"
+msgstr "عادية"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__note
+msgid "Note"
+msgstr "ملاحظة"
+
+#. module: sameh_ads
+#. odoo-javascript
+#: code:addons/sameh_ads/static/src/website_builder/offer_option.xml:0
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__ad_id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__ad_id
+#: model_terms:ir.ui.view,arch_db:sameh_ads.stat_view_search
+msgid "Offer"
+msgstr "العرض"
+
+#. module: sameh_ads
+#: model:ir.actions.act_window,name:sameh_ads.stat_action
+msgid "Offer Results"
+msgstr "نتائج العروض"
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_sameh_ad_stat
+msgid "Offer Results per Day"
+msgstr "نتائج العروض اليومية"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.snippets
+msgid "Offer from my services"
+msgstr "عرض من خدماتي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__service_id
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__service_id
+msgid "Offered Service"
+msgstr "الخدمة المعروضة"
+
+#. module: sameh_ads
+#: model:ir.actions.act_window,name:sameh_ads.offer_action
+#: model:ir.ui.menu,name:sameh_ads.menu_offers
+#: model:ir.ui.menu,name:sameh_ads.menu_root
+#: model_terms:ir.ui.view,arch_db:sameh_ads.res_config_settings_view_form
+msgid "Offers"
+msgstr "العروض"
+
+#. module: sameh_ads
+#: model:ir.actions.act_window,name:sameh_ads.campaign_action
+msgid "Offers for All Services with AI"
+msgstr "إعلانات لكل الخدمات بالذكاء الاصطناعي"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_res_config_settings__sd_available
+#: model:ir.model.fields,help:sameh_ads.field_website__sd_available
+#: model_terms:ir.ui.view,arch_db:sameh_ads.res_config_settings_view_form
+msgid ""
+"Offers that are set to say it show \"Available now\". Switch it off when you"
+" cannot take new work."
+msgstr ""
+"العروض المضبوطة لذلك تعرض عبارة «متاح الآن». أوقفها عندما لا يمكنك استقبال "
+"عمل جديد."
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_sameh_ad_campaign
+msgid "Offers with Pictures for Many Services"
+msgstr "عروض بصور لعدة خدمات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__show_side
+msgid ""
+"On articles, services, projects, countries and industries about the offered "
+"service. Follows the reader on a wide screen; on a small screen it is a tile"
+" inside the text."
+msgstr ""
+"في المقالات والخدمات والمشاريع والدول والقطاعات المتعلقة بالخدمة المعروضة. "
+"يتبع القارئ على الشاشة العريضة، ويظهر داخل النص على الشاشة الصغيرة."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "On the Website"
+msgstr "على الموقع"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__is_running
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_search
+msgid "On the Website Now"
+msgstr "على الموقع الآن"
+
+#. module: sameh_ads
+#: model:ir.model.constraint,message:sameh_ads.constraint_sameh_ad_stat_day_uniq
+msgid "One line per offer and day."
+msgstr "سطر واحد لكل عرض ويوم."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_campaign__service_ids
+msgid "One new offer for each of them."
+msgstr "عرض جديد لكل واحدة منها."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.campaign_view_form
+msgid ""
+"One offer for each service: text in Arabic and English, a set of pictures "
+"and the words visitors search for. You approve them before anyone sees them."
+msgstr ""
+"عرض لكل خدمة: نص بالعربية والإنجليزية ومجموعة صور والكلمات التي يبحث عنها "
+"الزوار. توافق عليها أنت قبل أن يراها أحد."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__text
+msgid "One or two sentences."
+msgstr "جملة أو جملتان."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__button_short
+msgid ""
+"One or two words, for the narrow card beside the text. Empty: the normal "
+"button text."
+msgstr "كلمة أو كلمتان للبطاقة الضيقة بجانب النص. فارغ: نص الزر العادي."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/wizard/campaign.py:0
+msgid ""
+"Only the texts are written: drawing needs a paid Gemini account and is "
+"switched off, or there is no key. Add your own pictures."
+msgstr ""
+"تُكتب النصوص فقط: رسم الصور يحتاج حساب Gemini مدفوعًا وهو متوقف، أو لا يوجد "
+"مفتاح. أضف صورك بنفسك."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__name
+msgid "Only you see it."
+msgstr "يظهر لك فقط."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_phone
+msgid "Optional, about 16 to 10."
+msgstr "اختيارية، بنسبة 16 إلى 10 تقريبًا."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_campaign__goal
+msgid "Optional, in your own words. Arabic or English."
+msgstr "اختياري، بكلماتك، بالعربية أو الإنجليزية."
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__link_type__url
+msgid "Other website"
+msgstr "موقع آخر"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__link_type__service
+msgid "Page of the offered service"
+msgstr "صفحة الخدمة المعروضة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Pages"
+msgstr "الصفحات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_phone
+msgid "Phone Picture"
+msgstr "صورة الهاتف"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_1920
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__image
+msgid "Picture"
+msgstr "الصورة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__image_alt
+msgid "Picture Description"
+msgstr "وصف الصورة"
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_sameh_ad_picture
+msgid "Picture of an Offer"
+msgstr "صورة عرض"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "Picture {{0}}"
+msgstr "صورة {{0}}"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__pictures
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__ai_step__pictures
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Pictures"
+msgstr "الصور"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_ai_view_form
+msgid ""
+"Pictures need a Gemini key in Settings. The draft gets no picture, you can "
+"add one by hand."
+msgstr ""
+"تحتاج الصور إلى مفتاح Gemini في الإعدادات. ستكون المسودة بلا صورة، ويمكنك "
+"إضافتها يدويًا."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__pictures
+msgid "Pictures per Offer"
+msgstr "عدد الصور لكل عرض"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Preview"
+msgstr "معاينة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Preview for you only."
+msgstr "معاينة لك فقط."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__priority
+msgid "Priority"
+msgstr "الأولوية"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__problem
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__problem
+msgid "Problem"
+msgstr "المشكلة"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__link_type__form
+msgid "Request form of the offered service"
+msgstr "نموذج طلب الخدمة المعروضة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.stat_view_list
+msgid "Requests"
+msgstr "الطلبات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__leads
+msgid ""
+"Requests sent from the website within a day after a click on this offer."
+msgstr "الطلبات المرسلة من الموقع خلال يوم بعد النقر على هذا العرض."
+
+#. module: sameh_ads
+#: model:ir.ui.menu,name:sameh_ads.menu_results
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Results"
+msgstr "النتائج"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_ai__offer_id
+msgid "Rewrite This Draft"
+msgstr "إعادة كتابة هذه المسودة"
+
+#. module: sameh_ads
+#: model:ir.actions.server,name:sameh_ads.ir_cron_ai_ir_actions_server
+msgid "Sameh Offers: write offers and draw pictures"
+msgstr "عروض سامح: كتابة العروض ورسم الصور"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__show_available
+msgid "Say \"Available now\""
+msgstr "عرض «متاح الآن»"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__sequence
+msgid "Sequence"
+msgstr "الترتيب"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__service_ids
+msgid "Service Pages"
+msgstr "صفحات الخدمات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_campaign__service_ids
+msgid "Services"
+msgstr "الخدمات"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Shape"
+msgstr "الشكل"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__button_short
+msgid "Short Button"
+msgstr "نص الزر القصير"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__text
+msgid "Short Text"
+msgstr "النص القصير"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__target
+msgid "Show On"
+msgstr "العرض في"
+
+#. module: sameh_ads
+#: model_terms:ir.actions.act_window,help:sameh_ads.offer_action
+msgid "Show visitors what you offer"
+msgstr "اعرض للزوار ما تقدمه"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_picture__image_small
+msgid "Small Picture"
+msgstr "صورة صغيرة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__show_corner
+msgid "Small card at the corner"
+msgstr "بطاقة صغيرة في الزاوية"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/ai_writer.py:0
+msgid "Something went wrong. Please try again."
+msgstr "حدث خطأ. حاول مرة أخرى."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.campaign_view_form
+msgid "Start"
+msgstr "ابدأ"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__stat_ids
+msgid "Stat"
+msgstr ""
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__state
+msgid "State"
+msgstr "الحالة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "Strip"
+msgstr "شريط"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer
+msgid "Suggested for what you are looking for"
+msgstr "مقترح لما تبحث عنه"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Take off the Website"
+msgstr "إزالة من الموقع"
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__ai_step__text
+msgid "Text"
+msgstr "النص"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Text and Button"
+msgstr "النص والزر"
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/ai_writer.py:0
+msgid "The AI service sent an incomplete text. Please try again."
+msgstr "أرسلت خدمة الذكاء الاصطناعي نصًا ناقصًا. حاول مرة أخرى."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_ai_view_form
+msgid ""
+"The AI writes the texts in English and Arabic from your facts and the page "
+"of the service. The result is a draft: nothing appears on the website before"
+" you approve it."
+msgstr ""
+"يكتب الذكاء الاصطناعي النصوص بالإنجليزية والعربية من معلوماتك وصفحة الخدمة. "
+"النتيجة مسودة: لا يظهر شيء على الموقع قبل اعتمادك."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "The address must be a page of this website and start with one slash."
+msgstr "يجب أن يكون العنوان صفحة في هذا الموقع ويبدأ بشرطة مائلة واحدة."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "The address must be complete and start with https:// or http://."
+msgstr "يجب أن يكون العنوان كاملًا ويبدأ بـ https:// أو http://."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "The limit cannot be negative."
+msgstr "لا يمكن أن يكون الحد سالبًا."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/ai_writer.py:0
+#: code:addons/sameh_ads/wizard/campaign.py:0
+#: code:addons/sameh_ads/wizard/offer_ai.py:0
+msgid ""
+"The module Sameh AI is not installed. You can still write offers by hand."
+msgstr "موديول Sameh AI غير مثبت. ما زال بإمكانك كتابة العروض يدويًا."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid "The offer ends before it starts."
+msgstr "ينتهي العرض قبل أن يبدأ."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_crm_lead__sd_offer_id
+msgid "The offer the visitor clicked before sending the request."
+msgstr "العرض الذي نقر عليه الزائر قبل إرسال الطلب."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__service_ids
+msgid "The pages of these services and the articles about them."
+msgstr "صفحات هذه الخدمات والمقالات عنها."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__service_id
+msgid ""
+"The strip and the corner card never appear on the page of this service. They"
+" come first on related pages."
+msgstr ""
+"لا يظهر الشريط وبطاقة الزاوية في صفحة هذه الخدمة، ويظهران أولًا في الصفحات "
+"المرتبطة بها."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/ai_writer.py:0
+msgid ""
+"The text is ready. Pictures need a Gemini key in Settings, or add your own."
+msgstr "النص جاهز. الصور تحتاج مفتاح Gemini في الإعدادات، أو أضف صورك."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__picture_ids
+msgid ""
+"The wide strip shows them one after the other, after the first picture."
+msgstr "يعرضها البنر العريض واحدة بعد الأخرى بعد الصورة الأولى."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "This offer is approved."
+msgstr "هذا العرض معتمد."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Tile inside the text on small screens"
+msgstr "داخل النص على الشاشات الصغيرة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "Time and Order"
+msgstr "الوقت والترتيب"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_search
+msgid "To Approve"
+msgstr "بانتظار الاعتماد"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__review_note
+msgid "To Check"
+msgstr "للمراجعة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__date_end
+msgid "Until"
+msgstr "حتى"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Use the language menu to see the other language."
+msgstr "استخدم قائمة اللغة لرؤية اللغة الأخرى."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__views
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad_stat__views
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_ads.stat_view_list
+msgid "Views"
+msgstr "المشاهدات"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__visitor_limit
+msgid "Views per Visitor"
+msgstr "المشاهدات لكل زائر"
+
+#. module: sameh_ads
+#: model_terms:ir.actions.act_window,help:sameh_ads.stat_action
+msgid ""
+"Views, clicks and requests are counted per offer and day. Your own visits, "
+"employees and robots are left out."
+msgstr ""
+"تُحسب المشاهدات والنقرات والطلبات لكل عرض ويوم. لا تُحسب زياراتك ولا زيارات "
+"الموظفين والروبوتات."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Visitors see this offer after you approve it."
+msgstr "يرى الزوار هذا العرض بعد اعتماده."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/wizard/offer_ai.py:0
+msgid ""
+"Visitors see this offer now. Take it off the website first, or create a new "
+"one."
+msgstr ""
+"يرى الزوار هذا العرض الآن. أزله من الموقع أولًا، أو أنشئ عرضًا جديدًا."
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_website
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__website_id
+msgid "Website"
+msgstr "الموقع"
+
+#. module: sameh_ads
+#: model:ir.model,name:sameh_ads.model_sameh_ad
+#: model:ir.model.fields,field_description:sameh_ads.field_crm_lead__sd_offer_id
+msgid "Website Offer"
+msgstr "عرض الموقع"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_picture__prompt
+msgid "What Gemini draws. Empty: a picture of your own."
+msgstr "ما يرسمه Gemini. فارغ: صورة من عندك."
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__search_words
+msgid "What Visitors Search For"
+msgstr "ما يبحث عنه الزوار"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_ai__goal
+msgid "What the offer should achieve, in your own words. Arabic or English."
+msgstr "ما يجب أن يحققه العرض، بكلماتك. بالعربية أو الإنجليزية."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_alt
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_picture__alt
+msgid "What the picture shows, for people who cannot see it."
+msgstr "ما تعرضه الصورة، لمن لا يستطيع رؤيتها."
+
+#. module: sameh_ads
+#: model:ir.model.fields.selection,name:sameh_ads.selection__sameh_ad__link_type__whatsapp
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__whatsapp_too
+msgid "WhatsApp as a second link"
+msgstr "واتساب كرابط ثانٍ"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_1024
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_128
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_1920
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_256
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__image_512
+msgid ""
+"Wide picture, about 2 to 1, with the subject in the middle: narrow cards "
+"show only the middle."
+msgstr ""
+"صورة عريضة بنسبة 2 إلى 1 تقريبًا والعنصر المهم في وسطها: البطاقات الضيقة "
+"تعرض الوسط فقط."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.look
+msgid "Wide strip"
+msgstr "شريط عريض"
+
+#. module: sameh_ads
+#: model:ir.model.fields,field_description:sameh_ads.field_sameh_ad__show_strip
+msgid "Wide strip in the page"
+msgstr "شريط عريض في الصفحة"
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_picture__image
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad_picture__image_small
+msgid "Wide, about 2 to 1, with the subject in the middle."
+msgstr "عريضة، نحو 2 إلى 1، والموضوع في المنتصف."
+
+#. module: sameh_ads
+#: model:ir.model.fields,help:sameh_ads.field_sameh_ad__search_words
+msgid ""
+"Words and short phrases in Arabic and English, separated by commas. A "
+"visitor who searched for one of them, on this website or in an advertisement"
+" that leads here, sees this offer first."
+msgstr ""
+"كلمات وعبارات قصيرة بالعربية والإنجليزية بينها فواصل. من يبحث عن إحداها في "
+"الموقع، أو يصل من إعلان بها، يرى هذا العرض أولًا."
+
+#. module: sameh_ads
+#: model_terms:ir.actions.act_window,help:sameh_ads.offer_action
+msgid ""
+"Write an offer, add a picture and approve it. The website shows it on the "
+"pages where it fits."
+msgstr "اكتب عرضًا وأضف صورة ثم اعتمده. يعرضه الموقع في الصفحات المناسبة له."
+
+#. module: sameh_ads
+#. odoo-python
+#: code:addons/sameh_ads/models/offer.py:0
+msgid ""
+"Write the page addresses of the industries in small Latin letters, separated"
+" by commas."
+msgstr "اكتب عناوين صفحات القطاعات بحروف لاتينية صغيرة مفصولة بفواصل."
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.s_sd_offer
+msgid "Your approved offer appears here"
+msgstr "يظهر عرضك المعتمد هنا"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "clicks"
+msgstr "نقرات"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_ai_view_form
+msgid "e.g. Companies with an old Odoo version should ask me for an upgrade"
+msgstr "مثال: أريد أن تطلب مني الشركات ذات إصدار أودو القديم الترقية"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.campaign_view_form
+msgid "e.g. Shops in Egypt and Iraq that still work with Excel"
+msgstr "مثال: محلات في مصر والعراق ما زالت تعمل على إكسل"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "e.g. Support, all pages"
+msgstr "مثال: الدعم، كل الصفحات"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "e.g. Your Odoo stopped? Send me the screen"
+msgstr "مثال: توقف أودو؟ أرسل لي صورة الشاشة"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_form
+msgid "e.g. e-invoice, ZATCA, فاتورة إلكترونية"
+msgstr "مثال: e-invoice, ZATCA, فاتورة إلكترونية"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "requests"
+msgstr "طلبات"
+
+#. module: sameh_ads
+#: model_terms:ir.ui.view,arch_db:sameh_ads.offer_view_kanban
+msgid "views"
+msgstr "مشاهدات"

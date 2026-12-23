@@ -1,0 +1,623 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_support
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:30+0000\n"
+"PO-Revision-Date: 2026-12-23 10:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "<i class=\"fa fa-whatsapp\" aria-hidden=\"true\"/> WhatsApp"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "<option value=\"\">Choose</option>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid ""
+"<span class=\"sp-file-text\" aria-hidden=\"true\"><b>Choose files</b> "
+"<span>or drop them here</span></span>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "<span>It can wait</span>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "<span>Part of the work is affected</span>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "<span>Work has stopped</span>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>A short note at the end.</strong> What changed, and how to notice if"
+" the problem returns."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "<strong>No passwords.</strong> Not in the text and not in the files."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>Tested on a copy.</strong> You check it with your own example, then "
+"it goes live."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>The cause first.</strong> You hear what is wrong in plain words."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>The full message.</strong> A screenshot, or the text under \"See "
+"details\"."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>The steps.</strong> The page you opened, what you clicked, what you "
+"expected."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>Who and since when.</strong> One user or everyone, and what changed "
+"before it began."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"<strong>You decide.</strong> Scope, time and price come in writing before "
+"the work starts."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.service_link
+msgid "A bigger job?"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "A field, a printed form, a report or an approval step."
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_upgrade
+msgid "A problem after an upgrade"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.service_link
+msgid "A project has its own page, with what it covers and how it goes."
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_change
+msgid "A small change or a report"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_access
+msgid "A user cannot open or edit something"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"After go-live, by agreement: questions, corrections and follow-up as your "
+"work changes."
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_error
+msgid "An error message appears"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__other
+msgid "Another version"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Ask for a change"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Ask for continuing support"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Ask for server care"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Ask for training"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid "Back to support"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Backups you can restore"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,help:sameh_support.field_helpdesk_ticket_category__support_articles
+msgid ""
+"Blog posts offered on the support page before the form, separated by commas."
+" Give the number at the end of the post's address, or its external ID. Posts"
+" that do not exist or are not published are skipped."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"Choose what you need. The form opens a ticket and gives you its number."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Company <small>(optional)</small>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Continuing support"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_service
+msgid "Continuing support or training"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket__display_name
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket_category__display_name
+#: model:ir.model.fields,field_description:sameh_support.field_website__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"Docker, Nginx, HTTPS and updates, with alerts for disk, memory and services "
+"when we agree on them."
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_einvoice
+msgid "E-invoicing: ZATCA or ETA"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Each person sees and edits what the job needs, and no more."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Email for the reply"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_email
+msgid "Emails do not arrive"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Fix access rights"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Fixing errors"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket_category__support_articles
+msgid "Help Articles"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model,name:sameh_support.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model,name:sameh_support.model_helpdesk_ticket_category
+msgid "Helpdesk Ticket Category"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "How the work goes"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "How urgent is it?"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__unknown
+msgid "I do not know"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"I find the cause, try the fix on a test copy, then move it to your live "
+"system."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "I measure the slow actions, treat the cause, then measure again."
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket__id
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket_category__id
+#: model:ir.model.fields,field_description:sameh_support.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Leave this empty"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__16
+msgid "Odoo 16"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__17
+msgid "Odoo 17"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__18
+msgid "Odoo 18"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__19
+msgid "Odoo 19"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields.selection,name:sameh_support.selection__helpdesk_ticket__odoo_version__20
+msgid "Odoo 20"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket__odoo_version
+msgid "Odoo Version"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Odoo support, from one error to ongoing care"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Odoo version"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Open a ticket"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.ui.view,website_meta_title:sameh_support.support
+msgid "Open an Odoo support ticket | Sameh Abdelaal"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "Please attach no more than %s files."
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "Please check the email address."
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "Please choose one of the options."
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "Please fill in this field."
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "Please keep this under %s characters."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid ""
+"Recorded training and a written guide for the people who use the system."
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.ui.view,website_meta_description:sameh_support.support
+msgid ""
+"Report a problem in your Odoo system: what to send, articles for the common "
+"errors, and a short form that gives you a ticket number."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Report a slow screen"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Report an error"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.portal_record_sidebar
+msgid "Sameh"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Scheduled backups, and a restore test that proves they work."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Screenshots or files <small>(optional)</small>"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.account
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid "See my tickets"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Send the ticket"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid ""
+"Sent from the website without signing in, so the email address is not verified.\n"
+"Name: %(name)s\n"
+"Company: %(company)s"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Server care"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_server
+msgid "Server, backups or hosting"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Set up backups"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.account
+msgid "Sign in to see your tickets"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Slow screens"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Small changes and reports"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_other
+msgid "Something else"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Start support"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_figures
+msgid "Stock or accounting figures are wrong"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Subject"
+msgstr ""
+
+#. module: sameh_support
+#: model:website.menu,name:sameh_support.menu_support
+msgid "Support"
+msgstr ""
+
+#. module: sameh_support
+#: model:ir.model.fields,field_description:sameh_support.field_helpdesk_ticket__support_source
+msgid "Support Source"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Team training"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "The content of this file does not match its type: %s"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid ""
+"The files are too large: %(file)s MB each, %(total)s MB together at most."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid ""
+"The reply comes to your email, with a link to open the ticket and answer in "
+"it. If you already have an account with the same address, the ticket is in "
+"your tickets too."
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.category,name:sameh_support.category_slow
+msgid "The system is slow"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid ""
+"The ticket was not sent. Please correct the marked fields and attach your "
+"files again."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "This may solve it now:"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid "This type of file is not accepted: %s"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid "Ticket number"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid "Ticket received"
+msgstr ""
+
+#. module: sameh_support
+#. odoo-python
+#: code:addons/sameh_support/controllers/main.py:0
+msgid ""
+"Too many tickets were sent in the last hour. Please wait a little and try "
+"again."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid ""
+"Up to 5 files, 10 MB each and 25 MB together: images, PDF, TXT, LOG, CSV, "
+"ZIP, XLSX or DOCX."
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "Users and access rights"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.channel,name:sameh_support.channel_website
+#: model:ir.model,name:sameh_support.model_website
+msgid "Website"
+msgstr ""
+
+#. module: sameh_support
+#: model:helpdesk.ticket.team,name:sameh_support.team_website
+msgid "Website support"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "What I take care of"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "What do you need?"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "What happens, step by step"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.support
+msgid "What to send"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.received
+msgid "Your message was sent"
+msgstr ""
+
+#. module: sameh_support
+#: model_terms:ir.ui.view,arch_db:sameh_support.form
+msgid "Your name"
+msgstr ""

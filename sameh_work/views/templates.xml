@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- The website of a project in a browser frame. Needs: work.
+         Live: work.js loads the website itself. Otherwise a picture of the page moves in the frame. -->
+    <template id="preview" name="Website Preview">
+        <t t-set="domain" t-value="work._sw_domain()"/>
+        <div t-attf-class="sw-frame #{'' if work.url else 'sw-frame-plain'}" t-att-data-sw-live="work.url if work._sw_live() else None" t-att-data-sw-title="work.name">
+            <div t-if="domain" class="sw-bar">
+                <span class="sw-domain" dir="ltr" t-out="domain"/>
+                <span t-if="work._sw_live()" t-attf-class="sw-state #{'sw-wide' if work.preview_image else ''}">Live website</span>
+                <span t-if="work.preview_image and work.preview_date" t-attf-class="sw-state #{'sw-small' if work._sw_live() else ''}">Page on <t t-out="work.preview_date" t-options="{'widget': 'date', 'format': 'd MMM y'}"/></span>
+            </div>
+            <div t-attf-class="sw-view #{'sh-wait' if not work._sw_live() and (work.preview_image if work.url else work.image_1920) else ''}">
+                <img t-if="work.url and not work._sw_live() and work.preview_image" class="sw-tall" t-att-src="env['website'].image_url(work, 'preview_image')" t-att-srcset="work._sw_preview_srcset()" sizes="(max-width: 991px) 92vw, 58vw" alt="" loading="lazy"/>
+                <img t-elif="not work.url and work.image_1920" class="sw-still" t-att-src="env['website'].image_url(work, 'image_1024')" t-att-alt="work.name" loading="lazy"/>
+                <div t-elif="not work.url and work.odoo_version" class="sw-figure"><span class="sw-odoo">Odoo</span> <span t-out="work._sw_version()"/></div>
+                <!-- Phones get the picture: lighter, and a frame can be drawn at the wrong size there. -->
+                <div t-else="" class="sw-wait" t-att-dir="'ltr' if domain else None" t-out="domain or work.name"/>
+                <img t-if="work._sw_live() and work.preview_image" class="sw-tall sw-small" t-att-src="env['website'].image_url(work, 'preview_image')" t-att-srcset="work._sw_preview_srcset()" sizes="(max-width: 991px) 92vw, 58vw" alt="" loading="lazy"/>
+            </div>
+        </div>
+    </template>
+
+    <!-- One project of a list. Needs: work -->
+    <template id="work_item" name="Project in the List">
+        <article class="sw-item">
+            <t t-call="sameh_work.preview"/>
+            <div class="sw-text">
+                <h3 t-if="sw_home" class="sw-name"><a class="sw-link" t-att-href="work.website_url" t-out="work.name"/></h3>
+                <h2 t-else="" class="sw-name"><a class="sw-link" t-att-href="work.website_url" t-out="work.name"/></h2>
+                <p t-if="work.client_sector or work.country" class="sw-who">
+                    <t t-set="sw_flag" t-value="work.sudo().country_id.image_url"/>
+                    <span t-if="work.client_sector" t-out="work.client_sector"/>
+                    <span t-if="work.country" class="sw-land"><img t-if="sw_flag" t-att-src="sw_flag" alt="" width="30" height="20" loading="lazy"/><t t-out="work.country"/></span>
+                </p>
+                <p t-if="work.summary" class="sw-sum" t-out="work.summary"/>
+                <p t-if="not work.is_published" class="sw-draft">Not published, only you see it</p>
+                <div class="sw-do">
+                    <a t-if="work.url" class="sw-go" t-att-href="work.url" target="_blank" rel="noopener">Open the website<span class="visually-hidden">: <t t-out="work.name"/></span></a>
+                    <a class="sw-go sw-go-in" t-att-href="work.website_url">Project details<span class="visually-hidden">: <t t-out="work.name"/></span></a>
+                </div>
+            </div>
+        </article>
+    </template>
+
+    <!-- Inside of the "Work" section of the home page, see models/ir_qweb.py -->
+    <template id="home_section" name="Projects on the Home Page">
+        <t t-set="sw_home" t-value="env['sameh.case.study']._sw_home()"/>
+        <div class="container-fluid sh-wide sw-home o_not_editable" contenteditable="false">
+            <h2>Systems I built that are running today</h2>
+            <div class="sw-list">
+                <t t-foreach="sw_home[0]" t-as="work" t-call="sameh_work.work_item"/>
+            </div>
+            <details t-if="sw_home[1]" class="sw-more">
+                <summary class="btn sh-ghost btn-lg">Show more</summary>
+                <div class="sw-list">
+                    <t t-foreach="sw_home[1]" t-as="work" t-call="sameh_work.work_item"/>
+                </div>
+            </details>
+            <a class="sw-go sw-go-in sw-all" href="/work">All projects</a>
+        </div>
+    </template>
+
+    <template id="work_index" inherit_id="sameh_seo.work_index" name="Projects List">
+        <xpath expr="//div[@id='wrap']" position="attributes">
+            <attribute name="class" add="sw-index" separator=" "/>
+        </xpath>
+        <xpath expr="//div[hasclass('ss-grid')]" position="replace">
+            <nav t-if="sw_countries or sw_sectors" id="projects" class="sw-filter" aria-label="Filter projects">
+                <div>
+                <a href="/work#projects" t-att-aria-current="None if sw_active else 'true'">All projects</a>
+                <a t-foreach="sw_countries or []" t-as="land" t-attf-href="/work?country=#{land.code.lower()}#projects" rel="nofollow"
+                   t-att-aria-current="'true' if sw_active == ('country', land.code.lower()) else None"><img t-att-src="land.image_url" alt="" width="30" height="20"/><t t-out="land.name"/></a>
+                </div>
+                <div t-if="sw_sectors">
+                <a t-foreach="sw_sectors or []" t-as="kind" t-attf-href="/work?sector=#{kind[0]}#projects" rel="nofollow"
+                   t-att-aria-current="'true' if sw_active == ('sector', kind[0]) else None" t-out="kind[1]"/>
+                </div>
+            </nav>
+            <div class="sw-list">
+                <t t-foreach="records" t-as="work" t-call="sameh_work.work_item"/>
+            </div>
+        </xpath>
+    </template>
+
+    <template id="work_page" inherit_id="sameh_seo.work_page" name="Project Page">
+        <xpath expr="//div[@id='wrap']" position="attributes">
+            <attribute name="class" add="sw-page" separator=" "/>
+        </xpath>
+        <xpath expr="//t[@t-call='sameh_seo.page_hero']" position="replace">
+            <header class="ss-hero sw-hero">
+                <div class="container">
+                    <t t-call="sameh_seo.breadcrumbs"/>
+                    <div class="sw-open">
+                        <div class="sw-say">
+                            <h1 t-if="work.h1" class="ss-hero-title" t-field="work.h1"/>
+                            <h1 t-else="" class="ss-hero-title" t-field="work.name"/>
+                            <p t-if="work.summary or editable" class="ss-hero-summary lead" t-field="work.summary"/>
+                            <div class="ss-hero-actions d-flex flex-wrap">
+                                <t t-set="hero_wa" t-value="website.sudo()._ss_whatsapp_url(work.name)"/>
+                                <a class="ss-btn-contact btn btn-primary" t-att-href="website._ss_contact_url()" rel="nofollow">Ask about a similar project</a>
+                                <a t-if="hero_wa" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="hero_wa" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                            </div>
+                        </div>
+                        <dl class="sw-facts">
+                            <div t-if="work.client_id"><dt>Client</dt><dd class="sw-client">
+                                <img t-if="work.client_id.logo" t-att-src="website.image_url(work.client_id, 'logo')" t-att-alt="work.client_id.name" height="40"/>
+                                <span t-field="work.client_id.name"/></dd></div>
+                            <div t-elif="work.client_name"><dt>Client</dt><dd><span t-field="work.client_name"/></dd></div>
+                            <div t-else=""><dt>Project</dt><dd><span t-field="work.name"/></dd></div>
+                            <div t-if="work.client_sector"><dt>Sector</dt><dd><span t-field="work.client_sector"/></dd></div>
+                            <div t-if="work.country"><dt>Country</dt><dd class="sw-land">
+                                <t t-set="sw_flag" t-value="work.sudo().country_id.image_url"/>
+                                <img t-if="sw_flag" t-att-src="sw_flag" alt="" width="30" height="20"/><span t-field="work.country"/></dd></div>
+                            <div t-if="work.odoo_version"><dt>Odoo version</dt><dd t-out="work._sw_version()"/></div>
+                            <div t-if="work.scope"><dt>Scope</dt><dd><span t-field="work.scope"/></dd></div>
+                            <div t-if="work.url"><dt>Website</dt><dd><a t-att-href="work.url" target="_blank" rel="noopener" dir="ltr" t-out="work.url.split('://')[-1].strip('/')"/></dd></div>
+                        </dl>
+                    </div>
+                </div>
+            </header>
+        </xpath>
+        <xpath expr="//div[hasclass('ss-cover')]" position="replace">
+            <div t-if="work.url or work.image_1920" class="ss-cover sw-cover container">
+                <t t-call="sameh_work.preview"/>
+                <a t-if="work.url" class="sw-go" t-att-href="work.url" target="_blank" rel="noopener">Open the website</a>
+            </div>
+        </xpath>
+        <xpath expr="//article" position="attributes">
+            <attribute name="t-if">work.body or editable</attribute>
+        </xpath>
+        <xpath expr="//article" position="after">
+            <section t-if="work.gallery_ids" class="sw-gallery container" aria-label="More screens">
+                <figure t-foreach="work.gallery_ids" t-as="screen">
+                    <img t-att-src="website.image_url(screen, 'image_1920')" t-att-alt="screen.name" width="1400" height="875" loading="lazy"/>
+                    <figcaption t-field="screen.name"/>
+                </figure>
+            </section>
+        </xpath>
+        <!-- The list also holds services that only link to the project. -->
+        <xpath expr="//t[@t-set='section_title']" position="replace">
+            <t t-set="section_title">Related services</t>
+        </xpath>
+        <xpath expr="//t[@t-call='sameh_seo.cta']" position="replace">
+            <section t-if="sw_next" class="sw-next">
+                <a class="container" t-att-href="sw_next.website_url">
+                    <h2>Next project: <span t-out="sw_next.name"/></h2>
+                </a>
+            </section>
+            <t t-call="sameh_seo.cta"><t t-set="cta_title">Do you need something similar?</t></t>
+        </xpath>
+    </template>
+
+    <!-- The same section as a block of the editor, to put it back after it was removed -->
+    <template id="s_sw_projects" name="Projects">
+        <section class="sh-work o_cc o_cc1" id="work" data-snippet="s_sw_projects" data-name="Projects"/>
+    </template>
+    <template id="snippets" inherit_id="website.snippets" name="Projects block">
+        <xpath expr="//snippets[@id='snippet_structure']/t[@t-snippet='website.s_quotes_carousel']" position="before">
+            <t t-snippet="sameh_work.s_sw_projects" string="Projects" group="people"><keywords>projects, work, clients, websites</keywords></t>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,8 @@
+[
+ {"name": "Qasswara", "url": "https://qasswara.com", "picture": "qasswara", "en": "Online shop for home, coffee and body care", "ar": "متجر لمنتجات العناية بالمنزل والجسم والقهوة"},
+ {"name": "TAQAT", "name_ar": "طاقات", "url": "https://www.taqat.qa/ar", "picture": "taqat", "en": "Trade and business solutions in Qatar", "ar": "تجارة وحلول أعمال في قطر"},
+ {"name": "Relief Center", "url": "https://www.reliefcenter.com/ar", "picture": "relief", "work": "relief-center", "en": "Humanitarian response platform", "ar": "منصة للاستجابة الإنسانية"},
+ {"name": "Pearl Pixels", "url": "https://www.pearlpixels.com", "picture": "pearlpixels", "en": "Digital marketing agency", "ar": "وكالة تسويق رقمي"},
+ {"name": "Taqat Properties", "url": "https://www.taqatprop.com", "picture": "taqatprop", "work": "taqat-prop", "en": "Properties for rent in Qatar", "ar": "عقارات للإيجار في قطر"},
+ {"name": "Manager Solutions", "url": "https://msolutions-eg.com", "picture": "msolutions", "work": "manager-solutions", "en": "Odoo platform for many companies", "ar": "منصة أودو لعدة شركات"}
+]

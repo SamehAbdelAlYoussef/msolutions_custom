@@ -1,0 +1,285 @@
+{
+  "key": "erp-eta-odoo",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "How to set up the Egyptian e-invoice in Odoo 19",
+    "ar": "شرح إعداد الفاتورة الإلكترونية المصرية في أودو 19"
+  },
+  "subtitle": {
+    "en": "Portal registration, item codes, the USB signing key, and what standard Odoo does not cover",
+    "ar": "التسجيل على البوابة، وأكواد الأصناف، ومفتاح التوقيع USB، وما لا يغطيه أودو القياسي"
+  },
+  "teaser": {
+    "en": "Odoo 19 can prepare, sign and send invoices to the Egyptian Tax Authority. The slow parts are item codes and the signing computer, so start with those.",
+    "ar": "يستطيع أودو 19 إعداد الفواتير وتوقيعها وإرسالها إلى مصلحة الضرائب المصرية. الأجزاء التي تستغرق وقتًا هي تكويد الأصناف وجهاز التوقيع، فابدأ بهما."
+  },
+  "tags": [
+    {
+      "en": "E-invoicing",
+      "ar": "الفاتورة الإلكترونية"
+    },
+    {
+      "en": "Egypt",
+      "ar": "مصر"
+    },
+    {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    }
+  ],
+  "meta_title": {
+    "en": "How to Set Up the Egyptian E-Invoice in Odoo 19",
+    "ar": "شرح إعداد الفاتورة الإلكترونية المصرية في أودو"
+  },
+  "meta_description": {
+    "en": "Connect Odoo 19 to the Egyptian Tax Authority: client ID and secret, EGS and GS1 item codes, USB signing, common errors, and where e-receipts differ.",
+    "ar": "ربط أودو 19 بمصلحة الضرائب المصرية: بيانات الربط، أكواد EGS وGS1، التوقيع بمفتاح USB، الأخطاء الشائعة، والفرق مع الإيصال الإلكتروني."
+  },
+  "primary_keyword": {
+    "en": "how to set up Egyptian e-invoice in Odoo",
+    "ar": "شرح إعداد الفاتورة الإلكترونية المصرية في أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo ETA client ID",
+      "Odoo EGS item codes",
+      "ETA USB token Odoo"
+    ],
+    "ar": [
+      "أكواد EGS في أودو",
+      "التوقيع الإلكتروني للفاتورة في أودو"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-e-invoicing",
+    "odoo-implementation"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-zatca-odoo",
+    "erp-upgrade-18-to-19"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 sends invoices to the Egyptian Tax Authority (ETA) through its standard module <strong>Egypt E-Invoicing</strong>. You need four things: API credentials from the ETA portal, an approved code for every item, complete company and customer data, and an electronic signature on a USB key connected to the computer of the person who signs.",
+      "ar": "يرسل أودو 19 الفواتير إلى مصلحة الضرائب المصرية من خلال الموديول القياسي <strong>Egypt E-Invoicing</strong>. تحتاج إلى أربعة أشياء: بيانات الربط من بوابة المصلحة، وكود معتمد لكل صنف، وبيانات كاملة للشركة والعملاء، وتوقيع إلكتروني على مفتاح USB متصل بجهاز الشخص الذي يوقّع."
+    },
+    {
+      "tag": "p",
+      "en": "The module does not send point of sale e-receipts. That is a separate ETA system and needs extra work, explained below. This article belongs to the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a>.",
+      "ar": "ولا يرسل هذا الموديول الإيصالات الإلكترونية لنقاط البيع، فهي منظومة مستقلة لدى المصلحة وتحتاج إلى عمل إضافي نوضحه لاحقًا. هذا المقال جزء من <a href=\"{{post:erp-guide}}\">دليل تطبيق نظام ERP</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Who has to issue e-invoices in Egypt?",
+      "ar": "من الملزم بإصدار الفاتورة الإلكترونية في مصر؟"
+    },
+    {
+      "tag": "p",
+      "en": "According to the <a href=\"https://eta.gov.eg/ar/node/1381\">ETA's own explanation</a>, Minister of Finance decision 323 of 2022 obliged all taxpayers to join the e-invoice system for business transactions, with exemptions for some sovereign bodies. The conditions are an electronic signature or seal, items coded with approved codes, and integration with the system.",
+      "ar": "بحسب <a href=\"https://eta.gov.eg/ar/node/1381\">شرح مصلحة الضرائب نفسها</a>، ألزم قرار وزير المالية رقم 323 لسنة 2022 جميع الممولين بالانضمام إلى منظومة الفاتورة الإلكترونية للتعاملات بين المنشآت، مع استثناءات لبعض الجهات السيادية. والشروط هي استخراج التوقيع أو الختم الإلكتروني، وتكويد السلع والخدمات بالأكواد المعتمدة، والتكامل مع المنظومة."
+    },
+    {
+      "tag": "p",
+      "en": "The ETA also <a href=\"https://eta.gov.eg/ar/news/mnzwmt-alfatwrt-alalktrwnyt-7\">announced</a> that from 1 April 2023 only electronic invoices count for deducting or refunding VAT and for proving costs in tax returns. So your customers need your e-invoice too, not only the authority.",
+      "ar": "كما <a href=\"https://eta.gov.eg/ar/news/mnzwmt-alfatwrt-alalktrwnyt-7\">أعلنت المصلحة</a> أنه اعتبارًا من 1 أبريل 2023 لا يُعتد إلا بالفواتير الإلكترونية في خصم ضريبة القيمة المضافة أو ردها وفي إثبات التكاليف عند تقديم الإقرارات. أي أن عملاءك يحتاجون إلى فاتورتك الإلكترونية أيضًا، وليس المصلحة وحدها."
+    },
+    {
+      "tag": "note",
+      "en": "These rules were checked in December 2026 and can change. Confirm your position with the ETA or your accountant.",
+      "ar": "راجعت هذه القواعد في ديسمبر 2026، وهي قابلة للتغيير. تأكد من موقفك مع المصلحة أو مع محاسبك."
+    },
+    {
+      "tag": "h2",
+      "en": "Start with these three, because they take the longest",
+      "ar": "ابدأ بهذه الثلاثة لأنها الأطول وقتًا"
+    },
+    {
+      "tag": "h3",
+      "en": "Item codes",
+      "ar": "أكواد الأصناف"
+    },
+    {
+      "tag": "p",
+      "en": "Every product and service on an invoice needs a GS1 or EGS code. In Odoo 19 it goes in the barcode field, or in the ETA item code field on the product when the barcode is used for something else. Odoo treats a code starting with <code>EG</code> as EGS and any other as GS1. A product with neither field filled cannot be sent.",
+      "ar": "يحتاج كل منتج أو خدمة في الفاتورة إلى كود GS1 أو EGS. يُكتب في أودو 19 في حقل الباركود، أو في حقل كود المصلحة داخل المنتج إذا كان الباركود مستخدمًا لغرض آخر. ويعامل أودو الكود الذي يبدأ بـ <code>EG</code> على أنه EGS، وما عداه على أنه GS1. والمنتج الذي لم يُملأ فيه أي من الحقلين لا يمكن إرساله."
+    },
+    {
+      "tag": "h3",
+      "en": "The signing key",
+      "ar": "مفتاح التوقيع"
+    },
+    {
+      "tag": "p",
+      "en": "Order the electronic signature on a USB key from a licensed provider. Each person who signs needs their own key, and Odoo allows one key per user in each company.",
+      "ar": "اطلب التوقيع الإلكتروني على مفتاح USB من جهة مرخصة. يحتاج كل شخص يوقّع إلى مفتاح خاص به، ويسمح أودو بمفتاح واحد لكل مستخدم في كل شركة."
+    },
+    {
+      "tag": "h3",
+      "en": "Customer data",
+      "ar": "بيانات العملاء"
+    },
+    {
+      "tag": "p",
+      "en": "The module requires country, governorate, city, street and building number, plus the tax number for companies. For individuals, Odoo asks for the number when the invoice reaches the <strong>invoicing threshold</strong> in the settings. The default is zero, which means always. Ask your accountant for the current limit and enter it.",
+      "ar": "يشترط الموديول الدولة والمحافظة والمدينة والشارع ورقم المبنى، مع الرقم الضريبي للشركات. أما الأفراد فيطلب أودو رقمهم عندما تبلغ الفاتورة <strong>حد الفوترة</strong> المسجل في الإعدادات. والقيمة الافتراضية صفر، أي أنه يُطلب دائمًا. اسأل محاسبك عن الحد الساري وأدخله."
+    },
+    {
+      "tag": "h2",
+      "en": "Set up Odoo, step by step",
+      "ar": "إعداد أودو خطوة بخطوة"
+    },
+    {
+      "tag": "oli",
+      "en": "Install <strong>Egypt E-Invoicing</strong> (<code>l10n_eg_edi_eta</code>) on a test copy of your database.",
+      "ar": "ثبّت <strong>Egypt E-Invoicing</strong> (<code>l10n_eg_edi_eta</code>) على نسخة اختبار من قاعدة بياناتك."
+    },
+    {
+      "tag": "oli",
+      "en": "On the ETA portal, open your taxpayer profile and register an ERP system. The portal gives a client ID and two client secrets. Treat them like passwords. Ask for preproduction access as well, because its credentials are different.",
+      "ar": "على بوابة المصلحة، افتح ملف الممول وسجّل نظام ERP. تعطيك البوابة Client ID ورمزين سريين Client Secret، فعاملها كما تعامل كلمات المرور. واطلب أيضًا الدخول إلى بيئة ما قبل الإنتاج، لأن بياناتها مختلفة."
+    },
+    {
+      "tag": "oli",
+      "en": "In the Accounting settings, under <strong>ETA E-Invoicing Settings</strong>, enter the client ID and secret, and leave the production option off.",
+      "ar": "في إعدادات المحاسبة، تحت <strong>ETA E-Invoicing Settings</strong>، أدخل Client ID والرمز السري، واترك خيار الإنتاج غير مفعّل."
+    },
+    {
+      "tag": "oli",
+      "en": "On each sales journal, set the branch, the ETA activity code and the branch ID shown on your taxpayer profile in the ETA portal.",
+      "ar": "في كل دفتر مبيعات، حدّد الفرع، وكود النشاط لدى المصلحة، ورقم الفرع الظاهر في ملف الممول على بوابة المصلحة."
+    },
+    {
+      "tag": "oli",
+      "en": "Check that every tax has an ETA code and every unit of measure has an ETA unit code.",
+      "ar": "تأكد من أن لكل ضريبة كودًا لدى المصلحة، ولكل وحدة قياس كود وحدة."
+    },
+    {
+      "tag": "oli",
+      "en": "On the signing computer, install the local Odoo service that reads the USB key. Odoo's documentation uses the Windows virtual IoT for this.",
+      "ar": "على جهاز التوقيع، ثبّت خدمة أودو المحلية التي تقرأ مفتاح USB. تستخدم وثائق أودو لهذا الغرض برنامج Virtual IoT على ويندوز."
+    },
+    {
+      "tag": "oli",
+      "en": "In Odoo, open <strong>Thumb Drive</strong> in the accounting configuration, add the key with its PIN and the access token of the local service, then press <strong>Get certificate</strong>.",
+      "ar": "في أودو، افتح <strong>Thumb Drive</strong> من إعدادات المحاسبة، وأضف المفتاح مع رقم PIN ورمز الوصول الخاص بالخدمة المحلية، ثم اضغط <strong>Get certificate</strong>."
+    },
+    {
+      "tag": "h2",
+      "en": "The daily flow",
+      "ar": "الدورة اليومية"
+    },
+    {
+      "tag": "oli",
+      "en": "Confirm the invoice.",
+      "ar": "أكّد الفاتورة."
+    },
+    {
+      "tag": "oli",
+      "en": "Press <strong>Sign Invoice</strong> on the computer that holds the USB key. You can also select several invoices in the list and sign them together. By default only accounting administrators see this button.",
+      "ar": "اضغط <strong>Sign Invoice</strong> على الجهاز المتصل به مفتاح USB. ويمكنك تحديد عدة فواتير من القائمة وتوقيعها معًا. ويظهر هذا الزر افتراضيًا لمديري المحاسبة فقط."
+    },
+    {
+      "tag": "oli",
+      "en": "Send it. If Odoo tried to send before the signature existed, the invoice shows an error: sign it, then press <strong>Retry</strong>.",
+      "ar": "أرسلها. وإذا حاول أودو الإرسال قبل وجود التوقيع فسيظهر خطأ على الفاتورة: وقّعها ثم اضغط <strong>Retry</strong>."
+    },
+    {
+      "tag": "oli",
+      "en": "Wait for the ETA's result. <strong>Submitted</strong> means received and still being validated. Only <strong>Valid</strong> means finished.",
+      "ar": "انتظر نتيجة المصلحة. حالة <strong>Submitted</strong> تعني أنها استُلمت وما زالت تحت التحقق، ولا ينتهي الأمر إلا بحالة <strong>Valid</strong>."
+    },
+    {
+      "tag": "p",
+      "en": "Because the key is a physical object, signing depends on a person and a computer. Decide who signs when that person is on leave, and never share the PIN in a chat group.",
+      "ar": "ولأن المفتاح قطعة مادية، فالتوقيع مرتبط بشخص وجهاز. حدّد من يوقّع عند غياب هذا الشخص، ولا ترسل رقم PIN أبدًا في مجموعة محادثة."
+    },
+    {
+      "tag": "h2",
+      "en": "Common errors and their causes",
+      "ar": "أخطاء شائعة وأسبابها"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>EGS/GS1 barcode is not set:</strong> a product on the invoice has no code, often a service or a delivery charge.",
+      "ar": "<strong>كود EGS/GS1 غير موجود:</strong> صنف في الفاتورة بلا كود، وكثيرًا ما يكون خدمة أو رسوم توصيل."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Required customer details are missing:</strong> usually the building number or the governorate.",
+      "ar": "<strong>بيانات العميل المطلوبة ناقصة:</strong> غالبًا رقم المبنى أو المحافظة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Unit of measure codes are not correct:</strong> a unit your team created was never linked to an ETA unit.",
+      "ar": "<strong>أكواد وحدات القياس غير صحيحة:</strong> وحدة أنشأها فريقك ولم تُربط بوحدة لدى المصلحة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Please set up a personal drive:</strong> the user who pressed Sign has no USB key registered under their name.",
+      "ar": "<strong>رسالة تطلب إعداد مفتاح شخصي:</strong> المستخدم الذي ضغط زر التوقيع ليس له مفتاح USB مسجل باسمه."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Invalid at the ETA:</strong> the document arrived but failed validation. Open it on the portal, where the failing rule is shown.",
+      "ar": "<strong>الفاتورة Invalid لدى المصلحة:</strong> وصل المستند لكنه لم يجتز التحقق. افتحه على البوابة لترى القاعدة التي لم تتحقق."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Export invoices:</strong> Odoo also requires a delivery date and a product weight above zero.",
+      "ar": "<strong>فواتير التصدير:</strong> يشترط أودو كذلك تاريخ التسليم ووزنًا للمنتج أكبر من صفر."
+    },
+    {
+      "tag": "h2",
+      "en": "E-receipts are a separate project",
+      "ar": "الإيصال الإلكتروني مشروع مستقل"
+    },
+    {
+      "tag": "p",
+      "en": "The e-receipt system covers sales to final consumers. According to the ETA, it applies to taxpayers who are already on the e-invoice system and are named in a decision by the head of the authority. Decisions come in stages. One example is decision 281 of 2025, which press reports say applied to the listed taxpayers from 15 September 2025. Look for your company in the lists on the ETA site instead of relying on a general date.",
+      "ar": "تغطي منظومة الإيصال الإلكتروني البيع للمستهلك النهائي. وبحسب المصلحة، فهي تنطبق على الممولين المنضمين فعلًا إلى الفاتورة الإلكترونية والصادر بشأنهم قرار إلزام من رئيس المصلحة. وتصدر القرارات على مراحل، ومنها القرار رقم 281 لسنة 2025 الذي ذكرت الصحف أنه سرى على الممولين المدرجين فيه من 15 سبتمبر 2025. ابحث عن شركتك في القوائم المنشورة على موقع المصلحة بدلًا من الاعتماد على تاريخ عام."
+    },
+    {
+      "tag": "p",
+      "en": "The standard Odoo 19 Community code has no e-receipt module for the point of sale. Registering each device, building the receipt and following its status needs an additional module. If you run shops, include it in the plan from the start.",
+      "ar": "لا يحتوي كود أودو 19 Community القياسي على موديول للإيصال الإلكتروني في نقطة البيع. فتسجيل كل جهاز وتكوين الإيصال ومتابعة حالته يحتاج إلى موديول إضافي. وإذا كانت لديك متاجر، فأدخل ذلك في الخطة من البداية."
+    },
+    {
+      "tag": "h2",
+      "en": "Before you switch to production",
+      "ar": "قبل الانتقال إلى الإنتاج"
+    },
+    {
+      "tag": "li",
+      "en": "One invoice to a company, one to an individual, and one credit note have become valid in preproduction.",
+      "ar": "فاتورة لشركة، وفاتورة لفرد، وإشعار دائن، وصلت جميعها إلى حالة Valid في بيئة ما قبل الإنتاج."
+    },
+    {
+      "tag": "li",
+      "en": "Your ten best-selling items have been checked against their codes on the portal.",
+      "ar": "راجعت أكواد أكثر عشرة أصناف مبيعًا على البوابة."
+    },
+    {
+      "tag": "li",
+      "en": "The accountant has compared tax and rounding on a real invoice.",
+      "ar": "قارن المحاسب الضريبة والتقريب في فاتورة حقيقية."
+    },
+    {
+      "tag": "li",
+      "en": "Someone is responsible for checking invoices that are not yet valid, every day.",
+      "ar": "يوجد شخص مسؤول كل يوم عن متابعة الفواتير التي لم تصل إلى حالة Valid."
+    },
+    {
+      "tag": "p",
+      "en": "Companies that also sell in Saudi Arabia should read <a href=\"{{post:erp-zatca-odoo}}\">how to set up ZATCA phase 2</a>, because the two systems share almost nothing except the accounting data.",
+      "ar": "وعلى الشركات التي تبيع في السعودية أيضًا أن تقرأ <a href=\"{{post:erp-zatca-odoo}}\">شرح إعداد زاتكا المرحلة الثانية</a>، فالمنظومتان لا تشتركان في شيء تقريبًا سوى البيانات المحاسبية."
+    },
+    {
+      "tag": "p",
+      "en": "I do this setup, including e-receipts for point of sale. See the <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing service</a>, or <a href=\"{{page:contact}}\">send me a message</a> with the number of branches and items you have.",
+      "ar": "أنفّذ هذا الإعداد، بما فيه الإيصال الإلكتروني لنقاط البيع. راجع <a href=\"{{service:odoo-e-invoicing}}\">خدمة الفاتورة الإلكترونية</a>، أو <a href=\"{{page:contact}}\">أرسل لي رسالة</a> واذكر عدد الفروع والأصناف لديك."
+    }
+  ]
+}

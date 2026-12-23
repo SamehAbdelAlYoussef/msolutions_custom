@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="rule_testimonial_visitor" model="ir.rule">
+        <field name="name">Testimonials: everybody reads the published ones</field>
+        <field name="model_id" ref="model_sameh_testimonial"/>
+        <field name="groups" eval="[(6, 0, [ref('base.group_public'), ref('base.group_portal'), ref('base.group_user')])]"/>
+        <field name="domain_force">[('is_published', '=', True), ('state', '=', 'approved'), ('is_sample', '=', False)]</field>
+    </record>
+    <record id="rule_testimonial_editor" model="ir.rule">
+        <field name="name">Testimonials: website editors see all</field>
+        <field name="model_id" ref="model_sameh_testimonial"/>
+        <field name="groups" eval="[(6, 0, [ref('website.group_website_restricted_editor')])]"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+    </record>
+</odoo>

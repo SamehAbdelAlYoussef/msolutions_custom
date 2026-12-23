@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="crm_lead_form" model="ir.ui.view">
+        <field name="name">crm.lead.crm_lead_form.visitors</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <header position="inside">
+                <button name="action_sv_whatsapp" type="object" string="WhatsApp" icon="fa-whatsapp" invisible="sv_contact_state != 'ok'"/>
+                <button name="action_sv_stop" type="object" string="Stop Contact" invisible="sv_contact_state not in ('ok', 'no_consent')"
+                        confirm="Block the number and the email address of this person everywhere in Odoo?"/>
+                <button name="action_sv_allow" type="object" string="Allow Contact Again" invisible="sv_contact_state != 'stopped'"
+                        confirm="Only do this when the person asked for it."/>
+            </header>
+            <notebook position="inside">
+                <page string="Website Visits" name="sv_visits">
+                    <group>
+                        <group string="WhatsApp">
+                            <field name="sv_contact_state" widget="badge" decoration-success="sv_contact_state == 'ok'" decoration-danger="sv_contact_state == 'stopped'"/>
+                            <field name="sv_contacted" invisible="not sv_contacted"/>
+                        </group>
+                        <group string="Agreement" invisible="not sv_wa_consent_date">
+                            <field name="sv_wa_consent_date"/>
+                            <field name="sv_wa_consent_text"/>
+                            <field name="sv_wa_consent_page" class="o_force_ltr"/>
+                            <field name="sv_wa_consent_number" class="o_force_ltr"/>
+                        </group>
+                    </group>
+                    <field name="sv_track_ids" readonly="1" nolabel="1">
+                        <list limit="40">
+                            <field name="visit_datetime" string="When"/>
+                            <field name="sv_what"/>
+                            <field name="sv_title"/>
+                            <field name="sv_service_id" optional="show"/>
+                            <field name="sv_time"/>
+                            <field name="sv_depth" optional="show" invisible="sv_action"/>
+                            <field name="sv_action" column_invisible="True"/>
+                        </list>
+                    </field>
+                </page>
+            </notebook>
+        </field>
+    </record>
+    <record id="partner_form" model="ir.ui.view">
+        <field name="name">res.partner.partner_form.visitors</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <notebook position="inside">
+                <page string="Website Visits" name="sv_visits" invisible="not sv_track_ids" groups="sales_team.group_sale_salesman">
+                    <field name="sv_track_ids" readonly="1" nolabel="1">
+                        <list limit="40">
+                            <field name="visit_datetime" string="When"/>
+                            <field name="sv_what"/>
+                            <field name="sv_title"/>
+                            <field name="sv_service_id" optional="show"/>
+                            <field name="sv_time"/>
+                            <field name="sv_depth" optional="show" invisible="sv_action"/>
+                            <field name="sv_action" column_invisible="True"/>
+                        </list>
+                    </field>
+                </page>
+            </notebook>
+        </field>
+    </record>
+    <record id="crm_stage_form" model="ir.ui.view">
+        <field name="name">crm.stage.crm_stage_form.visitors</field>
+        <field name="model">crm.stage</field>
+        <field name="inherit_id" ref="crm.crm_stage_form"/>
+        <field name="arch" type="xml"><field name="is_won" position="after"><field name="sv_stage" invisible="is_won"/></field></field>
+    </record>
+</odoo>

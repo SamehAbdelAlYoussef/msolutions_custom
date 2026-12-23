@@ -1,0 +1,264 @@
+{
+  "key": "dev-owl-framework",
+  "pillar": "dev-guide",
+  "name": {
+    "en": "Odoo OWL framework explained with a working Odoo 19 component",
+    "ar": "إطار OWL في أودو مع مثال يعمل على الإصدار 19"
+  },
+  "subtitle": {
+    "en": "What OWL does, when you need it, and a field widget built step by step",
+    "ar": "ما وظيفة OWL، ومتى تحتاج إليه، وبناء أداة حقل خطوة بخطوة"
+  },
+  "teaser": {
+    "en": "OWL is the JavaScript framework behind Odoo's screens. Learn how a component is built by adding a WhatsApp link to the phone field.",
+    "ar": "OWL هو إطار JavaScript الذي تُبنى به شاشات أودو. تعرّف على طريقة بناء المكوّن بإضافة رابط واتساب إلى حقل الهاتف."
+  },
+  "tags": [
+    {
+      "en": "Odoo development",
+      "ar": "تطوير أودو"
+    },
+    {
+      "en": "OWL",
+      "ar": "إطار OWL"
+    },
+    {
+      "en": "JavaScript",
+      "ar": "جافا سكريبت"
+    }
+  ],
+  "meta_title": {
+    "en": "Odoo OWL Framework: a Working Odoo 19 Example",
+    "ar": "إطار OWL في أودو: مثال يعمل على الإصدار 19"
+  },
+  "meta_description": {
+    "en": "What the Odoo OWL framework is, when standard views are enough, and how to build and register a field widget in Odoo 19, with complete tested code.",
+    "ar": "ما هو إطار OWL في أودو، ومتى تكفي الواجهات القياسية، وكيف تبني أداة حقل وتسجلها في أودو 19، مع كود كامل ومختبَر."
+  },
+  "primary_keyword": {
+    "en": "Odoo OWL framework",
+    "ar": "إطار OWL في أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "OWL component example",
+      "Odoo dashboard with OWL"
+    ],
+    "ar": [
+      "مكونات OWL",
+      "لوحة تحكم في أودو باستخدام OWL"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-development"
+  ],
+  "related_posts": [
+    "dev-guide",
+    "dev-custom-module",
+    "dev-api-integration"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "OWL (Odoo Web Library) is the JavaScript component framework Odoo uses for its back office and point of sale. You write a small class that holds data and actions, an XML template that draws it, and register it so Odoo can find it. You need it only when standard views cannot give the user what they need.",
+      "ar": "‏OWL (اختصار Odoo Web Library) هو إطار مكونات JavaScript الذي يستخدمه أودو في واجهة الإدارة ونقطة البيع. تكتب صنفًا صغيرًا يحمل البيانات والأفعال، وقالب XML يرسمه، ثم تسجله ليجده أودو. ولا تحتاج إليه إلا عندما لا تكفي الواجهات القياسية لما يريده المستخدم."
+    },
+    {
+      "tag": "p",
+      "en": "This article builds one field widget for Odoo 19. It assumes you can already create a module. If not, start with <a href=\"{{post:dev-custom-module}}\">the custom module tutorial</a>. The wider picture is in the <a href=\"{{post:dev-guide}}\">Odoo development guide</a>.",
+      "ar": "يبني هذا المقال أداة حقل واحدة للإصدار 19، ويفترض أنك تستطيع إنشاء موديول. إن لم تكن كذلك، فابدأ بـ <a href=\"{{post:dev-custom-module}}\">شرح الموديول المخصص</a>. أما الصورة الأوسع فتجدها في <a href=\"{{post:dev-guide}}\">دليل تطوير أودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Do you need OWL at all?",
+      "ar": "هل تحتاج إلى OWL أصلًا؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>No:</strong> to add fields, tabs, buttons, colours by condition or a kanban card. XML views do that.",
+      "ar": "<strong>لا:</strong> لإضافة حقول أو تبويبات أو أزرار أو ألوان بشرط أو بطاقة كانبان، فواجهات XML تكفي."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>No:</strong> for ordinary charts. Start with graph and pivot views.",
+      "ar": "<strong>لا:</strong> للرسوم البيانية المعتادة، وابدأ بواجهتي الرسم البياني والجدول المحوري."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Yes:</strong> for a field that behaves in a new way, a dashboard mixing several models, a drag-and-drop planning screen, or a change in the point of sale interface.",
+      "ar": "<strong>نعم:</strong> لحقل يتصرف بطريقة جديدة، أو لوحة تجمع عدة نماذج، أو شاشة تخطيط بالسحب والإفلات، أو تغيير في واجهة نقطة البيع."
+    },
+    {
+      "tag": "p",
+      "en": "Every OWL screen is code to maintain and to review at each upgrade. Use the simplest tool that does the job.",
+      "ar": "كل شاشة OWL كود يحتاج إلى صيانة ومراجعة مع كل ترقية. استخدم أبسط أداة تؤدي الغرض."
+    },
+    {
+      "tag": "h2",
+      "en": "The five ideas you need",
+      "ar": "خمس أفكار تحتاج إليها"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Component:</strong> a class with a <code>static template</code>.",
+      "ar": "<strong>المكوّن:</strong> صنف له <code>static template</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Props:</strong> values the parent passes down. Read them, never change them.",
+      "ar": "<strong>الخصائص Props:</strong> قيم يمررها المكوّن الأب. اقرأها ولا تغيّرها أبدًا."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>State:</strong> the component's own data. Wrapped in <code>useState</code>, it redraws the screen when it changes.",
+      "ar": "<strong>الحالة State:</strong> بيانات المكوّن الخاصة. عند وضعها داخل <code>useState</code> يُعاد رسم الشاشة كلما تغيرت."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Services:</strong> shared tools such as <code>orm</code> or <code>notification</code>, reached with <code>useService</code>.",
+      "ar": "<strong>الخدمات:</strong> أدوات مشتركة مثل <code>orm</code> و<code>notification</code>، تصل إليها عبر <code>useService</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Registries:</strong> lists where Odoo looks for field widgets, client actions and more.",
+      "ar": "<strong>السجلات Registries:</strong> قوائم يبحث فيها أودو عن أدوات الحقول وإجراءات الواجهة وغيرها."
+    },
+    {
+      "tag": "h2",
+      "en": "Example: a phone field with a WhatsApp link",
+      "ar": "مثال: حقل هاتف مع رابط واتساب"
+    },
+    {
+      "tag": "p",
+      "en": "The widget shows the number, lets the user edit it, and adds a link that opens a WhatsApp chat. The component goes in <code>static/src/whatsapp_phone/whatsapp_phone.js</code>:",
+      "ar": "تعرض الأداة الرقم، وتسمح للمستخدم بتعديله، وتضيف رابطًا يفتح محادثة واتساب. يوضع المكوّن في <code>static/src/whatsapp_phone/whatsapp_phone.js</code>:"
+    },
+    {
+      "tag": "code",
+      "en": "import { Component } from \"@odoo/owl\";\nimport { _t } from \"@web/core/l10n/translation\";\nimport { registry } from \"@web/core/registry\";\nimport { standardFieldProps } from \"@web/views/fields/standard_field_props\";\n\nexport class WhatsappPhoneField extends Component {\n    static template = \"partner_whatsapp_button.WhatsappPhoneField\";\n    static props = { ...standardFieldProps };\n\n    get value() {\n        return this.props.record.data[this.props.name] || \"\";\n    }\n\n    get chatUrl() {\n        const digits = this.value.replace(/\\D/g, \"\");\n        return digits ? `https://wa.me/${digits}` : \"\";\n    }\n\n    onChange(ev) {\n        this.props.record.update({ [this.props.name]: ev.target.value.trim() });\n    }\n}\n\nregistry.category(\"fields\").add(\"whatsapp_phone\", {\n    component: WhatsappPhoneField,\n    displayName: _t(\"WhatsApp phone\"),\n    supportedTypes: [\"char\"],\n});"
+    },
+    {
+      "tag": "p",
+      "en": "<code>standardFieldProps</code> describes what every field widget receives: the record, the field name and whether it is read-only. The link is a getter, so it follows the number whenever the record changes. New values go through <code>record.update</code>, which keeps Odoo's save and discard buttons working.",
+      "ar": "يصف <code>standardFieldProps</code> ما تستقبله كل أداة حقل: السجل، واسم الحقل، وهل هو للقراءة فقط. والرابط دالة getter، فيتبع الرقم كلما تغير السجل. أما القيم الجديدة فتمر عبر <code>record.update</code>، وبذلك يستمر عمل زري الحفظ والتجاهل في أودو."
+    },
+    {
+      "tag": "p",
+      "en": "The template goes beside it, in <code>whatsapp_phone.xml</code>:",
+      "ar": "ويوضع القالب بجانبه في <code>whatsapp_phone.xml</code>:"
+    },
+    {
+      "tag": "code",
+      "en": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<templates xml:space=\"preserve\">\n    <t t-name=\"partner_whatsapp_button.WhatsappPhoneField\">\n        <div class=\"d-flex align-items-center gap-2\">\n            <span t-if=\"props.readonly\" t-esc=\"value\"/>\n            <input t-else=\"\" type=\"tel\" class=\"o_input\" t-att-id=\"props.id\"\n                   t-att-value=\"value\" t-on-change=\"onChange\"/>\n            <a t-if=\"chatUrl\" t-att-href=\"chatUrl\" target=\"_blank\" rel=\"noopener\">WhatsApp</a>\n        </div>\n    </t>\n</templates>"
+    },
+    {
+      "tag": "p",
+      "en": "The template name must be the same as in the class. By convention it starts with the module name, so that two modules never collide.",
+      "ar": "يجب أن يطابق اسم القالب ما كُتب في الصنف. وقد جرى العرف أن يبدأ باسم الموديول حتى لا يتعارض موديولان."
+    },
+    {
+      "tag": "h2",
+      "en": "Load the files",
+      "ar": "تحميل الملفات"
+    },
+    {
+      "tag": "p",
+      "en": "The manifest tells Odoo to include them in the back-office bundle:",
+      "ar": "يخبر الملف التعريفي أودو بإدراجها في حزمة واجهة الإدارة:"
+    },
+    {
+      "tag": "code",
+      "en": "{\n    \"name\": \"Partner WhatsApp Button\",\n    \"version\": \"19.0.1.0.0\",\n    \"author\": \"Your Company\",\n    \"license\": \"LGPL-3\",\n    \"depends\": [\"web\"],\n    \"data\": [\"views/res_partner_views.xml\"],\n    \"assets\": {\n        \"web.assets_backend\": [\n            \"partner_whatsapp_button/static/src/**/*\",\n        ],\n    },\n}"
+    },
+    {
+      "tag": "h2",
+      "en": "Use the widget in a view",
+      "ar": "استخدام الأداة في الواجهة"
+    },
+    {
+      "tag": "code",
+      "en": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<odoo>\n    <record id=\"view_partner_form_whatsapp\" model=\"ir.ui.view\">\n        <field name=\"name\">res.partner.form.whatsapp</field>\n        <field name=\"model\">res.partner</field>\n        <field name=\"inherit_id\" ref=\"base.view_partner_form\"/>\n        <field name=\"arch\" type=\"xml\">\n            <xpath expr=\"//field[@name='phone']\" position=\"attributes\">\n                <attribute name=\"widget\">whatsapp_phone</attribute>\n            </xpath>\n        </field>\n    </record>\n</odoo>"
+    },
+    {
+      "tag": "p",
+      "en": "After installing, open a contact that has a phone number. I ran this exact module in a browser test on Odoo 19: the link appeared, and it followed the number after an edit.",
+      "ar": "بعد التثبيت، افتح جهة اتصال لها رقم هاتف. شغّلت هذا الموديول نفسه في اختبار داخل المتصفح على أودو 19، فظهر الرابط وتغيّر مع الرقم بعد تعديله."
+    },
+    {
+      "tag": "note",
+      "en": "The link works only with numbers saved in international format, with the country code. Local numbers such as 010 or 05 need a country rule first.",
+      "ar": "يعمل الرابط فقط مع الأرقام المحفوظة بالصيغة الدولية مع كود الدولة. والأرقام المحلية التي تبدأ بـ 010 أو 05 تحتاج أولًا إلى قاعدة تحدد الدولة."
+    },
+    {
+      "tag": "h2",
+      "en": "From a widget to a dashboard",
+      "ar": "من أداة حقل إلى لوحة تحكم"
+    },
+    {
+      "tag": "p",
+      "en": "A dashboard uses the same ideas with one difference: it is registered in the <code>actions</code> registry and opened from a menu. It loads its figures in <code>onWillStart</code> through the <code>orm</code> service. Let the server do the adding up, in one method that returns finished totals. A dashboard that downloads thousands of lines to count them in the browser will be slow for everyone.",
+      "ar": "تعتمد لوحة التحكم على الأفكار نفسها مع فرق واحد: تُسجَّل في سجل <code>actions</code> وتُفتح من قائمة. وتحمّل أرقامها داخل <code>onWillStart</code> من خلال خدمة <code>orm</code>. اجعل السيرفر ينفّذ عمليات الجمع في دالة واحدة تعيد الإجماليات جاهزة. فاللوحة التي تنزّل آلاف السطور لتعدّها في المتصفح ستكون بطيئة على الجميع."
+    },
+    {
+      "tag": "h2",
+      "en": "Keep a component easy to upgrade",
+      "ar": "اجعل المكوّن سهل الترقية"
+    },
+    {
+      "tag": "li",
+      "en": "Put business rules on the server. A rule that exists only in the browser is skipped by imports, by the API and by any mobile app.",
+      "ar": "ضع قواعد العمل على السيرفر. فالقاعدة الموجودة في المتصفح فقط تتجاوزها عمليات الاستيراد وواجهة API وأي تطبيق جوال."
+    },
+    {
+      "tag": "li",
+      "en": "Build your own small component before you patch one of Odoo's. A patch depends on code that Odoo can change in any version.",
+      "ar": "ابنِ مكوّنًا صغيرًا خاصًا بك قبل أن تعدّل أحد مكونات أودو. فالتعديل يعتمد على كود قد يغيّره أودو في أي إصدار."
+    },
+    {
+      "tag": "li",
+      "en": "Follow the pattern of a component from the same Odoo version. The simple fields in <code>addons/web/static/src/views/fields</code> are good examples.",
+      "ar": "اتبع أسلوب مكوّن من إصدار أودو نفسه. والحقول البسيطة في <code>addons/web/static/src/views/fields</code> أمثلة جيدة."
+    },
+    {
+      "tag": "h2",
+      "en": "When it does not work",
+      "ar": "عندما لا يعمل"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Nothing changed:</strong> turn on developer mode with assets and reload. Check the path in <code>assets</code>.",
+      "ar": "<strong>لم يتغير شيء:</strong> فعّل وضع المطوّر مع الأصول وأعد التحميل، ثم راجع المسار في <code>assets</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Missing template:</strong> the <code>t-name</code> and the class do not match, or the XML file is outside the bundle.",
+      "ar": "<strong>القالب غير موجود:</strong> لا يتطابق <code>t-name</code> مع الصنف، أو ملف XML خارج الحزمة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Invalid props:</strong> the parent passes something the component did not declare.",
+      "ar": "<strong>خصائص غير صالحة:</strong> يمرر المكوّن الأب قيمة لم يعلن عنها المكوّن."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>An old example fails:</strong> code using <code>odoo.define</code> or legacy widgets was written for earlier versions. Do not patch it; write the component again.",
+      "ar": "<strong>مثال قديم لا يعمل:</strong> الكود الذي يستخدم <code>odoo.define</code> أو الأدوات القديمة كُتب لإصدارات سابقة. لا ترقّعه، بل اكتب المكوّن من جديد."
+    },
+    {
+      "tag": "h2",
+      "en": "For clients deciding on a custom screen",
+      "ar": "للعميل الذي يفكر في شاشة مخصصة"
+    },
+    {
+      "tag": "p",
+      "en": "Ask for one if people repeat the same clicks many times a day, or must read from four screens to answer one question. Do not ask for one only because the standard screen looks unfamiliar in the first week. A sketch on paper of what the user must see and press is the best starting point.",
+      "ar": "اطلبها إذا كان الموظفون يكررون النقرات نفسها مرات كثيرة كل يوم، أو يقرؤون من أربع شاشات للإجابة عن سؤال واحد. ولا تطلبها لمجرد أن الشاشة القياسية تبدو غير مألوفة في الأسبوع الأول. وأفضل بداية رسم على ورقة يوضح ما يجب أن يراه المستخدم وما يضغط عليه."
+    },
+    {
+      "tag": "p",
+      "en": "I build OWL screens as part of the <a href=\"{{service:odoo-development}}\">Odoo development service</a>. If your data comes from another system, read <a href=\"{{post:dev-api-integration}}\">how the Odoo API works</a> first.",
+      "ar": "أبني شاشات OWL ضمن <a href=\"{{service:odoo-development}}\">خدمة تطوير أودو</a>. وإذا كانت بياناتك تأتي من نظام آخر، فاقرأ أولًا <a href=\"{{post:dev-api-integration}}\">شرح واجهة API في أودو</a>."
+    }
+  ]
+}

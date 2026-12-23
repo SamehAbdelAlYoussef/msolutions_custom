@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="page_support" model="website.page">
+        <field name="url">/support</field>
+        <field name="is_published" eval="True"/>
+        <field name="view_id" ref="sameh_support.support"/>
+        <field name="website_meta_title">Open an Odoo support ticket | Sameh Abdelaal</field>
+        <field name="website_meta_description">Report a problem in your Odoo system: what to send, articles for the common errors, and a short form that gives you a ticket number.</field>
+    </record>
+    <record id="menu_support" model="website.menu">
+        <field name="name">Support</field>
+        <field name="url">/support</field>
+        <field name="page_id" ref="page_support"/>
+        <field name="parent_id" ref="website.main_menu"/>
+        <field name="sequence" type="int">35</field>
+    </record>
+</odoo>

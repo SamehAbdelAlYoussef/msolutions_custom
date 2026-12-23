@@ -1,0 +1,499 @@
+.sa-root {
+    --sa-gold: var(--gold, #d4af61);
+    --sa-page: var(--bg, #0b0b0b);
+    --sa-panel: #1a1917;
+    --sa-field: #2b2925;
+    --sa-edge: #7a746a;
+    --sa-mine: #40361f;
+    --sa-text: var(--paper, #f2f0ed);
+    --sa-grey: var(--soft, #cfcdc8);
+    --sa-line: rgba(242, 240, 237, .16);
+
+    position: fixed;
+    inset-block-end: 1.25rem;
+    inset-inline-end: 1.25rem;
+    z-index: 1030;
+    font-family: inherit;
+    font-size: .9375rem;
+    line-height: 1.6;
+    color: var(--sa-text);
+    color-scheme: dark;
+
+    button, input, textarea {
+        font: inherit;
+        color: inherit;
+    }
+
+    button {
+        cursor: pointer;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--sa-gold);
+        outline-offset: 2px;
+    }
+}
+
+body.editor_enable .sa-root {
+    display: none !important;
+}
+
+.sa-root .sa-launcher,
+.sa-root .sa-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-block-size: 2.75rem;
+    padding: .5rem 1.125rem;
+    border: 1px solid var(--sa-page);
+    border-radius: 20px;
+    background: var(--sa-text);
+    color: var(--sa-page);
+    font-weight: 600;
+
+    &:disabled {
+        opacity: .5;
+        cursor: default;
+    }
+}
+
+.sa-root .sa-launcher {
+    display: flex;
+    margin-inline-start: auto;
+
+    // A gold ring on a gold button needs a dark gap.
+    &:focus-visible {
+        box-shadow: 0 0 0 2px var(--sa-page);
+    }
+}
+
+// The accent marks the way into the chat and the button that sends.
+.sa-root .sa-launcher,
+.sa-root .sa-send {
+    background: var(--gold-fill, #d4af61);
+    color: var(--on-gold, #0b0b0b);
+}
+
+.sa-root .sa-launcher {
+    padding-inline: .375rem 1rem;
+    border-radius: 28px;
+}
+
+.sa-root .sa-launcher.sa-away {
+    visibility: hidden;
+}
+
+.sa-avatar {
+    flex: none;
+    display: block;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border: 2px solid var(--sa-gold);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sa-who {
+    flex: 1 1 auto;
+    min-inline-size: 0;
+}
+
+.sa-hello {
+    margin: 0 0 .875rem;
+}
+
+.sa-greeting a.sa-chip {
+    color: inherit;
+    text-decoration: none;
+}
+
+.sa-mute[aria-pressed="true"] .sa-sound-off,
+.sa-mute[aria-pressed="false"] .sa-sound-on {
+    display: none;
+}
+
+// Opened by itself: only the greeting and the buttons.
+.sa-panel.sa-compact {
+    block-size: auto;
+
+    .sa-actions {
+        display: none;
+    }
+
+    .sa-ask {
+        padding-block-end: 1rem;
+    }
+}
+
+.sa-invite {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+    margin-block-end: .75rem;
+    max-inline-size: 18rem;
+    padding: .5rem .5rem .5rem 1rem;
+    padding-inline: 1rem .5rem;
+    border: 1px solid var(--sa-line);
+    border-radius: 20px;
+    background: var(--sa-panel);
+}
+
+.sa-invite-open {
+    padding: 0;
+    border: 0;
+    background: none;
+    text-align: start;
+}
+
+.sa-root .sa-icon {
+    flex: none;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+
+.sa-panel {
+    display: flex;
+    flex-direction: column;
+    inline-size: 25rem;
+    block-size: 40rem;
+    max-block-size: calc(100dvh - 2.5rem);
+    overflow: hidden;
+    background: var(--sa-panel);
+    border: 1px solid var(--sa-line);
+    border-radius: 20px;
+    animation: sa-in .2s ease-out;
+}
+
+.sa-head {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    padding: .75rem .75rem .75rem 1.25rem;
+    padding-inline-end: .5rem;
+    border-block-end: 1px solid var(--sa-line);
+}
+
+.sa-root .sa-title {
+    margin: 0;
+    white-space: nowrap;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    color: inherit;
+}
+
+.sa-sub,
+.sa-note {
+    margin: 0;
+    font-size: .8125rem;
+    color: var(--sa-grey);
+}
+
+.sa-root .sa-privacy {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+
+.sa-body {
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.25rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: var(--sa-grey) transparent;
+    scrollbar-width: thin;
+}
+
+.sa-starters,
+.sa-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+}
+
+.sa-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    min-block-size: 2.75rem;
+    padding: .375rem 1rem;
+    border: 1px solid var(--sa-line);
+    border-radius: 20px;
+    background: none;
+    text-align: start;
+
+    &:hover,
+    &:has(:checked) {
+        border-color: var(--sa-text);
+    }
+
+    input {
+        accent-color: var(--sa-text);
+    }
+}
+
+.sa-log {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.sa-message {
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.sa-message-user {
+    align-self: end;
+    max-inline-size: 85%;
+    padding: .5rem 1rem;
+    border-radius: 20px;
+    background: var(--sa-mine);
+}
+
+.sa-root .sa-card {
+    display: block;
+    margin-block-start: .5rem;
+    padding: .75rem 1rem;
+    border: 1px solid var(--sa-line);
+    border-radius: 16px;
+    color: inherit;
+    text-decoration: none;
+    white-space: normal;
+
+    &:hover {
+        border-color: var(--sa-text);
+    }
+}
+
+.sa-card-kind,
+.sa-card-text {
+    display: block;
+    font-size: .8125rem;
+    color: var(--sa-grey);
+}
+
+.sa-card-title {
+    display: block;
+    font-weight: 600;
+}
+
+.sa-root .sa-card-service {
+    border-color: var(--sa-gold);
+}
+
+.sa-card-button {
+    display: inline-block;
+    margin-block-start: .625rem;
+    padding: .375rem 1rem;
+    border-radius: 20px;
+    background: var(--gold-fill, #d4af61);
+    color: var(--on-gold, #0b0b0b);
+    font-size: .875rem;
+    font-weight: 600;
+}
+
+.sa-unwritten {
+    opacity: 0;
+}
+
+.sa-wait,
+.sa-typing {
+    display: flex;
+    gap: .375rem;
+    margin: 0;
+    padding-block: .5rem;
+}
+
+.sa-dot {
+    inline-size: .5rem;
+    block-size: .5rem;
+    border-radius: 50%;
+    background: var(--sa-grey);
+    animation: sa-type 1.2s infinite;
+
+    & + & {
+        animation-delay: .2s;
+    }
+
+    & + & + & {
+        animation-delay: .4s;
+    }
+}
+
+.sa-root .sa-input {
+    inline-size: 100%;
+    padding: .625rem 1rem;
+    border: 1px solid var(--sa-edge);
+    border-radius: 14px;
+    background: var(--sa-field);
+    resize: none;
+
+    &::placeholder {
+        color: var(--sa-grey);
+        opacity: 1;
+    }
+}
+
+.sa-lead {
+    display: grid;
+    gap: .625rem;
+
+    label {
+        font-weight: 600;
+    }
+
+    .sa-consent {
+        font-weight: 400;
+    }
+
+    .sa-input {
+        min-block-size: 3rem;
+        font-size: 1rem;
+    }
+
+    [type="checkbox"] {
+        inline-size: 1.25rem;
+        block-size: 1.25rem;
+        flex: none;
+        accent-color: var(--gold-fill, #d4af61);
+    }
+}
+
+// One thing at a time: the form replaces the conversation until it is sent or left.
+.sa-form-open {
+    block-size: auto;
+
+    .sa-greeting,
+    .sa-log,
+    .sa-ask,
+    .sa-actions {
+        display: none;
+    }
+}
+
+.sa-call-me {
+    align-self: flex-start;
+    border-color: var(--sa-gold);
+}
+
+.sa-consent {
+    display: flex;
+    gap: .625rem;
+    align-items: baseline;
+    font-size: .875rem;
+
+    input {
+        flex: none;
+        accent-color: var(--sa-text);
+    }
+}
+
+.sa-feedback {
+    margin: 0;
+}
+
+.sa-ask {
+    display: flex;
+    gap: .5rem;
+    align-items: center;
+    padding: .75rem 1.25rem 0;
+}
+
+.sa-actions {
+    padding: .25rem 1.25rem .5rem;
+}
+
+.sa-root .sa-quiet {
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2.75rem;
+    padding: 0 .25rem;
+    border: 0;
+    background: none;
+    color: var(--sa-grey);
+    font-size: .875rem;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+
+    &:hover {
+        color: var(--sa-text);
+    }
+}
+
+@media (max-width: 575.98px) {
+    // Small on a phone: the picture and the chat sign.
+    .sa-root .sa-launcher-name {
+        position: absolute;
+        inline-size: 1px;
+        block-size: 1px;
+        overflow: hidden;
+        clip-path: inset(50%);
+        border: 0;
+        padding: 0;
+    }
+
+    .sa-panel {
+        position: fixed;
+        inset: 0;
+        inline-size: auto;
+        block-size: 100dvh;
+        max-block-size: none;
+        border: 0;
+        border-radius: 0;
+    }
+
+    // 16px keeps iOS from zooming into the field.
+    .sa-root .sa-input {
+        font-size: 1rem;
+    }
+}
+
+@keyframes sa-in {
+    from {
+        opacity: 0;
+        transform: translateY(.5rem);
+    }
+}
+
+@keyframes sa-type {
+    0%, 60%, 100% {
+        opacity: .3;
+    }
+
+    30% {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sa-panel,
+    .sa-dot {
+        animation: none;
+    }
+}
+
+// The menu of a phone and dialogs have the screen for themselves.
+body:has(.offcanvas.show, .offcanvas.showing, .modal.show) .sa-root {
+    display: none !important;
+}
+
+// The form's own button is the way forward: gold, like the one that sends a question.
+.sa-root .sa-lead .sa-main {
+    border-color: transparent;
+    background: var(--gold-fill, #d4af61);
+    color: var(--on-gold, #0b0b0b);
+}

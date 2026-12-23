@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Not in a noupdate file: it also runs at an upgrade. Ideas that exist already are left alone. -->
+    <function model="sameh.ai.suggestion" name="_load_article_plan"/>
+</odoo>

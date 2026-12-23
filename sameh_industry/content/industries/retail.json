@@ -1,0 +1,83 @@
+{
+ "key": "retail",
+ "sequence": 70,
+ "published": false,
+ "icon": "shop",
+ "name": {
+  "en": "Retail",
+  "ar": "تجارة التجزئة"
+ },
+ "h1": {
+  "en": "Odoo for shops and retail chains",
+  "ar": "أودو للمتاجر وسلاسل التجزئة"
+ },
+ "menu_text": {
+  "en": "Point of sale, stock, online store",
+  "ar": "نقاط البيع والمخزون والمتجر الإلكتروني"
+ },
+ "summary": {
+  "en": "Point of sale, stock and the online store on the same products.",
+  "ar": "نقاط البيع والمخزون والمتجر الإلكتروني على المنتجات نفسها."
+ },
+ "alt": {
+  "en": "",
+  "ar": ""
+ },
+ "cta": {
+  "en": "Tell me how many branches you have and which online store you use.",
+  "ar": "أخبرني كم فرعًا لديك وأي متجر إلكتروني تستخدم."
+ },
+ "services": [
+  "odoo-integration",
+  "odoo-implementation",
+  "odoo-e-invoicing"
+ ],
+ "work": [],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "The online store sells an item that the branch has just sold.",
+   "ar": "يبيع المتجر الإلكتروني قطعة باعها الفرع للتو."
+  },
+  {
+   "tag": "li",
+   "en": "Closing the cash of each branch takes too long.",
+   "ar": "يستغرق إقفال صندوق كل فرع وقتًا طويلًا."
+  },
+  {
+   "tag": "li",
+   "en": "Prices differ between the branches and the website.",
+   "ar": "تختلف الأسعار بين الفروع والموقع."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "Point of sale that keeps selling when the internet stops.",
+   "ar": "نقاط بيع تستمر في البيع عند انقطاع الإنترنت."
+  },
+  {
+   "tag": "li",
+   "en": "One stock for branches and online orders.",
+   "ar": "مخزون واحد للفروع والطلبات الإلكترونية."
+  },
+  {
+   "tag": "li",
+   "en": "Loyalty programmes, discounts and gift cards.",
+   "ar": "برامج الولاء والخصومات وبطاقات الهدايا."
+  },
+  {
+   "tag": "li",
+   "en": "Connections with Shopify, Salla and Zid through their APIs.",
+   "ar": "الربط مع Shopify وسلة وزد عبر واجهات API."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "note",
+   "en": "Draft for the owner: this page is not published. Add a real project or delete it.",
+   "ar": "مسودة لصاحب الموقع: هذه الصفحة غير منشورة. أضف مشروعًا حقيقيًا أو احذفها."
+  }
+ ],
+ "faq": []
+}

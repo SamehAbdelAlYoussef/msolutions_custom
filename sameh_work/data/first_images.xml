@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Both run at every update, but fill each project only once. -->
+    <function model="sameh.case.study" name="_sw_fill_first_images"/>
+    <function model="sameh.case.study" name="_sw_first_previews"/>
+</odoo>

@@ -1,0 +1,214 @@
+{
+  "key": "odoo-development",
+  "name": {
+    "en": "Odoo Development and Customization",
+    "ar": "تطوير وتخصيص أودو"
+  },
+  "h1": {
+    "en": "Custom Odoo modules for the step standard Odoo does not have",
+    "ar": "موديولات مخصصة للخطوة التي لا يوفرها أودو القياسي"
+  },
+  "summary": {
+    "en": "When your team leaves Odoo to finish a task in Excel, something is missing. I check whether a setting can do it, and build a module when it cannot.",
+    "ar": "حين يخرج فريقك من أودو ليكمل مهمة في Excel، فهناك خطوة ناقصة. أتحقق أولًا هل يكفي إعداد في النظام، وإن لم يكفِ أبني موديولًا مخصصًا."
+  },
+  "icon": "code",
+  "sequence": 30,
+  "meta_title": {
+    "en": "Odoo Customization and Custom Module Development",
+    "ar": "تخصيص وتطوير أودو: موديولات حسب عملك"
+  },
+  "meta_description": {
+    "en": "Odoo modules in Python, ORM and OWL: commissions, approvals, dashboards, reports. How I decide between a setting and code, and what you receive.",
+    "ar": "موديولات أودو بلغة Python وإطار OWL: عمولات وموافقات ولوحات متابعة وتقارير. متى يكفي الإعداد ومتى نحتاج إلى البرمجة."
+  },
+  "primary_keyword": {
+    "en": "Odoo customization and development",
+    "ar": "تخصيص وتطوير أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo custom module developer",
+      "modify Odoo module",
+      "Odoo reports"
+    ],
+    "ar": [
+      "تعديل نظام أودو",
+      "برمجة موديولات أودو",
+      "تقارير أودو مخصصة"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo development means adding a custom module when settings and existing apps cannot handle a business rule. The module extends Odoo without editing its original files, which keeps later upgrades possible. One module I built calculates sales commissions, posts the journal entries and works with more than 10,000 sales order lines. I work with Odoo versions 16 to 20.",
+      "ar": "تطوير أودو يعني إضافة موديول مخصص عندما لا تكفي الإعدادات والتطبيقات الموجودة لتنفيذ قاعدة عمل لديك. يوسّع الموديول أودو دون تعديل ملفاته الأصلية، فتبقى الترقية لاحقًا ممكنة. بنيت موديولًا يحسب عمولات المبيعات ويرحّل قيود اليومية ويعمل مع أكثر من 10,000 سطر من أوامر البيع. أعمل على إصدارات أودو من 16 إلى 20."
+    },
+    {
+      "tag": "h2",
+      "en": "The order in which I look for an answer",
+      "ar": "الترتيب الذي أبحث به عن الحل"
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>A setting.</strong> No code, nothing to maintain.",
+      "ar": "<strong>إعداد في النظام.</strong> بلا كود ولا شيء يحتاج إلى صيانة."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>A field, a filter or an automation rule.</strong> Quick, and fine for simple needs.",
+      "ar": "<strong>حقل أو فلتر أو قاعدة أتمتة.</strong> حل سريع ومناسب للاحتياجات البسيطة."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>An existing app.</strong> Useful if its code is readable and somebody maintains it.",
+      "ar": "<strong>تطبيق جاهز.</strong> مفيد إذا كان الكود واضحًا وله من يصونه."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>A custom module.</strong> For your own rules, for accounting effects, or for screens people use all day.",
+      "ar": "<strong>موديول مخصص.</strong> لقواعد عملك الخاصة، أو لما يؤثر في الحسابات، أو للشاشات التي يعمل عليها الموظفون طوال اليوم."
+    },
+    {
+      "tag": "p",
+      "en": "The <a href=\"{{post:dev-guide}}\">Odoo development guide</a> explains this choice with examples, so you can judge a quote from anyone.",
+      "ar": "يشرح <a href=\"{{post:dev-guide}}\">دليل تطوير أودو</a> هذا الاختيار بأمثلة، لتتمكن من تقييم أي عرض يصلك من أي جهة."
+    },
+    {
+      "tag": "h2",
+      "en": "Example: a commission engine",
+      "ar": "مثال: محرّك العمولات"
+    },
+    {
+      "tag": "p",
+      "en": "One module I built calculates sales commissions, passes them through approvals, posts the journal entries and shows the result on a dashboard. It was tuned to work with more than 10,000 sales order lines, because a report that is correct but freezes the screen does not get used.",
+      "ar": "من الموديولات التي بنيتها محرّك يحسب عمولات المبيعات، ويمررها على الموافقات، وينشئ القيود المحاسبية، ويعرض النتيجة في لوحة متابعة. وقد ضُبط أداؤه للعمل مع أكثر من 10,000 سطر أمر بيع، لأن التقرير الصحيح الذي يجمّد الشاشة لن يستخدمه أحد."
+    },
+    {
+      "tag": "h2",
+      "en": "Other things I can build",
+      "ar": "أعمال أخرى يمكنني بناؤها"
+    },
+    {
+      "tag": "li",
+      "en": "Approval steps by amount, department or product type.",
+      "ar": "خطوات موافقة حسب المبلغ أو القسم أو نوع المنتج."
+    },
+    {
+      "tag": "li",
+      "en": "Printed documents and PDF reports in Arabic and English.",
+      "ar": "مستندات مطبوعة وتقارير PDF بالعربية والإنجليزية."
+    },
+    {
+      "tag": "li",
+      "en": "Screens and dashboards in OWL, Odoo's own interface framework.",
+      "ar": "شاشات ولوحات متابعة باستخدام OWL، إطار الواجهات الخاص بأودو."
+    },
+    {
+      "tag": "li",
+      "en": "New models and fields connected to sales, stock and accounting.",
+      "ar": "نماذج وحقول جديدة مرتبطة بالمبيعات والمخزون والحسابات."
+    },
+    {
+      "tag": "li",
+      "en": "Changes to a module you already have, once I have read its code.",
+      "ar": "تعديلات على موديول موجود لديك بعد قراءة الكود الخاص به."
+    },
+    {
+      "tag": "h2",
+      "en": "How I keep it from breaking later",
+      "ar": "كيف أقلل احتمال تعطّله لاحقًا"
+    },
+    {
+      "tag": "p",
+      "en": "I extend Odoo through inheritance and leave its original files alone. Your changes live in separate modules with a clear name and purpose. That is what makes a later <a href=\"{{service:odoo-migration}}\">version upgrade</a> possible at a sensible cost, although custom code always needs review when the version changes.",
+      "ar": "أوسّع أودو عن طريق الوراثة ولا أعدّل ملفاته الأصلية، وتبقى تعديلاتك في موديولات مستقلة باسم وغرض واضحين. هذا ما يجعل <a href=\"{{service:odoo-migration}}\">ترقية الإصدار</a> لاحقًا ممكنة بتكلفة معقولة، مع أن الكود المخصص يحتاج دائمًا إلى مراجعة عند تغيير الإصدار."
+    },
+    {
+      "tag": "h2",
+      "en": "What a good request looks like",
+      "ar": "كيف يبدو الطلب الواضح؟"
+    },
+    {
+      "tag": "p",
+      "en": "You do not need a technical document. Tell me who does the step, when, what they enter, what should happen next and what must never happen. An example with real numbers is worth more than a page of description. I turn it into a written scope, and you confirm it before I write code.",
+      "ar": "لا تحتاج إلى مستند تقني. أخبرني من ينفذ الخطوة، ومتى، وماذا يُدخل، وما الذي يجب أن يحدث بعدها، وما الذي يجب ألا يحدث أبدًا. مثال بأرقام حقيقية أفضل من صفحة وصف. أحوّل ذلك إلى نطاق مكتوب تعتمده قبل أن أكتب أي كود."
+    },
+    {
+      "tag": "h2",
+      "en": "What you receive",
+      "ar": "ما الذي تستلمه؟"
+    },
+    {
+      "tag": "p",
+      "en": "The module installed and tested on a test system, then on your live one, its source code, a short guide and a walkthrough for the people who will use it.",
+      "ar": "الموديول مثبتًا ومختبرًا على نظام اختبار ثم على نظامك الفعلي، والكود المصدري، ودليلًا مختصرًا، وشرحًا لمن سيستخدمه."
+    },
+    {
+      "tag": "h2",
+      "en": "When custom code is the wrong answer",
+      "ar": "متى تكون البرمجة هي الحل الخطأ؟"
+    },
+    {
+      "tag": "p",
+      "en": "If the real reason is habit (\"the old system did it this way\"), I will say so and show you the standard route. Custom modules also need a server that accepts them: Odoo Online does not, while Odoo.sh and your own server do.",
+      "ar": "إن كان السبب الحقيقي هو العادة (\"النظام القديم كان يعمل هكذا\") فسأقول ذلك بوضوح وأعرض عليك الطريق القياسي. كما تحتاج الموديولات المخصصة إلى بيئة تقبلها: Odoo Online لا يقبلها، بينما يقبلها Odoo.sh والسيرفر الخاص بك."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you add one field or change one report?",
+        "ar": "هل يمكنك إضافة حقل واحد أو تعديل تقرير واحد؟"
+      },
+      "a": {
+        "en": "Yes, small jobs are fine. Send a screenshot with the place marked and say who should see it.",
+        "ar": "نعم، الأعمال الصغيرة مرحب بها. أرسل صورة للشاشة مع تحديد المكان واذكر من يجب أن يراه."
+      }
+    },
+    {
+      "q": {
+        "en": "Which Odoo versions do you develop for?",
+        "ar": "على أي إصدارات أودو تطوّر؟"
+      },
+      "a": {
+        "en": "Versions 16 to 20. The version matters because the code differs between them, so please mention it in your first message.",
+        "ar": "الإصدارات من 16 إلى 20. ويختلف الكود من إصدار إلى آخر، لذلك اذكر إصدارك في رسالتك الأولى."
+      }
+    },
+    {
+      "q": {
+        "en": "Can you fix a module we bought from the Odoo store?",
+        "ar": "هل يمكنك إصلاح موديول اشتريناه من متجر أودو؟"
+      },
+      "a": {
+        "en": "Often, yes. First check the licence and ask the seller, who may already have a fix. If not, I can review the code and extend it separately.",
+        "ar": "غالبًا نعم. راجع الترخيص أولًا واسأل البائع، فقد يكون لديه إصلاح جاهز. وإن لم يكن، يمكنني مراجعة الكود وتوسيعه في موديول منفصل."
+      }
+    },
+    {
+      "q": {
+        "en": "I am a developer. Do you have technical articles?",
+        "ar": "أنا مطوّر، هل لديك مقالات تقنية؟"
+      },
+      "a": {
+        "en": "Yes: <a href=\"{{post:dev-custom-module}}\">building a custom module</a> and <a href=\"{{post:dev-owl-framework}}\">the OWL framework</a>.",
+        "ar": "نعم: <a href=\"{{post:dev-custom-module}}\">بناء موديول مخصص</a> و<a href=\"{{post:dev-owl-framework}}\">إطار OWL</a>."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-integration",
+    "odoo-migration",
+    "odoo-support"
+  ],
+  "related_work": [
+    "tatpack",
+    "relief-center"
+  ],
+  "cta": {
+    "en": "Tell me which step is missing",
+    "ar": "أخبرني بالخطوة الناقصة"
+  }
+}

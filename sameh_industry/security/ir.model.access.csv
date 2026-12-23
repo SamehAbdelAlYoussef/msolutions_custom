@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+sameh_industry_public,sameh.industry public,model_sameh_industry,base.group_public,1,0,0,0
+sameh_industry_portal,sameh.industry portal,model_sameh_industry,base.group_portal,1,0,0,0
+sameh_industry_user,sameh.industry user,model_sameh_industry,base.group_user,1,0,0,0
+sameh_industry_designer,sameh.industry designer,model_sameh_industry,website.group_website_designer,1,1,1,1

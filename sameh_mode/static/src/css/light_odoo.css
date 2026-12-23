@@ -1,0 +1,47 @@
+/* Light look, Odoo's own parts. :where() keeps their weight, so every rule of the
+   theme that follows still wins. */
+:where(html[data-look="light"]) {
+    --body-bg: #faf8f4; --body-bg-rgb: 250, 248, 244; --body-color: #1b1a17; --body-color-rgb: 27, 26, 23;
+    --secondary-color: rgba(27, 26, 23, .75); --secondary-color-rgb: 27, 26, 23; --tertiary-color: rgba(27, 26, 23, .55); --tertiary-color-rgb: 27, 26, 23;
+    --tertiary-bg: #efebe3; --tertiary-bg-rgb: 239, 235, 227; --light: #efebe3; --light-rgb: 239, 235, 227; --dark: #1b1a17; --dark-rgb: 27, 26, 23;
+    --link-color: #7d5a14; --link-color-rgb: 125, 90, 20; --link-hover-color: #5e430d; --link-hover-color-rgb: 94, 67, 13;
+    --o-cc1-bg: #faf8f4; --o-cc1-link: #7d5a14; --menu: #faf8f4; --footer: #faf8f4; --copyright: #faf8f4;
+}
+:where(html[data-look="light"]) a:where(:not(.btn)) { color: #7d5a14; }
+:where(html[data-look="light"]) body { background-color: #faf8f4; color: #1b1a17; }
+:where(html[data-look="light"]) :is(.o_cc1, .o_footer, .o_footer .o_footer_copyright, .navbar-light) { --background-color: #faf8f4; --color: #1b1a17; --o-cc-bg: #faf8f4; background-color: #faf8f4; color: #1b1a17; }
+:where(html[data-look="light"]) :is(.o_cc1, .o_footer, .navbar-light) .text-muted { color: rgba(27, 26, 23, .74) !important; }
+:where(html[data-look="light"]) :is(.o_cc1, .o_footer, .navbar-light) a:not(.btn), :where(html[data-look="light"]) .o_cc1 .btn-link { color: #7d5a14; }
+:where(html[data-look="light"]) :is(.o_cc1, .o_footer, .navbar-light) a:not(.btn):hover { color: #5e430d; }
+:where(html[data-look="light"]) .navbar-light { --navbar-color: #45423b; --navbar-hover-color: #1b1a17; --navbar-active-color: #1b1a17; --navbar-brand-color: #1b1a17; --navbar-brand-hover-color: #1b1a17; }
+:where(html[data-look="light"]) .navbar-toggler-icon { filter: invert(1); }
+:where(html[data-look="light"]) .btn-close { filter: none !important; }
+:where(html[data-look="light"]) :is(.o_navbar_mobile, .o_mega_nav, .offcanvas, .o_bottom_sheet_sheet) { background-color: #faf8f4; color: #1b1a17; }
+:where(html[data-look="light"]) :is(.form-control, .form-select, .input-group-text) { background-color: #fff; color: #1b1a17; border-color: #8d877a; }
+:where(html[data-look="light"]) :is(.form-control, .form-select):is(:disabled, .o_wysiwyg_loader) { background-color: #efebe3; }
+:where(html[data-look="light"]) .form-control::placeholder { color: #6b665b; }
+:where(html[data-look="light"]) .form-control::file-selector-button { background-color: #efebe3; color: #1b1a17; }
+:where(html[data-look="light"]) .form-check-input:not(:checked) { --form-check-bg: #fff; background-color: #fff; border-color: #8d877a; }
+:where(html[data-look="light"]) .form-floating > label::after { background-color: transparent !important; }
+:where(html[data-look="light"]) :is(.dropdown-menu, .o_dropdown_menu) { --dropdown-bg: #fff; --dropdown-color: #1b1a17; --dropdown-link-color: #1b1a17; --dropdown-link-hover-color: #1b1a17; --dropdown-link-hover-bg: #efebe3; }
+:where(html[data-look="light"]) .card { --card-bg: #fff; --card-color: #1b1a17; }
+:where(html[data-look="light"]) .card-body { color: #1b1a17; }
+:where(html[data-look="light"]) .accordion { --accordion-bg: #fff; --accordion-color: #1b1a17; --accordion-btn-color: #1b1a17; --accordion-active-bg: #efebe3; --accordion-active-color: #1b1a17; }
+:where(html[data-look="light"]) .accordion-button::after { filter: none; }
+:where(html[data-look="light"]) .pagination { --pagination-bg: #fff; --pagination-color: #1b1a17; --pagination-hover-bg: #efebe3; --pagination-hover-color: #1b1a17; --pagination-hover-border-color: #d9d3c6; --pagination-disabled-bg: #faf8f4; }
+:where(html[data-look="light"]) .list-group { --list-group-bg: #fff; --list-group-color: #1b1a17; --list-group-disabled-bg: #faf8f4; }
+:where(html[data-look="light"]) .list-group-item:not([class*="list-group-item-"], .active) { color: #1b1a17; }
+:where(html[data-look="light"]) .modal { --modal-bg: #fff; --modal-color: #1b1a17; }
+:where(html[data-look="light"]) .modal-content { color: #1b1a17; }
+:where(html[data-look="light"]) .popover { --popover-bg: #fff; --popover-body-color: #1b1a17; --popover-header-bg: #efebe3; }
+:where(html[data-look="light"]) .table { --table-color: #1b1a17; }
+:where(html[data-look="light"]) .table-light { --table-bg: #efebe3; --table-color: #1b1a17; }
+:where(html[data-look="light"]) :is(.o_notification_manager .o_notification, .o-autocomplete.ui-widget-content, .o_select_menu_menu) { --Notification__background-color: #fff; background-color: #fff; color: #1b1a17; }
+:where(html[data-look="light"]) :is(.text-dark, .text-o-color-5) { color: #1b1a17 !important; }
+:where(html[data-look="light"]) .bg-light { background-color: #efebe3 !important; }
+:where(html[data-look="light"]) .text-bg-light { background-color: #efebe3 !important; color: #1b1a17 !important; }
+:where(html[data-look="light"]) .btn-light { --btn-bg: #efebe3; --btn-color: #1b1a17; --btn-border-color: #efebe3; --btn-hover-bg: #e4dfd3; --btn-hover-color: #1b1a17; }
+:where(html[data-look="light"]) .o_cc1 .btn-outline-primary { --btn-color: #7d5a14; --btn-border-color: #a47c33; }
+:where(html[data-look="light"]) :is(.o_cc1, .o_footer) .btn-outline-secondary { --btn-color: #45423b; --btn-border-color: #8d877a; }
+:where(html[data-look="light"]) .breadcrumb { --breadcrumb-item-active-color: #625d52; --breadcrumb-divider-color: #6f6a5e; }
+:where(html[data-look="light"]) .text-muted.text-muted { color: rgba(27, 26, 23, .74) !important; }

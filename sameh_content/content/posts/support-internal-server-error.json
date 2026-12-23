@@ -1,0 +1,246 @@
+{
+ "key": "support-internal-server-error",
+ "pillar": "support-guide",
+ "name": {
+  "en": "Odoo internal server error: what it means and how to fix it",
+  "ar": "خطأ Internal Server Error في أودو: معناه وطريقة حله"
+ },
+ "subtitle": {
+  "en": "The page only says that something failed. The reason is in the server log, and this is how to read it",
+  "ar": "الصفحة تقول إن شيئا ما فشل فقط، أما السبب ففي سجل السيرفر، وهذه طريقة قراءته"
+ },
+ "teaser": {
+  "en": "Error 500 in Odoo has a precise reason, and it is written in the server log. Learn where to look, which messages matter and what not to do in a hurry.",
+  "ar": "خطأ 500 في أودو له سبب محدد مكتوب في سجل السيرفر. تعرف على مكان البحث والرسائل المهمة وما يجب ألا تفعله على عجل."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Server",
+   "ar": "السيرفر"
+  },
+  {
+   "en": "Errors",
+   "ar": "الأخطاء"
+  }
+ ],
+ "meta_title": {
+  "en": "Odoo internal server error (500): causes and fixes",
+  "ar": "خطأ internal server error في أودو: الأسباب والحل"
+ },
+ "meta_description": {
+  "en": "Odoo shows Internal Server Error? Find the traceback in the server log, match it to the five usual causes, and fix it safely after a backup.",
+  "ar": "يظهر لك Internal Server Error في أودو؟ اعثر على رسالة الخطأ في سجل السيرفر، وطابقها مع الأسباب الخمسة المعتادة، وأصلحها بأمان بعد نسخة احتياطية."
+ },
+ "primary_keyword": {
+  "en": "Odoo internal server error",
+  "ar": "خطأ internal server error في أودو"
+ },
+ "secondary_keywords": {
+  "en": [
+   "Odoo error 500",
+   "Odoo server log traceback"
+  ],
+  "ar": [
+   "خطأ 500 في أودو",
+   "أودو لا يفتح"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> \"Internal Server Error\" means Odoo failed while handling the request and could not explain it on the page. The reason is in the server log, in the block that starts with <code>Traceback</code>. A common cause is module code that changed on the server without upgrading the module in the database. Read the last line of the traceback first.",
+   "ar": "<strong>الإجابة المختصرة:</strong> تعني رسالة Internal Server Error أن أودو فشل أثناء تنفيذ الطلب ولم يستطع توضيح السبب في الصفحة. السبب موجود في سجل الخادم، في الجزء الذي يبدأ بكلمة <code>Traceback</code>. ومن الأسباب الشائعة تغيير كود موديول على الخادم دون ترقيته في قاعدة البيانات. اقرأ السطر الأخير من هذا الجزء أولًا."
+  },
+  {
+   "tag": "h2",
+   "en": "Which error do you really have?",
+   "ar": "ما الخطأ الذي أمامك فعلا؟"
+  },
+  {
+   "tag": "li",
+   "en": "<strong>500 or \"Internal Server Error\":</strong> Odoo is running, but this request crashed. Continue with this article.",
+   "ar": "<strong>500 أو \"Internal Server Error\":</strong> أودو يعمل، لكن هذا الطلب فشل. تابع هذا المقال."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>A window titled \"Odoo Server Error\" inside Odoo:</strong> the same kind of failure, but the traceback is available in the window itself. Copy all of it.",
+   "ar": "<strong>نافذة بعنوان \"Odoo Server Error\" داخل أودو:</strong> النوع نفسه من الفشل، لكن تفاصيل الخطأ متاحة داخل النافذة. انسخها كاملة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>502 Bad Gateway:</strong> Nginx is working but cannot reach Odoo. The service is stopped, still starting, or failing at startup.",
+   "ar": "<strong>502 Bad Gateway:</strong> Nginx يعمل لكنه لا يصل إلى أودو. الخدمة متوقفة، أو ما زالت تبدأ، أو تفشل عند بدء التشغيل."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>504, or a \"Request timeout\" window:</strong> the operation took too long. That is a speed problem, see <a href=\"{{post:support-odoo-slow}}\">why Odoo is slow</a>.",
+   "ar": "<strong>504 أو نافذة \"Request timeout\":</strong> استغرقت العملية وقتا أطول من المسموح. هذه مشكلة سرعة، راجع <a href=\"{{post:support-odoo-slow}}\">أسباب بطء أودو</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "Step 1: open the log",
+   "ar": "الخطوة الأولى: افتح السجل"
+  },
+  {
+   "tag": "p",
+   "en": "Its location is set by the <code>logfile</code> option in the Odoo configuration file. With the official Debian or Ubuntu package it is <code>/var/log/odoo/odoo-server.log</code>. These commands only read, they change nothing. Replace the names with yours:",
+   "ar": "يتحدد مكانه بخيار <code>logfile</code> في ملف إعدادات أودو. وفي حزمة Debian أو Ubuntu الرسمية يكون في <code>/var/log/odoo/odoo-server.log</code>. الأوامر التالية للقراءة فقط ولا تغير شيئا، واستبدل الأسماء بما لديك:"
+  },
+  {
+   "tag": "code",
+   "en": "# Installed from the official package\nsudo tail -n 200 /var/log/odoo/odoo-server.log\n\n# Running as a systemd service that logs to the journal\nsudo journalctl -u odoo -n 200 --no-pager\n\n# Running in Docker\ndocker logs --tail 200 my_odoo_container"
+  },
+  {
+   "tag": "p",
+   "en": "Open the failing page once more and read the newest lines. Look for <code>Exception during request handling</code> followed by a traceback. The last line names the error, and the file paths above it tell you which module it came from.",
+   "ar": "افتح الصفحة التي تفشل مرة أخرى ثم اقرأ أحدث الأسطر. ابحث عن <code>Exception during request handling</code> يليها traceback. السطر الأخير يذكر اسم الخطأ، ومسارات الملفات فوقه توضح الموديول الذي صدر منه."
+  },
+  {
+   "tag": "h2",
+   "en": "Step 2: match the message to its cause",
+   "ar": "الخطوة الثانية: اربط الرسالة بسببها"
+  },
+  {
+   "tag": "h3",
+   "en": "1. The code was updated but the module was not",
+   "ar": "1. تم تحديث الكود ولم تتم ترقية الموديول"
+  },
+  {
+   "tag": "p",
+   "en": "The sign is <code>psycopg2.errors.UndefinedColumn</code>, with a text such as <code>column sale_order.x_field does not exist</code>. The Python code knows about a new field that the database does not have yet. Upgrade the module that adds it, on a test copy first and then in production after a backup:",
+   "ar": "علامته <code>psycopg2.errors.UndefinedColumn</code> مع نص مثل <code>column sale_order.x_field does not exist</code>. كود Python يعرف حقلا جديدا لم تتم إضافته إلى قاعدة البيانات بعد. قم بترقية الموديول الذي يضيفه، على نسخة اختبار أولا ثم على النظام الفعلي بعد أخذ نسخة احتياطية:"
+  },
+  {
+   "tag": "code",
+   "en": "python3 odoo-bin -c /etc/odoo/odoo.conf -d my_database -u my_module --stop-after-init"
+  },
+  {
+   "tag": "p",
+   "en": "Run it as the system user that owns the Odoo service, not as root. Then restart the service, because running processes keep the old code in memory.",
+   "ar": "نفذ الأمر بمستخدم النظام المالك لخدمة أودو وليس root، ثم أعد تشغيل الخدمة لأن العمليات العاملة تحتفظ بالكود القديم في الذاكرة."
+  },
+  {
+   "tag": "h3",
+   "en": "2. A module or a Python library is missing",
+   "ar": "2. موديول أو مكتبة Python غير موجودة"
+  },
+  {
+   "tag": "p",
+   "en": "Look for <code>ModuleNotFoundError</code>, or for <code>Some modules are not loaded, some dependencies or manifest may be missing</code>, which is followed by the module names. This often appears after moving to a new server. Check that the folder is listed in <code>addons_path</code>, that the service user can read it, and that the library is installed in the same Python environment Odoo uses.",
+   "ar": "ابحث عن <code>ModuleNotFoundError</code> أو عن <code>Some modules are not loaded, some dependencies or manifest may be missing</code> وتليها أسماء الموديولات. يظهر هذا كثيرا بعد الانتقال إلى سيرفر جديد. تأكد من أن المجلد مذكور في <code>addons_path</code>، وأن مستخدم الخدمة يستطيع قراءته، وأن المكتبة مثبتة في بيئة Python نفسها التي يستخدمها أودو."
+  },
+  {
+   "tag": "h3",
+   "en": "3. A page or view was edited by hand",
+   "ar": "3. تعديل يدوي على صفحة أو واجهة"
+  },
+  {
+   "tag": "p",
+   "en": "If one website page fails and the rest work, and the traceback mentions <code>QWeb</code>, the template of that page is broken. In developer mode open <strong>Settings › Technical › User Interface › Views</strong>, find the view named in the traceback, and undo the last change. If the customization is a separate inherited view, archiving it is enough to confirm the cause.",
+   "ar": "إذا فشلت صفحة واحدة في الموقع وعمل الباقي، وذكر الـ traceback كلمة <code>QWeb</code>، فقالب هذه الصفحة به خطأ. في وضع المطور افتح <strong>Settings › Technical › User Interface › Views</strong>، وابحث عن الواجهة المذكورة في الـ traceback، وتراجع عن آخر تعديل. وإذا كان التخصيص في واجهة موروثة مستقلة فأرشفتها تكفي لتأكيد السبب."
+  },
+  {
+   "tag": "h3",
+   "en": "4. The disk is full, or files are missing",
+   "ar": "4. القرص ممتلئ أو ملفات ناقصة"
+  },
+  {
+   "tag": "p",
+   "en": "<code>No space left on device</code> is clear enough: old backups and logs are the usual reason. Move them away, and do not delete anything inside the Odoo data folder. If you see <code>FileNotFoundError</code> with a path that contains <code>filestore</code>, the database was restored without its files, and they must be copied from the original backup.",
+   "ar": "عبارة <code>No space left on device</code> واضحة، وسببها المعتاد نسخ احتياطية وسجلات قديمة. انقلها إلى مكان آخر، ولا تحذف شيئا من داخل مجلد بيانات أودو. وإذا ظهر <code>FileNotFoundError</code> مع مسار فيه <code>filestore</code> فقد تمت استعادة قاعدة البيانات دون ملفاتها، ويجب نسخها من النسخة الاحتياطية الأصلية."
+  },
+  {
+   "tag": "h3",
+   "en": "5. The database is not answering",
+   "ar": "5. قاعدة البيانات لا تستجيب"
+  },
+  {
+   "tag": "p",
+   "en": "<code>could not connect to server</code> or <code>connection refused</code> means PostgreSQL is down or unreachable. <code>The Connection Pool Is Full</code> means that Odoo used all the connections it may open, usually because of stuck requests or a custom module that opens its own connections. Restarting frees them for a while, but the source still has to be found.",
+   "ar": "رسالة <code>could not connect to server</code> أو <code>connection refused</code> تعني أن PostgreSQL متوقف أو لا يمكن الوصول إليه. أما <code>The Connection Pool Is Full</code> فتعني أن أودو استهلك كل الاتصالات المسموح له بفتحها، غالبا بسبب طلبات عالقة أو موديول مخصص يفتح اتصالاته الخاصة. إعادة التشغيل تحررها مؤقتا، لكن يبقى البحث عن المصدر ضروريا."
+  },
+  {
+   "tag": "h2",
+   "en": "What not to do in a hurry",
+   "ar": "ما يجب ألا تفعله على عجل"
+  },
+  {
+   "tag": "li",
+   "en": "Do not uninstall the module you suspect. Uninstalling removes its fields and tables together with their data.",
+   "ar": "لا تلغ تثبيت الموديول الذي تشك فيه، فإلغاء التثبيت يحذف حقوله وجداوله مع بياناتها."
+  },
+  {
+   "tag": "li",
+   "en": "Do not correct tables with SQL in production.",
+   "ar": "لا تعدل الجداول بأوامر SQL على النظام الفعلي."
+  },
+  {
+   "tag": "li",
+   "en": "Do not restore an old backup over the live database. Restore it under another name, otherwise you lose everything entered since.",
+   "ar": "لا تستعد نسخة قديمة فوق قاعدة البيانات الفعلية. استعدها باسم آخر، وإلا فقدت كل ما تم إدخاله بعدها."
+  },
+  {
+   "tag": "li",
+   "en": "Do not keep restarting. Save the log first, then restart once and watch the startup lines.",
+   "ar": "لا تكرر إعادة التشغيل. احفظ السجل أولا، ثم أعد التشغيل مرة واحدة وراقب أسطر البداية."
+  },
+  {
+   "tag": "h2",
+   "en": "Make a safe test copy",
+   "ar": "أنشئ نسخة اختبار آمنة"
+  },
+  {
+   "tag": "p",
+   "en": "In Odoo 19 the command line can back up a database with its files and load it under another name. The <code>-n</code> option neutralizes the copy: it disables outgoing mail and scheduled actions, so the copy does not email your customers.",
+   "ar": "في أودو 19 يمكن من سطر الأوامر أخذ نسخة من قاعدة البيانات مع ملفاتها وتحميلها باسم آخر. الخيار <code>-n</code> يحيّد النسخة: يعطل البريد الصادر والإجراءات المجدولة حتى لا ترسل النسخة رسائل إلى عملائك."
+  },
+  {
+   "tag": "code",
+   "en": "python3 odoo-bin db -c /etc/odoo/odoo.conf dump my_database /backup/my_database.zip\npython3 odoo-bin db -c /etc/odoo/odoo.conf load -n my_database_test /backup/my_database.zip"
+  },
+  {
+   "tag": "h2",
+   "en": "How to prevent it",
+   "ar": "كيف تمنع تكراره"
+  },
+  {
+   "tag": "li",
+   "en": "Update the code and upgrade the module in the same maintenance window, never one without the other.",
+   "ar": "حدّث الكود وقم بترقية الموديول في نافذة الصيانة نفسها، ولا تفعل أحدهما دون الآخر."
+  },
+  {
+   "tag": "li",
+   "en": "Try every update on a copy, and write down what changed and when.",
+   "ar": "جرب كل تحديث على نسخة، ودوّن ما تغير ومتى."
+  },
+  {
+   "tag": "li",
+   "en": "Set an alert for disk space, and test restoring your backup from time to time.",
+   "ar": "اضبط تنبيها لمساحة القرص، واختبر استعادة النسخة الاحتياطية من حين لآخر."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "Ask when the traceback points to a custom module and its developer is not available, when the failure is in Odoo startup, or when the business is stopped and nobody has a recent backup. <a href=\"{{service:odoo-support}}\">Odoo technical support</a> can start from the last 30 lines of the log and the answer to one question: what changed before the error? Remove passwords and customer data from the log before you send it. The <a href=\"{{post:support-guide}}\">guide to common Odoo problems</a> lists what else to prepare.",
+   "ar": "اطلب المساعدة إذا أشار الـ traceback إلى موديول مخصص ومطوره غير متاح، أو كان الفشل عند بدء تشغيل أودو، أو توقف العمل ولا توجد نسخة احتياطية حديثة. يمكن أن تبدأ خدمة <a href=\"{{service:odoo-support}}\">الدعم الفني لأودو</a> من آخر 30 سطرا في السجل وإجابة سؤال واحد: ما الذي تغير قبل الخطأ؟ احذف كلمات المرور وبيانات العملاء من السجل قبل إرساله. وفي <a href=\"{{post:support-guide}}\">دليل مشاكل أودو الشائعة</a> بقية ما يحسن تجهيزه."
+  }
+ ],
+ "related_services": [
+  "odoo-support",
+  "odoo-performance"
+ ],
+ "related_posts": [
+  "support-guide",
+  "support-odoo-slow",
+  "support-access-rights-error"
+ ]
+}

@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_chunk_designer,sameh.ai.chunk designer,model_sameh_ai_chunk,website.group_website_designer,1,0,0,0
+access_suggestion_designer,sameh.ai.suggestion designer,model_sameh_ai_suggestion,website.group_website_designer,1,1,1,1
+access_conversation_manager,sameh.ai.conversation manager,model_sameh_ai_conversation,sales_team.group_sale_manager,1,0,0,1
+access_message_manager,sameh.ai.message manager,model_sameh_ai_message,sales_team.group_sale_manager,1,0,0,0
+access_usage_admin,sameh.ai.usage admin,model_sameh_ai_usage,base.group_system,1,0,0,0
+access_offer_designer,sameh.ai.offer designer,model_sameh_ai_offer,website.group_website_designer,1,1,1,1
+access_studio_designer,sameh.ai.studio designer,model_sameh_ai_studio,website.group_website_designer,1,1,1,1
+access_greeting_designer,sameh.ai.greeting designer,model_sameh_ai_greeting,website.group_website_designer,1,1,1,1
+access_model_admin,sameh.ai.model admin,model_sameh_ai_model,base.group_system,1,1,0,0

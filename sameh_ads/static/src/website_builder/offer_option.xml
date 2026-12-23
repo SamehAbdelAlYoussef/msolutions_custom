@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+<t t-name="sameh_ads.OfferOption">
+    <BuilderRow label.translate="Offer" tooltip.translate="Empty: the offer that fits the page best.">
+        <BuilderMany2One action="'sdOffer'" model="'sameh.ad'" domain="[['is_running', '=', true]]" allowUnselect="true"/>
+    </BuilderRow>
+</t>
+</templates>

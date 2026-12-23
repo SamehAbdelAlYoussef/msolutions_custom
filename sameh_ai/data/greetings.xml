@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="greeting_home" model="sameh.ai.greeting">
+        <field name="kind">home</field>
+        <field name="text">Hello and welcome! What do you want to run better in your business: sales, stock, invoices or something else?</field>
+        <field name="ask_label">Which service fits me?</field>
+        <field name="ask_question">Which service fits my business?</field>
+        <field name="lead_label">Contact us</field>
+    </record>
+    <record id="greeting_service" model="sameh.ai.greeting">
+        <field name="kind">service</field>
+        <field name="text">Are you looking at {page}? Tell me your situation in a sentence and I will tell you if it fits.</field>
+        <field name="ask_label">Does it fit my case?</field>
+        <field name="ask_question">I am interested in {page}. What do you need to know to tell me if it fits?</field>
+        <field name="lead_label">Ask for a consultation</field>
+    </record>
+    <record id="greeting_support" model="sameh.ai.greeting">
+        <field name="kind">support</field>
+        <field name="text">Is something in Odoo not working? Describe it and I will point you to the fix, or we look at it with you.</field>
+        <field name="ask_label">Diagnose it</field>
+        <field name="ask_question">I have a problem related to: {page}. Where do I start?</field>
+        <field name="lead_label">Ask for support</field>
+    </record>
+    <record id="greeting_slow" model="sameh.ai.greeting">
+        <field name="kind">support</field><field name="url_part">odoo-slow</field>
+        <field name="text">Is your Odoo slow? Tell me what is slow and I will point you to the fix, or we look at it with you.</field>
+        <field name="ask_label">Diagnose it</field>
+        <field name="ask_question">My Odoo is slow. How do I find the reason?</field>
+        <field name="lead_label">Ask for support</field>
+    </record>
+    <record id="greeting_email" model="sameh.ai.greeting">
+        <field name="kind">support</field><field name="url_part">emails-not-sending</field>
+        <field name="text">Are your Odoo emails not arriving? Tell me what you see and I will point you to the fix, or we look at it with you.</field>
+        <field name="ask_label">Diagnose it</field>
+        <field name="ask_question">Odoo does not send my emails. What do I check first?</field>
+        <field name="lead_label">Ask for support</field>
+    </record>
+    <record id="greeting_article" model="sameh.ai.greeting">
+        <field name="kind">article</field>
+        <field name="text">Do you have a question about this article, or do you want this done for you? Ask me.</field>
+        <field name="ask_label">Ask about it</field>
+        <field name="ask_question">What is the most important point of the article {page} for my business?</field>
+        <field name="lead_label">Ask us to do it</field>
+    </record>
+    <record id="greeting_upgrade" model="sameh.ai.greeting">
+        <field name="kind">article</field><field name="url_part">upgrade</field>
+        <field name="text">Are you planning an Odoo upgrade? Tell me your version and I will show you the safe way.</field>
+        <field name="ask_label">Plan my upgrade</field>
+        <field name="ask_question">How do I upgrade Odoo safely?</field>
+        <field name="lead_label">Ask for a consultation</field>
+    </record>
+    <record id="greeting_industry" model="sameh.ai.greeting">
+        <field name="kind">industry</field>
+        <field name="text">Do you work in {page}? Tell me what costs you the most time and I will show you what Odoo can do about it.</field>
+        <field name="ask_label">What can Odoo do for me?</field>
+        <field name="ask_question">What can Odoo do for a business in {page}?</field>
+        <field name="lead_label">Contact us</field>
+    </record>
+    <record id="greeting_country" model="sameh.ai.greeting">
+        <field name="kind">country</field>
+        <field name="text">Do you need Odoo help here? Ask me about local requirements or services.</field>
+        <field name="ask_label">What do you offer here?</field>
+        <field name="ask_question">Which services do you offer for {page}?</field>
+        <field name="lead_label">Contact us</field>
+    </record>
+    <record id="greeting_project" model="sameh.ai.greeting">
+        <field name="kind">project</field>
+        <field name="text">Do you want something like {page}? Tell me what your business needs.</field>
+        <field name="ask_label">How was it done?</field>
+        <field name="ask_question">What was done in the project {page}?</field>
+        <field name="lead_label">I want something similar</field>
+    </record>
+    <record id="greeting_other" model="sameh.ai.greeting">
+        <field name="kind">other</field>
+        <field name="text">Hello and welcome! What do you need in Odoo: a new system, a change, or help with a problem?</field>
+        <field name="ask_label">Which service fits me?</field>
+        <field name="ask_question">Which service fits my business?</field>
+        <field name="lead_label">Contact us</field>
+    </record>
+</odoo>

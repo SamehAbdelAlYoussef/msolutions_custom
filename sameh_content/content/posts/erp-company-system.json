@@ -1,0 +1,181 @@
+{
+  "key": "erp-company-system",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "One system for the whole company: sales, stock and accounts together",
+    "ar": "سيستم لإدارة الشركة: المبيعات والمخازن والحسابات في مكان واحد"
+  },
+  "subtitle": {
+    "en": "What it does, where to start, and what to prepare",
+    "ar": "ماذا يفعل، ومن أين تبدأ، وماذا تجهّز"
+  },
+  "teaser": {
+    "en": "The same order lives in a notebook, a sheet and a chat. One system writes it once, and stock, invoice and accounts follow.",
+    "ar": "الطلب الواحد موجود في دفتر وملف ومحادثة. النظام الواحد يسجله مرة، ثم يتحرك معه المخزون والفاتورة والحسابات."
+  },
+  "tags": [
+    {
+      "en": "ERP",
+      "ar": "نظام ERP"
+    },
+    {
+      "en": "Business management",
+      "ar": "إدارة الشركات"
+    }
+  ],
+  "meta_title": {
+    "en": "Company Management System: All Work in One Place",
+    "ar": "سيستم لإدارة الشركة: كل الأعمال في مكان واحد"
+  },
+  "meta_description": {
+    "en": "How one system joins sales, purchases, stock, accounts and staff: what changes in the daily work, which apps to start with, and what to prepare first.",
+    "ar": "كيف يجمع نظام واحد المبيعات والمشتريات والمخازن والحسابات والموظفين: ما الذي يتغير في العمل اليومي، وبأي تطبيقات تبدأ، وماذا تجهّز أولًا."
+  },
+  "primary_keyword": {
+    "en": "company management system",
+    "ar": "سيستم لإدارة الشركة"
+  },
+  "secondary_keywords": {
+    "en": [
+      "one system for sales, stock and accounts",
+      "business management software",
+      "Odoo for small companies"
+    ],
+    "ar": [
+      "برنامج إدارة شركات",
+      "برنامج مبيعات ومخازن وحسابات",
+      "سيستم للشركات الصغيرة",
+      "نظام يجمع أعمال الشركة"
+    ]
+  },
+  "search_intent": "commercial",
+  "related_services": [
+    "odoo-implementation",
+    "erp-consulting",
+    "odoo-development",
+    "odoo-support"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-excel-to-erp",
+    "erp-odoo-cost",
+    "erp-choose-odoo-partner"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "A company management system keeps sales, purchases, stock, invoices, accounts and staff in one database. You write an order once. The stock is reserved, the invoice is prepared and the accounts are updated from the same record. Odoo is one such system, and you can start with only the parts you need.",
+      "ar": "سيستم إدارة الشركة يجمع المبيعات والمشتريات والمخازن والفواتير والحسابات والموظفين في قاعدة بيانات واحدة. تكتب الطلب مرة واحدة، فيُحجز المخزون وتُجهّز الفاتورة وتتحدث الحسابات من السجل نفسه. أودو أحد هذه الأنظمة، ويمكنك أن تبدأ بالأجزاء التي تحتاجها فقط."
+    },
+    {
+      "tag": "h2",
+      "en": "What changes in a normal day",
+      "ar": "ما الذي يتغير في يوم عادي؟"
+    },
+    {
+      "tag": "p",
+      "en": "Follow one order. The salesperson makes a quotation and the customer accepts it. The store sees what to deliver without a phone call. The invoice takes its lines from the delivery. The accountant sees who has not paid. The owner opens one screen and reads the sales of today.",
+      "ar": "تابع طلبًا واحدًا. يجهّز البائع عرض السعر ويوافق العميل. يرى المخزن ما عليه تسليمه دون مكالمة. تأخذ الفاتورة بنودها من التسليم. يرى المحاسب من لم يدفع. ويفتح صاحب الشركة شاشة واحدة ليقرأ مبيعات اليوم."
+    },
+    {
+      "tag": "h2",
+      "en": "Signs that you need one",
+      "ar": "علامات تدل على أنك تحتاجه"
+    },
+    {
+      "tag": "li",
+      "en": "The same data is typed in more than one place.",
+      "ar": "البيانات نفسها تُكتب في أكثر من مكان."
+    },
+    {
+      "tag": "li",
+      "en": "The stock on paper is different from the stock on the shelf.",
+      "ar": "المخزون في الدفاتر يختلف عن الموجود على الرف."
+    },
+    {
+      "tag": "li",
+      "en": "You wait for the end of the month to know if you made a profit.",
+      "ar": "تنتظر نهاية الشهر لتعرف هل ربحت أم لا."
+    },
+    {
+      "tag": "li",
+      "en": "Work stops when one employee is absent, because the file is with them.",
+      "ar": "يتوقف العمل إذا غاب موظف، لأن الملف معه."
+    },
+    {
+      "tag": "h2",
+      "en": "Which parts to start with",
+      "ar": "بأي أجزاء تبدأ؟"
+    },
+    {
+      "tag": "p",
+      "en": "Start with the cycle that costs you the most trouble today, and finish it before you add another.",
+      "ar": "ابدأ بالدورة التي تسبب لك أكبر مشكلة اليوم، وأنهها قبل أن تضيف غيرها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Trading and distribution:</strong> sales, purchases, stock and invoicing.",
+      "ar": "<strong>التجارة والتوزيع:</strong> المبيعات والمشتريات والمخزون والفوترة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Shops and restaurants:</strong> point of sale, stock and accounts.",
+      "ar": "<strong>المحلات والمطاعم:</strong> نقطة البيع والمخزون والحسابات."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Factories and furniture:</strong> sales, manufacturing, stock and product cost.",
+      "ar": "<strong>المصانع والأثاث:</strong> المبيعات والتصنيع والمخزون وتكلفة المنتج."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Services:</strong> customer follow-up, projects, working hours and invoicing.",
+      "ar": "<strong>شركات الخدمات:</strong> متابعة العملاء والمشاريع وساعات العمل والفوترة."
+    },
+    {
+      "tag": "h2",
+      "en": "What to prepare before you start",
+      "ar": "ماذا تجهّز قبل البدء؟"
+    },
+    {
+      "tag": "oli",
+      "en": "A list of products with a code and a unit for each one.",
+      "ar": "قائمة المنتجات، ولكل منتج كود ووحدة قياس."
+    },
+    {
+      "tag": "oli",
+      "en": "Customers and suppliers without duplicates.",
+      "ar": "العملاء والموردون دون تكرار."
+    },
+    {
+      "tag": "oli",
+      "en": "The balances on one date, agreed with your accountant.",
+      "ar": "الأرصدة في تاريخ واحد باتفاق مع محاسبك."
+    },
+    {
+      "tag": "oli",
+      "en": "One person who can decide when two departments disagree.",
+      "ar": "شخص واحد يملك القرار عندما يختلف قسمان."
+    },
+    {
+      "tag": "h2",
+      "en": "Ready or custom?",
+      "ar": "نظام جاهز أم مخصص؟"
+    },
+    {
+      "tag": "p",
+      "en": "Use the standard screens first. Change only what your work really needs, because each change must be kept when you upgrade. Building everything from zero makes sense only when no ready system fits. The <a href=\"{{service:erp-consulting}}\">ERP consulting service</a> helps you decide before you pay for anything.",
+      "ar": "استخدم الشاشات القياسية أولًا، وغيّر فقط ما يحتاجه عملك فعلًا، لأن كل تعديل يجب الحفاظ عليه عند الترقية. البناء من الصفر يناسبك فقط إذا لم يوجد نظام جاهز ملائم. تساعدك <a href=\"{{service:erp-consulting}}\">خدمة استشارات ERP</a> على القرار قبل أن تدفع في أي شيء."
+    },
+    {
+      "tag": "h2",
+      "en": "How I build it with you",
+      "ar": "كيف أبنيه معك؟"
+    },
+    {
+      "tag": "p",
+      "en": "We talk about your work, then you receive a written plan with the scope, stages and price. You try your own examples on a test copy before the real start. After that your team is trained and I stay for support. Details are on the <a href=\"{{service:odoo-implementation}}\">Odoo implementation page</a>, and you can <a href=\"{{page:contact}}\">describe your company here</a>.",
+      "ar": "نتحدث عن عملك، ثم تصلك خطة مكتوبة بالنطاق والمراحل والسعر. تجرّب أمثلتك أنت على نسخة تجريبية قبل التشغيل الفعلي. بعدها يتدرب فريقك وأبقى معك للدعم. التفاصيل في <a href=\"{{service:odoo-implementation}}\">صفحة تنفيذ نظام أودو</a>، ويمكنك أن <a href=\"{{page:contact}}\">تصف شركتك هنا</a>."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "odoo-support": {
+  "en": "Errors, wrong numbers, daily help",
+  "ar": "أخطاء وأرقام غير صحيحة ومساعدة يومية"
+ },
+ "odoo-implementation": {
+  "en": "Sales, stock and accounting set up",
+  "ar": "إعداد المبيعات والمخزون والحسابات"
+ },
+ "odoo-development": {
+  "en": "Modules for what Odoo does not do",
+  "ar": "موديولات لما لا يوفره أودو"
+ },
+ "odoo-integration": {
+  "en": "Shopify, Salla, Zid and payments",
+  "ar": "Shopify وسلة وزد وبوابات الدفع"
+ },
+ "odoo-e-invoicing": {
+  "en": "Electronic tax invoices",
+  "ar": "الفواتير الضريبية الإلكترونية"
+ },
+ "odoo-migration": {
+  "en": "Tested on a copy before go-live",
+  "ar": "تجربة على نسخة قبل التشغيل"
+ },
+ "odoo-performance": {
+  "en": "Slow Odoo, servers and hosting",
+  "ar": "بطء أودو والسيرفرات والاستضافة"
+ },
+ "odoo-website-development": {
+  "en": "Arabic and English, easy to edit",
+  "ar": "بالعربية والإنجليزية وسهل التعديل"
+ },
+ "erp-consulting": {
+  "en": "A second opinion in writing",
+  "ar": "رأي ثانٍ مكتوب قبل القرار"
+ },
+ "ai-solutions": {
+  "en": "An AI agent inside Odoo and CRM",
+  "ar": "وكيل ذكاء اصطناعي داخل أودو وCRM"
+ },
+ "custom-software": {
+  "en": "Mobile apps, web tools, platforms",
+  "ar": "تطبيقات جوال وأدوات ويب ومنصات"
+ }
+}

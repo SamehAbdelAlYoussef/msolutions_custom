@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <function model="ir.model.fields" name="formbuilder_whitelist">
+        <value>crm.lead</value>
+        <value eval="['ss_service_id', 'sg_situation', 'sg_odoo_version', 'sg_company_size', 'sg_timing']"/>
+    </function>
+</odoo>

@@ -1,0 +1,3 @@
+/* Industry pages use the design of the service pages (sameh_theme/pages.css). */
+.si-page .si-problems li::marker { color: var(--gold); }
+.si-page .ss-body > :last-child { margin-block-end: 0; }

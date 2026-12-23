@@ -1,0 +1,33 @@
+// Black, warm white and one gold. These are only the defaults: whatever is chosen
+// in the website editor (Theme tab) still wins.
+$o-color-palettes: map-merge($o-color-palettes, (
+    'sameh': (
+        'o-color-1': #D4AF61,
+        'o-color-2': #A3A19D,
+        'o-color-3': #161616,
+        'o-color-4': #0B0B0B,
+        'o-color-5': #F2F0ED,
+        'menu': 1,
+        'footer': 1,
+        'copyright': 1,
+    ),
+));
+$o-theme-font-configs: map-merge($o-theme-font-configs, (
+    'Host Grotesk': (
+        // No 'url': the files are ours, see css/fonts.css. Nothing is asked from Google.
+        'family': ('Host Grotesk', 'Alexandria', sans-serif),
+    ),
+));
+$o-website-values-palettes: ((
+    'color-palettes-name': 'sameh',
+    'font': 'Host Grotesk',
+    'headings-font': 'Host Grotesk',
+    'navbar-font': 'Host Grotesk',
+    'buttons-font': 'Host Grotesk',
+    'header-template': 'default',
+    'btn-padding-y': .7rem,
+    'btn-padding-x': 1.5rem,
+    'btn-border-radius': 10rem,
+    'btn-border-radius-lg': 10rem,
+    'btn-border-radius-sm': 10rem,
+),);

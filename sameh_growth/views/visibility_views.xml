@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="visibility_platform_list" model="ir.ui.view">
+        <field name="name">sameh.visibility.platform.visibility_platform_list</field>
+        <field name="model">sameh.visibility.platform</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="provider"/>
+                <field name="api_model" optional="show"/>
+                <field name="is_ready"/>
+                <field name="active" widget="boolean_toggle"/>
+            </list>
+        </field>
+    </record>
+    <record id="visibility_competitor_list" model="ir.ui.view">
+        <field name="name">sameh.visibility.competitor.visibility_competitor_list</field>
+        <field name="model">sameh.visibility.competitor</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="website"/>
+                <field name="check_count"/>
+            </list>
+        </field>
+    </record>
+    <record id="visibility_question_list" model="ir.ui.view">
+        <field name="name">sameh.visibility.question.visibility_question_list</field>
+        <field name="model">sameh.visibility.question</field>
+        <field name="arch" type="xml">
+            <list decoration-danger="state == 'absent'" decoration-muted="state == 'never'">
+                <header>
+                    <button name="action_check_now" type="object" string="Ask the Configured APIs"/>
+                </header>
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="language"/>
+                <field name="market"/>
+                <field name="service_id" optional="show"/>
+                <field name="last_check_date"/>
+                <field name="state" widget="badge" decoration-success="state in ('mentioned', 'cited')" decoration-danger="state == 'absent'"/>
+            </list>
+        </field>
+    </record>
+    <record id="visibility_question_form" model="ir.ui.view">
+        <field name="name">sameh.visibility.question.visibility_question_form</field>
+        <field name="model">sameh.visibility.question</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_check_now" type="object" string="Ask the Configured APIs"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title"><h1><field name="name" placeholder="Write it as a customer would ask"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="language"/>
+                            <field name="market"/>
+                        </group>
+                        <group>
+                            <field name="service_id"/>
+                            <field name="last_check_date"/>
+                            <field name="active" widget="boolean_toggle"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert">Answers from an API can differ from what people see in the consumer apps: the apps add their own search, memory and location. The same question can also give another answer the next day. Read trends, not single results.</div>
+                    <field name="check_ids" context="{'form_view_ref': 'sameh_growth.visibility_check_form'}">
+                        <list>
+                            <field name="date"/>
+                            <field name="platform_id"/>
+                            <field name="method"/>
+                            <field name="brand_mentioned"/>
+                            <field name="site_cited"/>
+                            <field name="competitor_ids" widget="many2many_tags"/>
+                            <field name="accuracy"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="visibility_question_search" model="ir.ui.view">
+        <field name="name">sameh.visibility.question.visibility_question_search</field>
+        <field name="model">sameh.visibility.question</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="service_id"/>
+                <filter string="We Are Absent" name="absent" domain="[('state', '=', 'absent')]"/>
+                <filter string="Not Checked Yet" name="never" domain="[('state', '=', 'never')]"/>
+                <separator/>
+                <filter string="Arabic" name="arabic" domain="[('language', '=', 'ar')]"/>
+                <filter string="English" name="english" domain="[('language', '=', 'en')]"/>
+                <separator/>
+                <filter string="Archived" name="inactive" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter string="Latest Result" name="group_state" context="{'group_by': 'state'}"/>
+                    <filter string="Market" name="group_market" context="{'group_by': 'market'}"/>
+                    <filter string="Service" name="group_service" context="{'group_by': 'service_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="visibility_check_list" model="ir.ui.view">
+        <field name="name">sameh.visibility.check.visibility_check_list</field>
+        <field name="model">sameh.visibility.check</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="date"/>
+                <field name="question_id"/>
+                <field name="platform_id"/>
+                <field name="method"/>
+                <field name="brand_mentioned"/>
+                <field name="site_cited"/>
+                <field name="competitor_ids" widget="many2many_tags"/>
+                <field name="accuracy" decoration-danger="accuracy in ('no', 'partly')" decoration-warning="accuracy == 'review'"/>
+            </list>
+        </field>
+    </record>
+    <record id="visibility_check_form" model="ir.ui.view">
+        <field name="name">sameh.visibility.check.visibility_check_form</field>
+        <field name="model">sameh.visibility.check</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <div class="alert alert-info" role="alert">Answers from an API can differ from what people see in the consumer apps: the apps add their own search, memory and location. The same question can also give another answer the next day. Read trends, not single results.</div>
+                    <group>
+                        <group>
+                            <field name="question_id"/>
+                            <field name="platform_id"/>
+                            <field name="date"/>
+                            <field name="method"/>
+                        </group>
+                        <group>
+                            <field name="brand_mentioned"/>
+                            <field name="site_cited"/>
+                            <field name="cited_url" widget="url" invisible="not site_cited"/>
+                            <field name="competitor_ids" widget="many2many_tags"/>
+                            <field name="accuracy"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="evidence" placeholder="Paste the answer here"/>
+                        <field name="notes"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="visibility_check_search" model="ir.ui.view">
+        <field name="name">sameh.visibility.check.visibility_check_search</field>
+        <field name="model">sameh.visibility.check</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="question_id"/>
+                <field name="platform_id"/>
+                <field name="competitor_ids"/>
+                <filter string="To Review" name="review" domain="[('accuracy', '=', 'review')]"/>
+                <filter string="Wrong Description" name="wrong" domain="[('accuracy', 'in', ('partly', 'no'))]"/>
+                <separator/>
+                <filter string="Mentioned" name="mentioned" domain="[('brand_mentioned', '=', True)]"/>
+                <filter string="Website Cited" name="cited" domain="[('site_cited', '=', True)]"/>
+                <separator/>
+                <filter string="Date" name="date" date="date"/>
+                <group>
+                    <filter string="Platform" name="group_platform" context="{'group_by': 'platform_id'}"/>
+                    <filter string="Question" name="group_question" context="{'group_by': 'question_id'}"/>
+                    <filter string="Market" name="group_market" context="{'group_by': 'market'}"/>
+                    <filter string="Month" name="group_month" context="{'group_by': 'date:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="visibility_check_graph" model="ir.ui.view">
+        <field name="name">sameh.visibility.check.visibility_check_graph</field>
+        <field name="model">sameh.visibility.check</field>
+        <field name="arch" type="xml">
+            <graph type="line" string="AI Visibility">
+                <field name="date" interval="month"/>
+                <field name="platform_id"/>
+                <field name="mention_rate" type="measure"/>
+            </graph>
+        </field>
+    </record>
+    <record id="visibility_check_pivot" model="ir.ui.view">
+        <field name="name">sameh.visibility.check.visibility_check_pivot</field>
+        <field name="model">sameh.visibility.check</field>
+        <field name="arch" type="xml">
+            <pivot string="AI Visibility">
+                <field name="platform_id" type="row"/>
+                <field name="date" interval="month" type="col"/>
+                <field name="mention_rate" type="measure"/>
+                <field name="cited_rate" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="visibility_question_action" model="ir.actions.act_window">
+        <field name="name">Tracked Questions</field>
+        <field name="res_model">sameh.visibility.question</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a question your customers ask</p>
+            <p>Ask it in each AI service, then record what the answer says about you.</p>
+        </field>
+    </record>
+    <record id="visibility_check_action" model="ir.actions.act_window">
+        <field name="name">AI Visibility Results</field>
+        <field name="res_model">sameh.visibility.check</field>
+        <field name="view_mode">list,form,graph,pivot</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No results yet</p>
+            <p>Ask a tracked question in ChatGPT, Gemini, Copilot or Perplexity and add the result here, or import a CSV file. Answers from an API can differ from the consumer apps.</p>
+        </field>
+    </record>
+    <record id="visibility_platform_action" model="ir.actions.act_window">
+        <field name="name">Platforms</field>
+        <field name="res_model">sameh.visibility.platform</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a platform</p>
+            <p>Automatic checks need an API key in the settings.</p>
+        </field>
+    </record>
+    <record id="visibility_competitor_action" model="ir.actions.act_window">
+        <field name="name">Competitors</field>
+        <field name="res_model">sameh.visibility.competitor</field>
+        <field name="view_mode">list</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">No competitors yet</p>
+            <p>Add the companies that appear in AI answers next to you or instead of you.</p>
+        </field>
+    </record>
+</odoo>

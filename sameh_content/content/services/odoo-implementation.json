@@ -1,0 +1,209 @@
+{
+  "key": "odoo-implementation",
+  "name": {
+    "en": "Odoo Implementation",
+    "ar": "تنفيذ نظام أودو"
+  },
+  "h1": {
+    "en": "Odoo implementation, from your current spreadsheets to go-live",
+    "ar": "تنفيذ أودو من ملفات Excel الحالية حتى التشغيل الفعلي"
+  },
+  "summary": {
+    "en": "I set up sales, purchase, inventory, accounting and CRM around the way your company works, move your data, train the team and stay for the first real transactions.",
+    "ar": "أهيّئ المبيعات والمشتريات والمخزون والحسابات وCRM وفق طريقة عمل شركتك، وأنقل بياناتك، وأدرّب الفريق، وأتابع معكم أولى العمليات الفعلية."
+  },
+  "icon": "rocket",
+  "sequence": 20,
+  "meta_title": {
+    "en": "Odoo Implementation Services: Setup to Go-Live",
+    "ar": "تنفيذ نظام أودو: من الإعداد إلى التشغيل"
+  },
+  "meta_description": {
+    "en": "Odoo implementation for sales, purchase, inventory, accounting and CRM. What each stage delivers, what your team prepares and what is left for later.",
+    "ar": "تنفيذ أودو للمبيعات والمشتريات والمخزون والحسابات وCRM. تعرّف على مخرجات كل مرحلة وما يجهّزه فريقك وما يؤجَّل."
+  },
+  "primary_keyword": {
+    "en": "Odoo implementation services",
+    "ar": "تنفيذ نظام أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo implementation for small business",
+      "Odoo setup and training",
+      "Odoo go-live"
+    ],
+    "ar": [
+      "تطبيق أودو للشركات",
+      "تركيب نظام أودو",
+      "تدريب على أودو"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An Odoo implementation sets up sales, purchasing, stock and accounting in one system, moves your data and trains your team. I do it in four stages: a written plan from one real order, a test system with your own products, a rehearsed data transfer, then go-live with handover. The plan states scope, stages, time and price before work starts.",
+      "ar": "تنفيذ أودو يعني إعداد المبيعات والمشتريات والمخزون والحسابات في نظام واحد، ونقل بياناتك، وتدريب فريقك. أنفذه على أربع مراحل: خطة مكتوبة من طلب حقيقي واحد، ثم نظام تجريبي بمنتجاتك، ثم تجربة نقل البيانات، ثم بدء التشغيل والتسليم. وتحدد الخطة النطاق والمراحل والوقت والسعر قبل أن يبدأ العمل."
+    },
+    {
+      "tag": "h2",
+      "en": "The stages, and what you hold at the end of each",
+      "ar": "المراحل وما تستلمه في نهاية كل منها"
+    },
+    {
+      "tag": "h3",
+      "en": "1. One real order, followed from start to finish",
+      "ar": "1. طلب حقيقي واحد نتتبّعه من البداية إلى النهاية"
+    },
+    {
+      "tag": "p",
+      "en": "We take a recent order and walk it through quotation, purchase, delivery, invoice and payment. The gaps show themselves. You receive a written plan with scope, stages, time and price.",
+      "ar": "نأخذ طلبًا حديثًا ونمرّ به على عرض السعر والشراء والتسليم والفاتورة والسداد، فتظهر الثغرات بوضوح. تستلم بعدها خطة مكتوبة بالنطاق والمراحل والوقت والتكلفة."
+    },
+    {
+      "tag": "h3",
+      "en": "2. A test system with your own products",
+      "ar": "2. نظام اختبار بمنتجاتك أنت"
+    },
+    {
+      "tag": "p",
+      "en": "I configure Odoo with a sample of your customers, products and accounts. Your team works on it with cases they know. Standard features come first; custom code comes only when a needed step has no reasonable standard answer.",
+      "ar": "أهيّئ أودو بعينة من عملائك ومنتجاتك وحساباتك، ويجرّبه فريقك بحالات يعرفها. الأولوية للوظائف القياسية، ولا نلجأ إلى البرمجة إلا إذا لم يكن لخطوة ضرورية حل قياسي مناسب."
+    },
+    {
+      "tag": "h3",
+      "en": "3. Data",
+      "ar": "3. البيانات"
+    },
+    {
+      "tag": "p",
+      "en": "Customers, suppliers, products, opening stock and opening balances move across. We load them once as a rehearsal, compare totals with your old records, correct, and load again for the real start.",
+      "ar": "ننقل العملاء والموردين والمنتجات والأرصدة الافتتاحية للمخزون والحسابات. نحمّلها مرة تجريبية، ونقارن الإجماليات بسجلاتك القديمة، ونصحح، ثم نحمّلها من جديد للبداية الفعلية."
+    },
+    {
+      "tag": "h3",
+      "en": "4. Go-live and handover",
+      "ar": "4. التشغيل الفعلي والتسليم"
+    },
+    {
+      "tag": "p",
+      "en": "We pick a start date with your accountant. You receive recorded training and a written guide, and I follow up while the first real orders, receipts and invoices go through.",
+      "ar": "نختار تاريخ البدء مع محاسبك. تستلم تدريبًا مسجلًا ودليلًا مكتوبًا، وأتابع معكم مرور أولى الطلبات والاستلامات والفواتير الفعلية."
+    },
+    {
+      "tag": "h2",
+      "en": "What is included",
+      "ar": "ما الذي يشمله التنفيذ؟"
+    },
+    {
+      "tag": "li",
+      "en": "CRM and sales: pipeline, quotations, price lists, sales orders.",
+      "ar": "إدارة العملاء والمبيعات: مسار الفرص، وعروض الأسعار، وقوائم الأسعار، وأوامر البيع."
+    },
+    {
+      "tag": "li",
+      "en": "Purchase and inventory: suppliers, warehouses, receipts, deliveries, stock counts.",
+      "ar": "المشتريات والمخزون: الموردون، والمستودعات، والاستلام، والتسليم، والجرد."
+    },
+    {
+      "tag": "li",
+      "en": "Accounting: chart of accounts, taxes, invoices, payments and opening balances, with your accountant approving each choice.",
+      "ar": "الحسابات: دليل الحسابات، والضرائب، والفواتير، والمدفوعات، والأرصدة الافتتاحية، مع اعتماد محاسبك لكل اختيار."
+    },
+    {
+      "tag": "li",
+      "en": "User groups, so each person sees what their work needs.",
+      "ar": "مجموعات المستخدمين، ليرى كل موظف ما يحتاجه عمله."
+    },
+    {
+      "tag": "p",
+      "en": "If you sell in Saudi Arabia or Egypt, plan the <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing connection</a> from the first week. It affects customer data, tax setup and invoice layout.",
+      "ar": "إن كنت تبيع في السعودية أو مصر، فخطّط <a href=\"{{service:odoo-e-invoicing}}\">لربط الفاتورة الإلكترونية</a> من الأسبوع الأول، لأنه يؤثر في بيانات العملاء وإعداد الضرائب وشكل الفاتورة."
+    },
+    {
+      "tag": "h2",
+      "en": "What the project needs from your side",
+      "ar": "ما يحتاجه المشروع من جانبك"
+    },
+    {
+      "tag": "p",
+      "en": "One person who can make decisions and has time for it every week. That matters more than any technical detail. Beyond that: clean product and customer lists, closing balances from the accountant, and an hour from each department to test its own work.",
+      "ar": "شخص واحد يملك القرار ولديه وقت أسبوعي للمشروع، وهذا أهم من أي تفصيل تقني. يضاف إليه: قوائم نظيفة للمنتجات والعملاء، وأرصدة الإقفال من المحاسب، وساعة من كل قسم ليختبر عمله بنفسه."
+    },
+    {
+      "tag": "h2",
+      "en": "An implementation you can look at",
+      "ar": "مثال تنفيذ يمكنك الاطلاع عليه"
+    },
+    {
+      "tag": "p",
+      "en": "For <a href=\"{{work:tatpack}}\">TatPack</a>, a printing and packaging company, the project covered sales, purchase, inventory, manufacturing, accounting, quality and CRM, with 7 custom modules and a new website.",
+      "ar": "في شركة <a href=\"{{work:tatpack}}\">TatPack</a> للطباعة والتغليف شمل المشروع المبيعات والمشتريات والمخزون والتصنيع والحسابات والجودة وCRM، مع 7 موديولات مخصصة وموقع جديد."
+    },
+    {
+      "tag": "h2",
+      "en": "What I leave out on purpose",
+      "ar": "ما أستبعده عن قصد"
+    },
+    {
+      "tag": "p",
+      "en": "Launching every app on the same day. A smaller first release that people use beats a large one they avoid. Old transactions are normally kept in the old system for reference instead of being imported line by line. Odoo subscription and hosting fees are paid by you directly and are separate from my work.",
+      "ar": "إطلاق كل التطبيقات في يوم واحد. فإصدار أول أصغر يستخدمه الناس أفضل من نظام كبير يتجنبونه. وتبقى الحركات القديمة عادةً في النظام القديم للرجوع إليها بدل استيرادها سطرًا سطرًا. أما رسوم اشتراك أودو والاستضافة فتدفعها أنت مباشرة، وهي منفصلة عن عملي."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "How long does an Odoo implementation take?",
+        "ar": "كم يستغرق تنفيذ أودو؟"
+      },
+      "a": {
+        "en": "It depends on the number of departments, the state of your data and how quickly your team tests. The written plan gives dates for your case, after the first conversation.",
+        "ar": "يعتمد على عدد الأقسام وحالة بياناتك وسرعة فريقك في الاختبار. تحدد الخطة المكتوبة المواعيد الخاصة بحالتك بعد المكالمة الأولى."
+      }
+    },
+    {
+      "q": {
+        "en": "Should we choose Community or Enterprise?",
+        "ar": "هل نختار Community أم Enterprise؟"
+      },
+      "a": {
+        "en": "List what you must have, then compare. Community covers a lot of daily work; Enterprise adds apps and official support for a fee per user. I will show you which of your needs actually depends on that choice.",
+        "ar": "اكتب ما لا يمكنك الاستغناء عنه ثم قارن. تغطي Community جزءًا كبيرًا من العمل اليومي، وتضيف Enterprise تطبيقات ودعمًا رسميًا برسوم لكل مستخدم. سأوضح لك أي احتياجاتك يتوقف فعلًا على هذا الاختيار."
+      }
+    },
+    {
+      "q": {
+        "en": "Can we start with one department?",
+        "ar": "هل يمكن البدء بقسم واحد؟"
+      },
+      "a": {
+        "en": "Yes. Sales with invoicing, or purchase with inventory, are common first steps. We design it so the next department fits without rework.",
+        "ar": "نعم. من البدايات الشائعة المبيعات مع الفواتير، أو المشتريات مع المخزون. ونصمّمها بحيث ينضم القسم التالي دون إعادة العمل."
+      }
+    },
+    {
+      "q": {
+        "en": "What if we are not sure Odoo is right for us?",
+        "ar": "ماذا لو لم نكن متأكدين أن أودو مناسب لنا؟"
+      },
+      "a": {
+        "en": "Then begin with <a href=\"{{service:erp-consulting}}\">ERP consulting</a>, or read the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a> before paying anybody.",
+        "ar": "ابدأ إذن بخدمة <a href=\"{{service:erp-consulting}}\">استشارات ERP</a>، أو اقرأ <a href=\"{{post:erp-guide}}\">دليل تطبيق ERP</a> قبل أن تدفع لأي جهة."
+      }
+    }
+  ],
+  "related_services": [
+    "erp-consulting",
+    "odoo-e-invoicing",
+    "odoo-development"
+  ],
+  "related_work": [
+    "tatpack",
+    "silkway-tourism"
+  ],
+  "cta": {
+    "en": "Describe how an order moves today",
+    "ar": "صف لي كيف يسير الطلب عندك اليوم"
+  }
+}

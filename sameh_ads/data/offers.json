@@ -1,0 +1,499 @@
+[
+  {
+    "name": "Odoo support and server care",
+    "picture": "support",
+    "service": "odoo-support",
+    "link_type": "service",
+    "target": "all",
+    "priority": "2",
+    "corner": true,
+    "texts": {
+      "headline": {
+        "en": "Odoo stopped with an error? Send me the screen",
+        "ar": "توقف أودو برسالة خطأ؟ أرسل لي صورة الشاشة"
+      },
+      "text": {
+        "en": "I find the cause first, try the fix on a test copy, then move it to your live system. Server and backup care too.",
+        "ar": "أبحث عن السبب أولًا، وأجرّب الإصلاح على نسخة اختبار، ثم أنقله إلى نظامك الفعلي. ويشمل ذلك العناية بالسيرفر والنسخ الاحتياطي."
+      },
+      "button_label": {
+        "en": "See Odoo support",
+        "ar": "اطّلع على الدعم الفني"
+      },
+      "image_alt": {
+        "en": "A computer screen with a broken gold signal line being repaired",
+        "ar": "شاشة كمبيوتر عليها خط إشارة ذهبي مقطوع يجري إصلاحه"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "side": false,
+    "search_words": "odoo support, technical support, odoo error, odoo not working, internal server error, odoo help, backup, دعم فني, دعم أودو, مشكلة في أودو, أودو لا يعمل, أودو واقف, خطأ, صيانة, نسخ احتياطي",
+    "pictures": [
+      "sameh_content/static/src/img/support/error-fix.webp",
+      "sameh_content/static/src/img/support/server-care.webp",
+      "sameh_content/static/src/img/support/backup.webp"
+    ]
+  },
+  {
+    "name": "Upgrade to Odoo 19",
+    "picture": "upgrade",
+    "service": "odoo-migration",
+    "link_type": "service",
+    "target": "all",
+    "priority": "1",
+    "corner": true,
+    "texts": {
+      "headline": {
+        "en": "Move to Odoo 19 and keep your custom work",
+        "ar": "انتقل إلى أودو 19 واحتفظ بتعديلاتك"
+      },
+      "text": {
+        "en": "The upgrade runs on a copy first. We compare the figures and repair the custom modules before the switch.",
+        "ar": "تتم الترقية على نسخة أولًا. نقارن الأرقام ونصلح الموديولات المخصصة قبل الانتقال."
+      },
+      "button_label": {
+        "en": "See how the upgrade works",
+        "ar": "شاهد كيف تتم الترقية"
+      },
+      "image_alt": {
+        "en": "Three steps numbered 17, 18 and 19 with a gold line rising to the top",
+        "ar": "ثلاث درجات مرقمة 17 و18 و19 وخط ذهبي يصعد إلى أعلاها"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "side": true,
+    "whatsapp_too": true,
+    "search_words": "upgrade, migration, odoo 19, odoo 18, odoo 17, new version, move data, ترقية, تحديث أودو, نقل البيانات, ترحيل, أودو 19, إصدار جديد",
+    "pictures": [
+      "sameh_content/static/src/img/services/odoo-migration.webp",
+      "sameh_content/static/src/img/posts/erp-upgrade-18-to-19.webp"
+    ]
+  },
+  {
+    "name": "E-invoicing: ZATCA and ETA",
+    "picture": "e-invoicing",
+    "service": "odoo-e-invoicing",
+    "link_type": "service",
+    "target": "chosen",
+    "priority": "1",
+    "corner": true,
+    "on_services": [
+      "odoo-implementation",
+      "odoo-integration",
+      "erp-consulting"
+    ],
+    "countries": [
+      "SA",
+      "EG"
+    ],
+    "industries": "retail, trade-distribution",
+    "texts": {
+      "headline": {
+        "en": "E-invoices from Odoo to ZATCA or the Egyptian Tax Authority",
+        "ar": "الفاتورة الإلكترونية من أودو إلى زاتكا أو مصلحة الضرائب المصرية"
+      },
+      "text": {
+        "en": "I connect it, correct the data behind rejected invoices, and test before a real invoice is sent.",
+        "ar": "أنفّذ الربط، وأصحح البيانات التي تسبب رفض الفواتير، وأختبر قبل إرسال أي فاتورة فعلية."
+      },
+      "button_label": {
+        "en": "See what is needed",
+        "ar": "اعرف المطلوب للربط"
+      },
+      "image_alt": {
+        "en": "An invoice with a QR code and a gold check mark passing through a lit gate",
+        "ar": "فاتورة عليها رمز QR وعلامة صح ذهبية تعبر بوابة مضيئة"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "side": true,
+    "whatsapp_too": true,
+    "search_words": "e-invoice, e-invoicing, zatca, fatoora, eta, tax, vat, qr code, فاتورة إلكترونية, زاتكا, هيئة الزكاة, مصلحة الضرائب, ضريبة, فواتير",
+    "pictures": [
+      "sameh_content/static/src/img/services/odoo-e-invoicing.webp"
+    ]
+  },
+  {
+    "name": "Send me your case",
+    "picture": "your-case",
+    "service": null,
+    "link_type": "whatsapp",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "texts": {
+      "headline": {
+        "en": "Send me your case",
+        "ar": "أرسل لي حالتك"
+      },
+      "text": {
+        "en": "Describe the problem or the project in a few lines. You get a direct answer about what can be done.",
+        "ar": "صف المشكلة أو المشروع في بضعة أسطر، وستحصل على إجابة مباشرة عما يمكن تنفيذه."
+      },
+      "button_label": {
+        "en": "Write on WhatsApp",
+        "ar": "اكتب لي على واتساب"
+      },
+      "image_alt": {
+        "en": "A lit path across a board that leads to a gold flag",
+        "ar": "مسار مضيء على لوحة ينتهي عند علم ذهبي"
+      },
+      "button_short": {
+        "en": "WhatsApp",
+        "ar": "واتساب"
+      }
+    },
+    "side": true,
+    "search_words": "",
+    "pictures": []
+  },
+  {
+    "name": "Support pages: tell me the problem",
+    "picture": "support-pages",
+    "service": "odoo-support",
+    "link_type": "form",
+    "target": "chosen",
+    "priority": "3",
+    "corner": false,
+    "strip": false,
+    "side": true,
+    "whatsapp_too": true,
+    "show_available": true,
+    "on_services": [
+      "odoo-support",
+      "odoo-performance"
+    ],
+    "texts": {
+      "headline": {
+        "en": "Odoo support: tell me the problem",
+        "ar": "دعم أودو الفني: أخبرني بالمشكلة"
+      },
+      "text": {
+        "en": "Send the screen and the steps. I look for the cause before I change anything.",
+        "ar": "أرسل صورة الشاشة والخطوات، وسأبحث عن السبب قبل أن أغيّر أي شيء."
+      },
+      "button_label": {
+        "en": "Start support",
+        "ar": "ابدأ طلب الدعم"
+      },
+      "image_alt": {
+        "en": "A gold and white lifebuoy in front of a computer screen",
+        "ar": "طوق نجاة ذهبي وأبيض أمام شاشة كمبيوتر"
+      },
+      "button_short": {
+        "en": "Start",
+        "ar": "ابدأ الطلب"
+      }
+    },
+    "search_words": "",
+    "pictures": []
+  },
+  {
+    "name": "One system for the company",
+    "picture": "sameh_content/static/src/img/services/odoo-implementation.webp",
+    "service": "odoo-implementation",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "Your work is in ten files? Bring it into one system",
+        "ar": "شغلك موزع على ملفات كثيرة؟ اجمعه في نظام واحد"
+      },
+      "text": {
+        "en": "Sales, stock, accounts and staff in Odoo. We plan first, then set it up one department at a time.",
+        "ar": "المبيعات والمخزون والحسابات والموظفون في أودو. نبدأ بالتخطيط، ثم نجهّزه قسمًا بعد قسم."
+      },
+      "button_label": {
+        "en": "Plan my system",
+        "ar": "خطط لنظامي"
+      },
+      "image_alt": {
+        "en": "A board of connected Odoo apps",
+        "ar": "لوحة عليها تطبيقات أودو متصلة ببعضها"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "erp, erp system, company system, implementation, accounting software, inventory system, sales system, pos, point of sale, excel, warehouse, نظام, سيستم, سستم, برنامج حسابات, برنامج محاسبة, برنامج مخازن, نظام إدارة شركة, مخزون, نقطة بيع, كاشير, تنفيذ أودو, اكسل",
+    "pictures": [
+      "sameh_content/static/src/img/posts/erp-company-system.webp",
+      "sameh_content/static/src/img/posts/erp-excel-to-erp.webp"
+    ]
+  },
+  {
+    "name": "Odoo the way you work",
+    "picture": "sameh_content/static/src/img/services/odoo-development.webp",
+    "service": "odoo-development",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "Odoo does not do one thing you need? I build it",
+        "ar": "أودو ينقصه شيء تحتاجه؟ أبنيه لك"
+      },
+      "text": {
+        "en": "New fields, reports, screens and complete modules, written so that the next upgrade stays possible.",
+        "ar": "حقول وتقارير وشاشات وموديولات كاملة، مكتوبة بطريقة تُبقي الترقية القادمة ممكنة."
+      },
+      "button_label": {
+        "en": "See what I build",
+        "ar": "شاهد ما أبنيه"
+      },
+      "image_alt": {
+        "en": "A gold brick that completes a wall",
+        "ar": "طوبة ذهبية تكمل حائطًا"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "custom module, customization, odoo developer, development, report, print template, workflow, python, owl, تطوير, تخصيص, موديول, مبرمج أودو, مطور أودو, تقرير, تعديل أودو, طباعة",
+    "pictures": [
+      "sameh_content/static/src/img/posts/dev-guide.webp"
+    ]
+  },
+  {
+    "name": "Connect your systems",
+    "picture": "sameh_content/static/src/img/services/odoo-integration.webp",
+    "service": "odoo-integration",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "You type the same data twice? Let the systems talk",
+        "ar": "تكتب نفس البيانات مرتين؟ اربط الأنظمة ببعضها"
+      },
+      "text": {
+        "en": "I connect Odoo with your shop, payment, shipping, bank or any system that has an API.",
+        "ar": "أربط أودو مع متجرك والدفع والشحن والبنك، أو أي نظام له واجهة برمجية API."
+      },
+      "button_label": {
+        "en": "See integrations",
+        "ar": "اطّلع على الربط"
+      },
+      "image_alt": {
+        "en": "Two systems joined by a gold cable",
+        "ar": "نظامان يربط بينهما كابل ذهبي"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "integration, api, connect, shopify, woocommerce, payment gateway, shipping, webhook, sync, ربط, تكامل, ربط أودو, بوابة دفع, شحن, مزامنة, ربط متجر, واتساب",
+    "pictures": [
+      "sameh_content/static/src/img/posts/dev-api-integration.webp"
+    ]
+  },
+  {
+    "name": "A faster Odoo",
+    "picture": "sameh_content/static/src/img/services/odoo-performance.webp",
+    "service": "odoo-performance",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "Your team waits for Odoo to load?",
+        "ar": "فريقك ينتظر أودو حتى يفتح؟"
+      },
+      "text": {
+        "en": "I measure where the time goes first, then fix the server, the database or the code that causes it.",
+        "ar": "أقيس أولًا أين يضيع الوقت، ثم أصلح السبب: السيرفر أو قاعدة البيانات أو الكود."
+      },
+      "button_label": {
+        "en": "Find the cause",
+        "ar": "اعرف السبب"
+      },
+      "image_alt": {
+        "en": "A gold line rising across servers",
+        "ar": "خط ذهبي صاعد أمام سيرفرات"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "slow, odoo slow, performance, speed, server, hosting, vps, postgresql, timeout, cloud, بطيء, أودو بطيء, بطء, سرعة, سيرفر, استضافة, خادم, قاعدة بيانات",
+    "pictures": [
+      "sameh_content/static/src/img/posts/support-odoo-slow.webp",
+      "sameh_content/static/src/img/support/speed.webp"
+    ]
+  },
+  {
+    "name": "A website that is part of Odoo",
+    "picture": "sameh_content/static/src/img/services/odoo-website-development.webp",
+    "service": "odoo-website-development",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "A website whose orders go straight into Odoo",
+        "ar": "موقع تصل طلباته مباشرة إلى أودو"
+      },
+      "text": {
+        "en": "Company site or online shop in Arabic and English. Orders, stock and customers stay in one place.",
+        "ar": "موقع شركة أو متجر إلكتروني بالعربية والإنجليزية. الطلبات والمخزون والعملاء في مكان واحد."
+      },
+      "button_label": {
+        "en": "Plan my website",
+        "ar": "خطط لموقعي"
+      },
+      "image_alt": {
+        "en": "An online shop on a computer and a phone",
+        "ar": "متجر إلكتروني على كمبيوتر وموبايل"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "website, web design, online shop, ecommerce, online store, landing page, seo, موقع, تصميم موقع, متجر إلكتروني, متجر, موقع شركة, تصميم مواقع, سيو",
+    "pictures": [
+      "sameh_content/static/src/img/services/custom-software.webp"
+    ]
+  },
+  {
+    "name": "Before you buy a system",
+    "picture": "sameh_content/static/src/img/services/erp-consulting.webp",
+    "service": "erp-consulting",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "Not sure which system fits your company?",
+        "ar": "محتار أي نظام يناسب شركتك؟"
+      },
+      "text": {
+        "en": "We look at how you work, write down what you need and choose the apps and the order of the steps.",
+        "ar": "ننظر في طريقة عملك، ونكتب ما تحتاجه، ونختار التطبيقات وترتيب الخطوات."
+      },
+      "button_label": {
+        "en": "Ask for advice",
+        "ar": "اطلب استشارة"
+      },
+      "image_alt": {
+        "en": "A route over a map that ends at a gold flag",
+        "ar": "مسار على خريطة ينتهي عند راية ذهبية"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "consulting, consultant, which erp, compare erp, odoo price, odoo cost, erp cost, partner, advice, استشارة, استشارات, سعر أودو, تكلفة أودو, أفضل نظام, مقارنة, شريك أودو, اختيار نظام",
+    "pictures": [
+      "sameh_content/static/src/img/posts/erp-odoo-cost.webp",
+      "sameh_content/static/src/img/posts/erp-choose-odoo-partner.webp"
+    ]
+  },
+  {
+    "name": "AI in daily work",
+    "picture": "sameh_content/static/src/img/services/ai-solutions.webp",
+    "service": "ai-solutions",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "Your team answers the same questions every day?",
+        "ar": "فريقك يجيب على نفس الأسئلة كل يوم؟"
+      },
+      "text": {
+        "en": "An assistant that answers from your own information, reads documents and passes the rest to your team.",
+        "ar": "مساعد يجيب من معلومات شركتك، ويقرأ المستندات، ويحوّل الباقي إلى فريقك."
+      },
+      "button_label": {
+        "en": "See AI solutions",
+        "ar": "اطّلع على الحلول"
+      },
+      "image_alt": {
+        "en": "A chat bubble next to the app icon",
+        "ar": "فقاعة محادثة بجانب أيقونة التطبيق"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "ai, artificial intelligence, chatbot, assistant, automation, gemini, chatgpt, ocr, ذكاء اصطناعي, شات بوت, مساعد ذكي, أتمتة, رد آلي",
+    "pictures": [
+      "sameh_content/static/src/img/services/custom-software.webp"
+    ]
+  },
+  {
+    "name": "Software made for one job",
+    "picture": "sameh_content/static/src/img/services/custom-software.webp",
+    "service": "custom-software",
+    "link_type": "service",
+    "target": "all",
+    "priority": "0",
+    "corner": true,
+    "side": true,
+    "whatsapp_too": true,
+    "texts": {
+      "headline": {
+        "en": "No ready program fits your work?",
+        "ar": "لا يوجد برنامج جاهز يناسب شغلك؟"
+      },
+      "text": {
+        "en": "I build a web program around your own steps, for computer and phone, and connect it to what you already use.",
+        "ar": "أبني برنامج ويب على خطوات عملك أنت، للكمبيوتر والموبايل، وأربطه بما تستخدمه الآن."
+      },
+      "button_label": {
+        "en": "Tell me the idea",
+        "ar": "احكِ لي الفكرة"
+      },
+      "image_alt": {
+        "en": "One program on a computer, a tablet and a phone",
+        "ar": "برنامج واحد على كمبيوتر وتابلت وموبايل"
+      },
+      "button_short": {
+        "en": "Details",
+        "ar": "التفاصيل"
+      }
+    },
+    "search_words": "custom software, web app, application, mobile app, programmer, portal, dashboard, برنامج, تطبيق, برمجة, مبرمج, تطبيق موبايل, برنامج خاص, لوحة تحكم",
+    "pictures": [
+      "sameh_content/static/src/img/posts/erp-company-system.webp"
+    ]
+  }
+]

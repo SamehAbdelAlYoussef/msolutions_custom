@@ -1,0 +1,9 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+profile_item_public,sameh.profile.item public,model_sameh_profile_item,base.group_public,1,0,0,0
+profile_item_portal,sameh.profile.item portal,model_sameh_profile_item,base.group_portal,1,0,0,0
+profile_item_user,sameh.profile.item user,model_sameh_profile_item,base.group_user,1,0,0,0
+profile_item_designer,sameh.profile.item designer,model_sameh_profile_item,website.group_website_designer,1,1,1,1
+profile_offer_public,sameh.profile.offer public,model_sameh_profile_offer,base.group_public,1,0,0,0
+profile_offer_portal,sameh.profile.offer portal,model_sameh_profile_offer,base.group_portal,1,0,0,0
+profile_offer_user,sameh.profile.offer user,model_sameh_profile_offer,base.group_user,1,0,0,0
+profile_offer_designer,sameh.profile.offer designer,model_sameh_profile_offer,website.group_website_designer,1,1,1,1

@@ -1,0 +1,74 @@
+/* Look of Odoo's own login pages. Everything is scoped to .sa-auth. */
+main:has(> .sa-auth) { display: grid; }
+.sa-auth { --sa-bg: var(--bg, #0b0b0b); --sa-paper: var(--paper, #f2f0ed); --sa-dim: var(--dim, #a3a19d); --sa-line: var(--line, #2b2b2a); --sa-gold: var(--gold, #d4af61); --sa-field: var(--well, #141413); --sa-edge: var(--rim, #6b6963);
+  display: grid; grid-template-columns: minmax(0, 1fr); min-height: calc(100svh - 6rem); background: var(--sa-bg); color: var(--sa-paper); }
+.sa-auth > .oe_website_login_container { width: 100%; max-width: 32rem; margin-inline: auto; padding: 2.5rem 1.25rem 3.5rem; align-self: center; }
+
+/* Headings */
+.sa-auth .sa-title, .sa-auth .oe_login_form > .card-title { margin: 0 0 2rem; font-size: clamp(2.1rem, 3.4vw, 3.1rem); font-weight: 500; line-height: 1.08; letter-spacing: -.035em; color: var(--sa-paper); text-wrap: balance; }
+[dir="rtl"] .sa-auth :is(.sa-title, .oe_login_form > .card-title) { letter-spacing: 0; line-height: 1.45; }
+
+/* Odoo gives its forms 300px and a 50px margin */
+.sa-auth :is(.oe_login_form, .oe_signup_form, .oe_reset_password_form, .oe_check_identity_form) { max-width: none; margin: 0 !important; }
+.sa-auth .text-muted { color: var(--sa-dim) !important; }
+.sa-auth label { color: var(--sa-paper); font-weight: 400 !important; }
+.sa-auth .form-label, .sa-auth .col-form-label { min-height: 1.5rem; margin-block-end: .5rem; padding-block: 0; }
+
+/* Fields */
+.sa-auth .form-control { min-height: 3.25rem; padding: .75rem 1rem; font-size: 1rem; color: var(--sa-paper); background: var(--sa-field); border: 1px solid var(--sa-edge); border-radius: 12px; box-shadow: none; transition: border-color .2s; }
+.sa-auth .form-control::placeholder { color: var(--faint, #8f8d88); opacity: 1; }
+.sa-auth .form-control:hover { border-color: var(--sa-dim); }
+.sa-auth .form-control:focus { border-color: var(--sa-gold); outline: 2px solid var(--sa-gold); outline-offset: 1px; }
+.sa-auth .form-control:-webkit-autofill { -webkit-text-fill-color: var(--sa-paper); caret-color: var(--sa-paper); box-shadow: 0 0 0 100px var(--sa-field) inset; }
+/* A field with a button inside (password eye, database selector) reads as one box */
+.sa-auth .input-group { background: var(--sa-field); border: 1px solid var(--sa-edge); border-radius: 12px; }
+.sa-auth .input-group:hover { border-color: var(--sa-dim); }
+.sa-auth .input-group:has(.form-control:focus) { border-color: var(--sa-gold); outline: 2px solid var(--sa-gold); outline-offset: 1px; }
+.sa-auth .input-group > .form-control { background: none; border: 0; outline: 0; }
+.sa-auth .input-group > .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-width: 3rem; color: var(--sa-dim); background: none; border: 0 !important; border-radius: 12px !important; }
+.sa-auth .input-group > .btn:hover { color: var(--sa-paper); }
+.sa-auth input[type="checkbox"] { width: 1.25rem; height: 1.25rem; margin-inline-end: .5rem; vertical-align: -.25rem; accent-color: var(--sa-gold); }
+
+/* Buttons and links */
+.sa-auth .btn-primary { min-height: 3.25rem; padding: .75rem 1.75rem; font-size: 1.05rem; font-weight: 600; color: var(--on-gold, #0b0b0b); background: var(--gold-fill, #d4af61); border-color: var(--sa-gold); border-radius: 10rem; display: inline-flex; align-items: center; justify-content: center; }
+.sa-auth .btn-primary:is(:hover, :active) { color: var(--on-gold, #0b0b0b); background: var(--lit-fill, #f6e3b4); border-color: var(--lit, #f6e3b4); }
+.sa-auth .btn-secondary { min-height: 3rem; color: var(--sa-paper); background: none; border: 1px solid var(--sa-edge); border-radius: 10rem; }
+.sa-auth .btn-secondary:hover { color: var(--sa-bg); background: var(--sa-paper); }
+.sa-auth .btn-link, .sa-auth .oe_website_login_container a:not(.btn, .list-group-item) { color: var(--sa-gold); text-decoration: none; }
+.sa-auth .btn-link { font-size: .95rem; font-weight: 400; }
+.sa-auth :is(.btn-link, .oe_website_login_container a:not(.btn, .list-group-item)):hover { color: var(--lit, #f6e3b4); text-decoration: underline; text-underline-offset: .25em; }
+.sa-auth :is(a, button, input[type="checkbox"]):focus-visible { outline: 2px solid var(--sa-gold); outline-offset: 3px; box-shadow: none; }
+.sa-auth .btn-primary:focus-visible { outline-color: var(--sa-paper); }
+.sa-auth .oe_login_buttons { padding-block-start: 1rem !important; }
+.sa-auth .oe_login_buttons :is(.btn-link, .small a) { min-height: 3rem; display: inline-flex; align-items: center; justify-content: center; }
+/* The small link beside a label: 48px to tap without pushing the label */
+.sa-auth .form-label .btn, .sa-auth .form-label + .btn-link { position: relative; padding: 0 !important; line-height: 1.5; }
+.sa-auth .form-label .btn::after, .sa-auth .form-label + .btn-link::after { content: ""; position: absolute; inset: -.8rem -.5rem -.7rem; }
+
+/* Passkey, OAuth providers, user switcher */
+.sa-auth .list-group { gap: .6rem; }
+.sa-auth .list-group-item { min-height: 3.25rem; padding-inline: 1.25rem; color: var(--sa-paper); background: none; border: 1px solid var(--sa-edge) !important; border-radius: 10rem !important; margin: 0; }
+.sa-auth .list-group-item:is(:hover, :focus, :active) { color: var(--sa-paper); background: var(--raise, #1b1b1a); border-color: var(--sa-dim) !important; }
+
+/* Messages */
+.sa-auth .alert { margin-block: 1rem; padding: .85rem 1rem; border-radius: 12px; font-size: 1rem; line-height: 1.5; text-align: start; }
+.sa-auth .alert-danger { color: #ffc2b8; background: #2b1512; border: 1px solid #8e4337; }
+.sa-auth .alert-success { color: #b9e6c8; background: #10231a; border: 1px solid #3a7252; }
+.sa-auth .bg-light { color: var(--sa-paper) !important; background: var(--sa-field) !important; }
+.sa-auth .border, .sa-auth .border-top { border-color: var(--sa-line) !important; }
+
+/* The other half: a still portrait and one slow gold light */
+.sa-view { display: none; }
+@media (min-width: 992px) {
+  .sa-auth { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .sa-auth > .oe_website_login_container { padding: 3rem clamp(1.5rem, 3vw, 3rem); }
+  .sa-view { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; padding: 2rem; border-inline-start: 1px solid var(--sa-line); background: radial-gradient(closest-side, #1c1a16, var(--sa-bg)); }
+  .sa-face { position: relative; overflow: hidden; width: min(100%, 25rem, 50vh); aspect-ratio: 4 / 5; border-radius: 18px; background: #333; }
+  .sa-face img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .sa-light { position: absolute; inset: -20% auto -20% 0; width: 45%; background: linear-gradient(90deg, transparent, rgba(212, 175, 97, .22), transparent); transform: translateX(-130%) rotate(12deg); animation: sa-light 14s ease-in-out infinite; }
+  .sa-who { width: min(100%, 25rem, 50vh); margin: 0; line-height: 1.5; }
+  .sa-who strong { display: block; font-size: 1.2rem; font-weight: 500; }
+  .sa-who span { color: var(--sa-dim); }
+}
+@keyframes sa-light { 55%, 100% { transform: translateX(300%) rotate(12deg); } }
+@media (prefers-reduced-motion: reduce) { .sa-light { display: none; } .sa-auth * { transition: none !important; } }

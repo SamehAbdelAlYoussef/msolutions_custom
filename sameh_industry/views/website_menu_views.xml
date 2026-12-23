@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="website_menus_form_view" model="ir.ui.view">
+        <field name="name">website.menu.form.panel</field>
+        <field name="model">website.menu</field>
+        <field name="inherit_id" ref="website.website_menus_form_view"/>
+        <field name="arch" type="xml">
+            <field name="is_mega_menu" position="after">
+                <field name="sameh_dynamic" invisible="is_mega_menu or child_id"/>
+            </field>
+        </field>
+    </record>
+    <record id="menu_tree" model="ir.ui.view">
+        <field name="name">website.menu.list.panel</field>
+        <field name="model">website.menu</field>
+        <field name="inherit_id" ref="website.menu_tree"/>
+        <field name="arch" type="xml">
+            <field name="is_mega_menu" position="after">
+                <field name="sameh_dynamic" optional="show"/>
+            </field>
+        </field>
+    </record>
+</odoo>

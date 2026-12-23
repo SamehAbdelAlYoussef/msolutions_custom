@@ -1,0 +1,72 @@
+[
+ {
+  "type": "new_article",
+  "name": "Odoo partner, freelancer or employee: questions to ask before you hire",
+  "focus_keyword": "how to choose an Odoo developer",
+  "detail": "Intent: Comparison before hiring\nArabic title: شريك أودو أم مستقل أم موظف: أسئلة قبل أن تتعاقد\nArabic phrase: كيف تختار مطور أودو\n\nOutline:\n1. Short answer: choose by size of project and who will maintain it | الإجابة المختصرة: اختر حسب حجم المشروع ومن سيتولى صيانته\n2. When each option fits | متى يناسبك كل خيار\n3. Ten questions, and what a good answer sounds like | عشرة أسئلة وشكل الإجابة الجيدة\n4. Code ownership and access to your server | ملكية الكود والوصول إلى خادمك\n5. A small paid task as a test | مهمة صغيرة مدفوعة كاختبار\n6. When not to hire me | متى لا أكون الخيار المناسب\n\nDemand: The search returned about 15 lists of questions, almost all written by agencies that sell the service. Search volume was not measured.\nOverlap: erp-consulting covers reading a quote. This one covers choosing a person. State openly that the writer is a freelancer.\nLink to: service:erp-consulting, service:odoo-development, page:about",
+  "fingerprint": "growth:article:how-to-choose-odoo-developer"
+ },
+ {
+  "type": "new_article",
+  "name": "WhatsApp with Odoo: Enterprise app, ready module or custom work",
+  "focus_keyword": "Odoo WhatsApp integration Community",
+  "detail": "Intent: Commercial and how to\nArabic title: واتساب مع أودو: تطبيق Enterprise أم موديول جاهز أم ربط مخصص؟\nArabic phrase: ربط واتساب مع أودو\n\nOutline:\n1. Short answer: Odoo's own app works only in Enterprise | الإجابة المختصرة: تطبيق أودو الرسمي يعمل في Enterprise فقط\n2. Official WhatsApp Business Platform or QR code modules: the risk | منصة واتساب للأعمال الرسمية أم موديولات رمز QR: ما المخاطرة؟\n3. Templates, the reply window and costs charged by Meta | القوالب ومهلة الرد والتكاليف التي تحصلها Meta\n4. Opening a lead in the CRM from a conversation | إنشاء عميل محتمل من المحادثة\n5. Where an AI assistant helps and where a person answers | أين يفيد مساعد الذكاء الاصطناعي وأين يرد الشخص\n6. Checklist before you choose | قائمة مراجعة قبل الاختيار\n\nDemand: The search returned Odoo's documentation, which says the app is Enterprise only, forum questions and more than ten connectors for Community. Search volume was not measured.\nOverlap: ai-solutions describes the agent, not the choice of connection.\nLink to: service:ai-solutions, service:odoo-integration\nSources to check: https://www.odoo.com/documentation/19.0/applications/productivity/whatsapp.html",
+  "fingerprint": "growth:article:odoo-whatsapp-community"
+ },
+ {
+  "type": "new_article",
+  "name": "Odoo backup and restore: database, filestore and a test that proves it",
+  "focus_keyword": "Odoo backup and restore",
+  "detail": "Intent: How to, risk\nArabic title: النسخ الاحتياطي في أودو واستعادته: قاعدة البيانات والملفات واختبار يثبت نجاحه\nArabic phrase: النسخ الاحتياطي في أودو\n\nOutline:\n1. Short answer: a backup needs the database and the filestore | الإجابة المختصرة: النسخة تحتاج إلى قاعدة البيانات ومجلد الملفات\n2. Backup by hand from the database manager | النسخ اليدوي من مدير قواعد البيانات\n3. A scheduled backup on your own server | نسخ مجدول على خادمك\n4. Keep a copy on another machine | احتفظ بنسخة على جهاز آخر\n5. Restore on a test database, step by step | الاستعادة على قاعدة تجريبية خطوة بخطوة\n6. Stop emails and scheduled jobs on the copy | أوقف البريد والمهام المجدولة على النسخة\n\nDemand: The search returned a current guide for Odoo 19, forum threads and about eight paid backup modules. Search volume was not measured.\nOverlap: The support articles tell readers to make a test copy; they can link here.\nLink to: service:odoo-performance, post:support-internal-server-error, post:erp-upgrade-18-to-19",
+  "fingerprint": "growth:article:odoo-backup-restore"
+ },
+ {
+  "type": "new_article",
+  "name": "Odoo landed costs: add freight and customs to the product cost",
+  "focus_keyword": "Odoo landed costs",
+  "detail": "Intent: How to, problem solving\nArabic title: تكاليف الاستيراد في أودو: إضافة الشحن والجمارك إلى تكلفة المنتج\nArabic phrase: تكاليف الاستيراد في أودو\n\nOutline:\n1. Short answer: which costing methods work | الإجابة المختصرة: أي طرق التكلفة تعمل معها\n2. Settings before the first shipment | الإعدادات قبل أول شحنة\n3. Example with one container and three products | مثال بحاوية واحدة وثلاثة منتجات\n4. Why the cost on the product did not change | لماذا لم تتغير التكلفة على المنتج\n5. When the freight bill arrives after the goods are sold | عندما تصل فاتورة الشحن بعد بيع البضاعة\n6. Currency differences | فروق العملة\n\nDemand: The search returned about ten threads in Odoo's forum on the same problem, with old or conflicting answers (versions 8 to 14). Search volume was not measured.\nOverlap: Related to support-stock-valuation-mismatch, but another question. The Egypt page mentions landed costs in one line. Test on Odoo 19 before writing.\nLink to: post:support-stock-valuation-mismatch, country:egypt, service:odoo-support",
+  "fingerprint": "growth:article:odoo-landed-costs"
+ },
+ {
+  "type": "new_article",
+  "name": "UAE e-invoicing with Odoo: dates, provider and data to prepare",
+  "focus_keyword": "UAE e-invoicing Odoo",
+  "detail": "Intent: Compliance, UAE\nArabic title: الفوترة الإلكترونية في الإمارات مع أودو: المواعيد والمزوّد والبيانات\nArabic phrase: الفوترة الإلكترونية في الإمارات مع أودو\n\nOutline:\n1. Short answer: your date depends on your revenue | الإجابة المختصرة: موعدك يعتمد على إيراداتك\n2. The dates, with the ministry's announcements | المواعيد مع إعلانات الوزارة\n3. What Odoo's PINT AE module does and does not do | ما الذي تنفذه وحدة PINT AE في أودو وما الذي لا تنفذه\n4. Questions for an accredited provider | أسئلة لمزوّد الخدمة المعتمد\n5. Customer and product data to correct | بيانات العملاء والمنتجات التي يجب تصحيحها\n6. A test plan | خطة اختبار\n\nDemand: The search returned at least six UAE connectors in the Odoo store, ministry guidelines dated 2026 and pages by EY, KPMG and Deloitte. Search volume was not measured.\nOverlap: The UAE country page has the dates. This article explains the steps; keep the dates in one place and link. No live UAE connection has been done, so say so.\nLink to: country:united-arab-emirates, service:odoo-e-invoicing\nSources to check: https://mof.gov.ae/en/news/ministry-of-finance-announces-targeted-amendments-to-einvoicing-system-decisions/, https://mof.gov.ae/wp-content/uploads/2026/10/UAE-Electronic-Invoicing-Guidelines_En.pdf (did not open here)",
+  "fingerprint": "growth:article:uae-e-invoicing-odoo"
+ },
+ {
+  "type": "new_article",
+  "name": "Egyptian e-receipt from Odoo point of sale: what you need",
+  "focus_keyword": "Egypt e-receipt Odoo point of sale",
+  "detail": "Intent: Problem and compliance, Egypt\nArabic title: الإيصال الإلكتروني من نقاط بيع أودو: ما الذي تحتاجه؟\nArabic phrase: ربط الإيصال الإلكتروني مع أودو\n\nOutline:\n1. Short answer: standard Odoo 19 Community does not send it | الإجابة المختصرة: أودو 19 Community لا يرسله افتراضيًا\n2. E-invoice or e-receipt: which one applies to a sale | فاتورة أم إيصال: أيهما ينطبق على البيع\n3. How to check whether your company is included | كيف تعرف هل شركتك مشمولة\n4. Registering each till on the portal | تسجيل كل نقطة بيع على البوابة\n5. Item codes, returns and offline sales | أكواد الأصناف والمرتجعات والبيع دون إنترنت\n6. Test plan before production | خطة الاختبار قبل التشغيل الفعلي\n\nDemand: Several Arabic guides and four official documents explain the e-receipt; none of the results explained it for Odoo. Search volume was not measured.\nOverlap: erp-eta-odoo has a short section on it. Keep that section as a summary with a link.\nLink to: post:erp-eta-odoo, service:odoo-e-invoicing, country:egypt\nSources to check: https://eta.gov.eg/ar/ereceipt-inquiry, https://www.eta.gov.eg/sites/default/files/2023-05/ERECEIPT-FAQ-V21-29-5-2023%20.pdf (2023, check for a newer one)",
+  "fingerprint": "growth:article:egypt-e-receipt-odoo-pos"
+ },
+ {
+  "type": "new_article",
+  "name": "Connect Salla to Odoo: ready app or custom integration?",
+  "focus_keyword": "Salla Odoo integration",
+  "detail": "Intent: Commercial, Saudi stores\nArabic title: ربط سلة مع أودو: تطبيق جاهز أم ربط مخصص؟\nArabic phrase: ربط سلة مع أودو\n\nOutline:\n1. Short answer: when a ready app is enough | الإجابة المختصرة: متى يكفي التطبيق الجاهز\n2. What to check in any app: Odoo version, stock direction, refunds | ما الذي تفحصه في أي تطبيق: إصدار أودو واتجاه المخزون والمرتجعات\n3. Matching products by SKU | مطابقة المنتجات برمز SKU\n4. Orders, payment fees and cash on delivery in accounting | الطلبات ورسوم الدفع والدفع عند الاستلام في المحاسبة\n5. The ZATCA invoice: which system issues it? | فاتورة الزكاة والضريبة: أي نظام يصدرها؟\n6. Test list before the connection goes live | قائمة الاختبار قبل التشغيل الفعلي\n\nDemand: Salla's help centre has at least four articles on Odoo apps, and the Odoo store lists a Salla connector: merchants use this connection. Search volume was not measured.\nOverlap: odoo-integration lists Salla in one line. This page would go deeper.\nLink to: service:odoo-integration, country:saudi-arabia, post:erp-zatca-odoo\nSources to check: https://help.salla.sa/, https://apps.odoo.com/apps/modules/18.0/salla_odoo_connector",
+  "fingerprint": "growth:article:salla-odoo-integration"
+ },
+ {
+  "type": "new_article",
+  "name": "Odoo Online, Odoo.sh or your own server: how to choose",
+  "focus_keyword": "Odoo Online vs Odoo.sh vs on-premise",
+  "detail": "Intent: Comparison before a purchase\nArabic title: أودو أونلاين أم Odoo.sh أم خادمك الخاص: كيف تختار؟\nArabic phrase: الفرق بين Odoo Online و Odoo.sh والاستضافة الخاصة\n\nOutline:\n1. Short answer: custom modules exclude Odoo Online | الإجابة المختصرة: الموديولات المخصصة تستبعد Odoo Online\n2. What you can and cannot change in each option | ما الذي يمكنك تغييره في كل خيار\n3. Backups, updates and who is responsible | النسخ الاحتياطي والتحديثات ومن المسؤول\n4. Where your data is stored | أين تُحفظ بياناتك\n5. When your own server is the right choice | متى يكون خادمك الخاص هو الاختيار الصحيح\n6. How to move from one to another | كيف تنتقل من خيار إلى آخر\n\nDemand: The search returned Odoo's own article, at least five forum threads with this question and several comparison guides. Search volume was not measured.\nOverlap: One paragraph exists in odoo-performance and one in odoo-development. Link them here.\nLink to: service:odoo-performance, service:odoo-development\nSources to check: https://www.odoo.com/blog/business-hacks-1/how-to-choose-your-hosting-type-560",
+  "fingerprint": "growth:article:odoo-hosting-options"
+ },
+ {
+  "type": "new_article",
+  "name": "How much does an Odoo implementation cost? What decides the price",
+  "focus_keyword": "Odoo implementation cost",
+  "detail": "Intent: Commercial, budget planning\nArabic title: كم تكلفة تطبيق أودو؟ العوامل التي تحدد السعر\nArabic phrase: تكلفة تطبيق أودو\n\nOutline:\n1. Short answer: five things that decide the price | الإجابة المختصرة: خمسة عوامل تحدد السعر\n2. Licence, hosting, implementation and support are four separate bills | الرخصة والاستضافة والتنفيذ والدعم أربع فواتير منفصلة\n3. What raises the cost: data, custom modules, integrations | ما يرفع التكلفة: البيانات والموديولات المخصصة والربط\n4. How to start with a smaller first stage | كيف تبدأ بمرحلة أولى أصغر\n5. How to compare two quotes line by line | كيف تقارن بين عرضين بندًا بندًا\n6. What to prepare to get a firm price | ما الذي تجهزه لتحصل على سعر محدد\n\nDemand: The English search returned about 20 cost guides dated 2026. The Arabic search for the price in Saudi Arabia returned mainly Odoo's own pricing pages and no real answer. Search volume was not measured.\nOverlap: erp-guide covers the stages, not money. Do not copy price ranges from other sites. Owner decides whether to publish his own.\nLink to: service:odoo-implementation, service:erp-consulting, post:erp-guide\nSources to check: https://www.odoo.com/pricing",
+  "fingerprint": "growth:article:odoo-implementation-cost"
+ },
+ {
+  "type": "new_article",
+  "name": "Odoo Community vs Enterprise: which one does your company need?",
+  "focus_keyword": "Odoo Community vs Enterprise",
+  "detail": "Intent: Comparison before a purchase\nArabic title: أودو Community أم Enterprise: أي نسخة تحتاجها شركتك؟\nArabic phrase: الفرق بين أودو Community و Enterprise\n\nOutline:\n1. Short answer: decide by accounting, hosting and who will maintain it | الإجابة المختصرة: قرر حسب المحاسبة والاستضافة ومن سيتولى الصيانة\n2. What each edition includes in version 19, checked in the code | ما الذي تتضمنه كل نسخة في الإصدار 19 بعد مراجعة الكود\n3. Accounting and reports: the real difference | المحاسبة والتقارير: الفرق الحقيقي\n4. E-invoicing in Community: Saudi Arabia, Egypt, Jordan and the UAE | الفوترة الإلكترونية في Community: السعودية ومصر والأردن والإمارات\n5. Costs beyond the licence | التكاليف خارج الرخصة\n6. Moving from Community to Enterprise later | الانتقال من Community إلى Enterprise لاحقًا\n7. Five questions to decide | خمسة أسئلة تحسم القرار\n\nDemand: Two searches (en and ar) returned about 15 comparison pages each from Odoo companies and forum threads. The Arabic search returned mostly English pages: a possible gap. Search volume was not measured.\nOverlap: No page answers this now. dev-guide and odoo-performance mention hosting only.\nLink to: service:erp-consulting, service:odoo-implementation, post:erp-guide\nSources to check: https://www.odoo.com/page/editions (not opened, verify)",
+  "fingerprint": "growth:article:odoo-community-vs-enterprise"
+ }
+]

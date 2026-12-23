@@ -1,0 +1,163 @@
+{
+ "key": "real-estate",
+ "sequence": 20,
+ "published": true,
+ "icon": "building",
+ "name": {
+  "en": "Real estate",
+  "ar": "العقارات"
+ },
+ "h1": {
+  "en": "Odoo for real estate companies",
+  "ar": "أودو لشركات العقارات"
+ },
+ "menu_text": {
+  "en": "Property search linked to CRM",
+  "ar": "بحث عن العقارات مرتبط مع CRM"
+ },
+ "summary": {
+  "en": "A property website where the visitor searches, asks about one property, and the enquiry opens in the CRM with its details.",
+  "ar": "موقع عقاري يبحث فيه الزائر ويسأل عن عقار محدد، فيظهر الاستفسار في CRM بكل تفاصيله."
+ },
+ "meta_title": {
+  "en": "Odoo for Real Estate: Website and CRM",
+  "ar": "أودو للعقارات: موقع مرتبط مع CRM"
+ },
+ "meta_description": {
+  "en": "Property search, enquiries and follow-up in one Odoo system: what is standard, what must be built, and a real project from this sector.",
+  "ar": "البحث عن العقارات والاستفسارات والمتابعة في نظام أودو واحد: ما المتاح جاهزًا وما الذي يحتاج إلى بناء، مع مشروع حقيقي."
+ },
+ "focus": {
+  "en": "odoo for real estate",
+  "ar": "أودو للعقارات"
+ },
+ "alt": {
+  "en": "Property search bar with type, bedrooms and price range on the Taqat Prop website",
+  "ar": "شريط البحث عن العقارات بالنوع وعدد الغرف والسعر في موقع Taqat Prop"
+ },
+ "cta": {
+  "en": "Tell me how many properties you list and where enquiries reach you today: website, phone, WhatsApp or portals.",
+  "ar": "أخبرني كم عقارًا تعرض، ومن أين تصلك الاستفسارات اليوم: الموقع أو الهاتف أو واتساب أو منصات العقارات."
+ },
+ "services": [
+  "odoo-website-development",
+  "odoo-integration",
+  "ai-solutions"
+ ],
+ "work": [
+  "taqat-prop"
+ ],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "<strong>Enquiries arrive as plain emails.</strong> Someone copies the name and number into a list, and the property the visitor asked about is lost.",
+   "ar": "<strong>الاستفسارات تصل كرسائل بريد عادية.</strong> ينسخ أحدهم الاسم والرقم إلى قائمة، ويضيع العقار الذي سأل عنه الزائر."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Two agents call the same customer, or nobody does.</strong> It is not clear who owns the enquiry.",
+   "ar": "<strong>يتصل موظفان بالعميل نفسه، أو لا يتصل أحد.</strong> فليس واضحًا من المسؤول عن الاستفسار."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>The website shows a property that is already rented.</strong> The list is updated by hand in more than one place.",
+   "ar": "<strong>الموقع يعرض عقارًا تم تأجيره.</strong> لأن القائمة تُحدّث يدويًا في أكثر من مكان."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>The manager cannot see where deals stop.</strong> Viewings and offers live in private chats.",
+   "ar": "<strong>المدير لا يرى أين تتوقف الصفقات.</strong> فالمعاينات والعروض موجودة في محادثات خاصة."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "<strong>CRM:</strong> one pipeline with your own stages, such as new enquiry, viewing, offer and contract, and one owner for each opportunity.",
+   "ar": "<strong>CRM:</strong> مسار واحد بمراحلك أنت، مثل استفسار جديد ومعاينة وعرض وعقد، ومسؤول واحد لكل فرصة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Assignment:</strong> new enquiries can be given to a sales team or person by rules.",
+   "ar": "<strong>التوزيع:</strong> يمكن إسناد الاستفسارات الجديدة إلى فريق أو موظف حسب قواعد محددة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Calendar and activities:</strong> viewings with a date, and a reminder when a follow-up is late.",
+   "ar": "<strong>التقويم والأنشطة:</strong> مواعيد المعاينات، وتنبيه عند تأخر المتابعة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Website:</strong> pages in Arabic and English that your team edits, with forms that create opportunities.",
+   "ar": "<strong>الموقع:</strong> صفحات بالعربية والإنجليزية يعدلها فريقك، ونماذج تنشئ الفرص مباشرة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Not standard:</strong> Odoo has no ready property catalogue with rooms, area and location. The property record and its search are built for you.",
+   "ar": "<strong>غير متاح جاهزًا:</strong> لا يوفر أودو كتالوج عقارات بعدد الغرف والمساحة والموقع. لذلك يُبنى سجل العقار والبحث فيه خصيصًا لك."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "Odoo can connect a property website to the sales team: a visitor searches, asks about one property, and the enquiry opens in the CRM with its details. Taqat Prop works this way on Odoo 16, and it replaced entering leads by hand. Rental contracts and rent collection are separate needs, so list them before the scope is written.",
+   "ar": "يربط أودو موقع العقارات بفريق المبيعات: يبحث الزائر ويسأل عن عقار محدد، فيظهر الاستفسار في نظام إدارة العملاء مع تفاصيله. يعمل موقع Taqat Prop بهذه الطريقة على أودو 16، وقد حل محل إدخال العملاء المحتملين يدويًا. أما عقود الإيجار وتحصيله فاحتياجات منفصلة، فاذكرها قبل كتابة نطاق المشروع."
+  },
+  {
+   "tag": "h2",
+   "en": "What I did in this industry",
+   "ar": "ما نفذته في هذا القطاع"
+  },
+  {
+   "tag": "p",
+   "en": "Taqat Prop has a property search on Odoo 16 that feeds a CRM pipeline. It replaced entering leads by hand: an enquiry from the website starts in the pipeline, where the sales team follows it. The details are on the <a href=\"{{work:taqat-prop}}\">Taqat Prop project page</a>.",
+   "ar": "لدى Taqat Prop بحث عن العقارات على أودو 16 يغذي مسار الفرص في CRM. حلّ ذلك محل الإدخال اليدوي للعملاء المحتملين: يبدأ استفسار الموقع داخل المسار حيث يتابعه فريق المبيعات. التفاصيل في <a href=\"{{work:taqat-prop}}\">صفحة مشروع Taqat Prop</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "Decide these before the design",
+   "ar": "قرارات تسبق التصميم"
+  },
+  {
+   "tag": "p",
+   "en": "Write down the filters your buyers really use, usually area, type, rooms and price. Then decide who receives each enquiry and what happens when that person does not answer. These two decisions shape the project more than the look of the pages.",
+   "ar": "اكتب خيارات البحث التي يستخدمها عملاؤك فعلًا، وهي غالبًا المنطقة والنوع وعدد الغرف والسعر. ثم حدد من يستلم كل استفسار وماذا يحدث إذا لم يرد. هذان القراران يؤثران في المشروع أكثر من شكل الصفحات."
+  },
+  {
+   "tag": "p",
+   "en": "Messages from WhatsApp, Facebook and Instagram can reach the same pipeline; see <a href=\"{{service:ai-solutions}}\">AI solutions</a>. For the public side, read <a href=\"{{service:odoo-website-development}}\">Odoo website development</a>.",
+   "ar": "يمكن أن تصل رسائل واتساب وفيسبوك وإنستغرام إلى المسار نفسه، راجع <a href=\"{{service:ai-solutions}}\">حلول الذكاء الاصطناعي</a>. وللجزء الذي يراه الزوار اقرأ عن <a href=\"{{service:odoo-website-development}}\">تطوير مواقع أودو</a>."
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Can Odoo manage rental contracts and monthly payments?",
+    "ar": "هل يدير أودو عقود الإيجار والدفعات الشهرية؟"
+   },
+   "a": {
+    "en": "Invoices and payments are standard. A rental contract with instalments, renewal and deposit follows local rules, so it is planned as a custom module or a checked third-party module.",
+    "ar": "الفواتير والمدفوعات متاحة جاهزة. أما عقد الإيجار بأقساطه وتجديده وتأمينه فيتبع أنظمة كل بلد، لذلك يُخطط له كموديول مخصص أو موديول جاهز بعد فحصه."
+   }
+  },
+  {
+   "q": {
+    "en": "We already have a website. Must we replace it?",
+    "ar": "لدينا موقع بالفعل، هل يجب استبداله؟"
+   },
+   "a": {
+    "en": "Not always. If your website can send data to an API, its enquiries can create opportunities in Odoo while the website stays.",
+    "ar": "ليس دائمًا. إذا كان موقعك يستطيع إرسال البيانات عبر API، فيمكن أن تنشئ استفساراته فرصًا في أودو مع بقاء الموقع كما هو."
+   }
+  },
+  {
+   "q": {
+    "en": "Can the property list be published on other portals?",
+    "ar": "هل يمكن نشر العقارات على منصات أخرى؟"
+   },
+   "a": {
+    "en": "If the portal accepts a feed or an API, one list in Odoo can supply both. Ask the portal for its technical document first.",
+    "ar": "إذا كانت المنصة تقبل ملف تغذية أو API، فيمكن لقائمة واحدة في أودو أن تغذي الموقع والمنصة معًا. اطلب من المنصة وثيقتها التقنية أولًا."
+   }
+  }
+ ]
+}

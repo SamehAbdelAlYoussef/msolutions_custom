@@ -1,0 +1,216 @@
+{
+  "key": "odoo-performance",
+  "name": {
+    "en": "Odoo Performance, Servers and Hosting",
+    "ar": "أداء أودو والسيرفرات والاستضافة"
+  },
+  "h1": {
+    "en": "Make Odoo fast, and keep its server in order",
+    "ar": "نظام أودو سريع على سيرفر منظّم"
+  },
+  "summary": {
+    "en": "I measure where the time goes before recommending anything: a report, a custom module, the database or the server. I also set up Odoo hosting with Docker and Nginx.",
+    "ar": "أقيس أين يضيع الوقت قبل أن أوصي بأي شيء: تقرير، أو موديول مخصص، أو قاعدة البيانات، أو السيرفر. كما أجهّز استضافة أودو باستخدام Docker وNginx."
+  },
+  "icon": "gauge",
+  "sequence": 70,
+  "meta_title": {
+    "en": "Odoo Performance Optimization and Server Setup",
+    "ar": "تحسين أداء أودو وإعداد السيرفر والاستضافة"
+  },
+  "meta_description": {
+    "en": "Slow Odoo screens measured and fixed: queries, custom code, workers, PostgreSQL. Plus server setup with Docker, Nginx and a database per client.",
+    "ar": "قياس بطء شاشات أودو وعلاجه: الاستعلامات والكود المخصص والـ workers وPostgreSQL، مع إعداد السيرفر باستخدام Docker وNginx."
+  },
+  "primary_keyword": {
+    "en": "Odoo performance optimization",
+    "ar": "تحسين أداء أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo hosting setup",
+      "Odoo server administration",
+      "Odoo Docker Nginx",
+      "PostgreSQL tuning for Odoo"
+    ],
+    "ar": [
+      "تسريع أودو",
+      "استضافة أودو",
+      "إدارة سيرفر أودو",
+      "إعداد سيرفر Odoo"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo is usually slow for one of three reasons: a heavy screen or custom module, a server without enough workers or memory, or a scheduled job running during working hours. I measure your three slowest actions, find the cause with Odoo's profiler and the database log, test the fix on a copy, then measure the same actions again.",
+      "ar": "يكون أودو بطيئًا غالبًا لأحد ثلاثة أسباب: شاشة ثقيلة أو موديول مخصص، أو خادم لا تكفيه الذاكرة أو عمليات المعالجة، أو مهمة مجدولة تعمل أثناء الدوام. أقيس أبطأ ثلاث عمليات لديك، وأحدد السبب بأداة تحليل الأداء في أودو وسجل قاعدة البيانات، وأجرب الحل على نسخة، ثم أعيد قياس العمليات نفسها."
+    },
+    {
+      "tag": "h2",
+      "en": "What the pattern tells you",
+      "ar": "ماذا يخبرك نمط البطء؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>One screen is slow for everybody:</strong> look at that screen's code, computed fields and queries.",
+      "ar": "<strong>شاشة واحدة بطيئة للجميع:</strong> نفحص كود هذه الشاشة وحقولها المحسوبة واستعلاماتها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Everything slows at the same hour:</strong> a scheduled job, a backup or a heavy import is competing with your users.",
+      "ar": "<strong>كل شيء يبطؤ في الساعة نفسها:</strong> مهمة مجدولة أو نسخ احتياطي أو استيراد كبير يزاحم المستخدمين."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>It got worse month by month:</strong> data grew and a query without a suitable index is now showing.",
+      "ar": "<strong>يزداد البطء شهرًا بعد شهر:</strong> كبرت البيانات وظهر أثر استعلام بلا فهرس مناسب."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>It is slow only in one office:</strong> check the network before touching Odoo.",
+      "ar": "<strong>البطء في مكتب واحد فقط:</strong> افحص الشبكة قبل أي تغيير في أودو."
+    },
+    {
+      "tag": "p",
+      "en": "You can run several of these checks yourself with <a href=\"{{post:support-odoo-slow}}\">Why is Odoo slow?</a>",
+      "ar": "يمكنك إجراء عدد من هذه الفحوصات بنفسك من خلال مقال <a href=\"{{post:support-odoo-slow}}\">لماذا أودو بطيء؟</a>"
+    },
+    {
+      "tag": "h2",
+      "en": "Performance work",
+      "ar": "العمل على الأداء"
+    },
+    {
+      "tag": "oli",
+      "en": "You name the three slowest actions, and I record how long each takes today.",
+      "ar": "تحدد أبطأ ثلاثة إجراءات، وأسجل زمن كل منها اليوم."
+    },
+    {
+      "tag": "oli",
+      "en": "I use Odoo's profiler and the database's slow query log to see what is behind each one.",
+      "ar": "أستخدم أداة القياس في أودو وسجل الاستعلامات البطيئة في قاعدة البيانات لمعرفة ما وراء كل منها."
+    },
+    {
+      "tag": "oli",
+      "en": "You receive the causes in order of effect, with the effort for each.",
+      "ar": "تستلم الأسباب مرتبة حسب أثرها، مع الجهد المطلوب لكل منها."
+    },
+    {
+      "tag": "oli",
+      "en": "The changes go to a test copy, then live, and I repeat the same three measurements.",
+      "ar": "تُطبَّق التغييرات على نسخة اختبار ثم على النظام الفعلي، وأعيد القياسات الثلاثة نفسها."
+    },
+    {
+      "tag": "p",
+      "en": "I tuned a commission module of my own to handle more than 10,000 sales order lines. In custom modules, the way records are read and written is a common place to lose time, so I look there early.",
+      "ar": "ضبطتُ موديول عمولات من عملي ليتعامل مع أكثر من 10,000 سطر أمر بيع. وطريقة قراءة السجلات وكتابتها في الموديولات المخصصة من المواضع الشائعة لضياع الوقت، لذلك أفحصها مبكرًا."
+    },
+    {
+      "tag": "h2",
+      "en": "Server and hosting work",
+      "ar": "العمل على السيرفر والاستضافة"
+    },
+    {
+      "tag": "li",
+      "en": "Odoo and PostgreSQL in Docker, with Nginx and HTTPS in front.",
+      "ar": "تشغيل أودو وPostgreSQL داخل Docker، مع Nginx وHTTPS في الواجهة."
+    },
+    {
+      "tag": "li",
+      "en": "Worker, memory and connection settings chosen for your user count and hardware.",
+      "ar": "ضبط الـ workers والذاكرة والاتصالات بما يناسب عدد المستخدمين وإمكانات الجهاز."
+    },
+    {
+      "tag": "li",
+      "en": "Scheduled backups, and a restore test, because a backup nobody has restored is only a hope.",
+      "ar": "نسخ احتياطي مجدول مع اختبار استعادة، فالنسخة التي لم يجرّب أحد استعادتها مجرد أمل."
+    },
+    {
+      "tag": "li",
+      "en": "A separate database and subdomain per company or client, when you run several.",
+      "ar": "قاعدة بيانات ونطاق فرعي مستقلان لكل شركة أو عميل عند إدارة أكثر من نظام."
+    },
+    {
+      "tag": "p",
+      "en": "I built that last setup as the only developer of <a href=\"{{work:manager-solutions}}\">Manager Solutions</a>, a platform that hosts Odoo for multiple clients.",
+      "ar": "نفذتُ هذا الإعداد الأخير بصفتي المطوّر الوحيد لمنصة <a href=\"{{work:manager-solutions}}\">Manager Solutions</a> التي تستضيف أودو لعدة عملاء."
+    },
+    {
+      "tag": "h2",
+      "en": "Where hosting choice sets the limit",
+      "ar": "حين تحدد الاستضافة ما يمكن فعله"
+    },
+    {
+      "tag": "p",
+      "en": "On Odoo Online you cannot change the server or add custom code, so the options are data, settings and usage. Odoo.sh allows custom code but not full control of the database server. Your own server allows everything, and someone must look after it. If you have no one, say so at the start; it affects which option I recommend.",
+      "ar": "في Odoo Online لا يمكنك تغيير السيرفر ولا إضافة كود مخصص، فتنحصر الخيارات في البيانات والإعدادات وطريقة الاستخدام. ويسمح Odoo.sh بالكود المخصص دون تحكم كامل في خادم قاعدة البيانات. أما السيرفر الخاص فيسمح بكل شيء، لكنه يحتاج إلى من يعتني به. إن لم يكن لديك أحد فأخبرني من البداية، لأن ذلك يؤثر في توصيتي."
+    },
+    {
+      "tag": "h2",
+      "en": "Access I need",
+      "ar": "الصلاحيات المطلوبة"
+    },
+    {
+      "tag": "p",
+      "en": "For slow screens: an Odoo user and a description of the three actions. For server work: SSH access through a key you can revoke, and the name of the hosting provider. The hosting account and its bill stay in your name.",
+      "ar": "للشاشات البطيئة: مستخدم في أودو ووصف للإجراءات الثلاثة. ولأعمال السيرفر: دخول SSH بمفتاح يمكنك إلغاؤه، واسم شركة الاستضافة. ويبقى حساب الاستضافة وفاتورته باسمك."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "How many workers should Odoo have?",
+        "ar": "كم عدد الـ workers المناسب لأودو؟"
+      },
+      "a": {
+        "en": "Start from processor cores and memory, not only from the number of users. Too many workers can exhaust memory or cause conflicts in the database, so we set a value and watch it.",
+        "ar": "ابدأ من عدد أنوية المعالج والذاكرة لا من عدد المستخدمين فقط. فزيادتها قد تستهلك الذاكرة أو تسبب تعارضًا في قاعدة البيانات، لذلك نحدد قيمة ونراقبها."
+      }
+    },
+    {
+      "q": {
+        "en": "Can you promise a certain speed?",
+        "ar": "هل تضمن سرعة معينة؟"
+      },
+      "a": {
+        "en": "Not before measuring. After the review I can tell you which actions should improve and why, and we compare the numbers afterwards.",
+        "ar": "ليس قبل القياس. بعد الفحص أخبرك بالإجراءات المتوقع تحسنها ولماذا، ثم نقارن الأرقام بعد التنفيذ."
+      }
+    },
+    {
+      "q": {
+        "en": "Will upgrading Odoo make it faster?",
+        "ar": "هل تجعل ترقية أودو النظام أسرع؟"
+      },
+      "a": {
+        "en": "Some standard screens may improve. Slow custom code stays slow until it is rewritten, so do not upgrade for speed alone.",
+        "ar": "قد تتحسن بعض الشاشات القياسية. أما الكود المخصص البطيء فيبقى بطيئًا حتى تُعاد كتابته، فلا تُرقّ من أجل السرعة وحدها."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you watch the server day and night?",
+        "ar": "هل تراقب السيرفر على مدار الساعة؟"
+      },
+      "a": {
+        "en": "I work alone, so I do not offer a 24-hour operations desk. I can set up backups and alerts, and we agree who receives them.",
+        "ar": "أعمل بمفردي، لذلك لا أقدم مراقبة بشرية على مدار الساعة. يمكنني إعداد النسخ الاحتياطي والتنبيهات، ونتفق على من يستلمها."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-support",
+    "odoo-migration",
+    "custom-software"
+  ],
+  "related_work": [
+    "manager-solutions",
+    "silkway-tourism"
+  ],
+  "cta": {
+    "en": "Name your three slowest screens",
+    "ar": "اذكر أبطأ ثلاث شاشات لديك"
+  }
+}

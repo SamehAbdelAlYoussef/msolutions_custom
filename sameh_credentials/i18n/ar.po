@@ -1,0 +1,352 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_credentials
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 22:37+0000\n"
+"PO-Revision-Date: 2026-12-22 22:37+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "%(count)s certificates from %(issuer)s"
+msgstr "%(count)s شهادات من %(issuer)s"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.full_list
+msgid "(opens in a new tab)"
+msgstr "(يفتح في تبويب جديد)"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.card
+msgid "<span class=\"sc-kind\">Certificate of completion</span>"
+msgstr "<span class=\"sc-kind\">شهادة إتمام دورة</span>"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_credentials
+#: model:sameh.credential,covers:sameh_credentials.credential_mcp
+msgid ""
+"Building MCP servers and clients in Python that connect Claude with external"
+" services."
+msgstr "بناء خوادم وعملاء MCP بلغة Python لربط Claude بخدمات خارجية."
+
+#. module: sameh_credentials
+#: model:sameh.credential,covers:sameh_credentials.credential_agent_skills
+msgid ""
+"Building, configuring and sharing Skills in Claude Code: reusable "
+"instructions for the right task."
+msgstr ""
+"بناء المهارات (Skills) في Claude Code وضبطها ومشاركتها: تعليمات يُعاد "
+"استخدامها في المهمة المناسبة."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__can_publish
+msgid "Can Publish"
+msgstr "يمكن النشر"
+
+#. module: sameh_credentials
+#: model:ir.model,name:sameh_credentials.model_sameh_credential
+msgid "Certificate"
+msgstr "شهادة"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__credential_id
+msgid "Certificate Number"
+msgstr "رقم الشهادة"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__name
+msgid "Certificate Title"
+msgstr "عنوان الشهادة"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.full_list
+msgid "Certificate number:"
+msgstr "رقم الشهادة:"
+
+#. module: sameh_credentials
+#: model:ir.actions.act_window,name:sameh_credentials.credential_action
+#: model:ir.ui.menu,name:sameh_credentials.menu_credential
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.snippets
+msgid "Certificates"
+msgstr "الشهادات"
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "Certificates from %(issuer)s"
+msgstr "شهادات من %(issuer)s"
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "Certificates you can verify"
+msgstr "شهادات يمكنك التحقق منها"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__create_date
+msgid "Created on"
+msgstr "أُنشئ في"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_qweb__display_name
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_qweb_field_html__display_name
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_ui_view__display_name
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__display_name
+#: model:ir.model.fields,field_description:sameh_credentials.field_website__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_qweb__id
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_qweb_field_html__id
+#: model:ir.model.fields,field_description:sameh_credentials.field_ir_ui_view__id
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__id
+#: model:ir.model.fields,field_description:sameh_credentials.field_website__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__is_published
+msgid "Is Published"
+msgstr "منشور"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__date_issued
+msgid "Issue Date"
+msgstr "تاريخ الإصدار"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.card
+msgid "Issued by"
+msgstr "صادرة عن"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__issuer
+msgid "Issuer"
+msgstr "الجهة المصدرة"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__issuer_logo
+msgid "Issuer Logo"
+msgstr "شعار الجهة المصدرة"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__date_issued
+msgid "Leave it empty when only the year is known."
+msgstr "اتركه فارغًا إن كانت السنة فقط معروفة."
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_search
+msgid "Not Published"
+msgstr "غير منشور"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_search
+msgid "On Home Page"
+msgstr "في الصفحة الرئيسية"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__covers
+msgid "One sentence, only what the course page says."
+msgstr "جملة واحدة، بما تذكره صفحة الدورة فقط."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__issuer_logo
+msgid "Only identifies the issuer. It does not mean a partnership."
+msgstr "يعرّف الجهة المصدرة فقط، ولا يعني وجود شراكة."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__verify_url
+msgid "Public page of the issuer that confirms the certificate."
+msgstr "صفحة عامة لدى الجهة المصدرة تؤكد الشهادة."
+
+#. module: sameh_credentials
+#: model:ir.model,name:sameh_credentials.model_ir_qweb
+msgid "Qweb"
+msgstr "Qweb"
+
+#. module: sameh_credentials
+#: model:ir.model,name:sameh_credentials.model_ir_qweb_field_html
+msgid "Qweb Field HTML"
+msgstr "حقل HTML في Qweb"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__service_ids
+msgid "Related Services"
+msgstr "خدمات ذات صلة"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.full_list
+msgid "Related services:"
+msgstr "خدمات ذات صلة:"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__show_on_home
+msgid "Show on Home Page"
+msgstr "العرض في الصفحة الرئيسية"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__website_absolute_url
+msgid "The full absolute URL to access the document through the website."
+msgstr "الرابط الكامل للوصول إلى المستند عبر الموقع."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__website_url
+msgid "The full relative URL to access the document through the website."
+msgstr "الرابط النسبي للوصول إلى المستند عبر الموقع."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__name
+msgid ""
+"The official title, as printed by the issuer. It is the same in every "
+"language."
+msgstr "العنوان الرسمي كما تكتبه الجهة المصدرة، وهو نفسه في كل اللغات."
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "The verification link must be a complete http or https address."
+msgstr "يجب أن يكون رابط التحقق عنوان http أو https كاملًا."
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "The year does not match the issue date."
+msgstr "السنة لا تطابق تاريخ الإصدار."
+
+#. module: sameh_credentials
+#: model:ir.model.constraint,message:sameh_credentials.constraint_sameh_credential_credential_id_unique
+msgid "This certificate number is already recorded for this issuer."
+msgstr "رقم الشهادة هذا مسجل من قبل للجهة نفسها."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__verify_url
+msgid "Verification Link"
+msgstr "رابط التحقق"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.full_list
+msgid "Verify certificate"
+msgstr "تحقق من الشهادة"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.block
+msgid ""
+"Verify certificate<span class=\"visually-hidden\"> (opens in a new "
+"tab)</span>"
+msgstr ""
+"تحقق من الشهادة<span class=\"visually-hidden\"> (يفتح في تبويب جديد)</span>"
+
+#. module: sameh_credentials
+#: model:ir.model,name:sameh_credentials.model_ir_ui_view
+msgid "View"
+msgstr "عرض"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__website_published
+msgid "Visible on current website"
+msgstr "ظاهر في الموقع الحالي"
+
+#. module: sameh_credentials
+#: model:ir.model,name:sameh_credentials.model_website
+msgid "Website"
+msgstr "الموقع"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__website_absolute_url
+msgid "Website Absolute URL"
+msgstr "رابط الموقع الكامل"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__website_url
+msgid "Website URL"
+msgstr "رابط الموقع"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__covers
+msgid "What It Covers"
+msgstr "ما الذي تغطيه"
+
+#. module: sameh_credentials
+#: model:ir.model.fields,help:sameh_credentials.field_sameh_credential__issuer
+msgid "Who issued the certificate, in the issuer's own spelling."
+msgstr "من أصدر الشهادة، بالكتابة التي تستخدمها الجهة نفسها."
+
+#. module: sameh_credentials
+#: model:sameh.credential,covers:sameh_credentials.credential_claude_api
+msgid "Working with Anthropic models through the Claude API."
+msgstr "العمل مع نماذج Anthropic من خلال Claude API."
+
+#. module: sameh_credentials
+#: model:sameh.credential,covers:sameh_credentials.credential_claude_code
+msgid ""
+"Working with Claude Code: steering it, configuring it, automating tasks and "
+"checking the result."
+msgstr "العمل مع Claude Code: توجيهه وضبطه وأتمتة المهام ومراجعة النتيجة."
+
+#. module: sameh_credentials
+#. odoo-python
+#: code:addons/sameh_credentials/models/sameh_credential.py:0
+msgid "Write the year with four digits."
+msgstr "اكتب السنة بأربعة أرقام."
+
+#. module: sameh_credentials
+#: model:ir.model.fields,field_description:sameh_credentials.field_sameh_credential__year
+msgid "Year"
+msgstr "السنة"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.snippets
+msgid "certificates, credentials, courses, trust"
+msgstr "شهادات، اعتمادات، دورات، ثقة"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_form
+msgid "e.g. Building with the Claude API"
+msgstr "مثال: Building with the Claude API"
+
+#. module: sameh_credentials
+#: model_terms:ir.ui.view,arch_db:sameh_credentials.credential_view_form
+msgid "https://"
+msgstr "https://"

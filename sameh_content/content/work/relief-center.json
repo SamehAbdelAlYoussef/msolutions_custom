@@ -1,0 +1,87 @@
+{
+  "key": "relief-center",
+  "name": {
+    "en": "Relief Center",
+    "ar": "Relief Center"
+  },
+  "h1": {
+    "en": "A bilingual donation platform built on Odoo 17",
+    "ar": "منصة تبرعات بلغتين مبنية على أودو 17"
+  },
+  "summary": {
+    "en": "Donors give, follow their donations and receive receipts in Arabic or English, on a platform that also verifies NGOs through an API.",
+    "ar": "يتبرع المتبرعون ويتابعون تبرعاتهم ويستلمون الإيصالات بالعربية أو الإنجليزية، على منصة تتحقق أيضًا من الجمعيات عبر واجهة API."
+  },
+  "sequence": 20,
+  "url": "https://relief-center.odoo.com",
+  "meta_title": {
+    "en": "Relief Center: a Donation Platform on Odoo 17",
+    "ar": "Relief Center: منصة تبرعات على أودو 17"
+  },
+  "meta_description": {
+    "en": "A bilingual Odoo 17 donation website with a donor portal, receipts and an NGO verification API. What each part does and when it suits a charity.",
+    "ar": "موقع تبرعات بلغتين على أودو 17 مع بوابة للمتبرعين وإيصالات وواجهة API للتحقق من الجمعيات. وظيفة كل جزء ومتى يناسب جمعيتك."
+  },
+  "related_services": [
+    "odoo-website-development",
+    "odoo-integration",
+    "odoo-development"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "A donor asks two questions: did my donation arrive, and is this organisation real? The platform is designed around those questions.",
+      "ar": "يسأل المتبرع سؤالين: هل وصل تبرعي؟ وهل هذه الجهة حقيقية؟ صُممت المنصة حول هذين السؤالين."
+    },
+    {
+      "tag": "h2",
+      "en": "The parts of the platform",
+      "ar": "أجزاء المنصة"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>A public website</strong> in two languages, where people can donate.",
+      "ar": "<strong>موقع عام</strong> بلغتين يمكن للناس التبرع من خلاله."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>A donor portal</strong> where a signed-in donor finds their own donations.",
+      "ar": "<strong>بوابة للمتبرعين</strong> يجد فيها المتبرع المسجل تبرعاته."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Receipts</strong> for donations.",
+      "ar": "<strong>إيصالات</strong> للتبرعات."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>An NGO verification API</strong> that checks organisations.",
+      "ar": "<strong>واجهة API للتحقق</strong> من الجمعيات."
+    },
+    {
+      "tag": "h2",
+      "en": "Why Odoo suits this kind of project",
+      "ar": "لماذا يناسب أودو هذا النوع من المشاريع؟"
+    },
+    {
+      "tag": "p",
+      "en": "The website, the portal and the records behind them share one database, so a donation is not copied from a form into another system. Staff can edit the pages, and access rights decide who sees donor data.",
+      "ar": "يتشارك الموقع والبوابة والسجلات قاعدة بيانات واحدة، فلا يُنسخ التبرع من نموذج إلى نظام آخر. ويستطيع الموظفون تعديل الصفحات، وتحدد الصلاحيات من يرى بيانات المتبرعين."
+    },
+    {
+      "tag": "h2",
+      "en": "Planning something for an NGO?",
+      "ar": "تخطط لمشروع لجمعية؟"
+    },
+    {
+      "tag": "p",
+      "en": "Bring the list of donation types, the receipt your regulator accepts and the payment methods you are licensed to use. Then read about <a href=\"{{service:odoo-website-development}}\">Odoo websites</a> and <a href=\"{{service:odoo-integration}}\">connecting payment gateways</a>.",
+      "ar": "جهّز قائمة أنواع التبرع، وشكل الإيصال الذي تقبله الجهة المنظمة، ووسائل الدفع المرخصة لك. ثم اقرأ عن <a href=\"{{service:odoo-website-development}}\">مواقع أودو</a> و<a href=\"{{service:odoo-integration}}\">ربط بوابات الدفع</a>."
+    }
+  ],
+  "client_sector": {
+    "en": "Non-profit and donations",
+    "ar": "العمل الخيري والتبرعات"
+  },
+  "odoo_version": "17"
+}

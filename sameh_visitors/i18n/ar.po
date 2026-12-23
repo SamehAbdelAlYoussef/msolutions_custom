@@ -1,0 +1,1768 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_visitors
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 23:18+0000\n"
+"PO-Revision-Date: 2026-12-22 23:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5;\n"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "%s is back"
+msgstr "عاد %s إلى الموقع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_sameh_visitor_template__next_days
+msgid "0 plans nothing."
+msgstr "الرقم 0 يعني عدم تخطيط أي خطوة."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_website_visitor__sv_score
+msgid "0 to 100, from the pages and actions of this visitor."
+msgstr "من 0 إلى 100، بحسب الصفحات والتصرفات التي قام بها هذا الزائر."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_kanban
+msgid "<i class=\"fa fa-clock-o\" title=\"Last Seen\"/>"
+msgstr "<i class=\"fa fa-clock-o\" title=\"آخر ظهور\"/>"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_kanban
+msgid "<i class=\"fa fa-whatsapp\"/> WhatsApp"
+msgstr "<i class=\"fa fa-whatsapp\"/> واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "<option value=\"\">Choose</option>"
+msgstr "<option value=\"\">اختر</option>"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid ""
+"A message in Odoo when a known person returns to a service or a visitor "
+"becomes hot. At most once in 12 hours for one visitor."
+msgstr ""
+"رسالة داخل أودو عندما يعود شخص معروف إلى صفحة خدمة أو يصبح الزائر شديد "
+"الاهتمام. مرة واحدة على الأكثر كل 12 ساعة للزائر الواحد."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__ai
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__ai
+msgid "AI assistant"
+msgstr "مساعد ذكاء اصطناعي"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "About"
+msgstr "نبذة عني"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_action
+msgid "Action"
+msgstr "التصرف"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid "After"
+msgstr "بعد"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid ""
+"After real interest in a service, a quiet block in the page offers an answer"
+" on WhatsApp. It is shown once."
+msgstr ""
+"بعد اهتمام حقيقي بخدمة ما، يعرض مربع هادئ داخل الصفحة الرد عبر واتساب. يظهر "
+"مرة واحدة."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_template__stage__quoted
+#: model:sameh.visitor.template,name:sameh_visitors.template_quoted
+msgid "After the offer"
+msgstr "بعد عرض السعر"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_wa_consent_text
+msgid "Agreed Text"
+msgstr "النص الذي وافق عليه"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_wa_consent_number
+msgid "Agreed for Number"
+msgstr "الرقم الذي وافق عليه"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_wa_consent_date
+msgid "Agreed on"
+msgstr "تاريخ الموافقة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_wa_consent_page
+msgid "Agreed on Page"
+msgstr "صفحة الموافقة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_wa_consent
+msgid "Agreed to WhatsApp"
+msgstr "وافق على واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+msgid "Agreement"
+msgstr "الموافقة"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "All countries"
+msgstr "كل الدول"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "All industries"
+msgstr "كل القطاعات"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "All projects"
+msgstr "كل المشاريع"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "All services"
+msgstr "كل الخدمات"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+msgid "Allow Contact Again"
+msgstr "السماح بالتواصل من جديد"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Anonymous"
+msgstr "مجهول"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__referral
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__referral
+msgid "Another website"
+msgstr "موقع آخر"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.message_template_form
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__article
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__article
+msgid "Article"
+msgstr "مقال"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,next_summary:sameh_visitors.template_quoted
+msgid "Ask for a decision on the offer"
+msgstr "اسأل عن القرار بشأن العرض"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,next_summary:sameh_visitors.template_upgrade
+msgid "Ask for the version and the custom modules"
+msgstr "اسأل عن الإصدار والموديولات المخصصة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_lead__sv_contact_state__stopped
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_contact_state__stopped
+msgid "Asked for no contact"
+msgstr "طلب عدم التواصل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__chat
+msgid "Asked the assistant"
+msgstr "سأل المساعد"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+msgid ""
+"Block the number and the email address of this person everywhere in Odoo?"
+msgstr "هل تريد حظر رقم هذا الشخص وبريده في أودو كله؟"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+msgid "Blog"
+msgstr "المدونة"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_crm_stage
+msgid "CRM Stages"
+msgstr "مراحل CRM"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Came back: %s visits"
+msgstr "عاد مرة أخرى: %s زيارات"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_campaign
+msgid "Campaign"
+msgstr "الحملة"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_message_form
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Chat"
+msgstr "المحادثة"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,next_summary:sameh_visitors.template_support
+msgid "Check if the problem was described"
+msgstr "تأكد من وصول وصف المشكلة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_city
+msgid "City"
+msgstr "المدينة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__whatsapp
+msgid "Clicked WhatsApp"
+msgstr "ضغط على واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__offer
+msgid "Clicked an offer"
+msgstr "ضغط على عرض"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__email
+msgid "Clicked the email address"
+msgstr "ضغط على البريد الإلكتروني"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__phone
+msgid "Clicked the phone number"
+msgstr "ضغط على رقم الهاتف"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_level__cold
+msgid "Cold"
+msgstr "اهتمام قليل"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Company website"
+msgstr "موقع الشركة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__device__computer
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_device__computer
+msgid "Computer"
+msgstr "كمبيوتر"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_res_config_settings
+msgid "Config Settings"
+msgstr "إعدادات التهيئة"
+
+#. module: sameh_visitors
+#: model:ir.ui.menu,name:sameh_visitors.menu_config
+msgid "Configuration"
+msgstr "الإعدادات"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "Contact allowed again at the wish of this person."
+msgstr "تم السماح بالتواصل من جديد بناءً على رغبة هذا الشخص."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__contact
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__contact
+msgid "Contact page"
+msgstr "صفحة التواصل"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "Contact stopped: this person does not want to be contacted."
+msgstr "تم إيقاف التواصل: هذا الشخص لا يريد أن نتواصل معه."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_stage__sv_stage__contacted
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__contacted
+msgid "Contacted"
+msgstr "تم التواصل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__content
+msgid "Content"
+msgstr "المحتوى"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_chat
+msgid "Conversation with the Assistant"
+msgstr "المحادثة مع المساعد"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.conversion_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_conversion
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_pivot
+msgid "Conversion"
+msgstr "التحويل إلى عملاء"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__sv_cookies_bar
+msgid "Cookies Bar is On"
+msgstr "شريط ملفات الارتباط مفعّل"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Countries"
+msgstr "الدول"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.day_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_countries
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_pivot
+msgid "Countries and Sources"
+msgstr "الدول والمصادر"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__country_id
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__country
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__country
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_kanban
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Country"
+msgstr "الدولة"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Country of the number"
+msgstr "دولة الرقم"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid ""
+"Counts visits and shows the last page and service of each visitor. Off means"
+" the standard behaviour of Odoo."
+msgstr ""
+"يعد الزيارات ويعرض آخر صفحة وآخر خدمة لكل زائر. عند الإيقاف يعمل أودو "
+"بطريقته المعتادة."
+
+#. module: sameh_visitors
+#: model:ir.model,website_form_label:sameh_visitors.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "إنشاء فرصة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__create_uid
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__create_uid
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__create_date
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__create_date
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+msgid "Day"
+msgstr "اليوم"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,next_summary:sameh_visitors.template_reminder
+msgid "Decide if the lead stays open"
+msgstr "قرر هل يبقى العميل المحتمل مفتوحًا"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid "Delete Anonymous Visitors"
+msgstr "حذف الزوار المجهولين"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__sv_live_days
+msgid "Delete Anonymous Visitors after"
+msgstr "حذف الزوار المجهولين بعد"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__device
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_device
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+msgid "Device"
+msgstr "الجهاز"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__direct
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__direct
+msgid "Direct or not shared"
+msgstr "مباشر أو غير معلن"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_stage__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_ir_http__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_partner__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_website__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__display_name
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_res_config_settings__sv_cookies_bar
+msgid "Display a customizable cookies bar on your website."
+msgstr "عرض شريط ملفات ارتباط قابل للتخصيص في موقعك."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__email
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__email
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_landing
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "First Page"
+msgstr "أول صفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_template__stage__interested
+#: model:sameh.visitor.template,name:sameh_visitors.template_first
+msgid "First message"
+msgstr "الرسالة الأولى"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,name:sameh_visitors.template_support
+msgid "First message: support"
+msgstr "الرسالة الأولى: الدعم الفني"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,name:sameh_visitors.template_upgrade
+msgid "First message: upgrade"
+msgstr "الرسالة الأولى: الترقية"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "First page"
+msgstr "أول صفحة"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "Follow up"
+msgstr "متابعة"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.follow_up_action
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_stage
+#: model:ir.ui.menu,name:sameh_visitors.menu_follow_up
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Follow-up"
+msgstr "المتابعة"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "From a Search Engine"
+msgstr "من محرك بحث"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "From an AI Assistant"
+msgstr "من مساعد ذكاء اصطناعي"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__has_ai
+msgid "Has Ai"
+msgstr "الذكاء الاصطناعي متاح"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,body:sameh_visitors.template_support
+msgid ""
+"Hello {name}, this is {sender}. Thank you for your interest in {service}. Is"
+" something not working in your Odoo now? Please send me the Odoo version and"
+" a picture of the error, without passwords."
+msgstr ""
+"مرحبًا {name}، معك {sender}. شكرًا لاهتمامك بخدمة {service}. هل هناك شيء لا "
+"يعمل الآن في أودو لديك؟ أرسل لي من فضلك إصدار أودو وصورة للخطأ، بدون كلمات "
+"مرور."
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,body:sameh_visitors.template_first
+msgid ""
+"Hello {name}, this is {sender}. Thank you for your interest in {service}. "
+"What would you like to improve first? A few words are enough, and we can "
+"plan a short call if you like."
+msgstr ""
+"مرحبًا {name}، معك {sender}. شكرًا لاهتمامك بخدمة {service}. ما أول شيء تريد"
+" تحسينه؟ تكفي كلمات قليلة، ويمكننا تحديد مكالمة قصيرة إذا أحببت."
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,body:sameh_visitors.template_upgrade
+msgid ""
+"Hello {name}, this is {sender}. Thank you for your interest in {service}. "
+"Which Odoo version do you use now, and do you have custom modules? With "
+"these two answers I can tell you what the first step is."
+msgstr ""
+"مرحبًا {name}، معك {sender}. شكرًا لاهتمامك بخدمة {service}. ما إصدار أودو "
+"الذي تستخدمه الآن، وهل لديك موديولات مخصصة؟ بهاتين الإجابتين أستطيع أن أخبرك"
+" بالخطوة الأولى."
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,body:sameh_visitors.template_quoted
+msgid ""
+"Hello {name}, {sender} here. Did you have time to read the plan for "
+"{service}? I can explain any part of it in a short call."
+msgstr ""
+"مرحبًا {name}، معك {sender}. هل وجدت وقتًا لقراءة الخطة الخاصة بخدمة "
+"{service}؟ يمكنني شرح أي جزء منها في مكالمة قصيرة."
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,body:sameh_visitors.template_reminder
+msgid ""
+"Hello {name}, {sender} here. I wrote to you about {service}. Is it still "
+"useful for you? If not, just tell me and I will not write again."
+msgstr ""
+"مرحبًا {name}، معك {sender}. كتبت لك بخصوص خدمة {service}. هل ما زال الأمر "
+"مفيدًا لك؟ إن لم يكن كذلك فأخبرني فقط ولن أكتب لك مرة أخرى."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__home
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__home
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_level__hot
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Hot"
+msgstr "شديد الاهتمام"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Hot Now"
+msgstr "مهتمون الآن"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Hot visitor: %s"
+msgstr "زائر شديد الاهتمام: %s"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "Hot visitors"
+msgstr "زوار شديدو الاهتمام"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_website_track__sv_depth
+msgid "How far down the page was scrolled."
+msgstr "المسافة التي وصل إليها القارئ داخل الصفحة."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid ""
+"I agree that %s contacts me on WhatsApp about this request. I can stop this "
+"at any time."
+msgstr ""
+"أوافق على أن يتواصل معي %s عبر واتساب بخصوص هذا الطلب، ويمكنني إيقاف ذلك في "
+"أي وقت."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_stage__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_ir_http__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_partner__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_website__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__id
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid "If you accept optional cookies, we"
+msgstr "إذا وافقت على ملفات الارتباط الاختيارية فإننا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__industry
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__industry
+msgid "Industry"
+msgstr "القطاع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_score
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Interest"
+msgstr "الاهتمام"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_level
+msgid "Interest Level"
+msgstr "مستوى الاهتمام"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_stage__sv_stage__interested
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__interested
+msgid "Interested"
+msgstr "مهتم"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Interested or Known"
+msgstr "مهتم أو معروف"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__sv_invite
+#: model:ir.model.fields,field_description:sameh_visitors.field_website__sv_invite
+msgid "Invitation on Service Pages"
+msgstr "الدعوة في صفحات الخدمات"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__kind
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_kind
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Kind of Page"
+msgstr "نوع الصفحة"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Known People"
+msgstr "أشخاص معروفون"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_known
+msgid "Known Person"
+msgstr "شخص معروف"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__lang_id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__lang
+msgid "Language"
+msgstr "اللغة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_dashboard__days__365
+msgid "Last 12 months"
+msgstr "آخر 12 شهرًا"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Last 30 Days"
+msgstr "آخر 30 يومًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_dashboard__days__30
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_dashboard__days__7
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Last 90 Days"
+msgstr "آخر 90 يومًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_dashboard__days__90
+msgid "Last 90 days"
+msgstr "آخر 90 يومًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_article
+msgid "Last Article"
+msgstr "آخر مقال"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_industry
+msgid "Last Industry"
+msgstr "آخر قطاع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_last_page
+msgid "Last Page"
+msgstr "آخر صفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_last_track_id
+msgid "Last Page Line"
+msgstr "سطر آخر صفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_is_last
+msgid "Last Page of the Visit"
+msgstr "آخر صفحة في الزيارة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_project
+msgid "Last Project"
+msgstr "آخر مشروع"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Last Seen"
+msgstr "آخر ظهور"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_service_id
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Last Service"
+msgstr "آخر خدمة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__write_uid
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__write_uid
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__write_uid
+msgid "Last Updated by"
+msgstr "آخر تعديل بواسطة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__write_date
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__write_date
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__write_date
+msgid "Last Updated on"
+msgstr "آخر تعديل في"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_contacted
+msgid "Last WhatsApp Message"
+msgstr "آخر رسالة واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_crm_lead
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__lead_id
+msgid "Lead"
+msgstr "عميل محتمل"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Leave your WhatsApp number and I will reply about"
+msgstr "اترك رقم واتساب وسأرد عليك بخصوص"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__number
+msgid "Left a WhatsApp number"
+msgstr "ترك رقم واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__chat_sent
+msgid "Left contact details in the chat"
+msgstr "ترك بياناته في المحادثة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_website_visitor__sv_own
+msgid "Left out of all numbers."
+msgstr "مستبعد من كل الأرقام."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+msgid "Level"
+msgstr "المستوى"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_dashboard__days
+msgid "Lists for"
+msgstr "القوائم عن"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__lost
+msgid "Lost"
+msgstr "لم يكتمل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_lead__sv_contact_state__ok
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_contact_state__ok
+msgid "May be contacted on WhatsApp"
+msgstr "يمكن التواصل معه عبر واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__body
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__body
+msgid "Message"
+msgstr "الرسالة"
+
+#. module: sameh_visitors
+#: model_terms:ir.actions.act_window,help:sameh_visitors.follow_up_action
+msgid ""
+"Moving a card moves the lead in CRM. New and Interested follow the interest "
+"score."
+msgstr ""
+"تحريك البطاقة يحرك العميل المحتمل في CRM. أما «جديد» و«مهتم» فيتبعان درجة "
+"الاهتمام."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_own
+msgid "My Own Visits"
+msgstr "زياراتي أنا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__new
+msgid "New"
+msgstr "جديد"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid ""
+"New and Interested follow the score of the visitor. Move the card further "
+"when you know the person."
+msgstr ""
+"«جديد» و«مهتم» يتبعان درجة اهتمام الزائر. حرّك البطاقة إلى ما بعدهما عندما "
+"تعرف الشخص."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__next_summary
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__next_summary
+msgid "Next Step"
+msgstr "الخطوة التالية"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__next_days
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__next_days
+msgid "Next Step after (days)"
+msgstr "الخطوة التالية بعد (أيام)"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid ""
+"No CRM stage is set for this column. Choose it on the stage, in the field "
+"Visitor Follow-up."
+msgstr ""
+"لا توجد مرحلة في CRM لهذا العمود. حددها داخل المرحلة في حقل «متابعة الزائر»."
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_lead__sv_contact_state__none
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_contact_state__none
+msgid "No usable number"
+msgstr "لا يوجد رقم صالح"
+
+#. module: sameh_visitors
+#: model_terms:ir.actions.act_window,help:sameh_visitors.visitor_action
+msgid "No visitors here yet"
+msgstr "لا يوجد زوار هنا بعد"
+
+#. module: sameh_visitors
+#: model_terms:ir.actions.act_window,help:sameh_visitors.day_action
+msgid "No visits counted yet"
+msgstr "لم تُحسب أي زيارات بعد"
+
+#. module: sameh_visitors
+#: model_terms:ir.actions.act_window,help:sameh_visitors.follow_up_action
+msgid "Nobody to follow up yet"
+msgstr "لا يوجد من يحتاج إلى متابعة بعد"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Not Me"
+msgstr "لست أنا"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "Not known"
+msgstr "غير معروف"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__unknown
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__unknown
+msgid "Not recorded"
+msgstr "غير مسجل"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_table
+msgid "Nothing recorded in this period."
+msgstr "لا توجد بيانات في هذه الفترة."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__sv_notify
+#: model:ir.model.fields,field_description:sameh_visitors.field_website__sv_notify
+msgid "Notify about Hot Visitors"
+msgstr "تنبيه عند وجود زائر شديد الاهتمام"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_lead__sv_contact_state__no_consent
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_contact_state__no_consent
+msgid "Number, WhatsApp not agreed"
+msgstr "يوجد رقم بدون موافقة على واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+msgid "Only do this when the person asked for it."
+msgstr "افعل ذلك فقط إذا طلبه الشخص نفسه."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__service_id
+msgid "Only for Service"
+msgstr "لهذه الخدمة فقط"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Only looked around"
+msgstr "تصفح سريع فقط"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_message_form
+msgid "Open WhatsApp"
+msgstr "فتح واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Open the Lead"
+msgstr "فتح العميل المحتمل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__ticket
+msgid "Opened a support ticket"
+msgstr "فتح تذكرة دعم"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Opened the contact or support page"
+msgstr "فتح صفحة التواصل أو الدعم"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__page
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__page
+msgid "Other page"
+msgstr "صفحة أخرى"
+
+#. module: sameh_visitors
+#: model:ir.ui.menu,name:sameh_visitors.menu_overview
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_notified
+msgid "Owner Told on"
+msgstr "تاريخ إبلاغ المالك"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_track.py:0
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__path
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+msgid "Page"
+msgstr "الصفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_path
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Page Address"
+msgstr "عنوان الصفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_title
+msgid "Page Name"
+msgstr "اسم الصفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__views
+msgid "Page Views"
+msgstr "مشاهدات الصفحات"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "Page views"
+msgstr "مشاهدات الصفحات"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Pages"
+msgstr "الصفحات"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_views
+msgid "Pages Read"
+msgstr "الصفحات المقروءة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__paid
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__paid
+msgid "Paid campaign"
+msgstr "حملة مدفوعة"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "People who left details"
+msgstr "أشخاص تركوا بياناتهم"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__person
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_person
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Person"
+msgstr "الشخص"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__phone
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__device__phone
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_device__phone
+msgid "Phone"
+msgstr "الهاتف"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "Please check the number."
+msgstr "راجع الرقم من فضلك."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "Please choose the country of your number."
+msgstr "اختر دولة رقمك من فضلك."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "Please tick the box first, so that I may write to you."
+msgstr "ضع علامة في المربع أولًا حتى أتمكن من مراسلتك."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_points
+msgid "Points"
+msgstr "النقاط"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Privacy"
+msgstr "الخصوصية"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__project
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__project
+msgid "Project"
+msgstr "مشروع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__crm_stage__sv_stage__quoted
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__quoted
+msgid "Quoted"
+msgstr "تم تقديم العرض"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Read \"%(page)s\" %(count)s times"
+msgstr "قرأ «%(page)s» %(count)s مرات"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Read \"%s\""
+msgstr "قرأ «%s»"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_depth
+msgid "Read (%)"
+msgstr "المقروء (%)"
+
+#. module: sameh_visitors
+#: model:sameh.visitor.template,next_summary:sameh_visitors.template_first
+msgid "Read the answer or send a reminder"
+msgstr "اقرأ الرد أو أرسل تذكيرًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_config_settings__sv_on
+#: model:ir.model.fields,field_description:sameh_visitors.field_website__sv_on
+msgid "Record Visits"
+msgstr "تسجيل الزيارات"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_source_host
+msgid "Referring Website"
+msgstr "الموقع المُحيل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_template__stage__contacted
+#: model:sameh.visitor.template,name:sameh_visitors.template_reminder
+msgid "Reminder"
+msgstr "تذكير"
+
+#. module: sameh_visitors
+#: model:ir.ui.menu,name:sameh_visitors.menu_reports
+msgid "Reports"
+msgstr "التقارير"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_message_form
+msgid "Reword with AI"
+msgstr "إعادة الصياغة بالذكاء الاصطناعي"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__organic
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__organic
+msgid "Search engine"
+msgstr "محرك بحث"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_seconds
+msgid "Seconds"
+msgstr "الثواني"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_seconds
+msgid "Seconds on the Website"
+msgstr "الثواني في الموقع"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Send my number"
+msgstr "إرسال رقمي"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__form_sent
+msgid "Sent a request"
+msgstr "أرسل طلبًا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__sequence
+msgid "Sequence"
+msgstr "التسلسل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__service_id
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__service_id
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_service_id
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__service
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__service
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_search
+msgid "Service"
+msgstr "الخدمة"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Service: %(service)s. %(reason)s"
+msgstr "الخدمة: %(service)s. %(reason)s"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.service_interest_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_services
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_pivot
+msgid "Services by Interest"
+msgstr "الخدمات حسب الاهتمام"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Services by interest"
+msgstr "الخدمات حسب الاهتمام"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__source_class__social
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_source_class__social
+msgid "Social network"
+msgstr "شبكة اجتماعية"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__source_class
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_source_class
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Source"
+msgstr "المصدر"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Sources"
+msgstr "المصادر"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Spent %s minutes on the website"
+msgstr "قضى %s دقائق في الموقع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_action__form_start
+msgid "Started a form"
+msgstr "بدأ تعبئة نموذج"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+msgid "Stop Contact"
+msgstr "إيقاف التواصل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__kind__help
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_track__sv_kind__help
+msgid "Support page"
+msgstr "صفحة الدعم"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_key
+msgid "Sv Key"
+msgstr "المفتاح"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_model
+msgid "Sv Model"
+msgstr "النموذج"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_res_id
+msgid "Sv Res"
+msgstr "السجل"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__sameh_visitor_day__device__tablet
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_device__tablet
+msgid "Tablet"
+msgstr "جهاز لوحي"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_message__template_id
+msgid "Template"
+msgstr "القالب"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "Thank you. I will reply to you on WhatsApp."
+msgstr "شكرًا لك. سأرد عليك عبر واتساب."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/wizard/message.py:0
+msgid "The AI service gave no usable text. Your message was not changed."
+msgstr "لم تعطِ خدمة الذكاء الاصطناعي نصًا صالحًا. لم تتغير رسالتك."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_crm_stage__sv_stage
+msgid ""
+"The column of the visitor follow-up that shows leads of this stage. Won "
+"stages are always in Won."
+msgstr ""
+"عمود متابعة الزوار الذي تظهر فيه هذه المرحلة. مراحل الفوز تظهر دائمًا في "
+"عمود «تم الاتفاق»."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid ""
+"The cookies bar is off, so visitors are remembered without being asked. Turn"
+" it on to record only visitors who agree; the others are only counted."
+msgstr ""
+"شريط ملفات الارتباط متوقف، لذلك يُسجل الزوار دون سؤالهم. فعّله ليُسجل من "
+"يوافق فقط، أما الباقون فيُعدّون فقط."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "The number was not sent. Please try again."
+msgstr "لم يُرسل الرقم. حاول مرة أخرى من فضلك."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "The server has no GeoIP database yet, so countries are not known."
+msgstr "لا توجد قاعدة بيانات GeoIP على الخادم بعد، لذلك الدول غير معروفة."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "There is no number or email address to block."
+msgstr "لا يوجد رقم أو بريد إلكتروني لحظره."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "There is no phone number with a country code on this lead."
+msgstr "لا يوجد رقم هاتف برمز الدولة لهذا العميل المحتمل."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "This Is Me"
+msgstr "هذا أنا"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "This Month"
+msgstr "هذا الشهر"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "This Week"
+msgstr "هذا الأسبوع"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "This form is closed now. Please use the contact page."
+msgstr "هذا النموذج مغلق الآن. استخدم صفحة التواصل من فضلك."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "This month"
+msgstr "هذا الشهر"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "This person asked not to be contacted."
+msgstr "طلب هذا الشخص عدم التواصل معه."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "This person did not agree to be contacted on WhatsApp for this number."
+msgstr "لم يوافق هذا الشخص على التواصل عبر واتساب بهذا الرقم."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "This visitor did not leave a number."
+msgstr "لم يترك هذا الزائر رقمًا."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid ""
+"This visitor is still anonymous. A follow-up starts when the person leaves a"
+" name, a number or an email address."
+msgstr ""
+"ما زال هذا الزائر مجهولًا. تبدأ المتابعة عندما يترك الشخص اسمًا أو رقمًا أو "
+"بريدًا إلكترونيًا."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "This week"
+msgstr "هذا الأسبوع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_time
+msgid "Time on Page"
+msgstr "الوقت في الصفحة"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_time
+msgid "Time on the Website"
+msgstr "الوقت في الموقع"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Timeline"
+msgstr "الخط الزمني"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_sameh_visitor_day__visits
+msgid "Times somebody came to the website and this was the first page."
+msgstr "عدد المرات التي دخل فيها شخص إلى الموقع وكانت هذه أول صفحة."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Today"
+msgstr "اليوم"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_template__stage
+msgid "Use as"
+msgstr "الاستخدام"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Views"
+msgstr "المشاهدات"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_visit
+msgid "Visit"
+msgstr "الزيارة"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_website_track
+msgid "Visited Pages"
+msgstr "الصفحات المزارة"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+msgid "Visitor"
+msgstr "الزائر"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/website_visitor.py:0
+msgid "Visitor %s"
+msgstr "زائر %s"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_stage__sv_stage
+msgid "Visitor Follow-up"
+msgstr "متابعة الزائر"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.visitor_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_root
+#: model:ir.ui.menu,name:sameh_visitors.menu_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_search
+msgid "Visitors"
+msgstr "الزوار"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+#: model:ir.actions.server,name:sameh_visitors.dashboard_action
+#: model:ir.model,name:sameh_visitors.model_sameh_visitor_dashboard
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_form
+msgid "Visitors Overview"
+msgstr "نظرة عامة على الزوار"
+
+#. module: sameh_visitors
+#: model_terms:ir.actions.act_window,help:sameh_visitors.visitor_action
+msgid ""
+"Visitors appear a moment after they open a page. Robots and your own visits "
+"are left out."
+msgstr ""
+"يظهر الزائر بعد لحظات من فتح الصفحة. لا تُحسب الروبوتات ولا زياراتك أنت."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "Visitors we may remember"
+msgstr "زوار يمكن تذكرهم"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid ""
+"Visitors without a contact or a lead are deleted after this time without a "
+"visit. Daily totals stay."
+msgstr ""
+"يُحذف الزوار الذين ليس لهم جهة اتصال أو عميل محتمل بعد هذه المدة بدون زيارة."
+" تبقى المجاميع اليومية."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__visits
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_graph
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.day_search
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+msgid "Visits"
+msgstr "الزيارات"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid ""
+"Visits and page views count everybody except robots and you. The other "
+"numbers know only visitors who may be remembered."
+msgstr ""
+"الزيارات والمشاهدات تشمل الجميع ما عدا الروبوتات وأنت. أما الأرقام الأخرى "
+"فتخص الزوار الذين يمكن تذكرهم فقط."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Visits ended"
+msgstr "زيارات انتهت هنا"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_sameh_visitor_day
+msgid "Visits of a Day"
+msgstr "زيارات اليوم"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid "Visits to this website"
+msgstr "زيارات هذا الموقع"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid "Visits without a name are deleted"
+msgstr "تُحذف الزيارات التي بلا اسم بعد"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_level__warm
+msgid "Warm"
+msgstr "مهتم"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid "We"
+msgstr "نحن"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid ""
+"We count which pages are opened, from which kind of website people come, "
+"their country and the kind of device. These totals contain nothing about a "
+"person."
+msgstr ""
+"نعدّ الصفحات التي تُفتح، ونوع الموقع الذي جاء منه الزائر، ودولته ونوع جهازه."
+" لا تحتوي هذه المجاميع على أي شيء عن شخص بعينه."
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_website
+#: model:ir.model.fields,field_description:sameh_visitors.field_sameh_visitor_day__website_id
+msgid "Website"
+msgstr "الموقع"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_website_visitor
+msgid "Website Visitor"
+msgstr "زائر الموقع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_track_ids
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_partner__sv_track_ids
+#: model:ir.model.fields,field_description:sameh_visitors.field_res_users__sv_track_ids
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.partner_form
+msgid "Website Visits"
+msgstr "زيارات الموقع"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_track__sv_what
+msgid "What"
+msgstr "ماذا"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_contact_state
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_list
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_crm_lead__sv_contact_state
+msgid "WhatsApp Contact"
+msgstr "التواصل عبر واتساب"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+#: code:addons/sameh_visitors/wizard/message.py:0
+#: model:ir.model,name:sameh_visitors.model_sameh_visitor_message
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.message_template_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_message_form
+msgid "WhatsApp Message"
+msgstr "رسالة واتساب"
+
+#. module: sameh_visitors
+#: model:ir.model,name:sameh_visitors.model_sameh_visitor_template
+msgid "WhatsApp Message Template"
+msgstr "قالب رسالة واتساب"
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.message_template_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_templates
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.message_template_list
+msgid "WhatsApp Messages"
+msgstr "رسائل واتساب"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/dashboard.py:0
+msgid "WhatsApp clicks"
+msgstr "ضغطات واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "WhatsApp number"
+msgstr "رقم واتساب"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_message_form
+msgid ""
+"WhatsApp opens with this text. You press Send there. The text is noted on "
+"the lead."
+msgstr ""
+"سيُفتح واتساب بهذا النص، وأنت من يضغط إرسال هناك. يُحفظ النص في سجل العميل "
+"المحتمل."
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/models/crm_lead.py:0
+msgid "WhatsApp was opened with this message:"
+msgstr "تم فتح واتساب بهذه الرسالة:"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.crm_lead_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.partner_form
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "When"
+msgstr "متى"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid ""
+"When you send a form, open a ticket or leave your number, we connect these visits with your request, so that our answer fits.\n"
+"                We write to you on WhatsApp only if you ticked the box for it. Tell us at any time to stop, and we block your number."
+msgstr ""
+"عندما ترسل نموذجًا أو تفتح تذكرة أو تترك رقمك، نربط هذه الزيارات بطلبك حتى "
+"يكون ردنا مناسبًا. لا نكتب لك على واتساب إلا إذا وضعت علامة في المربع الخاص "
+"به. أخبرنا في أي وقت لنتوقف، وسنحظر رقمك."
+
+#. module: sameh_visitors
+#: model:ir.actions.act_window,name:sameh_visitors.exit_action
+#: model:ir.ui.menu,name:sameh_visitors.menu_exits
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.page_view_graph
+msgid "Where Visitors Leave"
+msgstr "أين يغادر الزوار"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Where the Person Stopped"
+msgstr "أين توقف الشخص"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_website_visitor__sv_source_class
+msgid "Where the first visit came from."
+msgstr "مصدر الزيارة الأولى."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.dashboard_content
+msgid "Where visitors leave"
+msgstr "أين يغادر الزوار"
+
+#. module: sameh_visitors
+#: model:ir.model.fields,field_description:sameh_visitors.field_website_visitor__sv_reason
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.visitor_form
+msgid "Why"
+msgstr "السبب"
+
+#. module: sameh_visitors
+#: model:ir.model.fields.selection,name:sameh_visitors.selection__website_visitor__sv_stage__won
+msgid "Won"
+msgstr "تم الاتفاق"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/wizard/message.py:0
+msgid "Write a message first."
+msgstr "اكتب رسالة أولًا."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.invitation
+msgid "Your name"
+msgstr "اسمك"
+
+#. module: sameh_visitors
+#. odoo-python
+#: code:addons/sameh_visitors/controllers/main.py:0
+msgid "Your number was already sent. You can also use the WhatsApp button."
+msgstr "أُرسل رقمك من قبل. يمكنك أيضًا استخدام زر واتساب."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid ""
+"also remember the pages of your visits in this browser with a cookie of our own, so that we know which service\n"
+"                interested you. While you have not told us who you are, we do not know it and do not try to find out. We do not pass this on and do not store your IP address with it."
+msgstr ""
+"نتذكر أيضًا صفحات زياراتك في هذا المتصفح بواسطة ملف ارتباط خاص بنا، لنعرف أي"
+" خدمة تهمك. وما دمت لم تخبرنا من أنت، فنحن لا نعرف ذلك ولا نحاول معرفته. لا "
+"نشارك هذه البيانات مع أحد ولا نحفظ عنوان IP معها."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.res_config_settings_view_form
+msgid "days"
+msgstr "يومًا"
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.privacy_visits
+msgid "days after the last visit."
+msgstr "يومًا من آخر زيارة."
+
+#. module: sameh_visitors
+#: model_terms:ir.ui.view,arch_db:sameh_visitors.message_template_form
+msgid ""
+"{name}, {service} and {sender} are filled in for each person. Use the "
+"language button in the text to write the message in Arabic."
+msgstr ""
+"تُملأ {name} و{service} و{sender} لكل شخص. استخدم زر اللغة داخل النص لكتابة "
+"الرسالة بلغة أخرى."
+
+#. module: sameh_visitors
+#: model:ir.model.fields,help:sameh_visitors.field_sameh_visitor_template__body
+msgid ""
+"{name}, {service} and {sender} are filled in. Translate the text: it is used"
+" in the language of the person."
+msgstr ""
+"تُملأ {name} و{service} و{sender} تلقائيًا. ترجم النص: يُستخدم بلغة الشخص."

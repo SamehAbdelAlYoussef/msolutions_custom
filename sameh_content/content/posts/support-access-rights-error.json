@@ -1,0 +1,213 @@
+{
+ "key": "support-access-rights-error",
+ "pillar": "support-guide",
+ "name": {
+  "en": "Odoo access rights error: which permission is missing and how to grant it",
+  "ar": "خطأ صلاحيات الوصول في أودو: أي صلاحية ناقصة وكيف تمنحها"
+ },
+ "subtitle": {
+  "en": "Two different messages, two different causes, and why making everyone an administrator is the wrong fix",
+  "ar": "رسالتان مختلفتان وسببان مختلفان، ولماذا جعل الجميع مديرين للنظام حل خاطئ"
+ },
+ "teaser": {
+  "en": "\"You are not allowed to access\" and \"top-secret records\" are two different problems in Odoo. Learn to tell them apart and grant exactly what is needed.",
+  "ar": "رسالة \"غير مسموح لك بالوصول\" ورسالة \"السجلات السرية\" مشكلتان مختلفتان في أودو. تعلم التمييز بينهما ومنح الصلاحية المطلوبة فقط."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Access rights",
+   "ar": "الصلاحيات"
+  },
+  {
+   "en": "Errors",
+   "ar": "الأخطاء"
+  }
+ ],
+ "meta_title": {
+  "en": "Odoo access rights error: causes and safe fixes",
+  "ar": "خطأ صلاحيات الوصول في أودو: الأسباب والحل"
+ },
+ "meta_description": {
+  "en": "Odoo access error? Tell a missing access right from a record rule, check the user's groups and companies in Odoo 19, and grant only what is needed.",
+  "ar": "ظهر خطأ وصول في أودو؟ ميز بين نقص الصلاحية وقاعدة السجلات، وراجع مجموعات المستخدم وشركاته في أودو 19، وامنح الصلاحية المطلوبة فقط."
+ },
+ "primary_keyword": {
+  "en": "Odoo access rights error",
+  "ar": "خطأ صلاحيات الوصول في أودو"
+ },
+ "secondary_keywords": {
+  "en": [
+   "Odoo record rules",
+   "you are not allowed to access Odoo"
+  ],
+  "ar": [
+   "قواعد السجلات في أودو",
+   "غير مسموح لك بالوصول أودو"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> the first line of the message shows the cause. \"You are not allowed to access\" means the user's groups give no permission on this type of document, and the message lists the groups that do. \"Top-secret records\" means the type is allowed, but a record rule hides this particular record, often because of its salesperson or company.",
+   "ar": "<strong>الإجابة المختصرة:</strong> السطر الأول من الرسالة يوضح السبب. عبارة \"You are not allowed to access\" تعني أن مجموعات المستخدم لا تمنحه صلاحية على هذا النوع من المستندات، وتذكر الرسالة المجموعات التي تمنحها. وعبارة \"top-secret records\" تعني أن النوع مسموح لكن قاعدة سجلات تخفي هذا السجل تحديدًا، غالبًا بسبب مندوب المبيعات أو الشركة."
+  },
+  {
+   "tag": "h2",
+   "en": "How Odoo decides",
+   "ar": "كيف يقرر أودو"
+  },
+  {
+   "tag": "p",
+   "en": "Odoo checks permission in two steps, and both must pass:",
+   "ar": "يتحقق أودو من الصلاحية على خطوتين ويجب أن تنجح كلتاهما:"
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Access rights:</strong> may this group read, write, create or delete this type of document at all?",
+   "ar": "<strong>صلاحيات الوصول (Access Rights):</strong> هل يحق لهذه المجموعة قراءة هذا النوع من المستندات أو تعديله أو إنشاؤه أو حذفه أصلا؟"
+  },
+  {
+   "tag": "oli",
+   "en": "<strong>Record rules:</strong> among those documents, which ones? For example \"only my own orders\" or \"only my company\".",
+   "ar": "<strong>قواعد السجلات (Record Rules):</strong> أي مستندات منها بالتحديد؟ مثل \"طلباتي فقط\" أو \"شركتي فقط\"."
+  },
+  {
+   "tag": "p",
+   "en": "Access rights from several groups add up. Rules attached to groups also add up, so more groups means more access. A global rule, one with no group, applies to everyone and cannot be bypassed by adding a group. That is why adding groups does not solve a multi-company error.",
+   "ar": "تتجمع صلاحيات الوصول من عدة مجموعات، وكذلك القواعد المرتبطة بالمجموعات، فزيادة المجموعات تعني وصولا أوسع. أما القاعدة العامة التي لا ترتبط بأي مجموعة فتسري على الجميع ولا يمكن تجاوزها بإضافة مجموعة. لهذا لا تحل إضافة المجموعات خطأ تعدد الشركات."
+  },
+  {
+   "tag": "h2",
+   "en": "Case 1: \"You are not allowed to...\"",
+   "ar": "الحالة الأولى: \"You are not allowed to...\""
+  },
+  {
+   "tag": "p",
+   "en": "The message names the operation (access, modify, create or delete), the document type with its technical name, such as <code>account.move</code>, and then \"This operation is allowed for the following groups\". Decide with the manager whether this person should do this work. If yes:",
+   "ar": "تذكر الرسالة العملية (الوصول أو التعديل أو الإنشاء أو الحذف)، ونوع المستند باسمه التقني مثل <code>account.move</code>، ثم عبارة \"This operation is allowed for the following groups\". قرر مع المدير هل يجب أن يقوم هذا الشخص بهذا العمل. إذا كان الجواب نعم:"
+  },
+  {
+   "tag": "oli",
+   "en": "Open <strong>Settings › Users &amp; Companies › Users</strong> and choose the user.",
+   "ar": "افتح <strong>Settings › Users &amp; Companies › Users</strong> واختر المستخدم."
+  },
+  {
+   "tag": "oli",
+   "en": "On the <strong>Access Rights</strong> tab, find the application and raise it by one level only, for example from no access to \"User\".",
+   "ar": "في تبويب <strong>Access Rights</strong> ابحث عن التطبيق وارفع المستوى درجة واحدة فقط، مثلا من دون صلاحية إلى \"User\"."
+  },
+  {
+   "tag": "oli",
+   "en": "Ask the user to reload the page and repeat the exact action.",
+   "ar": "اطلب من المستخدم إعادة تحميل الصفحة وتكرار العملية نفسها."
+  },
+  {
+   "tag": "p",
+   "en": "If the message says <strong>\"No group currently allows this operation\"</strong>, no setting on the user will help. The document type comes from a custom module that was delivered without access rights, normally the file <code>security/ir.model.access.csv</code>. The fix belongs in the module.",
+   "ar": "إذا قالت الرسالة <strong>\"No group currently allows this operation\"</strong> فلن يفيد أي إعداد في المستخدم. نوع المستند هنا من موديول مخصص تم تسليمه دون صلاحيات، ومكانها المعتاد ملف <code>security/ir.model.access.csv</code>. والإصلاح يكون في الموديول نفسه."
+  },
+  {
+   "tag": "h2",
+   "en": "Case 2: \"top-secret records\"",
+   "ar": "الحالة الثانية: \"top-secret records\""
+  },
+  {
+   "tag": "p",
+   "en": "A normal user sees only the document type, but you can learn more: when an internal user repeats the action with developer mode on, the message adds \"Blame the following rules\" with the names of the rules, and the affected records. The usual reasons are:",
+   "ar": "يرى المستخدم العادي نوع المستند فقط، لكن يمكن معرفة المزيد: إذا كرر مستخدم داخلي العملية مع تفعيل وضع المطور فستضيف الرسالة \"Blame the following rules\" مع أسماء القواعد والسجلات المتأثرة. والأسباب المعتادة:"
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Own documents only.</strong> In Sales, the level \"User: Own Documents Only\" shows orders assigned to the user and orders with no salesperson. To open a colleague's order the user needs \"User: All Documents\", or the order must be reassigned.",
+   "ar": "<strong>المستندات الخاصة فقط.</strong> في المبيعات يعرض المستوى \"User: Own Documents Only\" الطلبات المسندة إلى المستخدم والطلبات التي ليس لها مندوب. لفتح طلب زميل يحتاج المستخدم إلى \"User: All Documents\"، أو يعاد إسناد الطلب إليه."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Another company.</strong> The message says \"This seems to be a multi-company issue\". If the user is allowed in that company, select it in the company menu at the top. If not, add it to the Companies field on the user form, provided the user should see its data.",
+   "ar": "<strong>شركة أخرى.</strong> تقول الرسالة \"This seems to be a multi-company issue\". إذا كان المستخدم مسموحا له بهذه الشركة فليخترها من قائمة الشركات في الأعلى. وإلا فأضفها إلى حقل Companies في نموذج المستخدم، بشرط أن يكون من حقه رؤية بياناتها."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>A linked record.</strong> The user opens an order they own, but the order points to a product or contact that belongs to a company they cannot see. Correct the company on the linked record.",
+   "ar": "<strong>سجل مرتبط.</strong> يفتح المستخدم طلبا يخصه، لكن الطلب يشير إلى منتج أو جهة اتصال تتبع شركة لا يراها. صحح الشركة في السجل المرتبط."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>A custom rule.</strong> Someone added a rule with a condition that is too narrow. It appears by name in the message.",
+   "ar": "<strong>قاعدة مخصصة.</strong> أضاف شخص قاعدة بشرط أضيق من اللازم، ويظهر اسمها في الرسالة."
+  },
+  {
+   "tag": "h2",
+   "en": "See everything a user has",
+   "ar": "اعرض كل صلاحيات المستخدم"
+  },
+  {
+   "tag": "p",
+   "en": "In developer mode, the user form in Odoo 19 has three buttons at the top: <strong>Groups</strong>, <strong>Access Rights</strong> and <strong>Record Rules</strong>. They show what applies to this user, including groups inherited from other groups. The full lists are under <strong>Settings › Technical › Security</strong>. The server log also records each refusal, with the user number, the operation and the model:",
+   "ar": "في وضع المطور يحتوي نموذج المستخدم في أودو 19 على ثلاثة أزرار في الأعلى: <strong>Groups</strong> و<strong>Access Rights</strong> و<strong>Record Rules</strong>. تعرض ما يسري على هذا المستخدم بما في ذلك المجموعات الموروثة من مجموعات أخرى. والقوائم الكاملة في <strong>Settings › Technical › Security</strong>. ويسجل سجل السيرفر كل رفض برقم المستخدم والعملية والموديل:"
+  },
+  {
+   "tag": "code",
+   "en": "Access Denied by ACLs for operation: write, uid: 12, model: account.move\nAccess Denied by record rules for operation: read on record ids: [845], uid: 12, model: sale.order"
+  },
+  {
+   "tag": "h2",
+   "en": "Fixes that create a bigger problem",
+   "ar": "حلول تصنع مشكلة أكبر"
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Making the user an Administrator.</strong> The error disappears, and the user can now change settings, users and applications.",
+   "ar": "<strong>جعل المستخدم مديرا للنظام (Administrator).</strong> يختفي الخطأ، ويصبح المستخدم قادرا على تغيير الإعدادات والمستخدمين والتطبيقات."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Deleting or archiving a standard rule.</strong> Archiving a multi-company rule can show the documents of one company to the staff of another.",
+   "ar": "<strong>حذف قاعدة أساسية أو أرشفتها.</strong> أرشفة قاعدة تعدد الشركات قد تعرض مستندات شركة على موظفي شركة أخرى."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Testing as administrator.</strong> Administrators usually have broad access and will not see the error. Test with a user that has the same groups as the person who complained.",
+   "ar": "<strong>الاختبار بحساب المدير.</strong> يملك المدير عادة صلاحيات واسعة فلن يرى الخطأ. اختبر بمستخدم له مجموعات الشخص الذي اشتكى نفسها."
+  },
+  {
+   "tag": "note",
+   "en": "Try changes to groups and rules on a test copy first, and write down the previous value. A wrong rule can lock out a whole department at once.",
+   "ar": "جرب تغييرات المجموعات والقواعد على نسخة اختبار أولا، ودوّن القيمة السابقة. قاعدة خاطئة واحدة قد تمنع قسما كاملا من العمل."
+  },
+  {
+   "tag": "h2",
+   "en": "How to prevent it",
+   "ar": "كيف تمنع تكراره"
+  },
+  {
+   "tag": "p",
+   "en": "Write one short table: job title, applications, level in each. Create new users from this table instead of copying the permissions of whoever is closest. When you need something between two standard levels, have a separate group made for it in a small module, so that an upgrade does not overwrite it. And ask for access rights to be part of the delivery of every custom module.",
+   "ar": "اكتب جدولا قصيرا: المسمى الوظيفي، والتطبيقات، والمستوى في كل منها. وأنشئ المستخدمين الجدد من هذا الجدول بدل نسخ صلاحيات أقرب زميل. وعندما تحتاج مستوى بين مستويين أساسيين فاطلب مجموعة مستقلة له في موديول صغير حتى لا تلغيه الترقية. واشترط أن تكون الصلاحيات جزءا من تسليم كل موديول مخصص."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "Ask when the rule named in the message comes from a custom module, when you have several companies and users see too much or too little, or when nobody knows who has access to what. A permissions review is part of <a href=\"{{service:odoo-support}}\">Odoo technical support</a>, and missing rights in a custom module are fixed through <a href=\"{{service:odoo-development}}\">Odoo development</a>. If the screen shows a 500 error instead of a permission message, go to <a href=\"{{post:support-internal-server-error}}\">Odoo internal server error</a>. Everything else is in the <a href=\"{{post:support-guide}}\">guide to common Odoo problems</a>.",
+   "ar": "اطلب المساعدة إذا كانت القاعدة المذكورة في الرسالة من موديول مخصص، أو كان لديك عدة شركات ويرى المستخدمون أكثر أو أقل مما يجب، أو لم يعد أحد يعرف من يملك أي صلاحية. مراجعة الصلاحيات جزء من <a href=\"{{service:odoo-support}}\">الدعم الفني لأودو</a>، والصلاحيات الناقصة في موديول مخصص تعالج ضمن <a href=\"{{service:odoo-development}}\">تطوير أودو</a>. وإذا ظهر خطأ 500 بدل رسالة الصلاحيات فانتقل إلى <a href=\"{{post:support-internal-server-error}}\">خطأ internal server error في أودو</a>. والبقية في <a href=\"{{post:support-guide}}\">دليل مشاكل أودو الشائعة</a>."
+  }
+ ],
+ "related_services": [
+  "odoo-support",
+  "odoo-development"
+ ],
+ "related_posts": [
+  "support-guide",
+  "support-internal-server-error",
+  "support-stock-valuation-mismatch"
+ ]
+}

@@ -1,0 +1,211 @@
+{
+  "key": "odoo-e-invoicing",
+  "name": {
+    "en": "Odoo E-Invoicing: ZATCA and ETA",
+    "ar": "الفوترة الإلكترونية في أودو: زاتكا ومصلحة الضرائب"
+  },
+  "h1": {
+    "en": "E-invoicing from Odoo for Saudi Arabia and Egypt",
+    "ar": "الفاتورة الإلكترونية من أودو للسعودية ومصر"
+  },
+  "summary": {
+    "en": "I connect Odoo to ZATCA in Saudi Arabia and to the Egyptian Tax Authority, fix the data behind rejected invoices, and test before a real invoice is sent.",
+    "ar": "أربط أودو بهيئة الزكاة والضريبة والجمارك في السعودية وبمصلحة الضرائب المصرية، وأصحح البيانات التي تسبب رفض الفواتير، وأختبر قبل إرسال أي فاتورة فعلية."
+  },
+  "icon": "receipt",
+  "sequence": 50,
+  "meta_title": {
+    "en": "Odoo E-Invoicing Setup: ZATCA and Egyptian ETA",
+    "ar": "ربط الفاتورة الإلكترونية مع أودو: زاتكا ومصر"
+  },
+  "meta_description": {
+    "en": "Connect Odoo to ZATCA Phase 2 or the Egyptian ETA: journals, tax data, item codes, signing, testing and rejected invoices. What each country needs.",
+    "ar": "ربط أودو مع زاتكا المرحلة الثانية أو مصلحة الضرائب المصرية: اليوميات والضرائب وأكواد الأصناف والتوقيع والاختبار والفواتير المرفوضة."
+  },
+  "primary_keyword": {
+    "en": "Odoo e-invoicing integration service",
+    "ar": "خدمة ربط الفاتورة الإلكترونية مع أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "ZATCA and ETA integration for Odoo",
+      "ZATCA setup service",
+      "ETA e-receipt for Odoo POS"
+    ],
+    "ar": [
+      "إعداد زاتكا في أودو",
+      "ربط أودو بمصلحة الضرائب المصرية",
+      "الإيصال الإلكتروني أودو"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 includes connections to ZATCA in Saudi Arabia and to the Egyptian e-invoice. The Egyptian e-receipt for points of sale needs an additional module. <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">ZATCA's Wave 25</a>, announced on 24 July 2026, sets 1 February 2027 for companies with VAT-taxable revenue above SAR 187,500 in any year from 2022 to 2025. I have worked on both countries' connections.",
+      "ar": "يتضمن أودو 19 الربط مع هيئة الزكاة والضريبة والجمارك في السعودية ومع الفاتورة الإلكترونية المصرية، أما الإيصال الإلكتروني المصري لنقاط البيع فيحتاج إلى موديول إضافي. وأعلنت الهيئة في 24 يوليو 2026 <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">المجموعة 25</a>، وموعدها 1 فبراير 2027 لمن تجاوزت إيراداته الخاضعة للضريبة 187,500 ريال في أي سنة من 2022 إلى 2025. وقد عملت على الربط في البلدين."
+    },
+    {
+      "tag": "h2",
+      "en": "Saudi Arabia: ZATCA Phase 2",
+      "ar": "السعودية: المرحلة الثانية من زاتكا"
+    },
+    {
+      "tag": "li",
+      "en": "Each sales journal is onboarded separately with a one-time password from the Fatoora portal. You generate that password, because the portal account is yours.",
+      "ar": "تُسجَّل كل يومية مبيعات على حدة برمز مؤقت من منصة فاتورة. أنت من يولّد هذا الرمز، لأن حساب المنصة ملكك."
+    },
+    {
+      "tag": "li",
+      "en": "Invoices to companies are cleared by ZATCA before the buyer receives them. Invoices to consumers carry a QR code and are reported.",
+      "ar": "تعتمد الهيئة فواتير الشركات قبل وصولها إلى المشتري، أما فواتير الأفراد فتحمل رمز QR ويُبلَّغ عنها."
+    },
+    {
+      "tag": "li",
+      "en": "We go through the sandbox and simulation first. After a real invoice is sent in production mode, Odoo does not allow a return to test mode on that database.",
+      "ar": "نمر أولًا ببيئة الاختبار ثم المحاكاة. فبعد إرسال فاتورة حقيقية في وضع الإنتاج لا يسمح أودو بالعودة إلى وضع الاختبار على قاعدة البيانات نفسها."
+    },
+    {
+      "tag": "li",
+      "en": "Point of sale receipts, credit notes and down payments are tested as separate cases.",
+      "ar": "تُختبر إيصالات نقاط البيع والإشعارات الدائنة والدفعات المقدمة كحالات مستقلة."
+    },
+    {
+      "tag": "p",
+      "en": "For the steps in detail, read <a href=\"{{post:erp-zatca-odoo}}\">ZATCA Phase 2 in Odoo</a>.",
+      "ar": "للخطوات بالتفصيل اقرأ <a href=\"{{post:erp-zatca-odoo}}\">زاتكا المرحلة الثانية في أودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Egypt: e-invoice and e-receipt",
+      "ar": "مصر: الفاتورة والإيصال الإلكتروني"
+    },
+    {
+      "tag": "li",
+      "en": "Odoo is registered as an ERP on the Tax Authority portal, which gives you the client ID and secret.",
+      "ar": "يُسجَّل أودو كنظام ERP على بوابة مصلحة الضرائب، فتحصل على معرّف العميل والمفتاح السري."
+    },
+    {
+      "tag": "li",
+      "en": "Every product needs a GS1 or EGS code, and every branch needs its own journal, activity code and branch number.",
+      "ar": "يحتاج كل منتج إلى كود GS1 أو EGS، ويحتاج كل فرع إلى يومية مستقلة وكود نشاط ورقم فرع."
+    },
+    {
+      "tag": "li",
+      "en": "Invoices are signed with a USB token, so one Windows computer at your office must act as the bridge to Odoo.",
+      "ar": "تُوقَّع الفواتير بتوكن USB، لذلك يلزم جهاز Windows في مكتبك يعمل وسيطًا مع أودو."
+    },
+    {
+      "tag": "li",
+      "en": "The e-receipt for point of sale is a different flow from the e-invoice. I have worked on both and scope them separately.",
+      "ar": "الإيصال الإلكتروني لنقاط البيع مسار مختلف عن الفاتورة الإلكترونية. عملت على الاثنين، وأحدد نطاق كل منهما على حدة."
+    },
+    {
+      "tag": "p",
+      "en": "The full path is in <a href=\"{{post:erp-eta-odoo}}\">the Egyptian e-invoice in Odoo</a>.",
+      "ar": "المسار الكامل في مقال <a href=\"{{post:erp-eta-odoo}}\">الفاتورة الإلكترونية المصرية في أودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Already connected, but invoices are rejected?",
+      "ar": "الربط موجود لكن الفواتير تُرفض؟"
+    },
+    {
+      "tag": "p",
+      "en": "Open the invoice and read the reply in its message history. Send me that text with the customer hidden. Common causes are an incomplete buyer address, a wrong tax number, a tax without the right exemption reason, or an item code that the authority does not recognise. Do not cancel and recreate invoices in bulk before the cause is known: that produces gaps your accountant must explain.",
+      "ar": "افتح الفاتورة واقرأ الرد في سجل الرسائل، ثم أرسل لي النص مع إخفاء بيانات العميل. من الأسباب الشائعة: عنوان مشترٍ غير مكتمل، أو رقم ضريبي خاطئ، أو ضريبة بلا سبب إعفاء صحيح، أو كود صنف لا تعرفه الجهة. لا تلغِ الفواتير وتعيد إنشاءها دفعة واحدة قبل معرفة السبب، فهذا يترك فجوات على محاسبك تفسيرها."
+    },
+    {
+      "tag": "h2",
+      "en": "How I run the work",
+      "ar": "كيف أنفذ العمل؟"
+    },
+    {
+      "tag": "oli",
+      "en": "Check the Odoo version, the edition and which e-invoicing modules are already installed.",
+      "ar": "فحص إصدار أودو ونسخته وموديولات الفوترة الإلكترونية المثبتة بالفعل."
+    },
+    {
+      "tag": "oli",
+      "en": "Review company, tax and customer data, and give you a list of what to correct.",
+      "ar": "مراجعة بيانات الشركة والضرائب والعملاء، وتسليمك قائمة بما يجب تصحيحه."
+    },
+    {
+      "tag": "oli",
+      "en": "Connect the authority's test environment and send one example of each invoice type.",
+      "ar": "الربط ببيئة الاختبار لدى الجهة وإرسال مثال من كل نوع فاتورة."
+    },
+    {
+      "tag": "oli",
+      "en": "Move to production together, on a day your accountant is available.",
+      "ar": "الانتقال إلى الإنتاج معًا في يوم يكون فيه محاسبك متاحًا."
+    },
+    {
+      "tag": "oli",
+      "en": "Show the team how to read a rejection and what to do next.",
+      "ar": "تعريف الفريق بكيفية قراءة سبب الرفض وما يفعله بعده."
+    },
+    {
+      "tag": "h2",
+      "en": "Where my responsibility ends",
+      "ar": "أين تنتهي مسؤوليتي؟"
+    },
+    {
+      "tag": "p",
+      "en": "I handle the system. Whether your company is obliged, from which date, and how a sale should be taxed are questions for your tax adviser and the authority. Portal accounts, signing certificates and USB tokens are issued in your company's name, by you.",
+      "ar": "مسؤوليتي هي النظام. أما إلزام شركتك وتاريخه، وكيفية إخضاع عملية البيع للضريبة، فهي أسئلة لمستشارك الضريبي وللجهة نفسها. وحسابات المنصات وشهادات التوقيع وتوكن USB تصدر باسم شركتك وبواسطتك."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do we need Odoo Enterprise for ZATCA or ETA?",
+        "ar": "هل نحتاج إلى Odoo Enterprise للربط مع زاتكا أو مصلحة الضرائب؟"
+      },
+      "a": {
+        "en": "In Odoo 19 the ZATCA and the Egyptian e-invoice modules are part of Community. Other versions and the e-receipt need checking for your case.",
+        "ar": "في أودو 19 موديولات زاتكا والفاتورة الإلكترونية المصرية جزء من نسخة Community. أما الإصدارات الأخرى والإيصال الإلكتروني فتحتاج إلى فحص بحسب حالتك."
+      }
+    },
+    {
+      "q": {
+        "en": "We use an old Odoo version. Must we upgrade?",
+        "ar": "نستخدم إصدارًا قديمًا من أودو، هل يجب أن نرقّي؟"
+      },
+      "a": {
+        "en": "Not always. It depends on whether a maintained module exists for your version. If not, compare the cost with a <a href=\"{{service:odoo-migration}}\">migration</a>.",
+        "ar": "ليس دائمًا. يعتمد ذلك على وجود موديول مُصان لإصدارك. وإن لم يوجد فقارن التكلفة مع <a href=\"{{service:odoo-migration}}\">ترقية الإصدار</a>."
+      }
+    },
+    {
+      "q": {
+        "en": "Can we edit an invoice after it was accepted?",
+        "ar": "هل يمكن تعديل الفاتورة بعد قبولها؟"
+      },
+      "a": {
+        "en": "In Saudi production mode, no. You correct it with a credit note and a new invoice. Egypt has its own cancellation rules, so ask your accountant which applies.",
+        "ar": "في وضع الإنتاج السعودي لا يمكن. يكون التصحيح بإشعار دائن وفاتورة جديدة. وفي مصر قواعد إلغاء خاصة، فاسأل محاسبك أيها ينطبق."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you also connect e-invoicing in the UAE, Qatar, Iraq, Jordan or Syria?",
+        "ar": "هل تربط الفوترة الإلكترونية في الإمارات أو قطر أو العراق أو الأردن أو سوريا أيضًا؟"
+      },
+      "a": {
+        "en": "My finished work is with ZATCA and ETA. I have Odoo clients in those countries, but I have not done a tax authority connection there. Check the current official rules first; then we can look at what your Odoo version supports.",
+        "ar": "أعمالي المنجزة هي مع زاتكا ومصلحة الضرائب المصرية. لديّ عملاء أودو في هذه الدول، لكنني لم أنفذ فيها ربطًا مع جهة ضريبية. راجع القواعد الرسمية الحالية أولًا، ثم ننظر فيما يدعمه إصدارك."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-integration",
+    "odoo-support",
+    "odoo-implementation"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Tell me your country and Odoo version",
+    "ar": "أخبرني بالدولة وإصدار أودو"
+  }
+}

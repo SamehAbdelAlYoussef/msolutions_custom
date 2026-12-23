@@ -1,0 +1,20 @@
+{
+  "key": "countries-index",
+  "h1": {
+    "en": "Odoo by country: what is ready and what is not",
+    "ar": "أودو حسب الدولة: ما الجاهز وما الناقص"
+  },
+  "summary": {
+    "en": "Tax, e-invoicing and currency rules differ from one country to another. Each page says what Odoo 19 includes for that country, what it lacks and what I have worked on there.",
+    "ar": "تختلف قواعد الضرائب والفوترة الإلكترونية والعملة من دولة إلى أخرى. توضح كل صفحة ما يتضمنه أودو 19 لتلك الدولة وما ينقصه وما عملت عليه فيها."
+  },
+  "meta_title": {
+    "en": "Odoo in the Gulf, Egypt, Iraq, Jordan, Syria",
+    "ar": "أودو في الخليج ومصر والعراق والأردن وسوريا"
+  },
+  "meta_description": {
+    "en": "What Odoo 19 includes for Saudi Arabia, the UAE, Qatar, Egypt, Iraq, Jordan and Syria: tax, e-invoicing, currency and the work done in each country.",
+    "ar": "ما الذي يتضمنه أودو 19 للسعودية والإمارات وقطر ومصر والعراق والأردن وسوريا: الضرائب والفوترة الإلكترونية والعملة، والأعمال المنفذة في كل دولة."
+  },
+  "blocks": []
+}

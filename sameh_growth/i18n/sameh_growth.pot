@@ -1,0 +1,2510 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_growth
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 22:09+0000\n"
+"PO-Revision-Date: 2026-12-22 22:09+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.robots
+msgid ""
+"# AI crawlers. The general rules are repeated because a crawler reads one "
+"group only."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "%(count)s addresses received (answer %(code)s)."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "%(count)s of %(total)s questions were never checked"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"%(impressions)s impressions, %(clicks)s clicks, position %(position).1f"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"%(impressions)s impressions, %(ctr).1f%% clicks, position %(position).1f "
+"(%(start)s to %(end)s)"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "%(views)s page views and no request in %(days)s days"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "%s is a local or test address."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility.py:0
+msgid "%s results saved. Review them before you use them."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_growth_recommendation__score
+msgid "0 to 100. The rules are described in the README."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_company_size__1-10
+msgid "1 to 10 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_company_size__11-50
+msgid "11 to 50 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_odoo_version__older
+msgid "15 or older"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_company_size__51-200
+msgid "51 to 200 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "<option value=\"\">Not sure yet</option>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<select id=\"sg_company_size\" name=\"sg_company_size\" class=\"form-select s_website_form_input sg-input\">\n"
+"                                    <option value=\"\">Choose</option>\n"
+"                                    <option value=\"1-10\">1 to 10</option>\n"
+"                                    <option value=\"11-50\">11 to 50</option>\n"
+"                                    <option value=\"51-200\">51 to 200</option>\n"
+"                                    <option value=\"201+\">More than 200</option>\n"
+"                                </select>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<select id=\"sg_odoo_version\" name=\"sg_odoo_version\" class=\"form-select s_website_form_input sg-input\">\n"
+"                                    <option value=\"\">Choose</option>\n"
+"                                    <option value=\"20\">Odoo 20</option>\n"
+"                                    <option value=\"19\">Odoo 19</option>\n"
+"                                    <option value=\"18\">Odoo 18</option>\n"
+"                                    <option value=\"17\">Odoo 17</option>\n"
+"                                    <option value=\"16\">Odoo 16</option>\n"
+"                                    <option value=\"older\">Odoo 15 or older</option>\n"
+"                                    <option value=\"unknown\">I am not sure</option>\n"
+"                                </select>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<select id=\"sg_situation\" name=\"sg_situation\" class=\"form-select s_website_form_input sg-input\" required=\"\">\n"
+"                                    <option value=\"\">Choose</option>\n"
+"                                    <option value=\"none\">We do not use Odoo yet</option>\n"
+"                                    <option value=\"has_odoo\">We use Odoo and want more from it</option>\n"
+"                                    <option value=\"problem\">We have a problem now</option>\n"
+"                                </select>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<select id=\"sg_timing\" name=\"sg_timing\" class=\"form-select s_website_form_input sg-input\">\n"
+"                                    <option value=\"\">Choose</option>\n"
+"                                    <option value=\"now\">As soon as possible</option>\n"
+"                                    <option value=\"month\">Within a month</option>\n"
+"                                    <option value=\"quarter\">Within three months</option>\n"
+"                                    <option value=\"later\">I am only exploring</option>\n"
+"                                </select>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">How many people work in the "
+"company?</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">Odoo version, if you have "
+"one</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">Phone or WhatsApp, with the "
+"country code</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">What is your situation "
+"today?</span><span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">What should work better when we"
+" are done?</span><span class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">When would you like to "
+"start?</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">Which service do you "
+"need?</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"<span class=\"s_website_form_label_content\">Your name</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid ""
+"A plain list of the published pages at /llms.txt. It is an unofficial "
+"convention without a proven effect on rankings or AI answers."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility.py:0
+msgid "A result cannot have a date in the future."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/lead_score_rule.py:0
+msgid "A rule without a condition would apply to every lead."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/lead_score_rule.py:0
+msgid "A score rule can only use these fields: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "A short call about your company and the request."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "A written plan with scope, stages, time and price."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"A wrong description reaches people before they reach the website. State the "
+"facts clearly on the page about it."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_visibility_platform
+msgid "AI Search Platform"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "AI Training Crawlers"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility.py:0
+#: model:ir.ui.menu,name:sameh_growth.menu_visibility
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_graph
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_pivot
+msgid "AI Visibility"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_visibility_provider
+msgid "AI Visibility Provider"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_visibility_check
+msgid "AI Visibility Result"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.visibility_check_action
+msgid "AI Visibility Results"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__ai
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__ai
+msgid "AI assistant"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "AI visibility over time"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_import__kind__visibility
+msgid "AI visibility results"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__method__api
+msgid "API"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__absent
+msgid "Absent from AI answers"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__action
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Action"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__active
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__active
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__active
+msgid "Active"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_platform_action
+msgid "Add a platform"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_question_action
+msgid "Add a question your customers ask"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Add the Arabic text of %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_competitor_action
+msgid ""
+"Add the companies that appear in AI answers next to you or instead of you."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.lead_score_rule_action
+msgid "Add the first rule"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_visibility_question__service_key
+msgid ""
+"Address of a service. Filled into Related Service once that page exists."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_allow_ccbot
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_allow_ccbot
+msgid "Allow CCBot (Common Crawl)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_allow_claudebot
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_allow_claudebot
+msgid "Allow ClaudeBot (Anthropic)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_allow_gptbot
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_allow_gptbot
+msgid "Allow GPTBot (OpenAI)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_allow_google_extended
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_allow_google_extended
+msgid "Allow Google-Extended (Gemini)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_has_odoo
+msgid "Already uses Odoo"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"An article answers the questions people ask before they buy, and links to "
+"the service."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__referral
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__referral
+msgid "Another website"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__evidence
+msgid "Answer Text"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"Answer a few questions about your company and what you need. They help me "
+"prepare before we talk."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Answer this question clearly on the website: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Answers"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_form
+msgid ""
+"Answers from an API can differ from what people see in the consumer apps: "
+"the apps add their own search, memory and location. The same question can "
+"also give another answer the next day. Read trends, not single results."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__market__any
+msgid "Any"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__language__ar
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Arabic"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Arabic visitors see English text on this page."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Archived"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Article Review"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__review
+msgid "Article to review"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Articles"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Articles older than this appear in the to-do list."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_timing__now
+msgid "As soon as possible"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_check_action
+msgid ""
+"Ask a tracked question in ChatGPT, Gemini, Copilot or Perplexity and add the"
+" result here, or import a CSV file. Answers from an API can differ from the "
+"consumer apps."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_question_action
+msgid "Ask it in each AI service, then record what the answer says about you."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_list
+msgid "Ask the Configured APIs"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid ""
+"Asks the tracked questions through the official API of the service. Each "
+"question is a paid request. API answers can differ from the consumer apps."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_api_checks
+msgid "Automatic AI Checks"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__is_ready
+msgid "Automatic Check Ready"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_platform_action
+msgid "Automatic checks need an API key in the settings."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__position
+msgid "Average Position"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Average score"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_import__source__bing_csv
+msgid "Bing Webmaster Tools"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_search_metric__source__bing_csv
+msgid "Bing Webmaster file"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_brand_terms
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_brand_terms
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Brand Names"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__method__manual
+msgid "By hand"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_platform__provider__manual
+msgid "By hand or by file"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.growth_import_form
+msgid "Cancel"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__category
+msgid "Category"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Check the tracked questions"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_service
+msgid "Chose a service"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__cited_rate
+msgid "Cited (%)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__cited_url
+msgid "Cited Address"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__ctr
+msgid "Click Rate (%)"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Click rate"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__clicks
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_list
+msgid "Clicks"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Clicks counted on this website, not finished conversations."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.growth_import_form
+msgid ""
+"Columns: question, platform, date, and if you have them brand_mentioned, "
+"site_cited, cited_url, competitors (separated by a semicolon), accuracy "
+"(none, review, yes, partly, no), notes, evidence, language (en, ar), market "
+"(any, eg, sa, ae, qa)."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_company_size
+msgid "Company Size"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_size_medium
+msgid "Company of 11 to 200 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_size_large
+msgid "Company of more than 200 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_visibility_competitor
+msgid "Competitor"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.visibility_competitor_action
+#: model:ir.ui.menu,name:sameh_growth.menu_competitors
+msgid "Competitors"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__competitor_ids
+msgid "Competitors Named"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__domain
+msgid "Condition"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/controllers/main.py:0
+msgid "Consultation"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Contact"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Contact clicks and started forms"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Content"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_growth_event
+msgid "Conversion Action"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.growth_event_action
+#: model:ir.ui.menu,name:sameh_growth.menu_events
+msgid "Conversion Actions"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Conversion actions"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__accuracy__yes
+msgid "Correct"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Correct what is said about us: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Count"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Countries"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,website_form_label:sameh_growth.model_crm_lead
+msgid "Create an Opportunity"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__create_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__create_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Created when you save"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_situation
+msgid "Current Situation"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.menu,name:sameh_growth.menu_dashboard
+msgid "Dashboard"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__date
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Date"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Decide which page should answer \"%s\""
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__accuracy
+msgid "Description of Us"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__direct
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__direct
+msgid "Direct or not shared"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_ir_http__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_provider__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__display_name
+#: model:ir.model.fields,field_description:sameh_growth.field_website__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_situation__none
+msgid "Does not use Odoo yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__state__done
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_list
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_search
+msgid "Done"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Draft"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.lead_score_rule_action
+msgid "Each rule adds or removes points when a lead matches its condition."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__market__eg
+msgid "Egypt"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__email
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__email
+msgid "Email"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__action__email
+msgid "Email click"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__language__en
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "English"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid ""
+"Enter the period you chose in Search Console. The file does not contain it."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/dashboard.py:0
+msgid "Entered by hand"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__evidence
+msgid "Evidence"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.search_metric_action
+msgid ""
+"Export the performance report from Google Search Console and import the "
+"Queries and Pages files."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__ctr
+msgid "Few clicks in search"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__file
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__method__csv
+msgid "File"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__kind
+msgid "File Type"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__filename
+msgid "Filename"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_landing_page
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "First Page"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_score
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_form
+msgid "Fit Score"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+msgid ""
+"Fixed rules over the figures above, the most important first. No rule can "
+"promise a ranking or a mention in an AI answer."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.lead_score_rule_form
+msgid "For example: Wants to start this month"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_form_page
+msgid "Form Page"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__action__form_start
+msgid "Form started"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__date_from
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__date_from
+msgid "From"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid ""
+"From Odoo page tracking. Bots are left out, and one visitor counts once per "
+"page in 30 minutes."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "From a Search Engine"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "From an AI Assistant"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_import__source__gsc_csv
+msgid "Google Search Console"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.menu,name:sameh_growth.menu_root
+msgid "Growth"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/dashboard.py:0
+#: model:ir.actions.server,name:sameh_growth.dashboard_action
+#: model:ir.model,name:sameh_growth.model_sameh_growth_dashboard
+msgid "Growth Dashboard"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_growth_recommendation
+msgid "Growth To-do"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Growth: AI Search and Crawlers"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.server,name:sameh_growth.cron_visibility_ir_actions_server
+msgid "Growth: ask the configured AI services (off by default)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.server,name:sameh_growth.cron_recommendations_ir_actions_server
+msgid "Growth: refresh the to-do list"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.server,name:sameh_growth.cron_indexnow_ir_actions_server
+msgid "Growth: send changed addresses to IndexNow"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_ir_http
+msgid "HTTP Routing"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Handover with recorded training and a guide."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "Has a Problem Now"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_situation__problem
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_problem
+msgid "Has a problem now"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/controllers/main.py:0
+msgid "Home"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__provider
+msgid "How It Is Checked"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__id
+#: model:ir.model.fields,field_description:sameh_growth.field_ir_http__id
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_provider__id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__id
+#: model:ir.model.fields,field_description:sameh_growth.field_website__id
+msgid "ID"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.growth_import_form
+msgid "Import"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.growth_import_action
+#: model:ir.ui.menu,name:sameh_growth.menu_import
+msgid "Import Figures"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_growth_import
+msgid "Import Growth Figures"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__impressions
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_list
+msgid "Impressions"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Improve the offer and the call to action of %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_indexnow_key
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_indexnow_key
+msgid "IndexNow Key"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "IndexNow is turned off."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Industries"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__key
+msgid "Key"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__kind
+msgid "Kind"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__language
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__language
+msgid "Language"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_dashboard__days__365
+msgid "Last 12 months"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_dashboard__days__30
+msgid "Last 30 days"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_dashboard__days__90
+msgid "Last 90 days"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__last_check_date
+msgid "Last Checked"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_search
+msgid "Last Day of Period"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__last_seen
+msgid "Last Seen"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__write_uid
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__write_date
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Last result:"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Last reviewed on %(date)s, %(age)s days ago"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__state
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Latest Result"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_crm_lead
+msgid "Lead"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_lead_score_rule
+msgid "Lead Score Rule"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.lead_score_rule_action
+#: model:ir.ui.menu,name:sameh_growth.menu_score_rules
+msgid "Lead Score Rules"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.lead_source_action
+#: model:ir.ui.menu,name:sameh_growth.menu_lead_source
+msgid "Lead Sources"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.menu,name:sameh_growth.menu_leads
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Leads"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_graph
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_pivot
+msgid "Leads by Source"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Leads by first page"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Leads by service"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Leads by source"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_phone
+msgid "Left a phone number"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "Line %(line)s: the platform \"%(name)s\" does not exist."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid ""
+"Line %s cannot be read. Dates are written as 2026-12-31, answers as yes or "
+"no."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "Line %s has a number that cannot be read."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid ""
+"Line %s needs five columns: phrase or page, clicks, impressions, CTR, "
+"position."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__market
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__market
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Market"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__state__mentioned
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Mentioned"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__mention_rate
+msgid "Mentioned (%)"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__method
+msgid "Method"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__arabic
+msgid "Missing Arabic"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__meta
+msgid "Missing search texts"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Missing: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__api_model
+msgid "Model"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_visibility_platform__api_model
+msgid ""
+"Model name of the API, for OpenAI only. Take it from their documentation."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Month"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_company_size__201+
+msgid "More than 200 people"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Most viewed pages"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__name
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__name
+msgid "Name"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Named instead: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_company
+msgid "Named the company"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid ""
+"Names that count as a mention of us in an AI answer. Separate them with "
+"commas."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_res_config_settings__sg_brand_terms
+#: model:ir.model.fields,help:sameh_growth.field_website__sg_brand_terms
+msgid ""
+"Names that count as a mention of us in an answer. Separate them with commas."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility.py:0
+msgid ""
+"No API is configured. Ask the question in the app yourself and add the "
+"result by hand."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid ""
+"No Search Console figures. Import the CSV export from the Search Figures "
+"menu."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "No clicks recorded in this period."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.growth_event_action
+msgid "No clicks recorded yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_competitor_action
+msgid "No competitors yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "No content yet."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "No data"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "No leads in this period."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "No page views recorded in this period."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "No published article is related to this service"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.lead_source_action
+msgid "No requests yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid ""
+"No results recorded. Ask a tracked question in an AI service and add what it"
+" says."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.visibility_check_action
+msgid "No results yet"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/crm_lead.py:0
+msgid "No rule applies."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.search_metric_action
+msgid "No search figures yet"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/dashboard.py:0
+msgid "No service chosen"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility_provider.py:0
+msgid "No usable answer from the service."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Not Checked Yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_list
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_search
+msgid "Not Needed"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__state__never
+msgid "Not checked yet"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__accuracy__none
+msgid "Not described"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__state__dismissed
+msgid "Not needed"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/dashboard.py:0
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__unknown
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__unknown
+msgid "Not recorded"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_odoo_version__unknown
+msgid "Not sure"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Not translated: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__notes
+msgid "Notes"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Nothing changed since the last sending."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.recommendation_action
+msgid "Nothing to do"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_odoo_version
+msgid "Odoo Version"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"Odoo changes every year. Old steps cost trust with readers and answer "
+"engines."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_timing__later
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_exploring
+msgid "Only exploring"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Only website editors can send addresses."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_list
+msgid "Open"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_openai_key
+msgid "OpenAI API Key"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_platform__provider__openai
+msgid "OpenAI API with web search"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__site_cited
+msgid "Our Website Is Cited"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__page
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_search_metric__kind__page
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Page"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Page views"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_search
+msgid "Pages"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Pages in search"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__paid
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__paid
+msgid "Paid campaign"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__accuracy__partly
+msgid "Partly wrong"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_form
+msgid "Paste the answer here"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"People find us with this phrase, but no published page targets it. Add it to"
+" a page that fits, or write one if you offer this."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "People read this page and nobody asked about the service."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__days
+msgid "Period"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_search
+msgid "Period End"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_platform__provider__perplexity
+msgid "Perplexity API"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_perplexity_key
+msgid "Perplexity API Key"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__action__phone
+msgid "Phone click"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Phrase"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__value
+msgid "Phrase or Page"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__platform_id
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Platform"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.visibility_platform_action
+#: model:ir.ui.menu,name:sameh_growth.menu_platforms
+msgid "Platforms"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__points
+msgid "Points"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Position"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__score
+msgid "Priority"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_llms_txt
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_llms_txt
+msgid "Publish /llms.txt"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Published"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__market__qa
+msgid "Qatar"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__question_id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__name
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Question"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__unchecked
+msgid "Questions not checked"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__name
+msgid "Reason"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_form
+msgid "Reasons"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_referrer_host
+msgid "Referring Website"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+msgid "Refresh"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Refused with answer %s."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__service_id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__service_id
+msgid "Related Service"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_list
+msgid "Reopen"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_form
+msgid "Request"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/controllers/main.py:0
+#: code:addons/sameh_growth/models/website.py:0
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Request a consultation"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.view,website_meta_title:sameh_growth.consultation
+msgid "Request an Odoo consultation"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.lead_source_action
+msgid "Requests from the website appear here with the source of the visit."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__res_id
+msgid "Res"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__res_model
+msgid "Res Model"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__check_ids
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__check_ids
+#: model:ir.ui.menu,name:sameh_growth.menu_checks
+msgid "Results"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Review %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_review_days
+msgid "Review Articles After (days)"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Rewrite the search title and description of %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__market__sa
+msgid "Saudi Arabia"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Scheduled"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_score_reasons
+msgid "Score Reasons"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.menu,name:sameh_growth.menu_metrics
+msgid "Search Console"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_search_metric__source__gsc_api
+msgid "Search Console API"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid ""
+"Search Console downloads a ZIP archive. Open it and choose the CSV file "
+"inside."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_search_metric__source__gsc_csv
+msgid "Search Console file"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_import__kind__page
+msgid "Search Console: Pages"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_import__kind__query
+msgid "Search Console: Queries"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.search_metric_action
+#: model:ir.ui.menu,name:sameh_growth.menu_search
+msgid "Search Figures"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.search_metric_search
+msgid "Search Phrases"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_search_metric
+msgid "Search Result Figures"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__organic
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__organic
+msgid "Search engine"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_search_metric__kind__query
+msgid "Search phrase"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__query
+msgid "Search phrase without a page"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Search phrases"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "Send Now"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Send the request"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_lead_score_rule__sequence
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_platform__sequence
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "Service"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_question__service_key
+msgid "Service Key"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "Service of Interest"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__service_posts
+msgid "Service without articles"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__service_leads
+msgid "Service without requests"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Services"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_indexnow_blocked
+msgid "Sg Indexnow Blocked"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_indexnow_last_date
+msgid "Sg Indexnow Last Date"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_indexnow_result
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_indexnow_result
+msgid "Sg Indexnow Result"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid ""
+"Share of recorded answers, last six months. Answers from an API can differ "
+"from the consumer apps."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_lead_score_rule__name
+msgid "Shown on the lead when the rule applies."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_source_class__social
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__source_class__social
+msgid "Social network"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__source
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__source
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Source"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__state
+msgid "State"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Taken from the first page view of the visit."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.ui.view,website_meta_description:sameh_growth.consultation
+msgid ""
+"Tell me about your company, your Odoo version and what you need. After a "
+"short call you receive a written plan with scope, stages, time and price."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid ""
+"Tells Bing and other engines which pages changed, once a day. Google does "
+"not use it. Nothing is sent from a local or test server."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Tests are running."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "The IndexNow key needs 8 to 128 letters, digits or hyphens."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "The IndexNow server could not be reached."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_visibility_check__evidence
+msgid "The answer, or the part about us, as it was shown."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"The checked answers do not mention us. A clear page can help, but nobody can"
+" promise a mention."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility.py:0
+msgid "The cited address must be a full http or https address."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/lead_score_rule.py:0
+msgid "The condition of \"%s\" cannot be read."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "The content does not match the file type you chose."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "The empty website domain"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "The file has more than %s lines."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "The file has no lines."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "The file is not a UTF-8 CSV file."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/search_metric.py:0
+msgid "The first day must be before the last day."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.recommendation_action
+msgid "The list is refreshed every day and each time the dashboard opens."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid ""
+"The page is shown on the first two result pages, but few people open it."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "The person name is used when empty"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.lead_score_rule_form
+msgid ""
+"The score is the sum of the points of all rules that apply. Changing a rule "
+"updates every lead. Allowed fields: the answers of the request form, visit "
+"source, service, contact details, country, language and campaign."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility_provider.py:0
+msgid "The service refused the request (answer %s)."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility_provider.py:0
+msgid "The service sent an empty answer."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/wizard/growth_import.py:0
+msgid "These columns are missing: %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid ""
+"These programs collect text to train AI models. Search and answer crawlers "
+"(OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, "
+"Perplexity-User) are always allowed."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.constraint,message:sameh_growth.constraint_sameh_visibility_competitor_name_uniq
+msgid "This competitor already exists."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "This database is a neutralized copy."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.constraint,message:sameh_growth.constraint_sameh_search_metric_unique_line
+msgid "This line was already imported for the period."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.constraint,message:sameh_growth.constraint_sameh_visibility_platform_name_uniq
+msgid "This platform already exists."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.constraint,message:sameh_growth.constraint_sameh_visibility_question_name_uniq
+msgid "This question is already tracked."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.constraint,message:sameh_growth.constraint_sameh_growth_recommendation_key_uniq
+msgid "This recommendation already exists."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid ""
+"This server is not marked as the live server (environment variable %s=1)."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/visibility_provider.py:0
+msgid "This service is not configured."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__check_count
+msgid "Times Named"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_timing
+msgid "Timing"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_import__date_to
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_search_metric__date_to
+msgid "To"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.recommendation_action
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_dashboard__recommendation_ids
+#: model:ir.ui.menu,name:sameh_growth.menu_todo
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_search
+msgid "To Do"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "To Review"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__state__open
+msgid "To do"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__accuracy__review
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "To review"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_sameh_visibility_question
+msgid "Tracked Question"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.actions.act_window,name:sameh_growth.visibility_question_action
+#: model:ir.ui.menu,name:sameh_growth.menu_questions
+msgid "Tracked Questions"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid ""
+"Two or three sentences are enough. For a problem, write what you see on the "
+"screen and since when. Please do not send passwords."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+#: model_terms:ir.ui.view,arch_db:sameh_growth.recommendation_search
+msgid "Type"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__market__ae
+msgid "UAE"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_res_config_settings__sg_indexnow
+#: model:ir.model.fields,field_description:sameh_growth.field_website__sg_indexnow
+msgid "Use IndexNow"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.growth_import_form
+msgid ""
+"Use Queries.csv or Pages.csv from the export. Importing the same period "
+"again replaces it."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_lead_score_rule__points
+msgid "Use a negative number to lower the score."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_sameh_visibility_competitor__website
+msgid "Used to find the competitor in the sources of an answer."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_situation__has_odoo
+msgid "Uses Odoo and wants more"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Views"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_crm_lead__sg_source_class
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__source_class
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_search
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_opportunity_search
+msgid "Visit Source"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_now
+msgid "Wants to start as soon as possible"
+msgstr ""
+
+#. module: sameh_growth
+#: model:sameh.lead.score.rule,name:sameh_growth.rule_month
+msgid "Wants to start within a month"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_search
+msgid "We Are Absent"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_check__brand_mentioned
+msgid "We Are Mentioned"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__state__absent
+msgid "We are absent"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model,name:sameh_growth.model_website
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_event__website_id
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_visibility_competitor__website
+msgid "Website"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Website Cited"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_question__state__cited
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Website cited"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "What happens next"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__name
+msgid "What to Do"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_form
+msgid "What to do next"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_event__action__whatsapp
+msgid "WhatsApp click"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.actions.act_window,help:sameh_growth.growth_event_action
+msgid "WhatsApp, phone and email clicks and started forms are counted here."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.crm_lead_form
+msgid "Where the Visit Came From"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,help:sameh_growth.field_crm_lead__sg_source_class
+msgid ""
+"Where the visit that led to this request came from, taken from its first "
+"page view."
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields,field_description:sameh_growth.field_sameh_growth_recommendation__reason
+msgid "Why"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_timing__month
+msgid "Within a month"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__crm_lead__sg_timing__quarter
+msgid "Within three months"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Without results nothing is known about our visibility in AI answers."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Without them the search engine picks a text from the page."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "Won"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/website.py:0
+msgid "Work"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Work on a test system, so you see it before it goes live."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Would you rather write a message?"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Write an article that supports %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_question_form
+msgid "Write it as a customer would ask"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Write on WhatsApp"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "Write the search texts of %s"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_visibility_check__accuracy__no
+msgid "Wrong"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.visibility_check_search
+msgid "Wrong Description"
+msgstr ""
+
+#. module: sameh_growth
+#: model:ir.model.fields.selection,name:sameh_growth.selection__sameh_growth_recommendation__category__accuracy
+msgid "Wrong description of us"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.consultation
+msgid "Your answers are used only to reply to this request."
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "clicks,"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.res_config_settings_view_form
+msgid "days"
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "description"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "impressions in the imported file. The period above does not change it."
+msgstr ""
+
+#. module: sameh_growth
+#. odoo-python
+#: code:addons/sameh_growth/models/recommendation.py:0
+msgid "title"
+msgstr ""
+
+#. module: sameh_growth
+#: model_terms:ir.ui.view,arch_db:sameh_growth.dashboard_content
+msgid "to"
+msgstr ""

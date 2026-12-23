@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.res_config_settings_view_form</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="website.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='robots_setting']/.." position="after">
+                <block title="Growth: AI Search and Crawlers" id="sg_growth_settings">
+                    <setting id="sg_training_crawlers" string="AI Training Crawlers" help="These programs collect text to train AI models. Search and answer crawlers (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User) are always allowed.">
+                        <div class="mt8">
+                            <div><field name="sg_allow_gptbot"/><label for="sg_allow_gptbot"/></div>
+                            <div><field name="sg_allow_claudebot"/><label for="sg_allow_claudebot"/></div>
+                            <div><field name="sg_allow_google_extended"/><label for="sg_allow_google_extended"/></div>
+                            <div><field name="sg_allow_ccbot"/><label for="sg_allow_ccbot"/></div>
+                        </div>
+                    </setting>
+                    <setting id="sg_llms" help="A plain list of the published pages at /llms.txt. It is an unofficial convention without a proven effect on rankings or AI answers.">
+                        <field name="sg_llms_txt"/>
+                    </setting>
+                    <setting id="sg_indexnow_setting" help="Tells Bing and other engines which pages changed, once a day. Google does not use it. Nothing is sent from a local or test server.">
+                        <field name="sg_indexnow"/>
+                        <div class="mt8" invisible="not sg_indexnow">
+                            <label for="sg_indexnow_key" class="o_light_label me-2"/><field name="sg_indexnow_key" placeholder="Created when you save"/>
+                            <div class="text-warning" invisible="not sg_indexnow_blocked"><field name="sg_indexnow_blocked"/></div>
+                            <div class="text-muted" invisible="not sg_indexnow_result">Last result: <field name="sg_indexnow_result"/></div>
+                            <button name="action_sg_indexnow_send" type="object" string="Send Now" class="btn-link" icon="fa-paper-plane"/>
+                        </div>
+                    </setting>
+                    <setting id="sg_brand" string="Brand Names" help="Names that count as a mention of us in an AI answer. Separate them with commas.">
+                        <field name="sg_brand_terms" placeholder="The person name is used when empty"/>
+                    </setting>
+                    <setting id="sg_api" help="Asks the tracked questions through the official API of the service. Each question is a paid request. API answers can differ from the consumer apps.">
+                        <field name="sg_api_checks"/>
+                        <div class="mt8" invisible="not sg_api_checks">
+                            <div class="row"><label for="sg_openai_key" class="col-lg-4 o_light_label"/><field name="sg_openai_key" password="True" autocomplete="new-password"/></div>
+                            <div class="row"><label for="sg_perplexity_key" class="col-lg-4 o_light_label"/><field name="sg_perplexity_key" password="True" autocomplete="new-password"/></div>
+                        </div>
+                    </setting>
+                    <setting id="sg_review" string="Article Review" help="Articles older than this appear in the to-do list.">
+                        <field name="sg_review_days" class="oe_inline"/> days
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

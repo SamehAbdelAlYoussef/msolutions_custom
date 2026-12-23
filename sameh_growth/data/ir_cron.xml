@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="cron_indexnow" model="ir.cron">
+        <field name="name">Growth: send changed addresses to IndexNow</field>
+        <field name="model_id" ref="website.model_website"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_sg_indexnow()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="cron_recommendations" model="ir.cron">
+        <field name="name">Growth: refresh the to-do list</field>
+        <field name="model_id" ref="model_sameh_growth_recommendation"/>
+        <field name="state">code</field>
+        <field name="code">model._refresh()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+    </record>
+    <record id="cron_visibility" model="ir.cron">
+        <field name="name">Growth: ask the configured AI services (off by default)</field>
+        <field name="model_id" ref="model_sameh_visibility_check"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_automatic_checks()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">weeks</field>
+        <field name="active" eval="False"/>
+    </record>
+</odoo>

@@ -1,0 +1,66 @@
+{
+  "key": "work-index",
+  "h1": {
+    "en": "Odoo projects you can look at",
+    "ar": "مشاريع أودو يمكنك الاطلاع عليها"
+  },
+  "summary": {
+    "en": "Six projects, from a packaging ERP and a donation platform to a version migration for a client in Iraq. Each page states the need and what was built.",
+    "ar": "ستة مشاريع، من نظام ERP لشركة تغليف ومنصة تبرعات إلى ترقية إصدار لعميل في العراق. تذكر كل صفحة الحاجة وما تم بناؤه."
+  },
+  "meta_title": {
+    "en": "Odoo Projects and Case Studies by Sector",
+    "ar": "مشاريع أودو منفذة حسب القطاع"
+  },
+  "meta_description": {
+    "en": "Six Odoo projects: a packaging ERP, a 17 to 19 migration, a donation platform, a property site with CRM, a travel company and a multi-tenant SaaS.",
+    "ar": "ستة مشاريع أودو: نظام لشركة تغليف، وترقية من 17 إلى 19، ومنصة تبرعات، وموقع عقاري مع CRM، وشركة سياحة، ومنصة SaaS لعدة عملاء."
+  },
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "These pages are short on purpose. They describe the need and the work, without performance figures. Where a website is public, the link is there so you can look for yourself.",
+      "ar": "هذه الصفحات قصيرة عن قصد. تصف الحاجة والعمل المنفذ، دون أرقام عن الأداء. وحين يكون الموقع عامًا تجد رابطه لتراه بنفسك."
+    },
+    {
+      "tag": "h2",
+      "en": "Find the closest to your business",
+      "ar": "ابحث عن الأقرب إلى نشاطك"
+    },
+    {
+      "tag": "li",
+      "en": "You manufacture or print: <a href=\"{{work:tatpack}}\">TatPack</a>.",
+      "ar": "لديك تصنيع أو طباعة: <a href=\"{{work:tatpack}}\">TatPack</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You are on an older Odoo version: <a href=\"{{work:supplies-pack}}\">Supplies Pack</a>.",
+      "ar": "تعمل على إصدار أقدم من أودو: <a href=\"{{work:supplies-pack}}\">Supplies Pack</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You run a charity or a donation programme: <a href=\"{{work:relief-center}}\">Relief Center</a>.",
+      "ar": "تدير جمعية أو برنامج تبرعات: <a href=\"{{work:relief-center}}\">Relief Center</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You sell or rent property: <a href=\"{{work:taqat-prop}}\">Taqat Prop</a>.",
+      "ar": "تبيع العقارات أو تؤجرها: <a href=\"{{work:taqat-prop}}\">Taqat Prop</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You sell trips and answer many enquiries: <a href=\"{{work:silkway-tourism}}\">Silkway Tourism</a>.",
+      "ar": "تبيع الرحلات وترد على استفسارات كثيرة: <a href=\"{{work:silkway-tourism}}\">Silkway Tourism</a>."
+    },
+    {
+      "tag": "li",
+      "en": "You want to host Odoo for your own clients: <a href=\"{{work:manager-solutions}}\">Manager Solutions</a>.",
+      "ar": "تريد استضافة أودو لعملائك: <a href=\"{{work:manager-solutions}}\">Manager Solutions</a>."
+    },
+    {
+      "tag": "p",
+      "en": "Your sector is not here? The process behind an order, a purchase or an invoice is often similar. See the <a href=\"{{page:services}}\">list of services</a> or <a href=\"{{page:contact}}\">ask me directly</a>.",
+      "ar": "قطاعك غير موجود هنا؟ كثيرًا ما تتشابه خطوات الطلب والشراء والفاتورة. اطّلع على <a href=\"{{page:services}}\">قائمة الخدمات</a> أو <a href=\"{{page:contact}}\">اسألني مباشرة</a>."
+    }
+  ]
+}

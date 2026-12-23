@@ -1,0 +1,226 @@
+{
+  "key": "odoo-integration",
+  "name": {
+    "en": "Odoo Integration",
+    "ar": "ربط أودو مع الأنظمة الأخرى"
+  },
+  "h1": {
+    "en": "Connect Odoo to your store, payment gateway and other platforms",
+    "ar": "اربط أودو بمتجرك وبوابة الدفع والمنصات الأخرى"
+  },
+  "summary": {
+    "en": "Orders typed twice and stock that is right in only one place are integration problems. I connect Odoo with Shopify, Salla, Zid, payment gateways and other systems that offer an API.",
+    "ar": "إدخال الطلب مرتين، ومخزون صحيح في مكان واحد فقط، كلاهما مشكلة ربط. أربط أودو مع Shopify وسلة وزد وبوابات الدفع وأي نظام آخر يوفر واجهة API."
+  },
+  "icon": "plug",
+  "sequence": 40,
+  "meta_title": {
+    "en": "Odoo Integration: Shopify, Salla, Zid, Payments",
+    "ar": "ربط أودو مع سلة وزد وShopify وبوابات الدفع"
+  },
+  "meta_description": {
+    "en": "Odoo integration with Shopify, Salla, Zid, Moyasar, Tamara and Tabby. Which system owns the stock, what happens to failed orders, and what I need.",
+    "ar": "ربط أودو مع سلة وزد وShopify وميسر وتمارا وتابي: أي نظام يملك المخزون، وماذا يحدث للطلبات المتعثرة، وما أحتاجه منك."
+  },
+  "primary_keyword": {
+    "en": "Odoo integration services",
+    "ar": "ربط أودو مع الأنظمة الأخرى"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo Shopify integration",
+      "Odoo Salla integration",
+      "Odoo Zid integration",
+      "Odoo payment gateway"
+    ],
+    "ar": [
+      "ربط أودو مع سلة",
+      "ربط أودو مع زد",
+      "ربط أودو مع شوبيفاي",
+      "ربط تمارا وتابي مع أودو"
+    ]
+  },
+  "search_intent": "transactional",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An Odoo integration moves orders, stock, payments or employee data between Odoo and another platform without double entry. I have worked on Shopify, Salla and Zid stores, Moyasar, Tamara and Tabby payments, and the Saudi platforms Muqeem and Yaqeen. Four points are settled before coding: who owns the data, how products match, when data moves and what happens on failure.",
+      "ar": "ربط أودو ينقل الطلبات أو المخزون أو المدفوعات أو بيانات الموظفين بين أودو ومنصة أخرى دون إدخالها مرتين. عملت على متاجر Shopify وسلة وزد، ومدفوعات ميسر وتمارا وتابي، ومنصتي مقيم ويقين في السعودية. ونحسم أربع نقاط قبل البرمجة: من يملك البيانات، وكيف تتطابق المنتجات، ومتى تنتقل البيانات، وماذا يحدث عند الفشل."
+    },
+    {
+      "tag": "h2",
+      "en": "Connections I have worked on",
+      "ar": "عمليات ربط عملت عليها"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Online stores:</strong> Shopify in both directions, Salla and Zid.",
+      "ar": "<strong>المتاجر الإلكترونية:</strong> Shopify في الاتجاهين، وسلة، وزد."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Payments:</strong> Moyasar, Tamara and Tabby.",
+      "ar": "<strong>المدفوعات:</strong> ميسر، وتمارا، وتابي."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Saudi platforms:</strong> Muqeem, Yaqeen and Saudization data.",
+      "ar": "<strong>المنصات السعودية:</strong> مقيم، ويقين، وبيانات السعودة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Mobile apps:</strong> an HR app that works with Odoo through REST APIs.",
+      "ar": "<strong>تطبيقات الجوال:</strong> تطبيق موارد بشرية يعمل مع أودو عبر REST API."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Messaging:</strong> Facebook, Instagram and WhatsApp conversations in the CRM, described under <a href=\"{{service:ai-solutions}}\">AI solutions</a>.",
+      "ar": "<strong>الرسائل:</strong> محادثات فيسبوك وإنستغرام وواتساب داخل CRM، وتفاصيلها في صفحة <a href=\"{{service:ai-solutions}}\">حلول الذكاء الاصطناعي</a>."
+    },
+    {
+      "tag": "p",
+      "en": "Tax authority connections have their own rules and their own page: <a href=\"{{service:odoo-e-invoicing}}\">ZATCA and ETA e-invoicing</a>.",
+      "ar": "أما الربط مع الهيئات الضريبية فله قواعده وصفحته الخاصة: <a href=\"{{service:odoo-e-invoicing}}\">الفوترة الإلكترونية مع زاتكا ومصلحة الضرائب المصرية</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Four questions to settle before any code",
+      "ar": "أربعة أسئلة نحسمها قبل كتابة أي كود"
+    },
+    {
+      "tag": "h3",
+      "en": "Who owns each piece of data?",
+      "ar": "من يملك كل معلومة؟"
+    },
+    {
+      "tag": "p",
+      "en": "Price, stock and product description each need one owner. If both systems can change the price, the last one to speak wins, and nobody knows why. A common choice is stock and cost in Odoo, photos and marketing text in the store.",
+      "ar": "يحتاج كل من السعر والمخزون ووصف المنتج إلى مالك واحد. فإن استطاع النظامان تغيير السعر، بقي آخر تعديل دون أن يعرف أحد السبب. ومن الاختيارات الشائعة أن يكون المخزون والتكلفة في أودو، والصور والنص التسويقي في المتجر."
+    },
+    {
+      "tag": "h3",
+      "en": "How are products matched?",
+      "ar": "كيف تتطابق المنتجات؟"
+    },
+    {
+      "tag": "p",
+      "en": "By SKU or barcode, never by name. If your codes are missing or repeated, cleaning them is the first task and it is worth doing even without a connection.",
+      "ar": "برمز SKU أو الباركود، وليس بالاسم أبدًا. إن كانت الرموز ناقصة أو مكررة فتنظيفها هو المهمة الأولى، وهي مفيدة حتى من دون ربط."
+    },
+    {
+      "tag": "h3",
+      "en": "When does data move?",
+      "ar": "متى تنتقل البيانات؟"
+    },
+    {
+      "tag": "p",
+      "en": "Orders usually should arrive at once through a webhook. Stock can follow on a schedule. The limits of the other platform's API decide part of this.",
+      "ar": "يُفضّل عادةً أن تصل الطلبات فورًا عبر Webhook، أما المخزون فيمكن أن ينتقل وفق جدول زمني. وتحدد قيود واجهة المنصة الأخرى جزءًا من ذلك."
+    },
+    {
+      "tag": "h3",
+      "en": "What happens when it fails?",
+      "ar": "ماذا يحدث عند التعثر؟"
+    },
+    {
+      "tag": "p",
+      "en": "Every connection fails sometimes. Failed records stay in a list with the reason, somebody can retry them, and a retry never creates a second order.",
+      "ar": "كل ربط يتعثر أحيانًا. تبقى السجلات المتعثرة في قائمة مع السبب، ويمكن لأحد الموظفين إعادة محاولتها، ولا تنشئ إعادة المحاولة طلبًا ثانيًا."
+    },
+    {
+      "tag": "h2",
+      "en": "Ready-made connector or custom work?",
+      "ar": "موديول ربط جاهز أم عمل مخصص؟"
+    },
+    {
+      "tag": "p",
+      "en": "Ready connectors exist for popular platforms, and I look at them first. They suit standard orders and one warehouse. Custom work makes sense when you have several branches, bundles, special taxes or a system nobody has written a connector for. With a ready one, check which direction stock moves; it is not the same in every connector.",
+      "ar": "توجد موديولات ربط جاهزة للمنصات المعروفة، وأنظر فيها أولًا. تناسب الطلبات العادية والمستودع الواحد. ويصبح العمل المخصص منطقيًا مع تعدد الفروع أو الباقات أو الضرائب الخاصة أو نظام لا يوجد له ربط جاهز. وإن اخترت جاهزًا فتحقق من اتجاه انتقال المخزون، فهو يختلف من موديول إلى آخر."
+    },
+    {
+      "tag": "h2",
+      "en": "What I need from you",
+      "ar": "ما أحتاجه منك"
+    },
+    {
+      "tag": "li",
+      "en": "Administrator access to the developer or API section of the other platform, preferably a test store.",
+      "ar": "صلاحية الدخول إلى قسم المطورين أو API في المنصة الأخرى، ويفضل أن يكون ذلك على متجر تجريبي."
+    },
+    {
+      "tag": "li",
+      "en": "A list of the products sold in both places, with their codes.",
+      "ar": "قائمة المنتجات المباعة في المكانين مع رموزها."
+    },
+    {
+      "tag": "li",
+      "en": "One example of each case: normal order, discount, refund, cash on delivery.",
+      "ar": "مثال لكل حالة: طلب عادي، وخصم، واسترجاع، ودفع عند الاستلام."
+    },
+    {
+      "tag": "h2",
+      "en": "What stays outside my control",
+      "ar": "ما يبقى خارج سيطرتي"
+    },
+    {
+      "tag": "p",
+      "en": "Platforms change their APIs and fees, and some ask you to approve an app or sign a merchant contract yourself. I tell you what each one requires before we begin, but approval and pricing remain with them.",
+      "ar": "تغيّر المنصات واجهاتها ورسومها، ويطلب بعضها أن تعتمد التطبيق أو توقّع عقد التاجر بنفسك. أوضّح لك متطلبات كل منصة قبل البدء، لكن الموافقة والتسعير يبقيان بيدها."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can you connect a system that is not on this list?",
+        "ar": "هل يمكنك ربط نظام غير موجود في القائمة؟"
+      },
+      "a": {
+        "en": "If it has a documented API, most likely. Send me the documentation link. If it only exports files, a scheduled import may be enough.",
+        "ar": "إن كانت له واجهة API موثقة فغالبًا نعم. أرسل لي رابط التوثيق. وإن كان يصدّر ملفات فقط فقد يكفي استيراد مجدول."
+      }
+    },
+    {
+      "q": {
+        "en": "Will our old store orders move to Odoo?",
+        "ar": "هل تنتقل طلبات المتجر القديمة إلى أودو؟"
+      },
+      "a": {
+        "en": "They can, but consider whether you need them. Importing old orders can affect stock and accounting, so I usually suggest a start date and a summary of what came before.",
+        "ar": "يمكن ذلك، لكن فكّر هل تحتاج إليها فعلًا. فاستيراد الطلبات القديمة قد يؤثر في المخزون والحسابات، لذلك أقترح عادةً تاريخ بداية مع ملخص لما سبقه."
+      }
+    },
+    {
+      "q": {
+        "en": "How do gateway fees appear in accounting?",
+        "ar": "كيف تظهر رسوم بوابة الدفع في الحسابات؟"
+      },
+      "a": {
+        "en": "The gateway transfers the amount after its fee, so the order total and the bank line differ. We agree with your accountant on an account for the fees and reconcile against it.",
+        "ar": "تحوّل البوابة المبلغ بعد خصم رسومها، فيختلف إجمالي الطلب عن حركة البنك. نتفق مع محاسبك على حساب للرسوم ونطابق على أساسه."
+      }
+    },
+    {
+      "q": {
+        "en": "I want my own developer to build it. Where should they start?",
+        "ar": "أريد أن ينفذ الربط مطوّر لدي، فمن أين يبدأ؟"
+      },
+      "a": {
+        "en": "The <a href=\"{{post:dev-api-integration}}\">Odoo API integration guide</a> covers access and common mistakes.",
+        "ar": "يغطي <a href=\"{{post:dev-api-integration}}\">شرح الربط عبر واجهة API في أودو</a> طريقة الوصول والأخطاء الشائعة."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-e-invoicing",
+    "ai-solutions",
+    "odoo-development"
+  ],
+  "related_work": [
+    "taqat-prop",
+    "relief-center"
+  ],
+  "cta": {
+    "en": "Name the two systems you want to connect",
+    "ar": "اذكر النظامين اللذين تريد ربطهما"
+  }
+}

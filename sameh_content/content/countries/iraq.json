@@ -1,0 +1,159 @@
+{
+  "key": "iraq",
+  "country_code": "IQ",
+  "name": {
+    "en": "Odoo in Iraq",
+    "ar": "أودو في العراق"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in Iraq",
+    "ar": "مطوّر أودو للشركات في العراق"
+  },
+  "summary": {
+    "en": "Dinar and dollar in the same day, Arabic documents, and a localization that covers only the basics. This is what an Odoo system in Iraq has to handle, and how I work on it from Cairo.",
+    "ar": "دينار ودولار في اليوم نفسه، ومستندات بالعربية، وحزمة محلية تغطي الأساسيات فقط. هذا ما على نظام أودو في العراق أن يتعامل معه، وهكذا أعمل عليه من القاهرة."
+  },
+  "icon": "map-pin",
+  "sequence": 10,
+  "meta_title": {
+    "en": "Odoo Developer in Iraq: Setup, Support, Upgrade",
+    "ar": "مطوّر أودو في العراق: تنفيذ ودعم وترقية"
+  },
+  "meta_description": {
+    "en": "Odoo for companies in Iraq: dinar and dollar accounting, what the Odoo 19 Iraqi package includes, and a client moved from version 17 to 19.",
+    "ar": "أودو للشركات في العراق: محاسبة بالدينار والدولار، وما تشمله الحزمة العراقية في أودو 19، وعميل انتقل من إصدار 17 إلى 19."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Iraq",
+    "ar": "مطور أودو في العراق"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo support in Iraq",
+      "Odoo Iraqi dinar and dollar",
+      "Odoo upgrade Iraq"
+    ],
+    "ar": [
+      "دعم أودو في العراق",
+      "نظام أودو دينار ودولار",
+      "ترقية أودو في العراق"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community includes an accounting package for Iraq with a chart of accounts, Arabic account names and a short list of taxes. It has no Iraqi e-invoicing module, so confirm the current rules with your accountant. I work remotely from Cairo and migrated Supplies Pack, a client in Iraq, from Odoo 17 to Odoo 19.",
+      "ar": "يتضمن أودو 19 Community حزمة محاسبية للعراق فيها شجرة حسابات وأسماء حسابات بالعربية وقائمة ضرائب قصيرة. ولا توجد فيه وحدة فوترة إلكترونية عراقية، فتأكد من القواعد الحالية مع محاسبك. أعمل عن بُعد من القاهرة، ونفذت ترقية Supplies Pack، وهو عميل في العراق، من أودو 17 إلى أودو 19."
+    },
+    {
+      "tag": "h2",
+      "en": "Dinar and dollar: what to settle first",
+      "ar": "الدينار والدولار: ما نحسمه أولًا"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>The company currency.</strong> Reports are kept in it. It is very hard to change once entries exist, so ask your accountant before the first invoice.",
+      "ar": "<strong>عملة الشركة.</strong> تُعدّ التقارير بها، ويصعب جدًا تغييرها بعد تسجيل القيود، فاسأل محاسبك قبل أول فاتورة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>The rate you use.</strong> The official rate and the market rate can differ. Odoo stores one rate per currency and date, so somebody must own that number and enter it.",
+      "ar": "<strong>سعر الصرف المعتمد.</strong> قد يختلف السعر الرسمي عن سعر السوق. يحفظ أودو سعرًا واحدًا لكل عملة في كل تاريخ، لذلك يجب أن يكون هناك مسؤول عن هذا الرقم وإدخاله."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Two cash boxes.</strong> A dollar journal and a dinar journal, each counted alone, make the end of the day easier to check.",
+      "ar": "<strong>صندوقان نقديان.</strong> يومية للدولار وأخرى للدينار، يُجرد كل منهما وحده، فتسهل مراجعة نهاية اليوم."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Rounding.</strong> Odoo keeps the dinar to three decimals, while nobody pays in fils. Cash rounding brings the total to an amount people can really hand over.",
+      "ar": "<strong>التقريب.</strong> يحفظ أودو الدينار بثلاث خانات عشرية، ولا أحد يدفع بالفلس. يجعل التقريب النقدي الإجمالي مبلغًا يمكن دفعه فعلًا."
+    },
+    {
+      "tag": "h2",
+      "en": "What Odoo 19 includes for Iraq, and what it does not",
+      "ar": "ما يشمله أودو 19 للعراق وما لا يشمله"
+    },
+    {
+      "tag": "p",
+      "en": "I checked the Community source code. There is an Iraqi accounting package with a chart of accounts, account names in Arabic and a short list of taxes: sales taxes of 15%, 20% and 300% for specific goods and services, and withholding of 3.3% and 7% for certain contracts. Your accountant should confirm which of them apply to you, including any difference in the Kurdistan Region.",
+      "ar": "راجعتُ الكود المصدري لنسخة Community. توجد حزمة محاسبة عراقية فيها دليل حسابات، وأسماء حسابات بالعربية، وقائمة قصيرة من الضرائب: ضرائب مبيعات بنسب 15% و20% و300% على سلع وخدمات محددة، واستقطاع بنسبة 3.3% و7% لعقود معينة. وعلى محاسبك أن يؤكد ما ينطبق عليك منها، بما في ذلك أي اختلاف في إقليم كردستان."
+    },
+    {
+      "tag": "p",
+      "en": "There is no Iraqi e-invoicing module. A compliance summary reviewed at the end of July 2026 listed no e-invoicing obligation in Iraq. Rules change, so confirm with your accountant before you rely on this.",
+      "ar": "لا يوجد موديول للفوترة الإلكترونية خاص بالعراق. وقد ذكر ملخص امتثال روجع في نهاية يوليو 2026 أنه لا إلزام بالفوترة الإلكترونية في العراق. تتغير القواعد، فتأكد من محاسبك قبل الاعتماد على ذلك."
+    },
+    {
+      "tag": "p",
+      "en": "The Gulf invoice layout with Arabic beside English is not part of the Iraqi package either. If your customers expect both languages on one page, plan the document as a small <a href=\"{{service:odoo-development}}\">customization</a>.",
+      "ar": "كذلك لا تتضمن الحزمة العراقية نموذج الفاتورة الخليجي الذي يضع العربية بجانب الإنجليزية. إن كان عملاؤك يتوقعون اللغتين في صفحة واحدة فخطط للمستند كعمل <a href=\"{{service:odoo-development}}\">تخصيص</a> صغير."
+    },
+    {
+      "tag": "h2",
+      "en": "Work I have done for a client in Iraq",
+      "ar": "عمل نفذته لعميل في العراق"
+    },
+    {
+      "tag": "p",
+      "en": "<a href=\"{{work:supplies-pack}}\">Supplies Pack</a> was running Odoo 17. I migrated it to Odoo 19 and I still work on the system. If you are on an older version, the <a href=\"{{service:odoo-migration}}\">migration page</a> explains how a copy is tested before the switch.",
+      "ar": "كانت <a href=\"{{work:supplies-pack}}\">Supplies Pack</a> تعمل على أودو 17. نقلتُها إلى أودو 19 وما زلت أعمل على النظام. إن كنت على إصدار أقدم فتوضح <a href=\"{{service:odoo-migration}}\">صفحة الترقية</a> كيف تُختبر نسخة قبل الانتقال."
+    },
+    {
+      "tag": "h2",
+      "en": "Working from Cairo with a team in Iraq",
+      "ar": "العمل من القاهرة مع فريق في العراق"
+    },
+    {
+      "tag": "p",
+      "en": "I have no office in Iraq. We work by call, shared screen and WhatsApp, in Arabic. Two things need planning. If the internet at a branch or shop is unstable, tell me early, because it affects where the server should be and how sales are recorded during a cut. And one person on your side should be able to check a printer or a cable while I am connected.",
+      "ar": "ليس لديّ مكتب في العراق. نعمل بالمكالمات ومشاركة الشاشة وواتساب، بالعربية. وهناك أمران يحتاجان إلى تخطيط: إن كان الإنترنت غير مستقر في فرع أو متجر فأخبرني مبكرًا، لأن ذلك يؤثر في مكان السيرفر وفي تسجيل المبيعات أثناء الانقطاع. ويلزم وجود شخص لديك يستطيع فحص طابعة أو كابل أثناء اتصالي."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can one invoice be in dollars and paid in dinars?",
+        "ar": "هل يمكن أن تكون الفاتورة بالدولار والدفع بالدينار؟"
+      },
+      "a": {
+        "en": "Yes. Odoo records the payment in its own currency and books the exchange difference. The result is only as good as the rate entered for that day.",
+        "ar": "نعم. يسجل أودو الدفعة بعملتها ويقيّد فرق الصرف. لكن دقة النتيجة تتوقف على السعر المُدخل لذلك اليوم."
+      }
+    },
+    {
+      "q": {
+        "en": "Our Odoo in Iraq stopped working. Where do we start?",
+        "ar": "توقف أودو لدينا في العراق، فمن أين نبدأ؟"
+      },
+      "a": {
+        "en": "Send a screenshot and your version. The <a href=\"{{service:odoo-support}}\">support page</a> lists what else helps.",
+        "ar": "أرسل صورة للشاشة ورقم الإصدار. وتذكر <a href=\"{{service:odoo-support}}\">صفحة الدعم</a> ما يفيد إرساله أيضًا."
+      }
+    },
+    {
+      "q": {
+        "en": "Do you know Iraqi tax law?",
+        "ar": "هل لديك معرفة بقانون الضرائب العراقي؟"
+      },
+      "a": {
+        "en": "No, and I do not advise on it. I set up what your accountant decides and test that the figures come out as expected.",
+        "ar": "لا، ولا أقدم استشارات فيه. أهيّئ ما يقرره محاسبك وأختبر أن الأرقام تظهر كما هو متوقع."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-migration",
+    "odoo-support",
+    "odoo-implementation"
+  ],
+  "related_work": [
+    "supplies-pack"
+  ],
+  "cta": {
+    "en": "Tell me your version and currencies",
+    "ar": "أخبرني بإصدارك والعملات التي تستخدمها"
+  }
+}

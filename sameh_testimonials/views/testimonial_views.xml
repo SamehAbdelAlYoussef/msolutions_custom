@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="testimonial_view_form" model="ir.ui.view">
+        <field name="name">sameh.testimonial.form</field>
+        <field name="model">sameh.testimonial</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_approve" type="object" string="Approve" class="btn-primary" invisible="is_sample or state != 'received' or not id"/>
+                    <button name="action_toggle_published" type="object" string="Publish" class="btn-primary" invisible="is_sample or state != 'approved' or is_published"/>
+                    <button name="action_toggle_published" type="object" string="Unpublish" invisible="not is_published"/>
+                    <button name="action_create_link" type="object" string="Create Review Link" invisible="is_sample or state != 'received' or not id"/>
+                    <button name="action_create_link" type="object" string="Renew Link" invisible="is_sample or state != 'requested'"/>
+                    <button name="action_cancel_link" type="object" string="Cancel Link" invisible="state != 'requested'"/>
+                    <button name="action_back_to_received" type="object" string="Back to Received" invisible="state != 'approved'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <field name="active" invisible="1"/>
+                    <field name="is_sample" invisible="1"/>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <widget name="web_ribbon" title="Sample" bg_color="text-bg-secondary" invisible="not is_sample"/>
+                    <widget name="web_ribbon" title="Published" invisible="not is_published or not active"/>
+                    <div class="alert alert-info" role="status" invisible="not request_url" groups="website.group_website_designer">
+                        Copy this private link and send it to the client yourself. It works once, until <field name="token_expiry" class="oe_inline"/>.
+                        <field name="request_url" widget="CopyClipboardChar"/>
+                    </div>
+                    <field name="photo" widget="image" class="oe_avatar"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="Client's name"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="role"/>
+                            <field name="company"/>
+                            <field name="country_id"/>
+                            <field name="project_url" placeholder="/work/... or https://..."/>
+                        </group>
+                        <group>
+                            <field name="date"/>
+                            <field name="original_lang"/>
+                            <field name="is_published" readonly="1"/>
+                            <field name="consent_date" invisible="not consent_date"/>
+                            <field name="logo" widget="image" options="{'size': [160, 80]}"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page name="review" string="Review">
+                            <field name="quote" placeholder="The client's own words"/>
+                        </page>
+                        <page name="preview" string="Preview">
+                            <field name="preview_html" readonly="1"/>
+                        </page>
+                        <page name="internal" string="Internal Note">
+                            <field name="source_note" placeholder="Where this review comes from: WhatsApp message, email, call..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="testimonial_view_list" model="ir.ui.view">
+        <field name="name">sameh.testimonial.list</field>
+        <field name="model">sameh.testimonial</field>
+        <field name="arch" type="xml">
+            <list decoration-muted="is_sample">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="company"/>
+                <field name="country_id" optional="show"/>
+                <field name="date"/>
+                <field name="state" widget="badge" decoration-success="state == 'approved'" decoration-info="state == 'received'"/>
+                <field name="is_published"/>
+                <field name="is_sample" optional="show"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="testimonial_view_kanban" model="ir.ui.view">
+        <field name="name">sameh.testimonial.kanban</field>
+        <field name="model">sameh.testimonial</field>
+        <field name="arch" type="xml">
+            <kanban>
+                <field name="is_sample"/>
+                <field name="is_published"/>
+                <templates>
+                    <t t-name="card" class="flex-row">
+                        <aside class="me-2">
+                            <field name="photo" widget="image" options="{'size': [64, 64]}" alt="Photo"/>
+                        </aside>
+                        <main>
+                            <field name="name" class="fw-bold fs-5"/>
+                            <span class="text-muted"><field name="role"/> <field name="company"/></span>
+                            <field name="quote" class="mt-1"/>
+                            <footer>
+                                <field name="state" widget="badge"/>
+                                <span t-if="record.is_published.raw_value" class="badge text-bg-success ms-1">Published</span>
+                                <span t-if="record.is_sample.raw_value" class="badge text-bg-secondary ms-1">Sample</span>
+                            </footer>
+                        </main>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="testimonial_view_search" model="ir.ui.view">
+        <field name="name">sameh.testimonial.search</field>
+        <field name="model">sameh.testimonial</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="company"/>
+                <field name="quote"/>
+                <filter name="received" string="To Approve" domain="[('state', '=', 'received'), ('is_sample', '=', False)]"/>
+                <filter name="requested" string="Waiting for the Client" domain="[('state', '=', 'requested')]"/>
+                <filter name="published" string="Published" domain="[('is_published', '=', True)]"/>
+                <separator/>
+                <filter name="real" string="Without Samples" domain="[('is_sample', '=', False)]"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="by_state" string="Status" context="{'group_by': 'state'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="testimonial_action" model="ir.actions.act_window">
+        <field name="name">Client Reviews</field>
+        <field name="res_model">sameh.testimonial</field>
+        <field name="view_mode">kanban,list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Add a client review</p>
+            <p>Type it in, or save the client's name and create a private link for them to write it.</p>
+        </field>
+    </record>
+
+    <menuitem id="menu_testimonial" parent="website.menu_content" sequence="28"
+              name="Client Reviews" action="testimonial_action" groups="website.group_website_designer"/>
+</odoo>

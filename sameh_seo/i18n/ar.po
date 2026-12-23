@@ -1,0 +1,1236 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 21:42+0000\n"
+"PO-Revision-Date: 2026-12-22 21:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "<span class=\"s_website_form_label_content\">Company</span>"
+msgstr "<span class=\"s_website_form_label_content\">الشركة</span>"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid ""
+"<span class=\"s_website_form_label_content\">Email</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">البريد الإلكتروني</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "<span class=\"s_website_form_label_content\">Phone</span>"
+msgstr "<span class=\"s_website_form_label_content\">الهاتف</span>"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid ""
+"<span class=\"s_website_form_label_content\">What do you need?</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">ما الذي تحتاجه؟</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid ""
+"<span class=\"s_website_form_label_content\">Your Name</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+msgstr ""
+"<span class=\"s_website_form_label_content\">الاسم</span><span "
+"class=\"s_website_form_mark\"> *</span>"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/sameh_service.py:0
+msgid "A question belongs to one service or to one country page."
+msgstr "السؤال يتبع خدمة واحدة أو صفحة دولة واحدة."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/blog_post.py:0
+msgid "A topic has two levels only: one guide and its supporting articles."
+msgstr "الموضوع من مستويين فقط: دليل رئيسي ومقالات داعمة له."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+#: model:website.menu,name:sameh_seo.menu_about
+msgid "About"
+msgstr "نبذة عني"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_page_action
+#: model:ir.ui.menu,name:sameh_seo.menu_sameh_page
+msgid "About and List Pages"
+msgstr "صفحة النبذة وصفحات القوائم"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__active
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__active
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__active
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__active
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__slug
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__slug
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__slug
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__slug
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__slug
+msgid "Address"
+msgstr "العنوان"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.countries_index
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_links
+msgid "All countries"
+msgstr "كل الدول"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_index
+msgid "All projects"
+msgstr "كل المشاريع"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.services_index
+msgid "All services"
+msgstr "كل الخدمات"
+
+#. module: sameh_seo
+#: model:ir.model.constraint,message:sameh_seo.constraint_sameh_case_study_slug_uniq
+#: model:ir.model.constraint,message:sameh_seo.constraint_sameh_country_page_slug_uniq
+#: model:ir.model.constraint,message:sameh_seo.constraint_sameh_page_mixin_slug_uniq
+#: model:ir.model.constraint,message:sameh_seo.constraint_sameh_page_slug_uniq
+#: model:ir.model.constraint,message:sameh_seo.constraint_sameh_service_slug_uniq
+msgid "Another page already uses this address."
+msgstr "هناك صفحة أخرى تستخدم هذا العنوان."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__answer
+msgid "Answer"
+msgstr "الإجابة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_search
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__blog_post_ids
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__blog_post_ids
+msgid "Articles"
+msgstr "المقالات"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_page
+msgid "Ask about this service"
+msgstr "اسأل عن هذه الخدمة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__ss_bing_verification
+#: model:ir.model.fields,field_description:sameh_seo.field_website__ss_bing_verification
+msgid "Bing Verification Code"
+msgstr "رمز التحقق من Bing"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Bing Webmaster Tools"
+msgstr "أدوات مشرفي المواقع من Bing"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_short
+msgid "Blog"
+msgstr "المدونة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_blog_post
+msgid "Blog Post"
+msgstr "منشور المدونة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__body
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__body
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__body
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__body
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__body
+msgid "Body"
+msgstr "النص"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.breadcrumbs
+msgid "Breadcrumb"
+msgstr "مسار الصفحة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__cta_text
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__cta_text
+msgid "Call to Action"
+msgstr "دعوة إلى التواصل"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__can_publish
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__can_publish
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__can_publish
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__can_publish
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__can_publish
+msgid "Can Publish"
+msgstr "يمكنه النشر"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_case_study_action
+#: model:ir.ui.menu,name:sameh_seo.menu_sameh_case_study
+msgid "Case Studies"
+msgstr "دراسات الحالة"
+
+#. module: sameh_seo
+#. odoo-javascript
+#: code:addons/sameh_seo/static/src/js/new_content.js:0
+#: model:ir.model,name:sameh_seo.model_sameh_case_study
+msgid "Case Study"
+msgstr "دراسة حالة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__url
+msgid "Client Website"
+msgstr "موقع العميل"
+
+#. module: sameh_seo
+#: model:ir.model.fields.selection,name:sameh_seo.selection__blog_post__search_intent__commercial
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_country_page__search_intent__commercial
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_keyword_mixin__search_intent__commercial
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_service__search_intent__commercial
+msgid "Commercial: compares options"
+msgstr "تجاري: يقارن بين الخيارات"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.faq_section
+msgid "Common questions"
+msgstr "أسئلة شائعة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_res_config_settings
+msgid "Config Settings"
+msgstr "تهيئة الإعدادات"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/controllers/main.py:0
+#: code:addons/sameh_seo/models/website.py:0
+#: model_terms:ir.ui.view,arch_db:sameh_seo.countries_index
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_links
+msgid "Countries"
+msgstr "الدول"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__country
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__country_id
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_page
+msgid "Country"
+msgstr "الدولة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_country_page
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__country_page_id
+msgid "Country Page"
+msgstr "صفحة دولة"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_country_page_action
+#: model:ir.ui.menu,name:sameh_seo.menu_sameh_country_page
+msgid "Country Pages"
+msgstr "صفحات الدول"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__cover_alt
+msgid "Cover Description"
+msgstr "وصف صورة الغلاف"
+
+#. module: sameh_seo
+#: model:ir.model,website_form_label:sameh_seo.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "إنشاء فرصة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__create_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__create_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__create_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__create_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__create_uid
+msgid "Created by"
+msgstr "أنشأه"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__create_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__create_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__create_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__create_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__create_date
+msgid "Created on"
+msgstr "تاريخ الإنشاء"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.cta
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid ""
+"Describe the problem or the project in a few lines. You get a direct answer "
+"about what can be done."
+msgstr ""
+"اكتب المشكلة أو المشروع في سطور قليلة، وستحصل على رد مباشر بما يمكن عمله."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_keyword_mixin__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__display_name
+#: model:ir.model.fields,field_description:sameh_seo.field_website__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_page
+msgid "Fixed Page Texts"
+msgstr "نصوص الصفحات الثابتة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__flag_url
+msgid "Flag"
+msgstr "العلم"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__focus_keyword
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__focus_keyword
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_keyword_mixin__focus_keyword
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__focus_keyword
+msgid "Focus Keyword"
+msgstr "الكلمة المفتاحية الرئيسية"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+msgid "Hello, I have a question about Odoo."
+msgstr "مرحبًا، لدي سؤال عن أودو."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+msgid "Hello, I have a question about: %s"
+msgstr "مرحبًا، لدي سؤال عن: %s"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/controllers/main.py:0
+msgid "Home"
+msgstr "الرئيسية"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__id
+#: model:ir.model.fields,field_description:sameh_seo.field_crm_lead__id
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_keyword_mixin__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__id
+#: model:ir.model.fields,field_description:sameh_seo.field_website__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_1920
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_1920
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_1920
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_1920
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_1920
+msgid "Image"
+msgstr "الصورة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_1024
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_1024
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_1024
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_1024
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_1024
+msgid "Image 1024"
+msgstr "صورة 1024"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_128
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_128
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_128
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_128
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_128
+msgid "Image 128"
+msgstr "صورة 128"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_256
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_256
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_256
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_256
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_256
+msgid "Image 256"
+msgstr "صورة 256"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_512
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_512
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_512
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_512
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_512
+msgid "Image 512"
+msgstr "صورة 512"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__image_alt
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__image_alt
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__image_alt
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__image_alt
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__image_alt
+msgid "Image Description"
+msgstr "وصف الصورة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_content
+msgid "In this article"
+msgstr "في هذا المقال"
+
+#. module: sameh_seo
+#: model:ir.model.fields.selection,name:sameh_seo.selection__blog_post__search_intent__informational
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_country_page__search_intent__informational
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_keyword_mixin__search_intent__informational
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_service__search_intent__informational
+msgid "Informational: wants to learn"
+msgstr "معلوماتي: يريد أن يعرف"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_res_config_settings__ss_whatsapp
+#: model:ir.model.fields,help:sameh_seo.field_website__ss_whatsapp
+msgid "International format, digits only, for example 201234567890."
+msgstr "بالصيغة الدولية وبالأرقام فقط، مثل 201234567890."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__is_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__is_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__is_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__is_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__is_published
+msgid "Is Published"
+msgstr "منشور"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Job"
+msgstr "الوظيفة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__ss_person_job
+#: model:ir.model.fields,field_description:sameh_seo.field_website__ss_person_job
+msgid "Job Title"
+msgstr "المسمى الوظيفي"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__last_reviewed_date
+msgid "Last Reviewed"
+msgstr "آخر مراجعة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__write_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__write_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__write_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__write_uid
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__write_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__write_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__write_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__write_date
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__slug
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__slug
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__slug
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__slug
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__slug
+msgid ""
+"Last part of the page address. Small Latin letters, digits and hyphens."
+msgstr "الجزء الأخير من عنوان الصفحة. حروف لاتينية صغيرة وأرقام وشرطات."
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_crm_lead
+msgid "Lead"
+msgstr "عميل مهتم"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__link_suggestions
+msgid "Link Suggestions"
+msgstr "اقتراحات الروابط"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+msgid "Links to Consider"
+msgstr "روابط مقترحة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_complete
+msgid "Main guide:"
+msgstr "الدليل الرئيسي:"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Meta Keywords"
+msgstr "الكلمات المفتاحية"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_complete
+msgid "More on this topic"
+msgstr "المزيد في هذا الموضوع"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__name
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Name"
+msgstr "الاسم"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_case_study_action_add
+msgid "New Case Study"
+msgstr "دراسة حالة جديدة"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_country_page_action_add
+msgid "New Country Page"
+msgstr "صفحة دولة جديدة"
+
+#. module: sameh_seo
+#: model:ir.actions.act_window,name:sameh_seo.sameh_service_action_add
+msgid "New Service"
+msgstr "خدمة جديدة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+msgid "No suggestion for now."
+msgstr "لا توجد اقتراحات الآن."
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_search
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_search
+msgid "Not Published"
+msgstr "غير منشور"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__odoo_version
+msgid "Odoo Version"
+msgstr "إصدار أودو"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_page
+msgid "Odoo version"
+msgstr "إصدار أودو"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "One address per line"
+msgstr "عنوان في كل سطر"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_res_config_settings__ss_person_links
+#: model:ir.model.fields,help:sameh_seo.field_website__ss_person_links
+msgid "One address per line: LinkedIn, GitHub and so on."
+msgstr "عنوان في كل سطر: LinkedIn وGitHub وغيرهما."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__icon
+msgid "One word the design uses to pick a drawing, for example support."
+msgstr "كلمة واحدة يختار بها التصميم الرسم المناسب، مثل support."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_res_config_settings__ss_bing_verification
+#: model:ir.model.fields,help:sameh_seo.field_website__ss_bing_verification
+msgid "Only the code in content=\"...\" of the msvalidate.01 tag."
+msgstr "الرمز الموجود داخل content=\"...\" في وسم msvalidate.01 فقط."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__canonical_url
+msgid ""
+"Only when this article was first published elsewhere: full address of the "
+"original."
+msgstr "فقط إذا نُشر المقال أولًا في موقع آخر: العنوان الكامل للأصل."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__canonical_url
+msgid "Original Address"
+msgstr "العنوان الأصلي"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__h1
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__h1
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__h1
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__h1
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__h1
+msgid "Page Heading"
+msgstr "عنوان الصفحة الظاهر"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Page Text"
+msgstr "نص الصفحة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_crm_lead__ss_source_url
+#: model_terms:ir.ui.view,arch_db:sameh_seo.crm_lead_view_search
+msgid "Page of Origin"
+msgstr "الصفحة التي جاء منها"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__ss_person_name
+#: model:ir.model.fields,field_description:sameh_seo.field_website__ss_person_name
+msgid "Person Name"
+msgstr "اسم الشخص"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__pillar_post_id
+msgid "Pillar Article"
+msgstr "المقال الرئيسي"
+
+#. module: sameh_seo
+#. odoo-javascript
+#: code:addons/sameh_seo/static/src/js/new_content.js:0
+msgid "Present a project"
+msgstr "اعرض مشروعًا"
+
+#. module: sameh_seo
+#. odoo-javascript
+#: code:addons/sameh_seo/static/src/js/new_content.js:0
+msgid "Present a service"
+msgstr "اعرض خدمة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Profiles"
+msgstr "الحسابات"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Proves to Bing that the site is yours."
+msgstr "يثبت لـ Bing أن الموقع لك."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__ss_person_links
+#: model:ir.model.fields,field_description:sameh_seo.field_website__ss_person_links
+msgid "Public Profiles"
+msgstr "الحسابات العامة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_page_mixin
+msgid "Public page with its own address"
+msgstr "صفحة عامة لها عنوان خاص"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_search
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_search
+msgid "Published"
+msgstr "منشور"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__name
+msgid "Question"
+msgstr "السؤال"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_service_faq
+msgid "Question on a Service or Country Page"
+msgstr "سؤال في صفحة خدمة أو دولة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__faq_ids
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__faq_ids
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Questions"
+msgstr "الأسئلة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__reading_time
+msgid "Reading Time (min)"
+msgstr "مدة القراءة (دقيقة)"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__related_post_ids
+msgid "Related Articles"
+msgstr "مقالات ذات صلة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Related Pages"
+msgstr "صفحات ذات صلة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__related_service_ids
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__related_service_ids
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__related_service_ids
+msgid "Related Services"
+msgstr "خدمات ذات صلة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__case_study_ids
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__case_study_ids
+msgid "Related Work"
+msgstr "أعمال ذات صلة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_complete
+msgid "Related articles"
+msgstr "مقالات ذات صلة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_complete
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_page
+msgid "Related services"
+msgstr "خدمات ذات صلة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_page
+msgid "Related work"
+msgstr "أعمال ذات صلة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__website_id
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__website_id
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__website_id
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__website_id
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__website_id
+msgid "Restrict to a specific website."
+msgstr "قصره على موقع محدد."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__is_seo_optimized
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__is_seo_optimized
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__is_seo_optimized
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__is_seo_optimized
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__is_seo_optimized
+msgid "SEO optimized"
+msgstr "محسّن لمحركات البحث"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Search"
+msgstr "البحث"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Search Description"
+msgstr "وصف نتيجة البحث"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__search_intent
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__search_intent
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_keyword_mixin__search_intent
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__search_intent
+msgid "Search Intent"
+msgstr "غرض البحث"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_case_study_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_country_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_page_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "Search Title"
+msgstr "عنوان نتيجة البحث"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__secondary_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__secondary_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_keyword_mixin__secondary_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__secondary_keywords
+msgid "Secondary Keywords"
+msgstr "كلمات مفتاحية إضافية"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__client_sector
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_page
+msgid "Sector"
+msgstr "القطاع"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+#: model_terms:ir.ui.view,arch_db:sameh_seo.cta
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "Send your request"
+msgstr "أرسل طلبك"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__seo_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__seo_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__seo_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__seo_name
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__seo_name
+msgid "Seo name"
+msgstr "اسم الرابط"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__secondary_keywords
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__secondary_keywords
+#: model:ir.model.fields,help:sameh_seo.field_sameh_keyword_mixin__secondary_keywords
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__secondary_keywords
+msgid "Separate them with commas."
+msgstr "افصل بينها بفاصلة."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__sequence
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__sequence
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__sequence
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__sequence
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__sequence
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__sequence
+msgid "Sequence"
+msgstr "الترتيب"
+
+#. module: sameh_seo
+#. odoo-javascript
+#: code:addons/sameh_seo/static/src/js/new_content.js:0
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service_faq__service_id
+msgid "Service"
+msgstr "خدمة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_service
+msgid "Service Page"
+msgstr "صفحة خدمة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Service Provider"
+msgstr "مقدم الخدمة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_crm_lead__ss_service_id
+#: model_terms:ir.ui.view,arch_db:sameh_seo.crm_lead_view_search
+msgid "Service of Interest"
+msgstr "الخدمة المطلوبة"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/controllers/main.py:0
+#: code:addons/sameh_seo/models/website.py:0
+#: model:ir.actions.act_window,name:sameh_seo.sameh_service_action
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__service_ids
+#: model:ir.ui.menu,name:sameh_seo.menu_sameh_service
+#: model:website.menu,name:sameh_seo.menu_services
+#: model_terms:ir.ui.view,arch_db:sameh_seo.services_index
+msgid "Services"
+msgstr "الخدمات"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_page
+msgid "Services in this project"
+msgstr "الخدمات في هذا المشروع"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Shown as a button on services, projects and articles."
+msgstr "يظهر زرًا في صفحات الخدمات والمشاريع والمقالات."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__h1
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__h1
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__h1
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__h1
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__h1
+msgid "Shown at the top of the page. The name is used when empty."
+msgstr "يظهر أعلى الصفحة. يُستخدم الاسم إذا تُرك فارغًا."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__last_reviewed_date
+msgid "Shown on the article. Change it only after a real review."
+msgstr "يظهر في المقال. لا تغيّره إلا بعد مراجعة فعلية."
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__summary
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__summary
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__summary
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__summary
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__summary
+msgid "Summary"
+msgstr "الملخص"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_blog_post__cluster_post_ids
+msgid "Supporting Articles"
+msgstr "المقالات الداعمة"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_sameh_keyword_mixin
+msgid "Target keywords of a page"
+msgstr "الكلمات المفتاحية للصفحة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.cta
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "Tell me what you need from Odoo"
+msgstr "أخبرني بما تحتاجه من أودو"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+msgid "The Bing code holds only letters and digits."
+msgstr "رمز Bing يتكون من حروف لاتينية وأرقام فقط."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/sameh_case_study.py:0
+msgid "The client website must be a full http or https address."
+msgstr "موقع العميل يجب أن يكون عنوانًا كاملًا يبدأ بـ http أو https."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__website_absolute_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__website_absolute_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__website_absolute_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__website_absolute_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__website_absolute_url
+msgid "The full absolute URL to access the document through the website."
+msgstr "العنوان الكامل للصفحة على الموقع."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__website_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__website_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__website_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__website_url
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__website_url
+msgid "The full relative URL to access the document through the website."
+msgstr "عنوان الصفحة داخل الموقع."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__pillar_post_id
+msgid ""
+"The main guide of the topic this article belongs to. Leave empty on the "
+"guide itself."
+msgstr ""
+"الدليل الرئيسي للموضوع الذي ينتمي إليه المقال. اتركه فارغًا في الدليل نفسه."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__focus_keyword
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__focus_keyword
+#: model:ir.model.fields,help:sameh_seo.field_sameh_keyword_mixin__focus_keyword
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__focus_keyword
+msgid ""
+"The one search phrase this page should answer. Use it on one page only."
+msgstr ""
+"عبارة البحث الواحدة التي تجيب عنها هذه الصفحة. استخدمها في صفحة واحدة فقط."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/blog_post.py:0
+msgid "The original address must be a full http or https address."
+msgstr "العنوان الأصلي يجب أن يكون كاملًا ويبدأ بـ http أو https."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_crm_lead__ss_source_url
+msgid "The page the visitor was reading before sending the form."
+msgstr "الصفحة التي كان الزائر يقرؤها قبل إرسال النموذج."
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "The person search engines see behind this site."
+msgstr "الشخص الذي تراه محركات البحث وراء هذا الموقع."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+msgid "This is not a full web address: %s"
+msgstr "هذا ليس عنوان موقع كاملًا: %s"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+msgid "Topic"
+msgstr "الموضوع"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+msgid "Topic and Links"
+msgstr "الموضوع والروابط"
+
+#. module: sameh_seo
+#: model:ir.model.fields.selection,name:sameh_seo.selection__blog_post__search_intent__transactional
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_country_page__search_intent__transactional
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_keyword_mixin__search_intent__transactional
+#: model:ir.model.fields.selection,name:sameh_seo.selection__sameh_service__search_intent__transactional
+msgid "Transactional: ready to ask or buy"
+msgstr "شرائي: مستعد للسؤال أو الشراء"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__flag_url
+msgid "Url of static flag image"
+msgstr "رابط صورة العلم"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/seo_mixins.py:0
+msgid ""
+"Use only small Latin letters, digits and single hyphens in the address."
+msgstr "استخدم في العنوان حروفًا لاتينية صغيرة وأرقامًا وشرطات مفردة فقط."
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_page
+msgid "Useful articles"
+msgstr "مقالات مفيدة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "Verification code"
+msgstr "رمز التحقق"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_published
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_published
+msgid "Visible on current website"
+msgstr "ظاهر على الموقع الحالي"
+
+#. module: sameh_seo
+#: model:ir.model,name:sameh_seo.model_website
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_id
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_id
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_page
+msgid "Website"
+msgstr "الموقع الإلكتروني"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_absolute_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_absolute_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_absolute_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_absolute_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_absolute_url
+msgid "Website Absolute URL"
+msgstr "العنوان الكامل على الموقع"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_url
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_url
+msgid "Website URL"
+msgstr "عنوان الصفحة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_meta_description
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_meta_description
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_meta_description
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_meta_description
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_meta_description
+msgid "Website meta description"
+msgstr "وصف الصفحة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_meta_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_meta_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_meta_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_meta_keywords
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_meta_keywords
+msgid "Website meta keywords"
+msgstr "الكلمات المفتاحية للصفحة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_meta_title
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_meta_title
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_meta_title
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_meta_title
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_meta_title
+msgid "Website meta title"
+msgstr "عنوان نتيجة البحث"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_case_study__website_meta_og_img
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_country_page__website_meta_og_img
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page__website_meta_og_img
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_page_mixin__website_meta_og_img
+#: model:ir.model.fields,field_description:sameh_seo.field_sameh_service__website_meta_og_img
+msgid "Website opengraph image"
+msgstr "صورة المشاركة"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__cover_alt
+msgid "What the cover image shows. The title is used when empty."
+msgstr "ما يظهر في صورة الغلاف. يُستخدم العنوان إذا تُرك فارغًا."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_sameh_case_study__image_alt
+#: model:ir.model.fields,help:sameh_seo.field_sameh_country_page__image_alt
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page__image_alt
+#: model:ir.model.fields,help:sameh_seo.field_sameh_page_mixin__image_alt
+#: model:ir.model.fields,help:sameh_seo.field_sameh_service__image_alt
+msgid "What the image shows. The name is used when empty."
+msgstr "ما يظهر في الصورة. يُستخدم الاسم إذا تُرك فارغًا."
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+#: model_terms:ir.ui.view,arch_db:sameh_seo.cta
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_page
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.res_config_settings_view_form
+msgid "WhatsApp Contact"
+msgstr "التواصل عبر واتساب"
+
+#. module: sameh_seo
+#: model:ir.model.fields,field_description:sameh_seo.field_res_config_settings__ss_whatsapp
+#: model:ir.model.fields,field_description:sameh_seo.field_website__ss_whatsapp
+msgid "WhatsApp Number"
+msgstr "رقم واتساب"
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_blog_post__related_post_ids
+msgid ""
+"When empty, articles of the same topic are shown, then articles with the "
+"same tags."
+msgstr ""
+"إذا تُرك فارغًا تظهر مقالات الموضوع نفسه، ثم المقالات ذات الوسوم المشتركة."
+
+#. module: sameh_seo
+#: model:ir.model.fields,help:sameh_seo.field_res_config_settings__ss_person_name
+#: model:ir.model.fields,help:sameh_seo.field_website__ss_person_name
+msgid "Who offers the services. Used in structured data."
+msgstr "من يقدم الخدمات. يُستخدم في البيانات المنظمة."
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/controllers/main.py:0
+#: code:addons/sameh_seo/models/website.py:0
+#: model:website.menu,name:sameh_seo.menu_work
+#: model_terms:ir.ui.view,arch_db:sameh_seo.work_index
+msgid "Work"
+msgstr "الأعمال"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/website.py:0
+msgid "Write the WhatsApp number with the country code, digits only."
+msgstr "اكتب رقم واتساب مع رمز الدولة، أرقام فقط."
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form_add
+msgid "e.g. Odoo Technical Support"
+msgstr "مثال: الدعم الفني لنظام أودو"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_view_form
+msgid "https://"
+msgstr ""
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_content
+#: model_terms:ir.ui.view,arch_db:sameh_seo.post_card
+msgid "min read"
+msgstr "د قراءة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.sameh_service_view_form
+msgid "odoo-support"
+msgstr ""
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/blog_post.py:0
+msgid "related service that is not linked yet"
+msgstr "خدمة ذات صلة بلا رابط حتى الآن"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/blog_post.py:0
+msgid "the guide of this topic is not linked yet"
+msgstr "لا يوجد رابط لدليل هذا الموضوع حتى الآن"
+
+#. module: sameh_seo
+#. odoo-python
+#: code:addons/sameh_seo/models/blog_post.py:0
+msgid "the text mentions \"%s\""
+msgstr "النص يذكر \"%s\""
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.blog_post_content
+msgid "· Last reviewed"
+msgstr "· آخر مراجعة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "Planning a whole project?"
+msgstr "تخطط لمشروع كامل؟"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.service_form
+msgid "Request a consultation"
+msgstr "اطلب استشارة"
+
+#. module: sameh_seo
+#: model_terms:ir.ui.view,arch_db:sameh_seo.country_page
+msgid "Odoo in other countries"
+msgstr "أودو في دول أخرى"

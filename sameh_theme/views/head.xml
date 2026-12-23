@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- What the first screen needs, asked for first. The editor keeps Odoo's own head. -->
+    <template id="head" inherit_id="website.layout" name="Fast First Screen">
+        <!-- 76 KB of icons ahead of the text. Without the preload the browser still
+             fetches the icon font, but only on pages that show an icon. -->
+        <xpath expr="//head//link[@rel='preload'][contains(@href, 'fontawesome')]" position="replace">
+            <link t-if="(lang or '').startswith('ar')" rel="preload" href="/sameh_theme/static/fonts/alexandria-arabic.woff2" as="font" type="font/woff2" crossorigin=""/>
+            <link t-else="" rel="preload" href="/sameh_theme/static/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin=""/>
+        </xpath>
+        <!-- Odoo starts its large script (500 KB) the moment the page is loaded, in one
+             piece, which keeps a phone busy for more than a second just when the visitor
+             wants to read or tap. Here:
+             1. it is still fetched at once, but runs at the first touch, scroll, key or
+                mouse move, or by itself 3.5 seconds later (at once with a form on the
+                first screen);
+             2. its modules start in short slices, so a tap is answered in between.
+             Odoo's own loader runs the "data-src" scripts one after the other and waits for
+             each to load. Two gates that never load by themselves stand before and behind
+             its script; all of Odoo's page code waits for the second one, and clicks made
+             before are repeated by Odoo. Signed-in people and the editor get the standard way.
+             Do not use the characters &amp;, &lt; or &gt; in the script: QWeb escapes them. -->
+        <xpath expr="//head//link[@rel='shortcut icon']" position="after">
+            <t t-set="sh_gates" t-value="request and not editable and not translatable and request.env.user._is_public() and not request.httprequest.path.startswith('/web')"/>
+            <script t-if="sh_gates" id="sh-gate" type="text/plain" data-src="#"></script>
+        </xpath>
+        <xpath expr="//head" position="inside">
+            <t t-if="sh_gates">
+                <script id="sh-gate2" type="text/plain" data-src="#"></script>
+                <script>
+                    (function (d, w) {
+                        var signs = ["pointerdown", "pointermove", "touchstart", "keydown", "wheel", "scroll"];
+                        var asked = false, big = d.querySelectorAll("script[data-src]:not([type='text/plain'])");
+                        function open(id) {
+                            var gate = d.getElementById(id);
+                            // Still there: Odoo has not reached this gate yet.
+                            if (gate.hasAttribute("data-src")) { setTimeout(open, 30, id); return; }
+                            gate.dispatchEvent(new Event("load"));
+                        }
+                        function start() {
+                            var loader = w.odoo.loader, last = big[big.length - 1];
+                            if (!last || !loader || !loader.findJob || !loader.startModule) { open("sh-gate2"); open("sh-gate"); return; }
+                            // Collect the modules while the script is read, start them afterwards.
+                            loader.startModules = function () {};
+                            loader.checkErrorProm = Promise.resolve();
+                            function done() {
+                                delete loader.startModules;
+                                loader.checkErrorProm = null;
+                                loader.reportErrors(loader.findErrors());
+                                open("sh-gate2");
+                            }
+                            function slice() {
+                                var until = performance.now() + 25, job = loader.findJob();
+                                while (job) {
+                                    try { loader.startModule(job); } catch (error) { w.reportError(error); }
+                                    if (Math.max(performance.now(), until) !== until) { setTimeout(slice); return; }
+                                    job = loader.findJob();
+                                }
+                                done();
+                            }
+                            last.addEventListener("load", function () { setTimeout(slice); });
+                            last.addEventListener("error", done);
+                            open("sh-gate");
+                        }
+                        function ask() {
+                            if (asked) { return; }
+                            asked = true;
+                            signs.forEach(function (sign) { w.removeEventListener(sign, ask, true); });
+                            start();
+                        }
+                        signs.forEach(function (sign) { w.addEventListener(sign, ask, {capture: true, passive: true}); });
+                        w.addEventListener("load", function () {
+                            big.forEach(function (script) {
+                                if (!script.dataset.src) { return; }
+                                // Into the browser cache. Not a preload: Chrome warns when that waits.
+                                w.fetch(script.dataset.src, {priority: "low"}).then(function (answer) { return answer.blob(); }).catch(function () {});
+                            });
+                            // A form on the first screen: ready before somebody writes in it.
+                            var form = d.querySelector("#wrap form");
+                            var ahead = form ? form.getBoundingClientRect().top - w.innerHeight : 1;
+                            setTimeout(ask, ahead === Math.abs(ahead) ? 3500 : 0);
+                        });
+                    })(document, window);
+                </script>
+            </t>
+        </xpath>
+    </template>
+</odoo>

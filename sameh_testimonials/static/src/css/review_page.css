@@ -1,0 +1,20 @@
+.sr-body { margin: 0; background: #0b0b0b; color: #f2f0ed; font: 17px/1.55 system-ui, "Segoe UI", Tahoma, sans-serif; }
+.sr-main { box-sizing: border-box; max-width: 42rem; margin: 0 auto; padding: clamp(2rem, 7vw, 5rem) 1.2rem; }
+.sr-main h1 { margin: 0 0 .4rem; font-weight: 500; font-size: clamp(1.6rem, 5vw, 2.4rem); line-height: 1.3; }
+.sr-main p { margin: .3rem 0; color: #a3a19d; }
+.sr-main form { display: grid; gap: 1.2rem; margin-top: 2rem; }
+.sr-main label { display: grid; gap: .4rem; }
+.sr-main label > span { display: flex; justify-content: space-between; gap: 1rem; }
+.sr-main b { font-weight: 400; color: #a3a19d; }
+.sr-main input:not([type="checkbox"]), .sr-main textarea, .sr-main select { box-sizing: border-box; width: 100%; padding: .8rem 1rem; font: inherit; color: inherit; background: var(--raise, #1a1a19); border: 1px solid var(--rim, #5a5955); border-radius: 12px; }
+.sr-main textarea { resize: vertical; }
+.sr-main small { color: #a3a19d; }
+.sr-main .sr-check { grid-template-columns: auto 1fr; align-items: start; gap: .8rem; }
+.sr-main .sr-check input { width: 1.3rem; height: 1.3rem; margin: .15rem 0 0; accent-color: #d4af61; }
+.sr-main .sr-check span { display: grid; gap: .4rem; }
+.sr-main button { padding: 1rem; font: inherit; font-weight: 500; color: #0b0b0b; background: #f2f0ed; border: 0; border-radius: 99px; cursor: pointer; }
+.sr-main button b { color: var(--rim-2, #4a4946); margin-inline-start: .5rem; }
+.sr-main :focus-visible { outline: 2px solid #d4af61; outline-offset: 3px; }
+.sr-errors { margin-top: 1.5rem; padding: .8rem 1rem; border: 1px solid #f2f0ed; border-radius: 12px; }
+.sr-errors p { color: #f2f0ed; }
+.sr-errors span { display: block; }

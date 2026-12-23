@@ -1,0 +1,286 @@
+{
+  "key": "erp-upgrade-18-to-19",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "Upgrade Odoo 18 to 19: what changes and a safe order of work",
+    "ar": "الترقية من أودو 18 إلى 19: ما الذي يتغير وترتيب العمل الآمن"
+  },
+  "subtitle": {
+    "en": "A checklist for owners, and the code changes your developer has to make",
+    "ar": "قائمة فحص لأصحاب الأعمال، والتغييرات البرمجية المطلوبة من المطوّر"
+  },
+  "teaser": {
+    "en": "The database part of an upgrade is only half of it. Custom modules, stock valuation and integrations decide how long it really takes.",
+    "ar": "تحويل قاعدة البيانات نصف العمل فقط. الموديولات المخصصة وتقييم المخزون وعمليات الربط هي التي تحدد المدة الفعلية."
+  },
+  "tags": [
+    {
+      "en": "Upgrade",
+      "ar": "الترقية"
+    },
+    {
+      "en": "Odoo 19",
+      "ar": "أودو 19"
+    }
+  ],
+  "meta_title": {
+    "en": "Upgrade Odoo 18 to 19: Checklist and Code Changes",
+    "ar": "الترقية من أودو 18 إلى 19: قائمة فحص وتغييرات الكود"
+  },
+  "meta_description": {
+    "en": "How to upgrade Odoo 18 to 19 safely: Enterprise and Community routes, what breaks in custom modules, what to test, and a plan for the final day.",
+    "ar": "كيف تنتقل من أودو 18 إلى 19 بأمان: مسار Enterprise وCommunity، وما يتعطل في الموديولات المخصصة، وما تختبره، وخطة يوم التنفيذ."
+  },
+  "primary_keyword": {
+    "en": "upgrade Odoo 18 to 19",
+    "ar": "الترقية من أودو 18 إلى 19"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo 19 upgrade checklist",
+      "Odoo 18 custom modules in 19"
+    ],
+    "ar": [
+      "خطوات الترقية إلى أودو 19",
+      "قائمة فحص ترقية أودو"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-migration",
+    "odoo-development",
+    "odoo-support"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "dev-custom-module",
+    "dev-api-integration",
+    "support-stock-valuation-mismatch"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "To upgrade Odoo 18 to 19 safely, convert a <strong>copy</strong> of your database, adapt your custom modules to version 19, compare the figures between the two versions, let your team test real work, and only then repeat the same steps on the live system. Nothing in the first four steps touches your daily work.",
+      "ar": "للترقية من أودو 18 إلى 19 بأمان، حوّل <strong>نسخة</strong> من قاعدة بياناتك، وعدّل موديولاتك المخصصة لتناسب الإصدار 19، وقارن الأرقام بين الإصدارين، ودع فريقك يختبر عمله الحقيقي، وبعد ذلك فقط كرّر الخطوات نفسها على النظام العامل. الخطوات الأربع الأولى لا تمس عملك اليومي إطلاقًا."
+    },
+    {
+      "tag": "p",
+      "en": "The size of the job depends less on the number of users than on how many custom modules and connected systems you have. This article is part of the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a>.",
+      "ar": "وحجم العمل لا يتوقف على عدد المستخدمين بقدر ما يتوقف على عدد الموديولات المخصصة والأنظمة المرتبطة لديك. هذا المقال جزء من <a href=\"{{post:erp-guide}}\">دليل تطبيق نظام ERP</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Should you upgrade now?",
+      "ar": "هل الترقية الآن قرار صحيح؟"
+    },
+    {
+      "tag": "p",
+      "en": "Good reasons are: you need something that exists only in version 19, your version is close to the end of its support, or you are about to build new custom work and do not want to build it twice. According to <a href=\"https://www.odoo.com/documentation/19.0/administration/upgrade.html\">Odoo's documentation</a>, each major version is supported for three years.",
+      "ar": "الأسباب الوجيهة هي: حاجتك إلى ميزة لا توجد إلا في الإصدار 19، أو اقتراب نهاية دعم إصدارك، أو أنك على وشك تنفيذ تطوير جديد ولا تريد تنفيذه مرتين. وبحسب <a href=\"https://www.odoo.com/documentation/19.0/administration/upgrade.html\">وثائق أودو</a>، يُدعم كل إصدار رئيسي لمدة ثلاث سنوات."
+    },
+    {
+      "tag": "p",
+      "en": "If version 18 works well and none of these applies, waiting is a valid choice. Avoid starting in your busiest season or in the weeks before you close the financial year. If you are considering version 20 instead, check first that your modules and connectors exist for it.",
+      "ar": "وإذا كان الإصدار 18 يعمل جيدًا ولا ينطبق عليك أي من ذلك، فالانتظار خيار سليم. تجنب البدء في موسم الذروة أو في الأسابيع التي تسبق إقفال السنة المالية. وإذا كنت تفكر في الإصدار 20 بدلًا منه، فتأكد أولًا من توفر موديولاتك وأدوات الربط له."
+    },
+    {
+      "tag": "h2",
+      "en": "Two routes: Enterprise and Community",
+      "ar": "مساران: Enterprise وCommunity"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Enterprise:</strong> Odoo converts the standard data as part of the subscription. You request a test database, and it comes back with scheduled actions and outgoing email disabled. Your custom modules must already exist for version 19.",
+      "ar": "<strong>Enterprise:</strong> تحوّل أودو البيانات القياسية ضمن الاشتراك. تطلب قاعدة اختبار فتعود إليك والإجراءات المجدولة والبريد الصادر فيها متوقفة. ويجب أن تكون موديولاتك المخصصة جاهزة للإصدار 19."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Community:</strong> the usual tool is <a href=\"https://github.com/OCA/OpenUpgrade\">OpenUpgrade</a>, a project of the Odoo Community Association. It has a 19.0 branch with a list showing which modules are finished. In December 2026 sales, purchase, stock, manufacturing and accounting were marked done, while the Saudi and Egyptian e-invoicing modules had no status yet. Compare that list with your installed modules before you promise anyone a date.",
+      "ar": "<strong>Community:</strong> الأداة المعتادة هي <a href=\"https://github.com/OCA/OpenUpgrade\">OpenUpgrade</a>، وهو مشروع لجمعية مجتمع أودو OCA. له فرع للإصدار 19.0 وقائمة توضح الموديولات المكتملة. في ديسمبر 2026 كانت المبيعات والمشتريات والمخزون والتصنيع والمحاسبة مكتملة فيها، بينما لم تُحدَّد بعد حالة موديولات الفاتورة الإلكترونية السعودية والمصرية. قارن هذه القائمة بالموديولات المثبتة لديك قبل أن تعد أحدًا بموعد."
+    },
+    {
+      "tag": "p",
+      "en": "With either route, the conversion of custom modules is your developer's responsibility, not the tool's.",
+      "ar": "وفي الحالتين، تحويل الموديولات المخصصة مسؤولية المطوّر وليس الأداة."
+    },
+    {
+      "tag": "h2",
+      "en": "What changes in version 19 that owners notice",
+      "ar": "تغييرات في الإصدار 19 يلاحظها صاحب العمل"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Stock valuation:</strong> version 18 kept separate valuation layers. In version 19 that table is gone and the value is held on the stock move itself. Compare the stock value per product before and after.",
+      "ar": "<strong>تقييم المخزون:</strong> كان الإصدار 18 يحتفظ بطبقات تقييم مستقلة. في الإصدار 19 لم يعد هذا الجدول موجودًا، وأصبحت القيمة محفوظة على حركة المخزون نفسها. قارن قيمة المخزون لكل صنف قبل الترقية وبعدها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Employee contracts:</strong> the separate contracts module was merged into Employees, where contract data is now kept as dated versions of the employee record.",
+      "ar": "<strong>عقود الموظفين:</strong> اندمج موديول العقود المستقل في تطبيق الموظفين، وأصبحت بيانات العقد محفوظة كنسخ مؤرخة من سجل الموظف."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Contacts:</strong> the separate mobile field is gone and one phone field remains. Decide what happens to contacts that have both numbers.",
+      "ar": "<strong>جهات الاتصال:</strong> لم يعد حقل الجوال المستقل موجودًا وبقي حقل هاتف واحد. قرّر ما يحدث لجهات الاتصال التي لها رقمان."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Units of measure:</strong> unit categories were removed, and each unit now refers to another unit. Check your boxes, cartons and rolls.",
+      "ar": "<strong>وحدات القياس:</strong> أُلغيت فئات الوحدات، وأصبحت كل وحدة تُنسب إلى وحدة أخرى. راجع الصناديق والكراتين واللفات."
+    },
+    {
+      "tag": "h2",
+      "en": "What breaks in custom modules",
+      "ar": "ما يتعطل في الموديولات المخصصة"
+    },
+    {
+      "tag": "p",
+      "en": "These are the changes I look for first. Each was checked in the Odoo 18 and 19 source code.",
+      "ar": "هذه هي التغييرات التي أبحث عنها أولًا، وقد راجعت كلًا منها في الكود المصدري لأودو 18 و19."
+    },
+    {
+      "tag": "li",
+      "en": "<code>_sql_constraints</code> is no longer supported. Odoo 19 writes a warning and does <em>not</em> create the constraint, so the module installs but a uniqueness rule quietly disappears. Use <code>models.Constraint</code>.",
+      "ar": "لم يعد <code>_sql_constraints</code> مدعومًا. يكتب أودو 19 تحذيرًا و<em>لا</em> ينشئ القيد، فيُثبَّت الموديول بينما تختفي قاعدة منع التكرار دون تنبيه واضح. استخدم <code>models.Constraint</code>."
+    },
+    {
+      "tag": "li",
+      "en": "On users, menus and views, <code>groups_id</code> became <code>group_ids</code>.",
+      "ar": "في المستخدمين والقوائم والواجهات، أصبح <code>groups_id</code> هو <code>group_ids</code>."
+    },
+    {
+      "tag": "li",
+      "en": "Security groups are now organised by <code>res.groups.privilege</code> instead of being linked directly to a module category.",
+      "ar": "أصبحت مجموعات الصلاحيات تُنظَّم من خلال <code>res.groups.privilege</code> بدلًا من ربطها مباشرة بفئة الموديول."
+    },
+    {
+      "tag": "li",
+      "en": "On sales lines, <code>tax_id</code> became <code>tax_ids</code> and <code>product_uom</code> became <code>product_uom_id</code>. Purchase lines changed in the same way, from <code>taxes_id</code> and <code>product_uom</code>.",
+      "ar": "في سطور البيع، أصبح <code>tax_id</code> هو <code>tax_ids</code>، وأصبح <code>product_uom</code> هو <code>product_uom_id</code>. وتغيرت سطور الشراء بالطريقة نفسها، من <code>taxes_id</code> و<code>product_uom</code>."
+    },
+    {
+      "tag": "li",
+      "en": "Code that reads <code>stock.valuation.layer</code>, <code>hr.contract</code> or <code>uom.category</code> has to be rewritten, because these models no longer exist.",
+      "ar": "الكود الذي يقرأ <code>stock.valuation.layer</code> أو <code>hr.contract</code> أو <code>uom.category</code> يحتاج إلى إعادة كتابة، لأن هذه النماذج لم تعد موجودة."
+    },
+    {
+      "tag": "li",
+      "en": "<code>type=\"json\"</code> routes, <code>read_group</code> and <code>odoo.osv</code> still work but are deprecated. Replace them with <code>type=\"jsonrpc\"</code>, <code>_read_group</code> and <code>Domain</code>.",
+      "ar": "مسارات <code>type=\"json\"</code> ودالة <code>read_group</code> ومكتبة <code>odoo.osv</code> ما زالت تعمل لكنها في طريقها إلى الإلغاء. استبدل بها <code>type=\"jsonrpc\"</code> و<code>_read_group</code> و<code>Domain</code>."
+    },
+    {
+      "tag": "p",
+      "en": "Odoo includes a command that rewrites some of these patterns, including the SQL constraints. Run it on a copy in version control, and read every change it makes:",
+      "ar": "يتضمن أودو أمرًا يعيد كتابة بعض هذه الأنماط، ومنها قيود SQL. شغّله على نسخة محفوظة في نظام إدارة الإصدارات، وراجع كل تغيير يجريه:"
+    },
+    {
+      "tag": "code",
+      "en": "python odoo-bin upgrade_code --addons-path=/path/to/custom_addons --glob 'my_module/**/*' --from 18.0 --to 19.0 --dry-run"
+    },
+    {
+      "tag": "p",
+      "en": "<code>--glob</code> limits the work to your own module, because the command scans Odoo's folders as well. With <code>--dry-run</code> it only lists the files it would change. Remove that option to write the changes. The command does not know your business logic, so a full review is still needed. The <a href=\"{{post:dev-custom-module}}\">custom module tutorial</a> shows a module written for version 19.",
+      "ar": "يحصر <code>--glob</code> العمل في موديولك، لأن الأمر يفحص مجلدات أودو أيضًا. ومع <code>--dry-run</code> يعرض أسماء الملفات التي سيغيّرها فقط، فاحذف هذا الخيار لتُكتب التغييرات فعلًا. لا يعرف هذا الأمر منطق عملك، فالمراجعة الكاملة تظل ضرورية. ويعرض <a href=\"{{post:dev-custom-module}}\">شرح الموديول المخصص</a> موديولًا مكتوبًا للإصدار 19."
+    },
+    {
+      "tag": "h2",
+      "en": "Integrations",
+      "ar": "عمليات الربط"
+    },
+    {
+      "tag": "p",
+      "en": "XML-RPC and JSON-RPC still answer in Odoo 19, but every call writes a deprecation notice, and the source schedules their removal for Odoo 22. An existing integration will not stop on upgrade day for that reason alone, but it can fail because of the renamed fields above. See <a href=\"{{post:dev-api-integration}}\">how the Odoo API works</a>.",
+      "ar": "ما زالت XML-RPC وJSON-RPC تعملان في أودو 19، لكن كل طلب يكتب تنبيهًا بقرب الإلغاء، والكود المصدري يحدد إزالتهما في أودو 22. لن يتوقف الربط الحالي يوم الترقية لهذا السبب وحده، لكنه قد يفشل بسبب الحقول التي تغيرت أسماؤها. راجع <a href=\"{{post:dev-api-integration}}\">شرح واجهة API في أودو</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "A safe order of work",
+      "ar": "ترتيب آمن للعمل"
+    },
+    {
+      "tag": "oli",
+      "en": "List installed modules and mark each one: standard, purchased, custom, or no longer used. Remove what nobody uses.",
+      "ar": "اكتب قائمة بالموديولات المثبتة وصنّف كلًا منها: قياسي، أو مُشترى، أو مخصص، أو غير مستخدم. واحذف ما لا يستخدمه أحد."
+    },
+    {
+      "tag": "oli",
+      "en": "For purchased modules, get the version 19 release from the author before going further.",
+      "ar": "للموديولات المُشتراة، احصل على إصدار 19 من ناشرها قبل أن تتقدم."
+    },
+    {
+      "tag": "oli",
+      "en": "Take a full backup, database <em>and</em> attachments, and prove that it restores.",
+      "ar": "خذ نسخة احتياطية كاملة تشمل قاعدة البيانات <em>والمرفقات</em>، وتأكد عمليًا من إمكانية استعادتها."
+    },
+    {
+      "tag": "oli",
+      "en": "Prepare a new server. Odoo 19 needs Python 3.10 and PostgreSQL 13 as a minimum. Use newer versions where you can.",
+      "ar": "جهّز سيرفرًا جديدًا. يحتاج أودو 19 إلى Python 3.10 وPostgreSQL 13 كحد أدنى، واستخدم إصدارات أحدث إن أمكن."
+    },
+    {
+      "tag": "oli",
+      "en": "Convert the copy, install the adapted modules, and write down every manual step and how long it took.",
+      "ar": "حوّل النسخة، وثبّت الموديولات بعد تعديلها، وسجّل كل خطوة يدوية ومدتها."
+    },
+    {
+      "tag": "oli",
+      "en": "Compare the figures, then hand the copy to the users.",
+      "ar": "قارن الأرقام، ثم سلّم النسخة إلى المستخدمين."
+    },
+    {
+      "tag": "oli",
+      "en": "Fix, and repeat the whole conversion from a fresh copy until a run needs no surprises.",
+      "ar": "عالج الملاحظات، وكرّر التحويل كاملًا من نسخة حديثة حتى تمر العملية بلا مفاجآت."
+    },
+    {
+      "tag": "h2",
+      "en": "What to compare and test",
+      "ar": "ما تقارنه وتختبره"
+    },
+    {
+      "tag": "li",
+      "en": "Trial balance, receivables, payables and bank balances on the same date.",
+      "ar": "ميزان المراجعة وأرصدة العملاء والموردين والبنوك في التاريخ نفسه."
+    },
+    {
+      "tag": "li",
+      "en": "Stock quantity and value per warehouse.",
+      "ar": "كمية المخزون وقيمته لكل مستودع."
+    },
+    {
+      "tag": "li",
+      "en": "Open quotations, orders, deliveries and unpaid invoices: the count and the total.",
+      "ar": "عروض الأسعار والأوامر والتسليمات المفتوحة والفواتير غير المدفوعة: العدد والإجمالي."
+    },
+    {
+      "tag": "li",
+      "en": "One full cycle by a real user from each department, from order to payment.",
+      "ar": "دورة كاملة ينفذها مستخدم حقيقي من كل قسم، من الأمر إلى الدفع."
+    },
+    {
+      "tag": "li",
+      "en": "Printed documents in Arabic and English, and e-invoicing in its test mode.",
+      "ar": "المستندات المطبوعة بالعربية والإنجليزية، والفاتورة الإلكترونية في وضع الاختبار."
+    },
+    {
+      "tag": "p",
+      "en": "If the stock figures do not match, look for the cause in version 18 first. The difference is often <a href=\"{{post:support-stock-valuation-mismatch}}\">older than the upgrade</a>.",
+      "ar": "وإذا لم تتطابق أرقام المخزون، فابحث عن السبب في الإصدار 18 أولًا. كثيرًا ما يكون الفرق <a href=\"{{post:support-stock-valuation-mismatch}}\">أقدم من الترقية نفسها</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "The final day",
+      "ar": "يوم التنفيذ"
+    },
+    {
+      "tag": "p",
+      "en": "Stop work on the old system, take the last backup, run the steps you already rehearsed, compare the figures again, and open the new system to one user before the rest. Keep version 18 available for reading, but closed for new entries. Agree beforehand on the hour at which you go back if something serious fails: after a day of new invoices, returning is no longer simple.",
+      "ar": "أوقف العمل على النظام القديم، وخذ آخر نسخة احتياطية، ونفّذ الخطوات التي تدربت عليها، وقارن الأرقام مرة أخرى، ثم افتح النظام الجديد لمستخدم واحد قبل البقية. أبقِ الإصدار 18 متاحًا للقراءة ومغلقًا أمام أي إدخال جديد. واتفق مسبقًا على الساعة التي تتراجع عندها إذا حدث خلل كبير، فبعد يوم كامل من الفواتير الجديدة لن يكون الرجوع سهلًا."
+    },
+    {
+      "tag": "p",
+      "en": "I carry out this move, including 18 to 19, on a test copy first. See the <a href=\"{{service:odoo-migration}}\">Odoo migration service</a>, or <a href=\"{{page:contact}}\">contact me</a> with your version and your list of modules.",
+      "ar": "أنفّذ هذا الانتقال، بما فيه من 18 إلى 19، على نسخة اختبار أولًا. راجع <a href=\"{{service:odoo-migration}}\">خدمة ترقية أودو</a>، أو <a href=\"{{page:contact}}\">تواصل معي</a> مع رقم إصدارك وقائمة الموديولات."
+    }
+  ]
+}

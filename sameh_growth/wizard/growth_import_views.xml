@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="growth_import_form" model="ir.ui.view">
+        <field name="name">sameh.growth.import.growth_import_form</field>
+        <field name="model">sameh.growth.import</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="kind" widget="radio"/>
+                    <field name="source" invisible="kind == 'visibility'"/>
+                    <field name="date_from" invisible="kind == 'visibility'" required="kind != 'visibility'"/>
+                    <field name="date_to" invisible="kind == 'visibility'" required="kind != 'visibility'"/>
+                    <field name="filename" invisible="1"/>
+                    <field name="file" filename="filename" options="{'accepted_file_extensions': '.csv'}"/>
+                </group>
+                <p class="text-muted" invisible="kind == 'visibility'">Use Queries.csv or Pages.csv from the export. Importing the same period again replaces it.</p>
+                <p class="text-muted" invisible="kind != 'visibility'">Columns: question, platform, date, and if you have them brand_mentioned, site_cited, cited_url, competitors (separated by a semicolon), accuracy (none, review, yes, partly, no), notes, evidence, language (en, ar), market (any, eg, sa, ae, qa).</p>
+                <footer>
+                    <button name="action_import" type="object" string="Import" class="btn-primary"/>
+                    <button special="cancel" string="Cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record id="growth_import_action" model="ir.actions.act_window">
+        <field name="name">Import Figures</field>
+        <field name="res_model">sameh.growth.import</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

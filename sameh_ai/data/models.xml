@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Official model and price lists, December 2026. DeepSeek: peak hours. Gemini 3.8 Flash: price from 2027. -->
+<odoo noupdate="1">
+    <record id="model_deepseek_flash" model="sameh.ai.model">
+        <field name="provider">deepseek</field><field name="kind">text</field><field name="code">deepseek-flash</field><field name="sequence">1</field>
+        <field name="price_input">0.3</field><field name="price_output">1.2</field><field name="price_image">0</field>
+    </record>
+    <record id="model_deepseek_v4_pro" model="sameh.ai.model">
+        <field name="provider">deepseek</field><field name="kind">text</field><field name="code">deepseek-v4-pro</field><field name="sequence">2</field>
+        <field name="price_input">1.32</field><field name="price_output">3.96</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_3_5_flash_lite" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-3.5-flash-lite</field><field name="sequence">1</field>
+        <field name="price_input">0.3</field><field name="price_output">2.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_3_8_flash" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-3.8-flash</field><field name="sequence">2</field>
+        <field name="price_input">1.5</field><field name="price_output">7.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_3_1_flash_lite" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-3.1-flash-lite</field><field name="sequence">3</field>
+        <field name="price_input">0.25</field><field name="price_output">1.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_helium" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-helium</field><field name="sequence">4</field>
+        <field name="price_input">1.5</field><field name="price_output">7.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_4_hydrogen" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-4-hydrogen</field><field name="sequence">5</field>
+        <field name="price_input">1.5</field><field name="price_output">7.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_4_neon" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">text</field><field name="code">gemini-4-neon</field><field name="sequence">6</field>
+        <field name="price_input">3</field><field name="price_output">15</field><field name="price_image">0</field>
+    </record>
+    <record id="model_gemini_nano_banana_3" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">image</field><field name="code">gemini-nano-banana-3</field><field name="sequence">1</field>
+        <field name="price_input">1.5</field><field name="price_output">7.5</field><field name="price_image">0.0336</field>
+    </record>
+    <record id="model_gemini_3_1_flash_lite_image" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">image</field><field name="code">gemini-3.1-flash-lite-image</field><field name="sequence">2</field>
+        <field name="price_input">0.25</field><field name="price_output">1.5</field><field name="price_image">0.0336</field>
+    </record>
+    <record id="model_gemini_3_1_flash_image" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">image</field><field name="code">gemini-3.1-flash-image</field><field name="sequence">3</field>
+        <field name="price_input">0.5</field><field name="price_output">3</field><field name="price_image">0.067</field>
+    </record>
+    <record id="model_gemini_3_pro_image" model="sameh.ai.model">
+        <field name="provider">gemini</field><field name="kind">image</field><field name="code">gemini-3-pro-image</field><field name="sequence">4</field>
+        <field name="price_input">2</field><field name="price_output">12</field><field name="price_image">0.134</field>
+    </record>
+    <record id="model_claude_opus_5_6" model="sameh.ai.model">
+        <field name="provider">claude</field><field name="kind">text</field><field name="code">claude-opus-5-6</field><field name="sequence">1</field>
+        <field name="price_input">4</field><field name="price_output">20</field><field name="price_image">0</field>
+    </record>
+    <record id="model_claude_sonnet_5_6" model="sameh.ai.model">
+        <field name="provider">claude</field><field name="kind">text</field><field name="code">claude-sonnet-5-6</field><field name="sequence">2</field>
+        <field name="price_input">2</field><field name="price_output">10</field><field name="price_image">0</field>
+    </record>
+    <record id="model_claude_haiku_5_5" model="sameh.ai.model">
+        <field name="provider">claude</field><field name="kind">text</field><field name="code">claude-haiku-5-5</field><field name="sequence">3</field>
+        <field name="price_input">0.1</field><field name="price_output">0.5</field><field name="price_image">0</field>
+    </record>
+    <record id="model_claude_fable_5_2" model="sameh.ai.model">
+        <field name="provider">claude</field><field name="kind">text</field><field name="code">claude-fable-5-2</field><field name="sequence">4</field>
+        <field name="price_input">8</field><field name="price_output">40</field><field name="price_image">0</field>
+    </record>
+</odoo>

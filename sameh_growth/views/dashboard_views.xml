@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="dashboard_content" name="Growth Dashboard Content">
+        <div class="row">
+            <div class="col-6 col-lg-3 mb-3"><div class="border rounded p-3 h-100"><div class="text-muted small">Leads</div><div class="fs-2 fw-bold"><t t-if="True" t-out="leads['total']"/><t t-else="">No data</t></div></div></div>
+            <div class="col-6 col-lg-3 mb-3"><div class="border rounded p-3 h-100"><div class="text-muted small">Won</div><div class="fs-2 fw-bold"><t t-if="True" t-out="leads['won']"/><t t-else="">No data</t></div></div></div>
+            <div class="col-6 col-lg-3 mb-3"><div class="border rounded p-3 h-100"><div class="text-muted small">Page views</div><div class="fs-2 fw-bold"><t t-if="views" t-out="view_total"/><t t-else="">No data</t></div></div></div>
+            <div class="col-6 col-lg-3 mb-3"><div class="border rounded p-3 h-100"><div class="text-muted small">Contact clicks and started forms</div><div class="fs-2 fw-bold"><t t-if="events" t-out="event_total"/><t t-else="">No data</t></div></div></div>
+        </div>
+        <div class="row">
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Leads by source</h3><p class="text-muted small mb-2">Taken from the first page view of the visit.</p>
+                <table t-if="leads['source']" class="table table-sm mb-0">
+                    <thead><tr><th>Source</th><th class="text-end">Leads</th><th class="text-end">Average score</th></tr></thead>
+                    <tbody><tr t-foreach="leads['source']" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td class="text-end text-nowrap"><t t-out="row[1]"/></td><td class="text-end text-nowrap"><t t-out="row[2]"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No leads in this period.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Leads by service</h3>
+                <table t-if="leads['service']" class="table table-sm mb-0">
+                    <thead><tr><th>Service</th><th class="text-end">Leads</th><th class="text-end">Average score</th></tr></thead>
+                    <tbody><tr t-foreach="leads['service']" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td class="text-end text-nowrap"><t t-out="row[1]"/></td><td class="text-end text-nowrap"><t t-out="row[2]"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No leads in this period.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Leads by first page</h3>
+                <table t-if="leads['landing']" class="table table-sm mb-0">
+                    <thead><tr><th>Page</th><th class="text-end">Leads</th><th class="text-end">Average score</th></tr></thead>
+                    <tbody><tr t-foreach="leads['landing']" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td class="text-end text-nowrap"><t t-out="row[1]"/></td><td class="text-end text-nowrap"><t t-out="row[2]"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No leads in this period.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Conversion actions</h3><p class="text-muted small mb-2">Clicks counted on this website, not finished conversations.</p>
+                <table t-if="events" class="table table-sm mb-0">
+                    <thead><tr><th>Action</th><th class="text-end">Count</th></tr></thead>
+                    <tbody><tr t-foreach="events" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td class="text-end text-nowrap"><t t-out="row[1]"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No clicks recorded in this period.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Most viewed pages</h3><p class="text-muted small mb-2">From Odoo page tracking. Bots are left out, and one visitor counts once per page in 30 minutes.</p>
+                <table t-if="views" class="table table-sm mb-0">
+                    <thead><tr><th>Page</th><th class="text-end">Views</th></tr></thead>
+                    <tbody><tr t-foreach="views" t-as="row"><td class="text-break"><bdi t-out="row[0]"/></td><td class="text-end text-nowrap"><t t-out="row[1]"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No page views recorded in this period.</p>
+            </div>
+            <div class="col-lg-4 mb-4">
+                <h3 class="h5 mb-1">Content</h3>
+                <table t-if="content" class="table table-sm mb-0">
+                    <thead><tr><th>Type</th><th class="text-end">Published</th><th class="text-end">Scheduled</th><th class="text-end">Draft</th><th class="text-end">To review</th></tr></thead>
+                    <tbody><tr t-foreach="content" t-as="row"><td class="text-break"><bdi t-out="row['label']"/></td><td class="text-end text-nowrap"><t t-out="row['published']"/></td><td class="text-end text-nowrap"><t t-out="row['scheduled']"/></td><td class="text-end text-nowrap"><t t-out="row['draft']"/></td><td class="text-end text-nowrap"><t t-out="row['old']"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No content yet.</p>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <h3 class="h5 mb-1">Search phrases</h3><p class="text-muted small mb-2"><t t-if="search['query']['lines']"><t t-out="search['query']['from']"/> to <t t-out="search['query']['to']"/>: <t t-out="search['query']['clicks']"/> clicks, <t t-out="search['query']['impressions']"/> impressions in the imported file. The period above does not change it.</t></p>
+                <table t-if="search['query']['lines']" class="table table-sm mb-0">
+                    <thead><tr><th>Phrase</th><th class="text-end">Clicks</th><th class="text-end">Impressions</th><th class="text-end">Click rate</th><th class="text-end">Position</th></tr></thead>
+                    <tbody><tr t-foreach="search['query']['lines']" t-as="row"><td class="text-break"><bdi t-out="row.value"/></td><td class="text-end text-nowrap"><t t-out="row.clicks"/></td><td class="text-end text-nowrap"><t t-out="row.impressions"/></td><td class="text-end text-nowrap"><t t-out="percent(row.ctr, 1)"/></td><td class="text-end text-nowrap"><t t-out="round(row.position, 1)"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No Search Console figures. Import the CSV export from the Search Figures menu.</p>
+            </div>
+            <div class="col-lg-6 mb-4">
+                <h3 class="h5 mb-1">Pages in search</h3><p class="text-muted small mb-2"><t t-if="search['page']['lines']"><t t-out="search['page']['from']"/> to <t t-out="search['page']['to']"/>: <t t-out="search['page']['clicks']"/> clicks, <t t-out="search['page']['impressions']"/> impressions in the imported file. The period above does not change it.</t></p>
+                <table t-if="search['page']['lines']" class="table table-sm mb-0">
+                    <thead><tr><th>Page</th><th class="text-end">Clicks</th><th class="text-end">Impressions</th><th class="text-end">Click rate</th><th class="text-end">Position</th></tr></thead>
+                    <tbody><tr t-foreach="search['page']['lines']" t-as="row"><td class="text-break"><bdi t-out="row.value"/></td><td class="text-end text-nowrap"><t t-out="row.clicks"/></td><td class="text-end text-nowrap"><t t-out="row.impressions"/></td><td class="text-end text-nowrap"><t t-out="percent(row.ctr, 1)"/></td><td class="text-end text-nowrap"><t t-out="round(row.position, 1)"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No Search Console figures. Import the CSV export from the Search Figures menu.</p>
+            </div>
+            <div class="col-lg-12 mb-4">
+                <h3 class="h5 mb-1">AI visibility over time</h3><p class="text-muted small mb-2">Share of recorded answers, last six months. Answers from an API can differ from the consumer apps.</p>
+                <table t-if="visibility" class="table table-sm mb-0">
+                    <thead><tr><th>Month</th><th class="text-end">Platform</th><th class="text-end">Answers</th><th class="text-end">Mentioned</th><th class="text-end">Website cited</th></tr></thead>
+                    <tbody><tr t-foreach="visibility" t-as="row"><td class="text-break"><bdi t-out="row['month']"/></td><td class="text-end text-nowrap"><t t-out="row['platform']"/></td><td class="text-end text-nowrap"><t t-out="row['count']"/></td><td class="text-end text-nowrap"><t t-out="percent(row['mentioned'])"/></td><td class="text-end text-nowrap"><t t-out="percent(row['cited'])"/></td></tr></tbody>
+                </table>
+                <p t-else="" class="text-muted">No results recorded. Ask a tracked question in an AI service and add what it says.</p>
+            </div>
+        </div>
+    </template>
+    <record id="dashboard_form" model="ir.ui.view">
+        <field name="name">sameh.growth.dashboard.dashboard_form</field>
+        <field name="model">sameh.growth.dashboard</field>
+        <field name="arch" type="xml">
+            <form create="0" delete="0">
+                <header>
+                    <button name="action_refresh" type="object" string="Refresh" class="btn-primary"/>
+                </header>
+                <sheet class="mw-100">
+                    <group><group><field name="days" widget="radio" options="{'horizontal': true}"/></group></group>
+                    <field name="content" readonly="1" nolabel="1"/>
+                    <h2 class="h4 mt-3">What to do next</h2>
+                    <p class="text-muted">Fixed rules over the figures above, the most important first. No rule can promise a ranking or a mention in an AI answer.</p>
+                    <field name="recommendation_ids" nolabel="1" readonly="1">
+                        <list create="0" delete="0" edit="0" no_open="1">
+                            <field name="state" column_invisible="1"/>
+                            <field name="score"/>
+                <field name="name"/>
+                <field name="reason"/>
+                <field name="evidence"/>
+                <field name="category" optional="hide"/>
+                            <button name="action_open_record" type="object" string="Open" icon="fa-arrow-right"/>
+                <button name="action_done" type="object" string="Done" icon="fa-check" invisible="state != 'open'"/>
+                <button name="action_dismiss" type="object" string="Not Needed" icon="fa-times" invisible="state != 'open'"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="dashboard_action" model="ir.actions.server">
+        <field name="name">Growth Dashboard</field>
+        <field name="model_id" ref="model_sameh_growth_dashboard"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+        <field name="group_ids" eval="[(4, ref('website.group_website_designer'))]"/>
+    </record>
+</odoo>

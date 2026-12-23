@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sameh_industry_public_rule" model="ir.rule">
+        <field name="name">sameh_industry: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_industry"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <!-- Rules of one group add up: this one opens the questions of industries,
+         beside the rule of sameh_seo for services and countries. -->
+    <record id="sameh_industry_faq_public_rule" model="ir.rule">
+        <field name="name">sameh_industry: visitors read questions of published industries</field>
+        <field name="model_id" ref="sameh_seo.model_sameh_service_faq"/>
+        <field name="domain_force">[('industry_id.is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+</odoo>

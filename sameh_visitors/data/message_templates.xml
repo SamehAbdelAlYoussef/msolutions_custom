@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="template_support" model="sameh.visitor.template">
+        <field name="name">First message: support</field>
+        <field name="sequence">1</field>
+        <field name="stage">interested</field>
+        <field name="active" eval="False"/>
+        <field name="next_days">1</field>
+        <field name="next_summary">Check if the problem was described</field>
+        <field name="body">Hello {name}, this is {sender}. Thank you for your interest in {service}. Is something not working in your Odoo now? Please send me the Odoo version and a picture of the error, without passwords.</field>
+    </record>
+    <record id="template_upgrade" model="sameh.visitor.template">
+        <field name="name">First message: upgrade</field>
+        <field name="sequence">2</field>
+        <field name="stage">interested</field>
+        <field name="active" eval="False"/>
+        <field name="next_days">2</field>
+        <field name="next_summary">Ask for the version and the custom modules</field>
+        <field name="body">Hello {name}, this is {sender}. Thank you for your interest in {service}. Which Odoo version do you use now, and do you have custom modules? With these two answers I can tell you what the first step is.</field>
+    </record>
+    <record id="template_first" model="sameh.visitor.template">
+        <field name="name">First message</field>
+        <field name="sequence">10</field>
+        <field name="stage">interested</field>
+        <field name="next_days">2</field>
+        <field name="next_summary">Read the answer or send a reminder</field>
+        <field name="body">Hello {name}, this is {sender}. Thank you for your interest in {service}. What would you like to improve first? A few words are enough, and we can plan a short call if you like.</field>
+    </record>
+    <record id="template_reminder" model="sameh.visitor.template">
+        <field name="name">Reminder</field>
+        <field name="sequence">20</field>
+        <field name="stage">contacted</field>
+        <field name="next_days">7</field>
+        <field name="next_summary">Decide if the lead stays open</field>
+        <field name="body">Hello {name}, {sender} here. I wrote to you about {service}. Is it still useful for you? If not, just tell me and I will not write again.</field>
+    </record>
+    <record id="template_quoted" model="sameh.visitor.template">
+        <field name="name">After the offer</field>
+        <field name="sequence">30</field>
+        <field name="stage">quoted</field>
+        <field name="next_days">3</field>
+        <field name="next_summary">Ask for a decision on the offer</field>
+        <field name="body">Hello {name}, {sender} here. Did you have time to read the plan for {service}? I can explain any part of it in a short call.</field>
+    </record>
+</odoo>

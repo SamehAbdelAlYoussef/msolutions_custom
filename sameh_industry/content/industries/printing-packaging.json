@@ -1,0 +1,153 @@
+{
+ "key": "printing-packaging",
+ "sequence": 10,
+ "published": true,
+ "icon": "factory",
+ "name": {
+  "en": "Printing and packaging",
+  "ar": "الطباعة والتغليف"
+ },
+ "h1": {
+  "en": "Odoo for printing and packaging companies",
+  "ar": "أودو لشركات الطباعة والتغليف"
+ },
+ "menu_text": {
+  "en": "Quotation, production and stock",
+  "ar": "التسعير والإنتاج والمخزون"
+ },
+ "summary": {
+  "en": "From the quotation to the delivery: material, production, quality and invoice of one order in one system.",
+  "ar": "من عرض السعر إلى التسليم: المواد والإنتاج والجودة وفاتورة الطلب الواحد في نظام واحد."
+ },
+ "meta_title": {
+  "en": "Odoo for Printing and Packaging Companies",
+  "ar": "أودو لشركات الطباعة والتغليف"
+ },
+ "meta_description": {
+  "en": "How Odoo handles quotations, raw material, production orders, quality and invoices in a printing or packaging factory, with a real project.",
+  "ar": "كيف يدير أودو عروض الأسعار والمواد الخام وأوامر الإنتاج والجودة والفواتير في مصنع طباعة أو تغليف، مع مشروع حقيقي."
+ },
+ "focus": {
+  "en": "odoo for printing and packaging",
+  "ar": "أودو للطباعة والتغليف"
+ },
+ "alt": {
+  "en": "Odoo manufacturing order for printed cartons with board, ink, varnish and glue as components",
+  "ar": "أمر تصنيع في أودو لعلب كرتون مطبوعة، ومكوناته الكرتون والحبر والورنيش والغراء"
+ },
+ "cta": {
+  "en": "Describe one order that passes through your factory: the product, the material and the steps. That is enough to start.",
+  "ar": "صف طلبًا واحدًا يمر في مصنعك: المنتج والمواد والمراحل. هذا يكفي للبدء."
+ },
+ "services": [
+  "odoo-implementation",
+  "odoo-development",
+  "odoo-website-development"
+ ],
+ "work": [
+  "tatpack"
+ ],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "<strong>Every quotation is a new product.</strong> Size, material, colours, finishing and quantity change each time, so prices live in one person's spreadsheet.",
+   "ar": "<strong>كل عرض سعر منتج جديد.</strong> يتغير المقاس والخامة والألوان والتشطيب والكمية كل مرة، فتبقى الأسعار في ملف Excel عند شخص واحد."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Material is short on the day of printing.</strong> The order was confirmed, but nobody reserved the board or the ink for it.",
+   "ar": "<strong>المواد ناقصة يوم الطباعة.</strong> تأكد الطلب، لكن لم يحجز أحد الكرتون أو الحبر له."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>The customer asks where the order is.</strong> Sales has to walk to the production floor to answer.",
+   "ar": "<strong>العميل يسأل أين وصل طلبه.</strong> ولا يجيب موظف المبيعات إلا بعد أن يذهب بنفسه إلى الإنتاج."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Waste is not recorded.</strong> The real cost of a job differs from the quoted cost, and the difference shows up only at the end of the year.",
+   "ar": "<strong>الهالك لا يُسجل.</strong> تختلف التكلفة الفعلية للطلب عن التكلفة المقدرة، ولا يظهر الفرق إلا في نهاية السنة."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "<strong>Sales:</strong> quotations with versions, and a confirmed order that starts the next steps.",
+   "ar": "<strong>المبيعات:</strong> عروض أسعار بنسخها المتتالية، وطلب مؤكد تبدأ منه الخطوات التالية."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Manufacturing:</strong> a bill of materials for each product, work orders for printing, cutting and gluing, and the quantity that was scrapped.",
+   "ar": "<strong>التصنيع:</strong> قائمة مواد لكل منتج، وأوامر عمل للطباعة والقص واللصق، وتسجيل الكمية التالفة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Inventory and purchase:</strong> material reserved for the order, and a purchase request when stock falls below its minimum.",
+   "ar": "<strong>المخزون والمشتريات:</strong> حجز المواد للطلب، وإنشاء طلب شراء عندما ينزل المخزون عن الحد الأدنى."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Quality:</strong> checks at receipt or during production. The Quality app belongs to Odoo Enterprise; on Community it needs a custom module.",
+   "ar": "<strong>الجودة:</strong> فحوص عند الاستلام أو أثناء الإنتاج. تطبيق الجودة ضمن نسخة Enterprise، أما في Community فيحتاج إلى موديول مخصص."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Accounting:</strong> the invoice comes from what was delivered, and the material cost from what was used.",
+   "ar": "<strong>الحسابات:</strong> تصدر الفاتورة مما سُلّم فعلًا، وتُحسب تكلفة المواد مما استُخدم فعلًا."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "Odoo lets a printing or packaging company follow one order from quotation to material, production, quality check, delivery and invoice. The TatPack project covered sales, purchase, inventory, manufacturing, quality, accounting and CRM in one Odoo system, with 7 custom modules for steps that standard Odoo did not cover, and a new website.",
+   "ar": "يتيح أودو لشركة الطباعة أو التغليف متابعة الطلب الواحد من عرض السعر إلى الخامات والإنتاج وفحص الجودة والتسليم والفاتورة. شمل مشروع TatPack المبيعات والمشتريات والمخزون والتصنيع والجودة والحسابات وإدارة العملاء في نظام أودو واحد، مع 7 موديولات مخصصة للخطوات التي لا يغطيها أودو القياسي، وموقع جديد."
+  },
+  {
+   "tag": "h2",
+   "en": "What I did in this industry",
+   "ar": "ما نفذته في هذا القطاع"
+  },
+  {
+   "tag": "p",
+   "en": "For TatPack, a printing and packaging company, sales, purchase, inventory, manufacturing, quality, accounting and CRM were set up in one Odoo system. Standard Odoo did not cover everything, so the project also has 7 custom modules and a new website. The scope is on the <a href=\"{{work:tatpack}}\">TatPack project page</a>.",
+   "ar": "في شركة TatPack للطباعة والتغليف جُمعت المبيعات والمشتريات والمخزون والتصنيع والجودة والحسابات وCRM في نظام أودو واحد. لم يغطِّ أودو القياسي كل شيء، لذلك يضم المشروع أيضًا 7 موديولات مخصصة وموقعًا جديدًا. تجد نطاق العمل في <a href=\"{{work:tatpack}}\">صفحة مشروع TatPack</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "Where to start",
+   "ar": "من أين تبدأ؟"
+  },
+  {
+   "tag": "p",
+   "en": "Take one real order and follow it on paper through every department: who prices it, who reserves the material, who releases the job, who checks it and who invoices it. The places where someone types the same information again are the places to fix first.",
+   "ar": "خذ طلبًا حقيقيًا واحدًا وتتبعه على الورق في كل قسم: من يسعّره، ومن يحجز المواد، ومن يطلق أمر الإنتاج، ومن يفحص، ومن يصدر الفاتورة. كل موضع يعيد فيه شخص كتابة المعلومة نفسها هو ما يجب إصلاحه أولًا."
+  },
+  {
+   "tag": "p",
+   "en": "Most of this is configuration. A price calculator with your own formula, or a job card in your own layout, usually needs <a href=\"{{service:odoo-development}}\">custom development</a>. The order of the stages is described under <a href=\"{{service:odoo-implementation}}\">Odoo implementation</a>.",
+   "ar": "معظم ذلك إعدادات فقط. أما حاسبة الأسعار بمعادلتك الخاصة، أو بطاقة التشغيل بالشكل الذي تستخدمه، فتحتاج غالبًا إلى <a href=\"{{service:odoo-development}}\">تطوير مخصص</a>. وترتيب مراحل العمل موضح في صفحة <a href=\"{{service:odoo-implementation}}\">تنفيذ أودو</a>."
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Can Odoo price a print job by size, material and quantity?",
+    "ar": "هل يستطيع أودو تسعير المطبوعات حسب المقاس والخامة والكمية؟"
+   },
+   "a": {
+    "en": "Price lists handle quantity breaks. A price calculated from sheet size, number of colours and finishing needs a small custom module with your formula.",
+    "ar": "قوائم الأسعار تغطي خصومات الكمية. أما السعر المحسوب من مقاس الفرخ وعدد الألوان والتشطيب فيحتاج إلى موديول صغير بمعادلتك."
+   }
+  },
+  {
+   "q": {
+    "en": "Can we start with stock and sales, and add production later?",
+    "ar": "هل يمكن البدء بالمخزون والمبيعات ثم إضافة الإنتاج لاحقًا؟"
+   },
+   "a": {
+    "en": "Yes. The product list and the units of measure must be right from the first day, because production is built on them.",
+    "ar": "نعم. لكن قائمة المنتجات ووحدات القياس يجب أن تكون صحيحة من اليوم الأول، لأن الإنتاج يُبنى عليها."
+   }
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- noupdate: names, order and articles belong to the owner after the install. -->
+<odoo noupdate="1">
+    <record id="channel_website" model="helpdesk.ticket.channel">
+        <field name="name">Website</field>
+        <field name="company_id" eval="False"/>
+    </record>
+    <record id="team_website" model="helpdesk.ticket.team">
+        <field name="name">Website support</field>
+        <field name="user_ids" eval="[(4, ref('base.user_admin'))]"/>
+        <field name="show_in_portal" eval="False"/>
+    </record>
+    <record id="category_slow" model="helpdesk.ticket.category">
+        <field name="name">The system is slow</field>
+        <field name="sequence" type="int">10</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_odoo_slow</field>
+    </record>
+    <record id="category_error" model="helpdesk.ticket.category">
+        <field name="name">An error message appears</field>
+        <field name="sequence" type="int">20</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_internal_server_error</field>
+    </record>
+    <record id="category_email" model="helpdesk.ticket.category">
+        <field name="name">Emails do not arrive</field>
+        <field name="sequence" type="int">30</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_emails_not_sending</field>
+    </record>
+    <record id="category_access" model="helpdesk.ticket.category">
+        <field name="name">A user cannot open or edit something</field>
+        <field name="sequence" type="int">40</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_access_rights_error</field>
+    </record>
+    <record id="category_figures" model="helpdesk.ticket.category">
+        <field name="name">Stock or accounting figures are wrong</field>
+        <field name="sequence" type="int">50</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_stock_valuation_mismatch</field>
+    </record>
+    <record id="category_einvoice" model="helpdesk.ticket.category">
+        <field name="name">E-invoicing: ZATCA or ETA</field>
+        <field name="sequence" type="int">60</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_erp_zatca_odoo,sameh_content.post_erp_eta_odoo</field>
+    </record>
+    <record id="category_upgrade" model="helpdesk.ticket.category">
+        <field name="name">A problem after an upgrade</field>
+        <field name="sequence" type="int">70</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_erp_upgrade_18_to_19</field>
+    </record>
+    <record id="category_other" model="helpdesk.ticket.category">
+        <field name="name">Something else</field>
+        <field name="sequence" type="int">80</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+        <field name="support_articles">sameh_content.post_support_guide</field>
+    </record>
+    <record id="category_server" model="helpdesk.ticket.category">
+        <field name="name">Server, backups or hosting</field>
+        <field name="sequence" type="int">72</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+    </record>
+    <record id="category_change" model="helpdesk.ticket.category">
+        <field name="name">A small change or a report</field>
+        <field name="sequence" type="int">74</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+    </record>
+    <record id="category_service" model="helpdesk.ticket.category">
+        <field name="name">Continuing support or training</field>
+        <field name="sequence" type="int">76</field>
+        <field name="company_id" eval="False"/>
+        <field name="default_team_id" ref="team_website"/>
+    </record>
+</odoo>

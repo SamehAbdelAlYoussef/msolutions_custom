@@ -1,0 +1,167 @@
+{
+  "key": "qatar",
+  "country_code": "QA",
+  "name": {
+    "en": "Odoo in Qatar",
+    "ar": "أودو في قطر"
+  },
+  "h1": {
+    "en": "Odoo developer for companies in Qatar",
+    "ar": "مطوّر أودو للشركات في قطر"
+  },
+  "summary": {
+    "en": "Qatar has no VAT in force and its e-invoicing law was still a draft in the latest news I found. That makes this a good time to put the accounts and data in order.",
+    "ar": "لا توجد ضريبة قيمة مضافة مطبقة في قطر، وقانون الفوترة الإلكترونية كان مسودة في أحدث ما وجدته. وهذا وقت مناسب لترتيب الحسابات والبيانات."
+  },
+  "icon": "map-pin",
+  "sequence": 50,
+  "meta_title": {
+    "en": "Odoo Developer in Qatar: Setup and Support",
+    "ar": "مطوّر أودو في قطر: تنفيذ ودعم وتخصيص"
+  },
+  "meta_description": {
+    "en": "Odoo for companies in Qatar: what the Odoo 19 Qatari package holds, the e-invoicing draft law of May 2026, and preparing without overspending.",
+    "ar": "أودو للشركات في قطر: محتوى الحزمة القطرية في أودو 19، ومسودة قانون الفوترة الإلكترونية في مايو 2026، والاستعداد دون إنفاق زائد."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Qatar",
+    "ar": "مطور أودو في قطر"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo developer Doha",
+      "Odoo support Qatar",
+      "Odoo Qatar e-invoicing"
+    ],
+    "ar": [
+      "مطور أودو في الدوحة",
+      "دعم أودو في قطر",
+      "الفوترة الإلكترونية في قطر أودو"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "As of 22 December 2026 I found no e-invoicing duty in force in Qatar. The Council of Ministers <a href=\"https://kpmg.com/us/en/taxnewsflash/news/2026/05/qatar-cabinet-approves-draft-law-e-invoicing-executive-regulations.html\">approved a draft law on 6 May 2026</a>, but no start date is confirmed. Odoo 19 includes a chart of accounts for Qatar with Arabic names and no e-invoicing module. I set up Odoo for companies there remotely from Cairo.",
+      "ar": "حتى 22 ديسمبر 2026 لم أجد إلزامًا ساريًا بالفوترة الإلكترونية في قطر. <a href=\"https://kpmg.com/us/en/taxnewsflash/news/2026/05/qatar-cabinet-approves-draft-law-e-invoicing-executive-regulations.html\">وافق مجلس الوزراء على مشروع قانون في 6 مايو 2026</a>، لكن لم يُؤكَّد موعد للبدء. يتضمن أودو 19 شجرة حسابات لقطر بأسماء عربية، ولا يتضمن وحدة للفوترة الإلكترونية. وأنفذ أودو للشركات هناك عن بُعد من القاهرة."
+    },
+    {
+      "tag": "h2",
+      "en": "What is known, and what is not",
+      "ar": "ما هو معروف وما هو غير معروف"
+    },
+    {
+      "tag": "li",
+      "en": "On 6 May 2026 the Council of Ministers approved a draft e-invoicing law and its regulations, prepared by the Ministry of Finance with the General Tax Authority.",
+      "ar": "في 6 مايو 2026 وافق مجلس الوزراء على مسودة قانون الفوترة الإلكترونية ولائحتها، وقد أعدّتها وزارة المالية مع الهيئة العامة للضرائب."
+    },
+    {
+      "tag": "li",
+      "en": "Advisers wrote then that it could start in stages from 1 January 2027, with larger businesses first, but that no date was confirmed. I found no final law, confirmed date or technical format after that.",
+      "ar": "ذكر مستشارون حينها أن التطبيق قد يبدأ على مراحل من 1 يناير 2027 بدءًا بالشركات الأكبر، دون تأكيد أي تاريخ. ولم أجد بعد ذلك قانونًا نهائيًا ولا تاريخًا مؤكدًا ولا صيغة تقنية."
+    },
+    {
+      "tag": "li",
+      "en": "VAT is expected by many advisers, but no date has been announced.",
+      "ar": "يتوقع كثير من المستشارين تطبيق ضريبة القيمة المضافة، لكن لم يُعلن أي تاريخ."
+    },
+    {
+      "tag": "p",
+      "en": "January is close, so check this again before you decide anything. Follow the General Tax Authority and confirm with your accountant.",
+      "ar": "يناير قريب، فراجع هذه المعلومة مرة أخرى قبل أي قرار. تابع الهيئة العامة للضرائب وتأكد من محاسبك."
+    },
+    {
+      "tag": "h2",
+      "en": "What the Odoo 19 package for Qatar contains",
+      "ar": "محتوى حزمة قطر في أودو 19"
+    },
+    {
+      "tag": "p",
+      "en": "A chart of accounts with Arabic names, and the Gulf invoice layout that can print Arabic beside English. It contains no tax list and no e-invoicing module, which fits the present situation. When a tax arrives, it will be added; the accounts do not need to be rebuilt if they were set up cleanly.",
+      "ar": "دليل حسابات بأسماء عربية، ونموذج الفاتورة الخليجي الذي يمكنه طباعة العربية بجانب الإنجليزية. ولا يحتوي على قائمة ضرائب ولا موديول للفوترة الإلكترونية، وهذا يناسب الوضع الحالي. وحين تُطبق ضريبة تُضاف إلى النظام، ولا حاجة إلى إعادة بناء الحسابات إن أُعدّت بشكل سليم."
+    },
+    {
+      "tag": "h2",
+      "en": "Four preparations that are useful either way",
+      "ar": "أربعة استعدادات مفيدة في كل الأحوال"
+    },
+    {
+      "tag": "oli",
+      "en": "Stop issuing invoices from Word or Excel. If they are not in the system, no future rule can be met.",
+      "ar": "توقف عن إصدار الفواتير من Word أو Excel. فما ليس في النظام لا يمكن أن يستوفي أي متطلب لاحق."
+    },
+    {
+      "tag": "oli",
+      "en": "Separate business customers from individuals, and record registration numbers for the first group.",
+      "ar": "افصل عملاء الشركات عن الأفراد، وسجّل أرقام القيد للشركات."
+    },
+    {
+      "tag": "oli",
+      "en": "Give each product one code and one unit.",
+      "ar": "اجعل لكل منتج رمزًا واحدًا ووحدة واحدة."
+    },
+    {
+      "tag": "oli",
+      "en": "Correct invoices with credit notes instead of deleting them.",
+      "ar": "صحّح الفواتير بإشعارات دائنة بدل حذفها."
+    },
+    {
+      "tag": "p",
+      "en": "None of these needs a large budget. They also improve the reports you read today. If you are starting from nothing, the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a> gives the full order of work.",
+      "ar": "لا يحتاج أي منها إلى ميزانية كبيرة، كما أنها تحسّن التقارير التي تقرؤها اليوم. وإن كنت تبدأ من الصفر فيعرض <a href=\"{{post:erp-guide}}\">دليل تطبيق ERP</a> ترتيب العمل كاملًا."
+    },
+    {
+      "tag": "h2",
+      "en": "Projects, retention and stages of payment",
+      "ar": "المشاريع والمحتجزات ودفعات الإنجاز"
+    },
+    {
+      "tag": "p",
+      "en": "If you are a contractor or a supplier to one, ask early how progress invoices, advance payments and retention will be recorded. Standard Odoo handles down payments and orders invoiced by milestone. Retention held for a year after handover often needs an agreed accounting method and sometimes a small <a href=\"{{service:odoo-development}}\">custom module</a>. Bring one real contract to the first call and we will test it against the system.",
+      "ar": "إن كنت مقاولًا أو تورّد لمقاول، فاسأل مبكرًا كيف ستُسجل فواتير الإنجاز والدفعات المقدمة والمحتجزات. يتعامل أودو القياسي مع الدفعات المقدمة والفوترة حسب مراحل الإنجاز. أما المحتجزات التي تبقى سنة بعد التسليم فكثيرًا ما تحتاج إلى طريقة محاسبية متفق عليها، وأحيانًا إلى <a href=\"{{service:odoo-development}}\">موديول مخصص</a> صغير. أحضر عقدًا حقيقيًا إلى المكالمة الأولى لنختبره على النظام."
+    },
+    {
+      "tag": "h2",
+      "en": "My link with Qatar",
+      "ar": "صلتي بالسوق القطري"
+    },
+    {
+      "tag": "p",
+      "en": "I have worked with Taqat Techno in Qatar. Today I work from Cairo, remotely, without an office in Doha. Your week starts on Sunday and so does mine.",
+      "ar": "عملت مع Taqat Techno في قطر. وأعمل اليوم من القاهرة عن بُعد، دون مكتب في الدوحة. يبدأ أسبوع عملك يوم الأحد، وكذلك أسبوعي."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Should we wait for the e-invoicing law before starting with Odoo?",
+        "ar": "هل ننتظر قانون الفوترة الإلكترونية قبل البدء مع أودو؟"
+      },
+      "a": {
+        "en": "There is no reason to wait for the daily work. Just do not pay for a compliance feature until its rules are published.",
+        "ar": "لا سبب للانتظار فيما يخص العمل اليومي. لكن لا تدفع مقابل ميزة امتثال قبل نشر قواعدها."
+      }
+    },
+    {
+      "q": {
+        "en": "Can the same Odoo serve our branches in Qatar and Saudi Arabia?",
+        "ar": "هل يخدم أودو نفسه فروعنا في قطر والسعودية؟"
+      },
+      "a": {
+        "en": "Yes, as two companies with their own accounts and currency. The Saudi one also needs <a href=\"{{country:saudi-arabia}}\">ZATCA</a>; the Qatari one does not.",
+        "ar": "نعم، كشركتين لكل منهما حساباتها وعملتها. وتحتاج الشركة السعودية إلى الربط مع <a href=\"{{country:saudi-arabia}}\">زاتكا</a>، ولا تحتاجه القطرية."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-implementation",
+    "odoo-development",
+    "odoo-support"
+  ],
+  "related_work": [],
+  "cta": {
+    "en": "Bring one real invoice or contract",
+    "ar": "أرسل فاتورة أو عقدًا حقيقيًا كمثال"
+  }
+}

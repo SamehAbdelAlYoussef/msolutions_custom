@@ -1,0 +1,90 @@
+{
+  "key": "manager-solutions",
+  "name": {
+    "en": "Manager Solutions",
+    "ar": "Manager Solutions"
+  },
+  "h1": {
+    "en": "A multi-tenant Odoo platform, built by one developer",
+    "ar": "منصة أودو متعددة العملاء بناها مطوّر واحد"
+  },
+  "summary": {
+    "en": "An Odoo service where each client works in a separate database on their own subdomain. I was the sole developer.",
+    "ar": "خدمة مبنية على أودو يعمل فيها كل عميل على قاعدة بيانات مستقلة ونطاق فرعي خاص به. كنت المطوّر الوحيد."
+  },
+  "sequence": 50,
+  "url": "https://msolutions-eg.com",
+  "meta_title": {
+    "en": "Manager Solutions: a Multi-Tenant Odoo SaaS",
+    "ar": "Manager Solutions: منصة أودو SaaS لعدة عملاء"
+  },
+  "meta_description": {
+    "en": "How a multi-tenant Odoo service separates clients: one database and subdomain each, on Docker and Nginx. Built by a single developer.",
+    "ar": "كيف تفصل منصة أودو بين عملائها: قاعدة بيانات ونطاق فرعي لكل عميل، على Docker وNginx. بناها مطوّر واحد."
+  },
+  "related_services": [
+    "custom-software",
+    "odoo-performance",
+    "odoo-migration"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Running Odoo for one company is a server task. Running it for many is a product: each client must be separate from the others, and the same work cannot be repeated by hand for every new one.",
+      "ar": "تشغيل أودو لشركة واحدة مهمة سيرفر، أما تشغيله لشركات كثيرة فهو منتج: يجب أن ينفصل كل عميل عن الآخرين، ولا يمكن تكرار العمل يدويًا مع كل عميل جديد."
+    },
+    {
+      "tag": "h2",
+      "en": "How clients are kept apart",
+      "ar": "كيف يُفصل بين العملاء؟"
+    },
+    {
+      "tag": "li",
+      "en": "Every client has a separate PostgreSQL database, so records are not mixed in shared tables.",
+      "ar": "لكل عميل قاعدة بيانات PostgreSQL مستقلة، فلا تختلط السجلات في جداول مشتركة."
+    },
+    {
+      "tag": "li",
+      "en": "Every client has a subdomain that opens their own system.",
+      "ar": "لكل عميل نطاق فرعي يفتح نظامه الخاص."
+    },
+    {
+      "tag": "li",
+      "en": "Docker runs the services and Nginx directs each request to the right place.",
+      "ar": "يشغّل Docker الخدمات، ويوجّه Nginx كل طلب إلى المكان الصحيح."
+    },
+    {
+      "tag": "h2",
+      "en": "My role",
+      "ar": "دوري في المشروع"
+    },
+    {
+      "tag": "p",
+      "en": "I was the only developer, working freelance for Manager Solutions in Egypt. That covered the Odoo side as well as the servers.",
+      "ar": "كنت المطوّر الوحيد، وعملت بشكل مستقل مع Manager Solutions في مصر. شمل ذلك جانب أودو والسيرفرات معًا."
+    },
+    {
+      "tag": "h2",
+      "en": "When this design is useful",
+      "ar": "متى يفيد هذا التصميم؟"
+    },
+    {
+      "tag": "p",
+      "en": "It fits a company that wants to offer Odoo to its own customers, or a group whose companies must stay fully separate. If your companies share stock, customers or reports, Odoo's multi-company feature inside one database is usually the better choice.",
+      "ar": "يناسب شركة تريد تقديم أودو لعملائها، أو مجموعة يجب أن تبقى شركاتها منفصلة تمامًا. أما إن كانت شركاتك تتشارك المخزون أو العملاء أو التقارير، فخاصية تعدد الشركات داخل قاعدة بيانات واحدة هي الأنسب عادةً."
+    },
+    {
+      "tag": "p",
+      "en": "For something similar, start with <a href=\"{{service:custom-software}}\">custom software</a>. For the hosting alone, see <a href=\"{{service:odoo-performance}}\">servers and performance</a>.",
+      "ar": "لمشروع مشابه ابدأ بصفحة <a href=\"{{service:custom-software}}\">البرمجيات المخصصة</a>، وللاستضافة وحدها راجع <a href=\"{{service:odoo-performance}}\">السيرفرات والأداء</a>."
+    }
+  ],
+  "client_sector": {
+    "en": "Software as a service",
+    "ar": "البرمجيات كخدمة"
+  },
+  "country": {
+    "en": "Egypt",
+    "ar": "مصر"
+  }
+}

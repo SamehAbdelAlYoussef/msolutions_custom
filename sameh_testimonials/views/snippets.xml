@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Empty on purpose: ir.qweb fills the section at each rendering -->
+    <template id="s_sameh_testimonials" name="Client Reviews">
+        <section class="s_sameh_testimonials"/>
+    </template>
+
+    <template id="snippets" inherit_id="website.snippets" name="Client Reviews block">
+        <xpath expr="//snippets[@id='snippet_structure']/t[@t-snippet='website.s_quotes_carousel']" position="before">
+            <t t-snippet="sameh_testimonials.s_sameh_testimonials" string="Client Reviews" group="people">
+                <keywords>testimonials, reviews, clients, quotes, slider</keywords>
+            </t>
+        </xpath>
+    </template>
+</odoo>

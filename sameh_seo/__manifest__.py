@@ -1,0 +1,38 @@
+{
+    "name": "Sameh SEO",
+    "summary": "Service and case study pages, topic clusters, structured data and lead source",
+    "version": "19.0.1.4.0",
+    "description": "See README.md.",
+    "category": "Website/Website",
+    "author": "Sameh Abdelaal",
+    "website": "https://sameh.ink",
+    "license": "LGPL-3",
+    "depends": ["website", "website_blog", "website_crm"],
+    "data": [
+        "security/ir.model.access.csv",
+        "security/security.xml",
+        "data/website_form.xml",
+        "data/website_menu.xml",
+        "views/service_views.xml",
+        "views/case_study_views.xml",
+        "views/country_page_views.xml",
+        "views/page_views.xml",
+        "views/blog_post_views.xml",
+        "views/crm_lead_views.xml",
+        "views/res_config_settings_views.xml",
+        "views/templates_common.xml",
+        "views/templates_pages.xml",
+        "views/templates_blog.xml",
+    ],
+    "assets": {
+        "web.assets_frontend": [
+            "sameh_seo/static/src/scss/sameh_seo.scss",
+            "sameh_seo/static/src/js/tracking.js",
+        ],
+        "website.assets_editor": [
+            "sameh_seo/static/src/js/new_content.js",
+        ],
+    },
+    "post_init_hook": "post_init_hook",
+    "installable": True,
+}

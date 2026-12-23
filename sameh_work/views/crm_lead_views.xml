@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="crm_lead_view_form" model="ir.ui.view">
+        <field name="name">crm.lead.form.sameh.work</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="sameh_seo.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='ss_source_url']" position="after">
+                <field name="sw_case_study_id" invisible="not sw_case_study_id"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="crm_lead_view_search" model="ir.ui.view">
+        <field name="name">crm.lead.search.sameh.work</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="sameh_seo.crm_lead_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='ss_group_source']" position="after">
+                <filter name="sw_group_work" string="Project of Origin" context="{'group_by': 'sw_case_study_id'}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

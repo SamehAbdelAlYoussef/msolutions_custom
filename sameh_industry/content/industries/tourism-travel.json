@@ -1,0 +1,163 @@
+{
+ "key": "tourism-travel",
+ "sequence": 30,
+ "published": true,
+ "icon": "travel",
+ "name": {
+  "en": "Tourism and travel",
+  "ar": "السياحة والسفر"
+ },
+ "h1": {
+  "en": "Odoo for tourism and travel companies",
+  "ar": "أودو لشركات السياحة والسفر"
+ },
+ "menu_text": {
+  "en": "Requests, trip offers and bookings",
+  "ar": "الطلبات وعروض الرحلات والحجوزات"
+ },
+ "summary": {
+  "en": "Trip requests, changing offers and confirmed bookings in one place, with a website that brings the requests in.",
+  "ar": "طلبات الرحلات والعروض المتغيرة والحجوزات المؤكدة في مكان واحد، مع موقع تصل منه الطلبات."
+ },
+ "meta_title": {
+  "en": "Odoo for Tourism and Travel Companies",
+  "ar": "أودو لشركات السياحة والسفر"
+ },
+ "meta_description": {
+  "en": "How a travel company can use Odoo CRM, sales and website for requests, trip offers and suppliers, with a real project in Georgia.",
+  "ar": "كيف تستخدم شركة السياحة CRM والمبيعات والموقع في أودو للطلبات وعروض الرحلات والموردين، مع مشروع حقيقي في جورجيا."
+ },
+ "focus": {
+  "en": "odoo for travel agency",
+  "ar": "أودو لشركات السياحة"
+ },
+ "alt": {
+  "en": "Odoo quotation for a five day trip with hotel, transfer and guide on separate lines",
+  "ar": "عرض سعر في أودو لرحلة خمسة أيام، يظهر فيه الفندق والتوصيل والمرشد في أسطر منفصلة"
+ },
+ "cta": {
+  "en": "Send me one typical trip: what the customer asks, what you book, and how the price is built.",
+  "ar": "أرسل لي مثالًا لرحلة معتادة: ماذا يطلب العميل، وماذا تحجز له، وكيف تحسب السعر."
+ },
+ "services": [
+  "odoo-website-development",
+  "odoo-implementation",
+  "odoo-performance"
+ ],
+ "work": [
+  "silkway-tourism"
+ ],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "<strong>The offer changes many times.</strong> Dates, hotel or number of travellers change, and it becomes unclear which price the customer accepted.",
+   "ar": "<strong>العرض يتغير عدة مرات.</strong> تتغير التواريخ أو الفندق أو عدد المسافرين، فلا يعود واضحًا أي سعر وافق عليه العميل."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Requests are spread over phones.</strong> When an employee is absent, the conversation with the customer is absent too.",
+   "ar": "<strong>الطلبات موزعة على هواتف الموظفين.</strong> وعندما يغيب الموظف تغيب معه المحادثة مع العميل."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>The profit of a trip is a guess.</strong> The hotel, driver and guide send their bills later, and nobody links them to the booking.",
+   "ar": "<strong>ربح الرحلة مجرد تقدير.</strong> تصل فواتير الفندق والسائق والمرشد لاحقًا، ولا يربطها أحد بالحجز."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>The website is separate from the work.</strong> A visitor fills in a form, and someone types it again.",
+   "ar": "<strong>الموقع منفصل عن العمل.</strong> يملأ الزائر النموذج، ثم يعيد أحد الموظفين كتابته."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "<strong>CRM:</strong> each trip request is an opportunity with its dates, notes and next step.",
+   "ar": "<strong>CRM:</strong> كل طلب رحلة فرصة لها تواريخها وملاحظاتها وخطوتها التالية."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Sales:</strong> offer templates for repeated programmes, sections for each day, optional extras, and online acceptance.",
+   "ar": "<strong>المبيعات:</strong> قوالب عروض للبرامج المتكررة، وأقسام لكل يوم، وإضافات اختيارية، وموافقة العميل عبر الإنترنت."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Purchase:</strong> orders to hotels, drivers and guides, so the cost sits next to the price.",
+   "ar": "<strong>المشتريات:</strong> أوامر للفنادق والسائقين والمرشدين، فتظهر التكلفة بجانب السعر."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Invoicing:</strong> a down payment first and the balance later, in the currency of the customer.",
+   "ar": "<strong>الفوترة:</strong> دفعة مقدمة أولًا ثم الباقي لاحقًا، بعملة العميل."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Not standard:</strong> live seats and prices from airlines or booking platforms. They depend on the API and the contract of each supplier.",
+   "ar": "<strong>غير متاح جاهزًا:</strong> المقاعد والأسعار المباشرة من شركات الطيران أو منصات الحجز، فهي مرتبطة بواجهة API وعقد كل مورد."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "Odoo helps a travel company keep trip requests, changing offers and confirmed bookings in one place, starting with CRM and sales. For Silkway Tourism, a company in Georgia, I worked on the CRM and sales, the website theme, the server and the training of the team. A sensible first stage is requests and offers; other steps can follow.",
+   "ar": "يساعد أودو شركة السياحة على جمع طلبات الرحلات والعروض المتغيرة والحجوزات المؤكدة في مكان واحد، بدءًا بإدارة العملاء والمبيعات. عملت مع Silkway Tourism، وهي شركة في جورجيا، على إدارة العملاء والمبيعات وتصميم الموقع والخادم وتدريب الفريق. والمرحلة الأولى المناسبة هي الطلبات والعروض، ثم تأتي بقية الخطوات."
+  },
+  {
+   "tag": "h2",
+   "en": "What I did in this industry",
+   "ar": "ما نفذته في هذا القطاع"
+  },
+  {
+   "tag": "p",
+   "en": "For Silkway Tourism, a travel company in Georgia, I worked on Odoo CRM and sales, the website theme, the server and the training of the team. One developer was responsible for the public site and the system behind it. See the <a href=\"{{work:silkway-tourism}}\">Silkway Tourism project page</a>.",
+   "ar": "لشركة Silkway Tourism السياحية في جورجيا عملت على CRM والمبيعات في أودو، وقالب الموقع، والسيرفر، وتدريب الفريق. كان مطوّر واحد مسؤولًا عن الموقع العام والنظام الذي يعمل خلفه. راجع <a href=\"{{work:silkway-tourism}}\">صفحة مشروع Silkway Tourism</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "A sensible first stage",
+   "ar": "مرحلة أولى مناسبة"
+  },
+  {
+   "tag": "p",
+   "en": "Begin with requests and offers only. Put your three most repeated programmes in as templates, connect the website form, and let the team work this way for a few weeks. Supplier costs come next, when the bookings are already in the system.",
+   "ar": "ابدأ بالطلبات والعروض فقط. أدخل أكثر ثلاثة برامج تتكرر لديك كقوالب، واربط نموذج الموقع، ودع الفريق يعمل بهذه الطريقة بضعة أسابيع. ثم أضف تكاليف الموردين بعد أن تصبح الحجوزات داخل النظام."
+  },
+  {
+   "tag": "p",
+   "en": "The public pages are covered under <a href=\"{{service:odoo-website-development}}\">Odoo website development</a>, and the setup of sales and invoicing under <a href=\"{{service:odoo-implementation}}\">Odoo implementation</a>.",
+   "ar": "الصفحات العامة موضحة في <a href=\"{{service:odoo-website-development}}\">تطوير مواقع أودو</a>، وإعداد المبيعات والفوترة في <a href=\"{{service:odoo-implementation}}\">تنفيذ أودو</a>."
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Can the customer accept the offer without printing it?",
+    "ar": "هل يستطيع العميل قبول العرض دون طباعته؟"
+   },
+   "a": {
+    "en": "Yes. Odoo sends a link where the customer reads the offer and signs or pays online, if you turn these options on.",
+    "ar": "نعم. يرسل أودو رابطًا يقرأ فيه العميل العرض ويوقعه أو يدفع عبر الإنترنت، إذا فعّلت هذين الخيارين."
+   }
+  },
+  {
+   "q": {
+    "en": "Can the website be in Arabic, English and another language?",
+    "ar": "هل يمكن أن يكون الموقع بالعربية والإنجليزية ولغة أخرى؟"
+   },
+   "a": {
+    "en": "Yes. Odoo keeps one page with a translation for each language, and Arabic is shown from right to left.",
+    "ar": "نعم. يحتفظ أودو بصفحة واحدة لها ترجمة في كل لغة، وتُعرض العربية من اليمين إلى اليسار."
+   }
+  },
+  {
+   "q": {
+    "en": "What happens to old customers and bookings?",
+    "ar": "ماذا عن العملاء والحجوزات القديمة؟"
+   },
+   "a": {
+    "en": "Customers are imported from Excel after removing duplicates. For bookings, move the open ones only and keep the old file for reading.",
+    "ar": "يُستورد العملاء من Excel بعد حذف المكرر. أما الحجوزات فانقل المفتوح منها فقط، واحتفظ بالملف القديم للرجوع إليه."
+   }
+  }
+ ]
+}

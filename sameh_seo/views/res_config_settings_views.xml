@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.form.sameh.seo</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="website.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//setting[@id='google_console_setting']" position="after">
+                <setting id="ss_bing_setting" string="Bing Webmaster Tools" help="Proves to Bing that the site is yours.">
+                    <field name="ss_bing_verification" placeholder="Verification code"/>
+                </setting>
+                <setting id="ss_whatsapp_setting" string="WhatsApp Contact" help="Shown as a button on services, projects and articles.">
+                    <field name="ss_whatsapp" placeholder="201234567890"/>
+                </setting>
+                <setting id="ss_person_setting" string="Service Provider" help="The person search engines see behind this site.">
+                    <div class="row mt8">
+                        <label class="col-lg-3 o_light_label" for="ss_person_name" string="Name"/>
+                        <field name="ss_person_name"/>
+                    </div>
+                    <div class="row">
+                        <label class="col-lg-3 o_light_label" for="ss_person_job" string="Job"/>
+                        <field name="ss_person_job"/>
+                    </div>
+                    <div class="row">
+                        <label class="col-lg-3 o_light_label" for="ss_person_links" string="Profiles"/>
+                        <field name="ss_person_links" placeholder="One address per line"/>
+                    </div>
+                </setting>
+            </xpath>
+        </field>
+    </record>
+</odoo>

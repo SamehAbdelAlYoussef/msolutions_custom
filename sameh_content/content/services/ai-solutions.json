@@ -1,0 +1,214 @@
+{
+  "key": "ai-solutions",
+  "name": {
+    "en": "AI Solutions for Business",
+    "ar": "حلول الذكاء الاصطناعي للشركات"
+  },
+  "h1": {
+    "en": "AI that works on your company's data, inside Odoo",
+    "ar": "ذكاء اصطناعي يعمل على بيانات شركتك داخل أودو"
+  },
+  "summary": {
+    "en": "I put an AI agent where the work already happens: it reads incoming messages, finds the customer in Odoo, drafts the answer and leaves the decision to your team.",
+    "ar": "أضع وكيل الذكاء الاصطناعي حيث يجري العمل فعلًا: يقرأ الرسائل الواردة، ويجد العميل في أودو، ويجهّز الرد، ويترك القرار لفريقك."
+  },
+  "icon": "sparkles",
+  "sequence": 100,
+  "meta_title": {
+    "en": "AI Solutions for Business: Agents in Odoo and CRM",
+    "ar": "حلول الذكاء الاصطناعي للشركات داخل أودو وCRM"
+  },
+  "meta_description": {
+    "en": "AI agents in Odoo, and WhatsApp, Instagram and Facebook messages in the CRM. Which tasks suit AI, which do not, and how a small trial works.",
+    "ar": "وكلاء ذكاء اصطناعي داخل أودو، ورسائل واتساب وإنستغرام وفيسبوك في CRM. ما يناسب الذكاء الاصطناعي وما لا يناسبه، وكيف تسير التجربة."
+  },
+  "primary_keyword": {
+    "en": "AI solutions for business",
+    "ar": "حلول الذكاء الاصطناعي للشركات"
+  },
+  "secondary_keywords": {
+    "en": [
+      "AI agent in Odoo",
+      "WhatsApp CRM automation",
+      "Instagram and Facebook messages in CRM"
+    ],
+    "ar": [
+      "وكيل ذكاء اصطناعي داخل أودو",
+      "ربط واتساب مع CRM",
+      "أتمتة خدمة العملاء"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An AI solution inside Odoo is an agent that reads your company's own data, such as prices, policies and order status, and helps with one repeated task: sorting messages, drafting replies or creating leads. I have built one that works with Facebook, Instagram and WhatsApp conversations in the Odoo CRM. A person should check important replies.",
+      "ar": "حل الذكاء الاصطناعي داخل أودو هو مساعد يقرأ بيانات شركتك، مثل الأسعار والسياسات وحالة الطلبات، ويساعد في مهمة واحدة متكررة: تصنيف الرسائل أو تجهيز الردود أو إنشاء العملاء المحتملين. بنيت مساعدًا يعمل مع محادثات فيسبوك وإنستغرام وواتساب داخل نظام إدارة العملاء في أودو. وينبغي أن يراجع شخص من فريقك الردود المهمة."
+    },
+    {
+      "tag": "h2",
+      "en": "What I have built",
+      "ar": "ما الذي بنيته؟"
+    },
+    {
+      "tag": "p",
+      "en": "An AI agent that runs inside Odoo, together with Facebook, Instagram and WhatsApp conversations in the CRM. The team sees the chat and the customer record in one place, instead of moving between a phone and a computer.",
+      "ar": "وكيل ذكاء اصطناعي يعمل داخل أودو، مع محادثات فيسبوك وإنستغرام وواتساب في CRM. يرى الفريق المحادثة وسجل العميل في مكان واحد، بدل التنقل بين الجوال والحاسوب."
+    },
+    {
+      "tag": "h2",
+      "en": "Tasks that suit it, and tasks that do not",
+      "ar": "مهام تناسبه ومهام لا تناسبه"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Good:</strong> sorting messages by subject and creating a lead with the details filled in.",
+      "ar": "<strong>مناسب:</strong> تصنيف الرسائل حسب الموضوع وإنشاء فرصة ببياناتها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Good:</strong> drafting a reply in Arabic or English from your price list, policies and order status.",
+      "ar": "<strong>مناسب:</strong> تجهيز رد بالعربية أو الإنجليزية من قائمة أسعارك وسياساتك وحالة الطلب."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Good:</strong> summarising a long conversation before a call.",
+      "ar": "<strong>مناسب:</strong> تلخيص محادثة طويلة قبل المكالمة."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Poor:</strong> calculating totals, taxes or stock. Odoo does this exactly; a language model only guesses well.",
+      "ar": "<strong>غير مناسب:</strong> حساب الإجماليات أو الضرائب أو المخزون. أودو يحسبها بدقة، أما النموذج اللغوي فيخمّن جيدًا فقط."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Poor:</strong> approving a refund, a discount or a hire. A person must own that decision.",
+      "ar": "<strong>غير مناسب:</strong> اعتماد استرجاع أو خصم أو توظيف. يجب أن يكون القرار مسؤولية شخص."
+    },
+    {
+      "tag": "h2",
+      "en": "Limits set from the first day",
+      "ar": "حدود نضعها من اليوم الأول"
+    },
+    {
+      "tag": "h3",
+      "en": "It sees only what it should",
+      "ar": "يرى ما ينبغي له فقط"
+    },
+    {
+      "tag": "p",
+      "en": "The agent gets its own Odoo user with its own rights. If it does not need salaries, it cannot open them.",
+      "ar": "يحصل الوكيل على مستخدم خاص في أودو بصلاحيات محددة. فإن لم يكن يحتاج إلى الرواتب، فلن يستطيع فتحها."
+    },
+    {
+      "tag": "h3",
+      "en": "It suggests before it acts",
+      "ar": "يقترح قبل أن ينفّذ"
+    },
+    {
+      "tag": "p",
+      "en": "At first every reply waits for approval. When your team sees that one type of message is handled well, that type alone can go out automatically.",
+      "ar": "في البداية ينتظر كل رد موافقة أحد الموظفين. وحين يرى فريقك أن نوعًا معينًا من الرسائل يُعالج جيدًا، يمكن إرسال هذا النوع وحده تلقائيًا."
+    },
+    {
+      "tag": "h3",
+      "en": "It says when it does not know",
+      "ar": "يعترف حين لا يعرف"
+    },
+    {
+      "tag": "p",
+      "en": "It answers from your information and hands the chat to a person when the answer is not there. AI can still make mistakes, so important replies stay reviewed.",
+      "ar": "يجيب من معلوماتك، ويحوّل المحادثة إلى موظف حين لا يجد الإجابة. ومع ذلك قد يخطئ الذكاء الاصطناعي، لذلك تبقى الردود المهمة تحت المراجعة."
+    },
+    {
+      "tag": "h2",
+      "en": "Start with one task",
+      "ar": "ابدأ بمهمة واحدة"
+    },
+    {
+      "tag": "oli",
+      "en": "Choose one repeated task and collect thirty or so real examples, with private details removed.",
+      "ar": "اختر مهمة متكررة واحدة واجمع نحو ثلاثين مثالًا حقيقيًا بعد حذف البيانات الخاصة."
+    },
+    {
+      "tag": "oli",
+      "en": "I build a trial on a test system and we compare its answers with what your team would write.",
+      "ar": "أبني تجربة على نظام اختبار ونقارن إجاباته بما كان سيكتبه فريقك."
+    },
+    {
+      "tag": "oli",
+      "en": "You see the error rate and the running cost, then decide to continue, change or stop.",
+      "ar": "ترى نسبة الأخطاء وتكلفة التشغيل، ثم تقرر الاستمرار أو التعديل أو التوقف."
+    },
+    {
+      "tag": "p",
+      "en": "A trial that ends with \"not worth it\" is a useful result. It is cheaper to learn that on one task than on a whole department.",
+      "ar": "التجربة التي تنتهي بعبارة \"لا يستحق\" نتيجة مفيدة أيضًا، فمعرفة ذلك في مهمة واحدة أقل تكلفة من معرفته في قسم كامل."
+    },
+    {
+      "tag": "h2",
+      "en": "Costs and accounts outside my fee",
+      "ar": "تكاليف وحسابات خارج أتعابي"
+    },
+    {
+      "tag": "p",
+      "en": "The AI provider charges by use, and WhatsApp Business messages have Meta's own fees and rules. Both accounts are opened in your company's name. Before we send any customer data to an AI provider, you approve which data leaves your system, and you check whether local data protection rules apply to you.",
+      "ar": "يحاسب مزود الذكاء الاصطناعي بحسب الاستخدام، ولرسائل WhatsApp Business رسوم وقواعد تضعها Meta. يُفتح الحسابان باسم شركتك. وقبل إرسال أي بيانات عملاء إلى المزود، تعتمد أنت ما يخرج من نظامك وتتحقق من قواعد حماية البيانات المحلية التي تنطبق عليك."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do we need Odoo to use this?",
+        "ar": "هل نحتاج إلى أودو لاستخدام هذه الخدمة؟"
+      },
+      "a": {
+        "en": "Not strictly. My finished work is inside Odoo, and that is where I am quickest. A tool beside another system with an API is possible as <a href=\"{{service:custom-software}}\">custom software</a>.",
+        "ar": "ليس بالضرورة. أعمالي المنجزة داخل أودو وفيه أكون أسرع. ويمكن بناء أداة بجانب نظام آخر له واجهة API ضمن <a href=\"{{service:custom-software}}\">البرمجيات المخصصة</a>."
+      }
+    },
+    {
+      "q": {
+        "en": "Can it speak Gulf or Egyptian Arabic?",
+        "ar": "هل يفهم اللهجة الخليجية أو المصرية؟"
+      },
+      "a": {
+        "en": "Current models handle common dialects reasonably well, but not perfectly. That is why the trial uses your own customers' messages.",
+        "ar": "تتعامل النماذج الحالية مع اللهجات الشائعة بشكل معقول لكنه غير كامل. لهذا نستخدم في التجربة رسائل عملائك أنت."
+      }
+    },
+    {
+      "q": {
+        "en": "Will it replace my support team?",
+        "ar": "هل يحل محل فريق خدمة العملاء؟"
+      },
+      "a": {
+        "en": "Plan for it to remove repeated typing, not people. Someone still has to handle complaints, exceptions and the cases it passes on.",
+        "ar": "خطط لأن يزيل الكتابة المتكررة لا الموظفين. فما زالت الشكاوى والحالات الاستثنائية وما يحوّله الوكيل تحتاج إلى شخص."
+      }
+    },
+    {
+      "q": {
+        "en": "What is your background in AI?",
+        "ar": "ما خلفيتك في الذكاء الاصطناعي؟"
+      },
+      "a": {
+        "en": "I work as an Odoo developer and AI solutions engineer, and I completed Anthropic certificates in 2026.",
+        "ar": "أعمل مطوّر أودو ومهندس حلول ذكاء اصطناعي، وحصلت على شهادات من Anthropic في عام 2026."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-integration",
+    "custom-software",
+    "odoo-development"
+  ],
+  "related_work": [
+    "taqat-prop",
+    "manager-solutions"
+  ],
+  "cta": {
+    "en": "Describe one task your team repeats",
+    "ar": "صف مهمة واحدة يكررها فريقك"
+  }
+}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- ss- classes give the look of the service pages, si- only what differs. -->
+    <template id="industry_card" name="Industry Card">
+        <article class="ss-card ss-service-card si-card card h-100" t-att-data-ss-icon="industry.icon">
+            <img t-if="industry.image_512" class="ss-card-img card-img-top" t-att-src="website.image_url(industry, 'image_1024')" t-att-srcset="industry._ss_srcset(512, 1024)" sizes="(max-width: 767px) 92vw, (max-width: 991px) 46vw, 31vw"
+                 t-att-alt="industry.image_alt or industry.name" width="1024" height="576" loading="lazy"/>
+            <div class="card-body">
+                <h3 class="ss-card-title h5 card-title">
+                    <a class="ss-card-link stretched-link text-decoration-none" t-att-href="industry.website_url" t-out="industry.name"/>
+                </h3>
+                <p class="ss-card-text card-text" t-out="industry.summary"/>
+            </div>
+        </article>
+    </template>
+
+    <template id="industries_index" name="Industries">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-services-index si-index">
+                <t t-if="page_record" t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <header t-else="" class="ss-hero py-5"><div class="container"><t t-call="sameh_seo.breadcrumbs"/><h1 class="ss-hero-title">Industries</h1></div></header>
+                <section class="ss-section ss-section-list pb-5" aria-labelledby="ss-list">
+                    <div class="container">
+                        <h2 id="ss-list" class="visually-hidden">All industries</h2>
+                        <div class="ss-grid row g-4">
+                            <div t-foreach="records" t-as="industry" class="col-md-6 col-lg-4"><t t-call="sameh_industry.industry_card"/></div>
+                        </div>
+                        <div t-if="pager['page_count'] &gt; 1" class="ss-pager d-flex justify-content-center mt-5"><t t-call="website.pager"/></div>
+                    </div>
+                </section>
+                <section t-if="page_record.body and pager['page']['num'] == 1" class="ss-section pb-5">
+                    <div class="container"><div class="ss-body" t-field="page_record.body"/></div>
+                </section>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+
+    <template id="industry_page" name="Industry Page">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page ss-service si-page" t-att-data-ss-icon="industry.icon">
+                <t t-call="sameh_seo.page_hero">
+                    <t t-set="record" t-value="industry"/>
+                    <div class="ss-hero-actions d-flex flex-wrap gap-2 mt-4">
+                        <t t-set="hero_wa" t-value="website.sudo()._ss_whatsapp_url(industry.name)"/>
+                        <a class="ss-btn-contact btn btn-primary" t-attf-href="#ss-contact">Send your request</a>
+                        <a t-if="hero_wa" class="ss-btn-whatsapp btn btn-outline-primary" t-att-href="hero_wa" target="_blank" rel="noopener nofollow">WhatsApp</a>
+                    </div>
+                </t>
+                <div t-if="industry.image_1920" class="ss-cover container pb-5">
+                    <img class="img-fluid w-100" t-att-src="website.image_url(industry, 'image_1024')" t-att-srcset="industry._ss_srcset(512, 1024, 1920)" sizes="(max-width: 991px) 92vw, 46vw" t-att-alt="industry.image_alt or industry.name"
+                         width="1600" height="900" loading="eager" fetchpriority="high"/>
+                </div>
+                <section t-if="industry.problems or editable" class="ss-section si-problems" aria-labelledby="si-problems">
+                    <div class="container">
+                        <h2 id="si-problems" class="ss-section-title">Common problems</h2>
+                        <div class="ss-body" t-field="industry.problems"/>
+                    </div>
+                </section>
+                <section t-if="industry.coverage or editable" class="ss-section si-coverage" aria-labelledby="si-coverage">
+                    <div class="container">
+                        <h2 id="si-coverage" class="ss-section-title">What Odoo covers</h2>
+                        <div class="ss-body" t-field="industry.coverage"/>
+                    </div>
+                </section>
+                <article t-if="industry.body or editable" class="ss-section">
+                    <div class="container"><div class="ss-body" t-field="industry.body"/></div>
+                </article>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'work'"/><t t-set="section_title">Related work</t>
+                    <t t-set="cards" t-value="case_studies"/><t t-set="card_name" t-value="'work'"/>
+                </t>
+                <t t-call="sameh_seo.card_section">
+                    <t t-set="section_id" t-value="'services'"/><t t-set="section_title">Related services</t>
+                    <t t-set="cards" t-value="related_services"/><t t-set="card_name" t-value="'service'"/>
+                </t>
+                <t t-call="sameh_seo.faq_section"><t t-set="faqs" t-value="industry.faq_ids"/></t>
+                <t t-call="sameh_seo.service_form"><t t-set="form_record" t-value="industry"/></t>
+            </div>
+        </t>
+    </template>
+
+    <!-- Links back from services and projects. Needs: si_industries -->
+    <template id="industry_links" name="Industry Links">
+        <section t-if="si_industries" class="ss-section ss-section-industries py-5" aria-labelledby="ss-industries">
+            <div class="container">
+                <h2 id="ss-industries" class="ss-section-title">Industries</h2>
+                <ul class="ss-country-list list-unstyled d-flex flex-wrap gap-3 mb-0">
+                    <li t-foreach="si_industries" t-as="industry" class="ss-country-item">
+                        <a class="ss-country-link d-inline-flex align-items-center gap-2" t-att-href="industry.website_url" t-out="industry.name"/>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </template>
+    <template id="service_page" inherit_id="sameh_seo.service_page" name="Industries of a Service">
+        <xpath expr="//t[@t-call='sameh_seo.country_links']" position="before">
+            <t t-call="sameh_industry.industry_links"><t t-set="si_industries" t-value="request.env['sameh.industry']._si_linking_to(service)"/></t>
+        </xpath>
+    </template>
+    <template id="work_page" inherit_id="sameh_seo.work_page" name="Industry of a Project">
+        <xpath expr="//t[@t-call='sameh_seo.country_links']" position="before">
+            <t t-call="sameh_industry.industry_links"><t t-set="si_industries" t-value="request.env['sameh.industry']._si_linking_to(work)"/></t>
+        </xpath>
+    </template>
+</odoo>

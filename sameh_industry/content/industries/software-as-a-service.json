@@ -1,0 +1,153 @@
+{
+ "key": "software-as-a-service",
+ "sequence": 50,
+ "published": true,
+ "icon": "cloud",
+ "name": {
+  "en": "Software as a service",
+  "ar": "البرمجيات كخدمة"
+ },
+ "h1": {
+  "en": "Odoo for companies that sell software as a service",
+  "ar": "أودو للشركات التي تبيع البرمجيات كخدمة"
+ },
+ "menu_text": {
+  "en": "A separate database for each client",
+  "ar": "قاعدة بيانات مستقلة لكل عميل"
+ },
+ "summary": {
+  "en": "One platform for many clients, each with a separate database and subdomain, and one way to create, update and back them up.",
+  "ar": "منصة واحدة لعملاء كثيرين، لكل منهم قاعدة بيانات ونطاق فرعي مستقلان، وطريقة واحدة للإنشاء والتحديث والنسخ الاحتياطي."
+ },
+ "meta_title": {
+  "en": "Multi-Tenant Odoo for SaaS Companies",
+  "ar": "أودو متعدد العملاء لشركات SaaS"
+ },
+ "meta_description": {
+  "en": "How to offer Odoo to many clients: separate databases, subdomains, Docker, Nginx, updates and backups, with a real multi-tenant platform.",
+  "ar": "كيف تقدم أودو لعملاء كثيرين: قواعد بيانات منفصلة ونطاقات فرعية وDocker وNginx وتحديثات ونسخ احتياطي، مع منصة حقيقية."
+ },
+ "focus": {
+  "en": "multi-tenant odoo saas",
+  "ar": "أودو متعدد العملاء SaaS"
+ },
+ "alt": {
+  "en": "Home page of the Manager Solutions platform where a company starts its own Odoo system",
+  "ar": "الصفحة الرئيسية لمنصة Manager Solutions التي تبدأ منها الشركة نظام أودو خاصًا بها"
+ },
+ "cta": {
+  "en": "Tell me how many clients you serve now, what every client gets, and how a new client is created today.",
+  "ar": "أخبرني كم عميلًا تخدم الآن، وماذا يحصل عليه كل عميل، وكيف تنشئ عميلًا جديدًا اليوم."
+ },
+ "services": [
+  "custom-software",
+  "odoo-performance",
+  "odoo-migration"
+ ],
+ "work": [
+  "manager-solutions"
+ ],
+ "problems": [
+  {
+   "tag": "li",
+   "en": "<strong>A new client takes a day of manual work.</strong> Database, domain, certificate, users and modules are prepared by hand each time.",
+   "ar": "<strong>العميل الجديد يستغرق يوم عمل يدوي.</strong> تُجهز قاعدة البيانات والنطاق والشهادة والمستخدمون والموديولات يدويًا كل مرة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>One client slows the others.</strong> A heavy report uses the server that everybody shares.",
+   "ar": "<strong>عميل واحد يبطئ الآخرين.</strong> تقرير ثقيل يستهلك السيرفر الذي يتشاركه الجميع."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Each client has a different version of the code.</strong> A correction must be repeated many times.",
+   "ar": "<strong>لكل عميل نسخة مختلفة من الكود.</strong> فيجب تكرار الإصلاح الواحد مرات كثيرة."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Nobody has tried to restore a backup.</strong> The copy exists, but it is not known whether it works.",
+   "ar": "<strong>لم يجرب أحد استعادة نسخة احتياطية.</strong> النسخة موجودة، لكن لا أحد يعلم هل تعمل."
+  }
+ ],
+ "coverage": [
+  {
+   "tag": "li",
+   "en": "<strong>Many databases on one installation:</strong> Odoo chooses the database from the address the client opens.",
+   "ar": "<strong>قواعد بيانات كثيرة على تثبيت واحد:</strong> يختار أودو قاعدة البيانات من العنوان الذي يفتحه العميل."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Separate data:</strong> users, files and records of one client are not in the database of another.",
+   "ar": "<strong>بيانات منفصلة:</strong> مستخدمو العميل وملفاته وسجلاته ليست في قاعدة بيانات عميل آخر."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Modules per client:</strong> each database installs only the apps in its package.",
+   "ar": "<strong>موديولات لكل عميل:</strong> تُثبت في كل قاعدة بيانات تطبيقات باقتها فقط."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Your own sales:</strong> CRM, invoices and support tickets of the platform can run in Odoo too. The Subscriptions app belongs to Enterprise.",
+   "ar": "<strong>مبيعاتك أنت:</strong> يمكن أن تدير CRM والفواتير وتذاكر الدعم الخاصة بالمنصة في أودو أيضًا. أما تطبيق الاشتراكات فضمن نسخة Enterprise."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Built around Odoo:</strong> the sign-up page, automatic creation of a client, monitoring, backups and updates in groups.",
+   "ar": "<strong>يُبنى حول أودو:</strong> صفحة التسجيل، والإنشاء التلقائي للعميل، والمراقبة، والنسخ الاحتياطي، والتحديث على دفعات."
+  }
+ ],
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "Odoo can be offered to many clients as a service by giving each one a separate PostgreSQL database and subdomain. I was the only developer of Manager Solutions, a platform in Egypt built this way with Docker and Nginx. Separate databases make it possible to back up, update or move one client without changing the data of the others.",
+   "ar": "يمكن تقديم أودو كخدمة لعملاء كثيرين بمنح كل عميل قاعدة بيانات PostgreSQL ونطاقًا فرعيًا مستقلين. كنت المطور الوحيد لمنصة Manager Solutions في مصر، وهي مبنية بهذه الطريقة باستخدام Docker وNginx. وتسمح قواعد البيانات المنفصلة بنسخ بيانات عميل واحد احتياطيًا أو تحديثها أو نقلها دون تغيير بيانات العملاء الآخرين."
+  },
+  {
+   "tag": "h2",
+   "en": "What I did in this industry",
+   "ar": "ما نفذته في هذا القطاع"
+  },
+  {
+   "tag": "p",
+   "en": "I was the only developer of Manager Solutions, a multi-tenant Odoo service in Egypt. Each client has a separate PostgreSQL database and a subdomain; Docker runs the services and Nginx sends each request to the right place. More is on the <a href=\"{{work:manager-solutions}}\">Manager Solutions project page</a>.",
+   "ar": "كنت المطوّر الوحيد في Manager Solutions، وهي خدمة أودو متعددة العملاء في مصر. لكل عميل قاعدة بيانات PostgreSQL مستقلة ونطاق فرعي، ويشغّل Docker الخدمات ويوجّه Nginx كل طلب إلى مكانه. المزيد في <a href=\"{{work:manager-solutions}}\">صفحة مشروع Manager Solutions</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "One database or many?",
+   "ar": "قاعدة واحدة أم قواعد كثيرة؟"
+  },
+  {
+   "tag": "p",
+   "en": "Use separate databases when the clients are strangers to each other: each one can be backed up, moved or upgraded alone. Use the multi-company feature inside one database when the companies belong to one group and share stock, customers or reports. Changing from one design to the other later is expensive, so decide before the first client.",
+   "ar": "استخدم قواعد منفصلة عندما لا تربط العملاء علاقة ببعضهم: يمكن نسخ كل قاعدة أو نقلها أو ترقيتها وحدها. واستخدم تعدد الشركات داخل قاعدة واحدة عندما تتبع الشركات مجموعة واحدة وتتشارك المخزون أو العملاء أو التقارير. التحول من تصميم إلى آخر لاحقًا مكلف، فاحسم القرار قبل أول عميل."
+  },
+  {
+   "tag": "p",
+   "en": "Also check the licence of every module you plan to offer. The server side is described under <a href=\"{{service:odoo-performance}}\">servers and performance</a>, and the platform itself under <a href=\"{{service:custom-software}}\">custom software</a>.",
+   "ar": "وتحقق أيضًا من رخصة كل موديول تنوي تقديمه. جانب السيرفرات موضح في <a href=\"{{service:odoo-performance}}\">السيرفرات والأداء</a>، والمنصة نفسها في <a href=\"{{service:custom-software}}\">البرمجيات المخصصة</a>."
+  }
+ ],
+ "faq": [
+  {
+   "q": {
+    "en": "Can Odoo Community be offered as a service?",
+    "ar": "هل يمكن تقديم Odoo Community كخدمة؟"
+   },
+   "a": {
+    "en": "Community is published under the LGPL licence, which allows it. Enterprise apps need a contract with Odoo. Ask a lawyer about your own case.",
+    "ar": "تُنشر نسخة Community برخصة LGPL التي تسمح بذلك. أما تطبيقات Enterprise فتحتاج إلى عقد مع أودو. استشر محاميًا في حالتك."
+   }
+  },
+  {
+   "q": {
+    "en": "How are many clients upgraded to a new Odoo version?",
+    "ar": "كيف تتم ترقية عملاء كثيرين إلى إصدار جديد من أودو؟"
+   },
+   "a": {
+    "en": "One by one or in small groups, always on a copy first. The old and the new version can run side by side during the change.",
+    "ar": "واحدًا تلو الآخر أو في مجموعات صغيرة، ودائمًا على نسخة أولًا. ويمكن أن يعمل الإصداران القديم والجديد جنبًا إلى جنب أثناء الانتقال."
+   }
+  }
+ ]
+}

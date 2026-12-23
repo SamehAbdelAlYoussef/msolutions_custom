@@ -1,0 +1,14 @@
+[
+ {"name": "iFruit", "logo": "ifruit", "color": "#ffffff", "en": "Ice cream", "ar": "آيس كريم"},
+ {"name": "SIDI Furniture", "logo": "sidi", "color": "#5f010f", "en": "Furniture", "ar": "أثاث"},
+ {"name": "Yasmin", "name_ar": "منتجات الياسمين", "logo": "yasmin", "color": "#ffffff", "en": "Skin care", "ar": "العناية بالبشرة"},
+ {"name": "Qasswara", "logo": "qasswara", "color": "#fff7ea", "en": "Home and body care", "ar": "عناية بالمنزل والجسم"},
+ {"name": "TAQAT", "name_ar": "طاقات", "logo": "taqat", "color": "#1a1917", "en": "Trade and business solutions", "ar": "تجارة وحلول أعمال"},
+ {"name": "Relief Center", "logo": "relief", "color": "#ffffff", "en": "Humanitarian response", "ar": "استجابة إنسانية", "work": "relief-center"},
+ {"name": "Pearl Pixels", "logo": "pearlpixels", "color": "#1a1917", "en": "Digital marketing", "ar": "تسويق رقمي"},
+ {"name": "Taqat Properties", "logo": "taqatprop", "color": "#f7f7f7", "en": "Real estate", "ar": "عقارات", "work": "taqat-prop"},
+ {"name": "TatPack", "logo": "tatpack", "color": "#1a1917", "en": "Packaging", "ar": "تعبئة وتغليف", "work": "tatpack"},
+ {"name": "Silkway Tourism", "logo": "silkway", "color": "#ffffff", "en": "Tourism", "ar": "سياحة", "work": "silkway-tourism"},
+ {"name": "Touch Kitchens", "en": "Kitchens", "ar": "مطابخ"},
+ {"name": "Minicash Furniture", "en": "Furniture", "ar": "أثاث"}
+]

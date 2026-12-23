@@ -1,0 +1,62 @@
+{
+  "sameh_content/static/src/img/support/error-fix.webp": {
+    "en": "An error on a screen being repaired",
+    "ar": "خطأ على شاشة يجري إصلاحه"
+  },
+  "sameh_content/static/src/img/support/server-care.webp": {
+    "en": "A server that is being looked after",
+    "ar": "سيرفر تحت العناية"
+  },
+  "sameh_content/static/src/img/support/backup.webp": {
+    "en": "Backup copies of a system",
+    "ar": "نسخ احتياطية لنظام"
+  },
+  "sameh_content/static/src/img/services/odoo-migration.webp": {
+    "en": "Steps from version 17 to 18 and 19",
+    "ar": "درجات من الإصدار 17 إلى 18 ثم 19"
+  },
+  "sameh_content/static/src/img/posts/erp-upgrade-18-to-19.webp": {
+    "en": "Code of a module moved from version 18 to 19",
+    "ar": "كود موديول ينتقل من الإصدار 18 إلى 19"
+  },
+  "sameh_content/static/src/img/services/odoo-e-invoicing.webp": {
+    "en": "An invoice with a QR code and a gold check mark",
+    "ar": "فاتورة عليها رمز QR وعلامة صح ذهبية"
+  },
+  "sameh_content/static/src/img/posts/erp-company-system.webp": {
+    "en": "One system in the middle, connected to all departments",
+    "ar": "نظام واحد في المنتصف متصل بكل الأقسام"
+  },
+  "sameh_content/static/src/img/posts/erp-excel-to-erp.webp": {
+    "en": "A spreadsheet that becomes an organised system",
+    "ar": "جدول بيانات يتحول إلى نظام مرتب"
+  },
+  "sameh_content/static/src/img/posts/dev-guide.webp": {
+    "en": "Python code of an Odoo module",
+    "ar": "كود بايثون لموديول أودو"
+  },
+  "sameh_content/static/src/img/posts/dev-api-integration.webp": {
+    "en": "A request to the Odoo API and its answer",
+    "ar": "طلب إلى واجهة أودو البرمجية والرد عليه"
+  },
+  "sameh_content/static/src/img/posts/support-odoo-slow.webp": {
+    "en": "A server log that shows the slow request",
+    "ar": "سجل سيرفر يظهر الطلب البطيء"
+  },
+  "sameh_content/static/src/img/support/speed.webp": {
+    "en": "A speed gauge",
+    "ar": "عداد سرعة"
+  },
+  "sameh_content/static/src/img/posts/erp-odoo-cost.webp": {
+    "en": "Columns that compare the parts of a budget",
+    "ar": "أعمدة تقارن أجزاء الميزانية"
+  },
+  "sameh_content/static/src/img/posts/erp-choose-odoo-partner.webp": {
+    "en": "Three candidates, one of them chosen",
+    "ar": "ثلاثة مرشحين، أحدهم هو المختار"
+  },
+  "sameh_content/static/src/img/services/custom-software.webp": {
+    "en": "One program on a computer, a tablet and a phone",
+    "ar": "برنامج واحد على كمبيوتر وتابلت وموبايل"
+  }
+}

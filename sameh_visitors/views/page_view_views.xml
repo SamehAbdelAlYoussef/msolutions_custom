@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="page_view_search" model="ir.ui.view">
+        <field name="name">website.track.page_view_search</field>
+        <field name="model">website.track</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <search string="Pages">
+                <field name="sv_path"/>
+                <field name="sv_service_id"/>
+                <filter name="month" string="Last 30 Days" domain="[('visit_datetime', '&gt;', '-30d')]"/>
+                <filter name="quarter" string="Last 90 Days" domain="[('visit_datetime', '&gt;', '-90d')]"/>
+                <group>
+                    <filter name="by_page" string="Page Address" context="{'group_by': 'sv_path'}"/>
+                    <filter name="by_kind" string="Kind of Page" context="{'group_by': 'sv_kind'}"/>
+                    <filter name="by_service" string="Service" context="{'group_by': 'sv_service_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="page_view_graph" model="ir.ui.view">
+        <field name="name">website.track.page_view_graph</field>
+        <field name="model">website.track</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <graph string="Where Visitors Leave" type="bar" stacked="0" order="DESC"><field name="sv_path"/></graph>
+        </field>
+    </record>
+    <record id="page_view_pivot" model="ir.ui.view">
+        <field name="name">website.track.page_view_pivot</field>
+        <field name="model">website.track</field>
+        <field name="priority">90</field>
+        <field name="arch" type="xml">
+            <pivot string="Services by Interest">
+                <field name="sv_service_id" type="row"/>
+                <field name="sv_seconds" type="measure"/>
+                <field name="sv_depth" type="measure"/>
+            </pivot>
+        </field>
+    </record>
+    <record id="service_interest_action" model="ir.actions.act_window">
+        <field name="name">Services by Interest</field>
+        <field name="res_model">website.track</field>
+        <field name="view_mode">pivot</field>
+        <field name="view_id" ref="page_view_pivot"/>
+        <field name="search_view_id" ref="page_view_search"/>
+        <field name="domain">[('visitor_id.sv_own', '=', False), ('sv_service_id', '!=', False), ('url', '!=', False)]</field>
+        <field name="context">{'search_default_month': 1, 'pivot_measures': ['__count', 'sv_seconds', 'sv_depth']}</field>
+    </record>
+    <record id="exit_action" model="ir.actions.act_window">
+        <field name="name">Where Visitors Leave</field>
+        <field name="res_model">website.track</field>
+        <field name="view_mode">graph</field>
+        <field name="view_id" ref="page_view_graph"/>
+        <field name="search_view_id" ref="page_view_search"/>
+        <field name="domain">[('visitor_id.sv_own', '=', False), ('sv_is_last', '=', True)]</field>
+        <field name="context">{'search_default_month': 1}</field>
+    </record>
+</odoo>

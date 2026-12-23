@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+sameh_credential_public,sameh.credential public,model_sameh_credential,base.group_public,1,0,0,0
+sameh_credential_portal,sameh.credential portal,model_sameh_credential,base.group_portal,1,0,0,0
+sameh_credential_user,sameh.credential user,model_sameh_credential,base.group_user,1,0,0,0
+sameh_credential_designer,sameh.credential designer,model_sameh_credential,website.group_website_designer,1,1,1,1

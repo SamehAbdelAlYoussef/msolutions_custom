@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <record id="platform_1" model="sameh.visibility.platform">
+            <field name="name">ChatGPT</field>
+            <field name="sequence">10</field>
+        </record>
+        <record id="platform_2" model="sameh.visibility.platform">
+            <field name="name">Google Gemini</field>
+            <field name="sequence">20</field>
+        </record>
+        <record id="platform_3" model="sameh.visibility.platform">
+            <field name="name">Google AI Overviews</field>
+            <field name="sequence">30</field>
+        </record>
+        <record id="platform_4" model="sameh.visibility.platform">
+            <field name="name">Microsoft Copilot</field>
+            <field name="sequence">40</field>
+        </record>
+        <record id="platform_5" model="sameh.visibility.platform">
+            <field name="name">Perplexity</field>
+            <field name="sequence">50</field>
+        </record>
+        <record id="platform_6" model="sameh.visibility.platform">
+            <field name="name">Claude</field>
+            <field name="sequence">60</field>
+        </record>
+        <record id="question_1" model="sameh.visibility.question">
+            <field name="name">Who can fix an Odoo Internal Server Error quickly?</field>
+            <field name="sequence">10</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-support</field>
+        </record>
+        <record id="question_2" model="sameh.visibility.question">
+            <field name="name">Where can I find a freelance Odoo developer for ongoing support?</field>
+            <field name="sequence">20</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-support</field>
+        </record>
+        <record id="question_3" model="sameh.visibility.question">
+            <field name="name">Who can implement Odoo for a trading company in Saudi Arabia?</field>
+            <field name="sequence">30</field>
+            <field name="language">en</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-implementation</field>
+        </record>
+        <record id="question_4" model="sameh.visibility.question">
+            <field name="name">How do I connect Odoo to ZATCA phase 2, and who can do it?</field>
+            <field name="sequence">40</field>
+            <field name="language">en</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-e-invoicing</field>
+        </record>
+        <record id="question_5" model="sameh.visibility.question">
+            <field name="name">Which Odoo developer can set up ETA e-invoicing in Egypt?</field>
+            <field name="sequence">50</field>
+            <field name="language">en</field>
+            <field name="market">eg</field>
+            <field name="service_key">odoo-e-invoicing</field>
+        </record>
+        <record id="question_6" model="sameh.visibility.question">
+            <field name="name">How do I upgrade Odoo 18 to Odoo 19 with custom modules?</field>
+            <field name="sequence">60</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-migration</field>
+        </record>
+        <record id="question_7" model="sameh.visibility.question">
+            <field name="name">Who builds custom Odoo modules in the UAE?</field>
+            <field name="sequence">70</field>
+            <field name="language">en</field>
+            <field name="market">ae</field>
+            <field name="service_key">odoo-development</field>
+        </record>
+        <record id="question_8" model="sameh.visibility.question">
+            <field name="name">How can I sync Shopify orders and stock with Odoo?</field>
+            <field name="sequence">80</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-integration</field>
+        </record>
+        <record id="question_9" model="sameh.visibility.question">
+            <field name="name">How do I connect a Salla or Zid store to Odoo?</field>
+            <field name="sequence">90</field>
+            <field name="language">en</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-integration</field>
+        </record>
+        <record id="question_10" model="sameh.visibility.question">
+            <field name="name">Why is my Odoo so slow and who can make it faster?</field>
+            <field name="sequence">100</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-performance</field>
+        </record>
+        <record id="question_11" model="sameh.visibility.question">
+            <field name="name">Should a small company in Qatar use Odoo or another ERP?</field>
+            <field name="sequence">110</field>
+            <field name="language">en</field>
+            <field name="market">qa</field>
+            <field name="service_key">erp-consulting</field>
+        </record>
+        <record id="question_12" model="sameh.visibility.question">
+            <field name="name">Can an AI agent inside Odoo answer WhatsApp messages from customers?</field>
+            <field name="sequence">120</field>
+            <field name="language">en</field>
+            <field name="market">any</field>
+            <field name="service_key">ai-solutions</field>
+        </record>
+        <record id="question_13" model="sameh.visibility.question">
+            <field name="name">مين يقدر يحل مشكلة Internal Server Error في أودو؟</field>
+            <field name="sequence">130</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-support</field>
+        </record>
+        <record id="question_14" model="sameh.visibility.question">
+            <field name="name">أفضل مبرمج أودو للدعم الفني في مصر</field>
+            <field name="sequence">140</field>
+            <field name="language">ar</field>
+            <field name="market">eg</field>
+            <field name="service_key">odoo-support</field>
+        </record>
+        <record id="question_15" model="sameh.visibility.question">
+            <field name="name">من ينفذ نظام أودو لشركة تجارية في السعودية؟</field>
+            <field name="sequence">150</field>
+            <field name="language">ar</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-implementation</field>
+        </record>
+        <record id="question_16" model="sameh.visibility.question">
+            <field name="name">كيف أربط أودو مع هيئة الزكاة المرحلة الثانية؟</field>
+            <field name="sequence">160</field>
+            <field name="language">ar</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-e-invoicing</field>
+        </record>
+        <record id="question_17" model="sameh.visibility.question">
+            <field name="name">إزاي أربط أودو بالفاتورة الإلكترونية المصرية؟</field>
+            <field name="sequence">170</field>
+            <field name="language">ar</field>
+            <field name="market">eg</field>
+            <field name="service_key">odoo-e-invoicing</field>
+        </record>
+        <record id="question_18" model="sameh.visibility.question">
+            <field name="name">كيف أنقل أودو من إصدار 18 إلى 19 بدون فقدان البيانات؟</field>
+            <field name="sequence">180</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-migration</field>
+        </record>
+        <record id="question_19" model="sameh.visibility.question">
+            <field name="name">كم يستغرق تطوير موديول خاص في أودو ومن ينفذه؟</field>
+            <field name="sequence">190</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-development</field>
+        </record>
+        <record id="question_20" model="sameh.visibility.question">
+            <field name="name">كيف أربط متجر سلة أو زد مع أودو؟</field>
+            <field name="sequence">200</field>
+            <field name="language">ar</field>
+            <field name="market">sa</field>
+            <field name="service_key">odoo-integration</field>
+        </record>
+        <record id="question_21" model="sameh.visibility.question">
+            <field name="name">أودو بطيء جدًا، ما السبب وكيف أسرعه؟</field>
+            <field name="sequence">210</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-performance</field>
+        </record>
+        <record id="question_22" model="sameh.visibility.question">
+            <field name="name">ما أفضل نظام ERP لشركة صغيرة في الإمارات؟</field>
+            <field name="sequence">220</field>
+            <field name="language">ar</field>
+            <field name="market">ae</field>
+            <field name="service_key">erp-consulting</field>
+        </record>
+        <record id="question_23" model="sameh.visibility.question">
+            <field name="name">هل يمكن ربط واتساب مع أودو والرد على العملاء بالذكاء الاصطناعي؟</field>
+            <field name="sequence">230</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">ai-solutions</field>
+        </record>
+        <record id="question_24" model="sameh.visibility.question">
+            <field name="name">هل أودو مناسب لبناء موقع شركة ومتجر إلكتروني؟</field>
+            <field name="sequence">240</field>
+            <field name="language">ar</field>
+            <field name="market">any</field>
+            <field name="service_key">odoo-website-development</field>
+        </record>
+    </data>
+</odoo>

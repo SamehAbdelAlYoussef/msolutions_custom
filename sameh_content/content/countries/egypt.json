@@ -1,0 +1,170 @@
+{
+  "key": "egypt",
+  "country_code": "EG",
+  "name": {
+    "en": "Odoo in Egypt",
+    "ar": "أودو في مصر"
+  },
+  "h1": {
+    "en": "Odoo developer in Egypt",
+    "ar": "مطوّر أودو في مصر"
+  },
+  "summary": {
+    "en": "I am based in Cairo. For Egyptian companies I work on implementation, custom modules, and both the electronic invoice and the electronic receipt.",
+    "ar": "أعمل من القاهرة. أقدم للشركات المصرية التنفيذ والموديولات المخصصة، وأعمل على الفاتورة الإلكترونية والإيصال الإلكتروني معًا."
+  },
+  "icon": "map-pin",
+  "sequence": 30,
+  "meta_title": {
+    "en": "Odoo Developer in Egypt: Setup, Support, ETA",
+    "ar": "مطوّر أودو في مصر: تنفيذ ودعم وضرائب"
+  },
+  "meta_description": {
+    "en": "Odoo in Egypt from a Cairo developer: tax setup, e-invoice or e-receipt, imports priced in dollars, and what Odoo 19 already includes.",
+    "ar": "أودو في مصر مع مطوّر من القاهرة: إعداد الضرائب، والفاتورة أو الإيصال الإلكتروني، والاستيراد بالدولار، وما يتضمنه أودو 19."
+  },
+  "primary_keyword": {
+    "en": "Odoo developer in Egypt",
+    "ar": "مطور أودو في مصر"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo developer Cairo",
+      "Odoo Egyptian company setup",
+      "Odoo support Egypt"
+    ],
+    "ar": [
+      "مبرمج أودو في القاهرة",
+      "أودو للشركات المصرية",
+      "دعم أودو في مصر"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 Community includes an Egyptian chart of accounts, 14% VAT and the e-invoice connection to the Tax Authority for sales between businesses. It does not include the e-receipt for sales to consumers, which needs an additional module. I have worked on both, and I set up and support Odoo for companies in Egypt from Cairo.",
+      "ar": "يتضمن أودو 19 Community شجرة حسابات مصرية وضريبة قيمة مضافة 14% والربط مع مصلحة الضرائب للفاتورة الإلكترونية بين الشركات. ولا يتضمن الإيصال الإلكتروني للبيع إلى المستهلك، فهو يحتاج إلى موديول إضافي. عملت على الاثنين، وأنفذ أودو وأدعمه للشركات في مصر من القاهرة."
+    },
+    {
+      "tag": "h2",
+      "en": "E-invoice or e-receipt?",
+      "ar": "فاتورة إلكترونية أم إيصال إلكتروني؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>The e-invoice</strong> is for sales to other businesses. It is signed, and each item carries a code.",
+      "ar": "<strong>الفاتورة الإلكترونية</strong> للبيع إلى شركات أخرى. تكون موقّعة، ولكل صنف فيها كود."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>The e-receipt</strong> is for sales to consumers, mainly at a till. The Tax Authority adds companies in stages, by name.",
+      "ar": "<strong>الإيصال الإلكتروني</strong> للبيع إلى المستهلك، وغالبًا عند نقطة البيع. وتضم مصلحة الضرائب الشركات إليه على مراحل وبالاسم."
+    },
+    {
+      "tag": "p",
+      "en": "A wholesaler with a shop may need both. According to press reports, one more listed group had to issue live e-receipts from 15 November 2025. I did not find a confirmed later stage on 22 December 2026. The Authority has an <a href=\"https://eta.gov.eg/ar/ereceipt-inquiry\">inquiry page</a> for checking whether a company is included; use it and ask your accountant.",
+      "ar": "وقد يحتاج تاجر الجملة الذي لديه متجر إلى الاثنين. وبحسب ما نشرته الصحف، أُلزمت مجموعة إضافية محددة بالاسم بإصدار إيصالات فعلية اعتبارًا من 15 نوفمبر 2025. ولم أجد مرحلة أحدث مؤكدة حتى 22 ديسمبر 2026. توفر المصلحة <a href=\"https://eta.gov.eg/ar/ereceipt-inquiry\">صفحة استعلام</a> لمعرفة هل الشركة مشمولة، فاستخدمها واسأل محاسبك."
+    },
+    {
+      "tag": "h2",
+      "en": "What you get in Odoo 19, and the gap",
+      "ar": "ما يوفره أودو 19 وأين الفجوة؟"
+    },
+    {
+      "tag": "p",
+      "en": "The Egyptian package has a chart of accounts, 14% VAT, schedule taxes and withholding rates from 0.5% upward. The e-invoice connection is included in Community as well. The e-receipt is not: I found no such module in the Odoo 19 Community code, so it needs an additional one. I have worked on both flows; details are under <a href=\"{{service:odoo-e-invoicing}}\">e-invoicing</a>, and the setup steps are in <a href=\"{{post:erp-eta-odoo}}\">the ETA guide</a>.",
+      "ar": "تضم الحزمة المصرية دليل حسابات، وضريبة قيمة مضافة 14%، وضرائب الجدول، ونسب خصم تبدأ من 0.5%. والربط مع الفاتورة الإلكترونية موجود في Community أيضًا. أما الإيصال الإلكتروني فلا: لم أجد له موديولًا في كود Odoo 19 Community، لذلك يحتاج إلى موديول إضافي. عملت على المسارين، والتفاصيل في صفحة <a href=\"{{service:odoo-e-invoicing}}\">الفوترة الإلكترونية</a>، وخطوات الإعداد في <a href=\"{{post:erp-eta-odoo}}\">دليل مصلحة الضرائب</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "When the dollar moves and prices are in pounds",
+      "ar": "حين يتحرك الدولار وأسعارك بالجنيه"
+    },
+    {
+      "tag": "p",
+      "en": "A container ordered at one rate, cleared at a second and paid at a third gives you three possible costs. Agree on these points with your accountant and set them once:",
+      "ar": "حاوية طُلبت بسعر صرف، وخُلّصت بسعر ثانٍ، ودُفعت بسعر ثالث، تعطيك ثلاث تكاليف محتملة. اتفق مع محاسبك على هذه النقاط واضبطها مرة واحدة:"
+    },
+    {
+      "tag": "li",
+      "en": "Which date fixes the cost of imported goods.",
+      "ar": "أي تاريخ يثبّت تكلفة البضاعة المستوردة."
+    },
+    {
+      "tag": "li",
+      "en": "How freight, customs and clearance are spread over the products, using landed costs.",
+      "ar": "كيف تُوزع مصاريف الشحن والجمارك والتخليص على المنتجات باستخدام التكاليف الإضافية."
+    },
+    {
+      "tag": "li",
+      "en": "Who updates sales prices, and at what change in the rate.",
+      "ar": "من يحدّث أسعار البيع، وعند أي تغيّر في سعر الصرف."
+    },
+    {
+      "tag": "p",
+      "en": "If your stock value and accounts already disagree, read <a href=\"{{post:support-stock-valuation-mismatch}}\">how to trace the difference</a> first.",
+      "ar": "وإن كانت قيمة المخزون لا تطابق الحسابات بالفعل، فاقرأ أولًا <a href=\"{{post:support-stock-valuation-mismatch}}\">كيف تتبّع الفرق</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "What I have done here",
+      "ar": "ما الذي نفذته هنا؟"
+    },
+    {
+      "tag": "p",
+      "en": "For Manager Solutions in Egypt I was the only developer of a <a href=\"{{work:manager-solutions}}\">multi-tenant Odoo platform</a>, as a freelancer. I hold a BSc in Information Systems from Obour University.",
+      "ar": "كنت المطوّر الوحيد <a href=\"{{work:manager-solutions}}\">لمنصة أودو متعددة العملاء</a> لدى Manager Solutions في مصر، بعمل مستقل. وأحمل بكالوريوس نظم المعلومات من جامعة العبور."
+    },
+    {
+      "tag": "p",
+      "en": "Work is remote by default, even in Cairo, and it keeps a written trail: scope, test results and a recorded training your new employees can watch later.",
+      "ar": "العمل عن بُعد هو الأساس حتى داخل القاهرة، ويترك أثرًا مكتوبًا: النطاق ونتائج الاختبار وتدريبًا مسجلًا يمكن لموظفيك الجدد مشاهدته لاحقًا."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Can Odoo run on our own server in Egypt?",
+        "ar": "هل يمكن تشغيل أودو على سيرفر خاص بنا في مصر؟"
+      },
+      "a": {
+        "en": "Yes. Check the power supply, the internet line and who will do the backups. If any of those is weak, hosted servers are the calmer choice. See <a href=\"{{service:odoo-performance}}\">servers and hosting</a>.",
+        "ar": "نعم. راجع الكهرباء وخط الإنترنت ومن سيتولى النسخ الاحتياطي. وإن كان أحدها ضعيفًا فالاستضافة الخارجية أكثر راحة. راجع <a href=\"{{service:odoo-performance}}\">السيرفرات والاستضافة</a>."
+      }
+    },
+    {
+      "q": {
+        "en": "Why does the e-invoice need a computer in our office?",
+        "ar": "لماذا تحتاج الفاتورة الإلكترونية إلى جهاز في مكتبنا؟"
+      },
+      "a": {
+        "en": "The signing token is a physical USB key. Odoo reaches it through a small program on a Windows computer, so that computer must be on when invoices are signed.",
+        "ar": "توكن التوقيع مفتاح USB مادي، ويصل إليه أودو عبر برنامج صغير على جهاز Windows، لذلك يجب أن يكون الجهاز يعمل عند توقيع الفواتير."
+      }
+    },
+    {
+      "q": {
+        "en": "Can we use Odoo in English and print in Arabic?",
+        "ar": "هل يمكن استخدام أودو بالإنجليزية والطباعة بالعربية؟"
+      },
+      "a": {
+        "en": "Yes. Each user picks a screen language, and documents follow the language set on the customer.",
+        "ar": "نعم. يختار كل مستخدم لغة الشاشة، وتتبع المستندات اللغة المحددة في بطاقة العميل."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-e-invoicing",
+    "odoo-implementation",
+    "odoo-development"
+  ],
+  "related_work": [
+    "manager-solutions",
+    "tatpack"
+  ],
+  "cta": {
+    "en": "Tell me: e-invoice, e-receipt or both?",
+    "ar": "أخبرني: فاتورة أم إيصال أم الاثنان؟"
+  }
+}

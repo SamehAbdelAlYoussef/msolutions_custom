@@ -1,0 +1,294 @@
+{
+  "key": "erp-zatca-odoo",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "How to set up ZATCA phase 2 in Odoo 19",
+    "ar": "شرح إعداد زاتكا المرحلة الثانية في أودو 19"
+  },
+  "subtitle": {
+    "en": "Data to prepare, onboarding with the OTP, testing in simulation, and what to do when an invoice is rejected",
+    "ar": "البيانات المطلوبة، والربط برمز OTP، والاختبار في بيئة المحاكاة، والتصرف عند رفض فاتورة"
+  },
+  "teaser": {
+    "en": "Odoo 19 already includes the ZATCA connection. The work is in your data, the onboarding of each sales journal, and knowing how to handle a rejected invoice.",
+    "ar": "الربط مع هيئة الزكاة والضريبة والجمارك موجود في أودو 19. العمل الحقيقي في بياناتك، وربط كل دفتر مبيعات، ومعرفة التصرف مع الفاتورة المرفوضة."
+  },
+  "tags": [
+    {
+      "en": "E-invoicing",
+      "ar": "الفاتورة الإلكترونية"
+    },
+    {
+      "en": "Saudi Arabia",
+      "ar": "السعودية"
+    },
+    {
+      "en": "Accounting",
+      "ar": "المحاسبة"
+    }
+  ],
+  "meta_title": {
+    "en": "How to Set Up ZATCA Phase 2 in Odoo 19",
+    "ar": "شرح إعداد زاتكا المرحلة الثانية في أودو 19"
+  },
+  "meta_description": {
+    "en": "Set up ZATCA phase 2 in Odoo 19: company data, journal onboarding with the OTP, simulation tests, and how to fix rejected or blocked invoices.",
+    "ar": "إعداد المرحلة الثانية من فاتورة في أودو 19: بيانات الشركة، ربط الدفتر برمز OTP، الاختبار في المحاكاة، ومعالجة الفواتير المرفوضة أو المتوقفة."
+  },
+  "primary_keyword": {
+    "en": "how to set up ZATCA phase 2 in Odoo",
+    "ar": "شرح إعداد زاتكا المرحلة الثانية في أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo ZATCA onboarding OTP",
+      "ZATCA rejected invoice Odoo"
+    ],
+    "ar": [
+      "رمز OTP فاتورة في أودو",
+      "فاتورة مرفوضة من زاتكا"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-e-invoicing",
+    "odoo-support"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-eta-odoo",
+    "erp-upgrade-18-to-19"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Odoo 19 connects to ZATCA with a standard module, so you do not need to buy a separate connector. You install <strong>Saudi Arabia - E-invoicing</strong>, complete your company data, choose the test environment, onboard each sales journal with a one-time code from the Fatoora portal, test your real invoice types, and only then switch to production.",
+      "ar": "يتصل أودو 19 بهيئة الزكاة والضريبة والجمارك (زاتكا) من خلال موديول قياسي، فلا تحتاج إلى شراء أداة ربط منفصلة. تثبّت موديول <strong>Saudi Arabia - E-invoicing</strong>، وتستكمل بيانات شركتك، وتختار بيئة الاختبار، ثم تربط كل دفتر مبيعات برمز لمرة واحدة من بوابة فاتورة، وتختبر أنواع فواتيرك الفعلية، وبعد ذلك فقط تنتقل إلى بيئة الإنتاج."
+    },
+    {
+      "tag": "p",
+      "en": "The switch to production cannot be undone after the first accepted invoice, so the order of these steps matters. This article is part of the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a>.",
+      "ar": "لا يمكن التراجع عن بيئة الإنتاج بعد قبول أول فاتورة، ولذلك فترتيب هذه الخطوات مهم. هذا المقال جزء من <a href=\"{{post:erp-guide}}\">دليل تطبيق نظام ERP</a>."
+    },
+    {
+      "tag": "h2",
+      "en": "Does phase 2 apply to you, and when?",
+      "ar": "هل تنطبق عليك المرحلة الثانية، ومتى؟"
+    },
+    {
+      "tag": "p",
+      "en": "Phase 1 (generation) started on 4 December 2021: invoices must be created and stored electronically with the required fields. Phase 2 (integration) started on 1 January 2023 and reaches taxpayers in waves. It adds the connection to the Fatoora platform, a specific XML format and extra invoice fields.",
+      "ar": "بدأت المرحلة الأولى (الإصدار) في 4 ديسمبر 2021، وتشترط إنشاء الفواتير وحفظها إلكترونيًا بالحقول المطلوبة. أما المرحلة الثانية (الربط والتكامل) فبدأت في 1 يناير 2023 وتُطبَّق على المكلفين في مجموعات متتالية، وتضيف الربط مع منصة فاتورة، وصيغة XML محددة، وحقولًا إضافية في الفاتورة."
+    },
+    {
+      "tag": "p",
+      "en": "The latest wave found when this was written, in December 2026, is wave 25, <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">announced by ZATCA on 24 July 2026</a>. It covers taxpayers whose revenue subject to VAT was above SAR 187,500 in 2022, 2023, 2024 or 2025, and they must integrate by 1 February 2027. ZATCA says it notifies each wave at least six months before its date.",
+      "ar": "آخر مجموعة وجدتها وقت كتابة المقال، في ديسمبر 2026، هي المجموعة الخامسة والعشرون التي <a href=\"https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx\">أعلنتها الهيئة في 24 يوليو 2026</a>. تشمل المكلفين الذين تجاوزت إيراداتهم الخاضعة لضريبة القيمة المضافة 187,500 ريال في أي من الأعوام 2022 أو 2023 أو 2024 أو 2025، وعليهم إتمام الربط في موعد أقصاه 1 فبراير 2027. وتذكر الهيئة أنها تُشعر كل مجموعة قبل موعدها بستة أشهر على الأقل."
+    },
+    {
+      "tag": "note",
+      "en": "Dates and thresholds change. Confirm your own obligation in your ZATCA notice, or with your accountant, before you plan around it.",
+      "ar": "المواعيد والحدود قابلة للتغيير. تأكد من التزامك أنت من إشعار الهيئة أو من محاسبك قبل أن تبني عليه خطتك."
+    },
+    {
+      "tag": "h2",
+      "en": "Clearance or reporting: the difference that decides your data",
+      "ar": "الاعتماد أم الإبلاغ: الفرق الذي يحدد بياناتك"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Tax invoice, normally to a business:</strong> ZATCA must clear it <em>before</em> you share it with the buyer.",
+      "ar": "<strong>الفاتورة الضريبية، وتصدر عادةً لمنشأة:</strong> يجب أن تعتمدها الهيئة <em>قبل</em> أن ترسلها إلى المشتري."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Simplified invoice, normally to a consumer:</strong> you can hand it over at once, and it must be reported within 24 hours.",
+      "ar": "<strong>الفاتورة المبسطة، وتصدر عادةً لمستهلك:</strong> يمكنك تسليمها فورًا، ويجب إبلاغ الهيئة بها خلال 24 ساعة."
+    },
+    {
+      "tag": "p",
+      "en": "Odoo 19 makes this choice from the customer record. If the customer is a <strong>person</strong>, the invoice is simplified and reported. If it is a <strong>company</strong>, it is sent for clearance. A business customer saved as a person therefore gets the wrong type of invoice. Clean this field before anything else.",
+      "ar": "يحدد أودو 19 النوع من بطاقة العميل نفسها. إذا كان العميل <strong>فردًا</strong> فالفاتورة مبسطة ويتم الإبلاغ عنها، وإذا كان <strong>شركة</strong> فإنها تُرسل للاعتماد. ومعنى ذلك أن العميل المسجل كفرد وهو في الحقيقة منشأة سيحصل على نوع خاطئ من الفواتير. راجع هذا الحقل قبل أي شيء آخر."
+    },
+    {
+      "tag": "h2",
+      "en": "What to prepare before you connect",
+      "ar": "ما تجهزه قبل الربط"
+    },
+    {
+      "tag": "li",
+      "en": "Your company VAT number. Odoo checks that it has 15 digits and starts and ends with 3.",
+      "ar": "الرقم الضريبي للشركة. يتحقق أودو من أنه 15 رقمًا يبدأ وينتهي بالرقم 3."
+    },
+    {
+      "tag": "li",
+      "en": "The full company address, including state, city, building number and postal code, and the additional identification number, such as the commercial registration.",
+      "ar": "عنوان الشركة كاملًا، ويشمل المنطقة والمدينة ورقم المبنى والرمز البريدي، مع رقم التعريف الإضافي مثل السجل التجاري."
+    },
+    {
+      "tag": "li",
+      "en": "Customers marked correctly as company or person, with VAT numbers and addresses for the companies.",
+      "ar": "تصنيف العملاء تصنيفًا صحيحًا بين شركة وفرد، مع الأرقام الضريبية والعناوين للشركات."
+    },
+    {
+      "tag": "li",
+      "en": "A tax on every invoice line. For zero-rated or exempt lines, a tax that carries the right exemption reason.",
+      "ar": "ضريبة على كل سطر في الفاتورة. وللأسطر الصفرية أو المعفاة، ضريبة تحمل سبب الإعفاء الصحيح."
+    },
+    {
+      "tag": "li",
+      "en": "A decision on how many sales journals you need. Each one is onboarded separately, and so is the invoice journal of each point of sale.",
+      "ar": "قرار بعدد دفاتر المبيعات التي تحتاجها. كل دفتر يُربط على حدة، وكذلك دفتر فواتير كل نقطة بيع."
+    },
+    {
+      "tag": "li",
+      "en": "Access to the Fatoora portal for the person who will generate the codes.",
+      "ar": "صلاحية دخول إلى بوابة فاتورة للشخص الذي سيستخرج الرموز."
+    },
+    {
+      "tag": "h2",
+      "en": "Set up and onboard, step by step",
+      "ar": "الإعداد والربط خطوة بخطوة"
+    },
+    {
+      "tag": "oli",
+      "en": "Install <strong>Saudi Arabia - E-invoicing</strong> (<code>l10n_sa_edi</code>). If you use point of sale, also install <code>l10n_sa_edi_pos</code>.",
+      "ar": "ثبّت <strong>Saudi Arabia - E-invoicing</strong> (<code>l10n_sa_edi</code>). وإذا كنت تستخدم نقاط البيع، فثبّت أيضًا <code>l10n_sa_edi_pos</code>."
+    },
+    {
+      "tag": "oli",
+      "en": "Make a copy of your database for testing. Do not test on the live one.",
+      "ar": "أنشئ نسخة من قاعدة بياناتك للاختبار، ولا تختبر على القاعدة العاملة."
+    },
+    {
+      "tag": "oli",
+      "en": "On the copy, open the Accounting settings and find <strong>Saudi Arabia Electronic Invoicing</strong>. Set the API mode to <strong>Simulation (Pre-Production)</strong>. Sandbox is a shared environment with preset data, useful only for a first look.",
+      "ar": "في النسخة، افتح إعدادات المحاسبة وابحث عن <strong>Saudi Arabia Electronic Invoicing</strong>، ثم اجعل وضع API على <strong>Simulation (Pre-Production)</strong>. أما Sandbox فبيئة مشتركة ببيانات جاهزة، وتفيد في التجربة الأولى فقط."
+    },
+    {
+      "tag": "oli",
+      "en": "In the Fatoora simulation portal, generate a one-time password (OTP). It has six digits and expires after one hour, so do this when you are ready for the next step.",
+      "ar": "من بوابة المحاكاة في فاتورة، استخرج رمز التحقق لمرة واحدة (OTP). يتكون من ستة أرقام وتنتهي صلاحيته بعد ساعة، فاستخرجه عندما تكون جاهزًا للخطوة التالية."
+    },
+    {
+      "tag": "oli",
+      "en": "Open the sales journal, go to the <strong>ZATCA</strong> tab, press <strong>Onboard</strong> and enter the code. Odoo requests the certificate and sends ZATCA's sample invoices as a compliance check. Success shows the date until which the journal is valid.",
+      "ar": "افتح دفتر المبيعات، ثم تبويب <strong>ZATCA</strong>، واضغط <strong>Onboard</strong> وأدخل الرمز. يطلب أودو الشهادة ويرسل فواتير نموذجية لفحص المطابقة. وعند النجاح يظهر لك التاريخ الذي يظل الدفتر صالحًا حتى حلوله."
+    },
+    {
+      "tag": "oli",
+      "en": "Repeat for every sales journal you will use.",
+      "ar": "كرّر ذلك مع كل دفتر مبيعات ستستخدمه."
+    },
+    {
+      "tag": "h2",
+      "en": "What to test before production",
+      "ar": "ما تختبره قبل الإنتاج"
+    },
+    {
+      "tag": "p",
+      "en": "Confirm an invoice, then press <strong>Process now</strong> to send it immediately instead of waiting for the scheduled action. Test the cases your company really has:",
+      "ar": "أكّد الفاتورة ثم اضغط <strong>Process now</strong> لإرسالها فورًا بدلًا من انتظار الإجراء المجدول. واختبر الحالات الموجودة فعلًا في شركتك:"
+    },
+    {
+      "tag": "li",
+      "en": "A tax invoice to a company and a simplified invoice to a person.",
+      "ar": "فاتورة ضريبية لشركة، وفاتورة مبسطة لفرد."
+    },
+    {
+      "tag": "li",
+      "en": "A credit note for each. Odoo asks for a <strong>ZATCA Reason</strong> and a reference to the original invoice.",
+      "ar": "إشعار دائن لكل منهما. يطلب أودو <strong>ZATCA Reason</strong> ومرجعًا إلى الفاتورة الأصلية."
+    },
+    {
+      "tag": "li",
+      "en": "An invoice with a discount, a down payment, a zero-rated line and a foreign currency, if you use them.",
+      "ar": "فاتورة فيها خصم، ودفعة مقدمة، وسطر بنسبة صفرية، وعملة أجنبية، إن كنت تستخدمها."
+    },
+    {
+      "tag": "li",
+      "en": "The printed invoice: scan the QR code and compare the totals.",
+      "ar": "الفاتورة المطبوعة: امسح رمز QR وقارن الإجماليات."
+    },
+    {
+      "tag": "p",
+      "en": "When all of these pass, repeat the setup on the live database in <strong>Production</strong> mode, with a new code from the live Fatoora portal. Pick a quiet hour and send one real invoice before the others.",
+      "ar": "عندما تنجح كلها، كرّر الإعداد على القاعدة العاملة في وضع <strong>Production</strong> برمز جديد من بوابة فاتورة الفعلية. اختر وقتًا هادئًا وأرسل فاتورة حقيقية واحدة قبل البقية."
+    },
+    {
+      "tag": "h2",
+      "en": "When an invoice is rejected or blocked",
+      "ar": "عندما تُرفض الفاتورة أو تتوقف"
+    },
+    {
+      "tag": "h3",
+      "en": "Rejected",
+      "ar": "مرفوضة"
+    },
+    {
+      "tag": "p",
+      "en": "Read the message in the invoice's log. The usual causes are data: a customer address or VAT number, a line without a tax, or a missing exemption reason. Correct the data and press <strong>Retry</strong>. A rejected invoice is not valid, so do not send it to the customer. Odoo's scheduled action skips documents that carry an error, so somebody has to look at them every day.",
+      "ar": "اقرأ الرسالة في سجل الفاتورة. السبب المعتاد في البيانات: عنوان العميل أو رقمه الضريبي، أو سطر بلا ضريبة، أو سبب إعفاء ناقص. صحّح البيانات ثم اضغط <strong>Retry</strong>. الفاتورة المرفوضة غير صالحة، فلا ترسلها إلى العميل. والإجراء المجدول في أودو يتجاوز المستندات التي عليها خطأ، ولذلك يجب أن يراجعها شخص كل يوم."
+    },
+    {
+      "tag": "h3",
+      "en": "Accepted with warnings",
+      "ar": "مقبولة مع تحذيرات"
+    },
+    {
+      "tag": "p",
+      "en": "The invoice is valid. Fix the cause anyway, because a warning today can become a rejection later.",
+      "ar": "الفاتورة صالحة. عالج السبب مع ذلك، لأن تحذير اليوم قد يصبح رفضًا لاحقًا."
+    },
+    {
+      "tag": "h3",
+      "en": "Blocked by another invoice",
+      "ar": "متوقفة بسبب فاتورة أخرى"
+    },
+    {
+      "tag": "p",
+      "en": "Invoices in a journal form a chain, and each refers to the one before it. If one submission timed out and its result is unknown, Odoo stops the following invoices and shows a <strong>Blocking Invoice</strong> button. Open that first invoice and process it again. The others can then continue. Do not create the invoice a second time: ZATCA would receive a duplicate.",
+      "ar": "فواتير الدفتر الواحد سلسلة، تشير كل منها إلى ما قبلها. إذا انقطع الاتصال أثناء إرسال فاتورة ولم تُعرف نتيجتها، يوقف أودو الفواتير التالية ويعرض زر <strong>Blocking Invoice</strong>. افتح تلك الفاتورة الأولى وأعد معالجتها، وبعدها تستكمل البقية. ولا تنشئ الفاتورة مرة ثانية، لأن الهيئة ستستقبل حينها نسخة مكررة."
+    },
+    {
+      "tag": "h3",
+      "en": "A mistake in an accepted invoice",
+      "ar": "خطأ في فاتورة مقبولة"
+    },
+    {
+      "tag": "p",
+      "en": "In production you cannot reset an accepted invoice to draft or cancel it. Issue a credit note with the reason, then a new invoice.",
+      "ar": "في وضع الإنتاج لا يمكنك إعادة الفاتورة المقبولة إلى مسودة ولا إلغاؤها. أصدر إشعارًا دائنًا مع ذكر السبب، ثم فاتورة جديدة."
+    },
+    {
+      "tag": "h2",
+      "en": "After go-live",
+      "ar": "بعد التشغيل"
+    },
+    {
+      "tag": "li",
+      "en": "Check the list of invoices with an e-invoicing error every day.",
+      "ar": "راجع كل يوم قائمة الفواتير التي عليها خطأ في الفوترة الإلكترونية."
+    },
+    {
+      "tag": "li",
+      "en": "Make sure Odoo's scheduled actions are running. If they stop, simplified invoices can miss the 24-hour limit without anyone noticing.",
+      "ar": "تأكد من أن الإجراءات المجدولة في أودو تعمل. إذا توقفت، فقد تتجاوز الفواتير المبسطة مهلة 24 ساعة دون أن ينتبه أحد."
+    },
+    {
+      "tag": "li",
+      "en": "Write down the expiry date of each journal and renew it in time.",
+      "ar": "سجّل تاريخ انتهاء كل دفتر وجدّده في موعده."
+    },
+    {
+      "tag": "p",
+      "en": "If you also issue invoices in Egypt, the rules and the signing method are different: see <a href=\"{{post:erp-eta-odoo}}\">how to set up the Egyptian e-invoice</a>.",
+      "ar": "وإذا كنت تصدر فواتير في مصر أيضًا، فالقواعد وطريقة التوقيع مختلفة: راجع <a href=\"{{post:erp-eta-odoo}}\">شرح إعداد الفاتورة المصرية</a>."
+    },
+    {
+      "tag": "p",
+      "en": "I set up and repair this connection for companies. The <a href=\"{{service:odoo-e-invoicing}}\">Odoo e-invoicing service</a> page explains what the work includes, and you can <a href=\"{{page:contact}}\">write to me</a> with the rejection message you see.",
+      "ar": "أتولى إعداد هذا الربط وإصلاحه للشركات. توضح صفحة <a href=\"{{service:odoo-e-invoicing}}\">خدمة الفاتورة الإلكترونية في أودو</a> ما يشمله العمل، ويمكنك أن <a href=\"{{page:contact}}\">تراسلني</a> مع نص رسالة الرفض التي تظهر لك."
+    }
+  ]
+}

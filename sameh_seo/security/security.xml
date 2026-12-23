@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sameh_service_public_rule" model="ir.rule">
+        <field name="name">sameh_service: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_service"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="sameh_service_faq_public_rule" model="ir.rule">
+        <field name="name">sameh_service_faq: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_service_faq"/>
+        <field name="domain_force">['|', ('service_id.is_published', '=', True), ('country_page_id.is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="sameh_case_study_public_rule" model="ir.rule">
+        <field name="name">sameh_case_study: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_case_study"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="sameh_page_public_rule" model="ir.rule">
+        <field name="name">sameh_page: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_page"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+    <record id="sameh_country_page_public_rule" model="ir.rule">
+        <field name="name">sameh_country_page: visitors read published records only</field>
+        <field name="model_id" ref="model_sameh_country_page"/>
+        <field name="domain_force">[('is_published', '=', True)]</field>
+        <field name="groups" eval="[(4, ref('base.group_public')), (4, ref('base.group_portal'))]"/>
+    </record>
+</odoo>

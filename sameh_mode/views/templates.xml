@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Decided in the head, before anything is painted, so the page never flashes
+         in the other colours. html[data-look] is "dark" or "light".
+         Do not use the characters &amp;, &lt; or &gt; in the script: QWeb escapes them. -->
+    <template id="head" inherit_id="website.layout" name="Dark and Light">
+        <xpath expr="//head//link[@rel='shortcut icon']" position="before">
+            <meta name="color-scheme" t-att-content="{'dark': 'dark', 'light': 'light'}.get(website.sm_mode, 'dark light')"/>
+            <script id="sm-look" t-att-data-default="website.sm_mode or 'auto'" t-att-data-switch="'1' if website.sm_switch else None">
+                (function (d, w) {
+                    var root = d.documentElement, set = d.currentScript.dataset, key = "sm-look";
+                    var device = w.matchMedia("(prefers-color-scheme: light)");
+                    function first() {
+                        return set.default === "auto" ? (device.matches ? "light" : "dark") : set.default;
+                    }
+                    function chosen() {
+                        var look = null;
+                        try { look = set.switch ? localStorage.getItem(key) : null; } catch { look = null; }
+                        return look === "dark" ? look : look === "light" ? look : null;
+                    }
+                    function paint() {
+                        root.dataset.look = chosen() || first();
+                        d.querySelector("meta[name=color-scheme]").content = root.dataset.look;
+                    }
+                    paint();
+                    device.addEventListener("change", paint);
+                    w.addEventListener("storage", paint);
+                    // Taken before Odoo sees it: until its scripts are loaded Odoo holds
+                    // every click back and repeats it later.
+                    w.addEventListener("click", function (ev) {
+                        if (!ev.target.closest || !ev.target.closest(".sm-switch")) { return; }
+                        ev.preventDefault();
+                        ev.stopImmediatePropagation();
+                        var look = root.dataset.look === "light" ? "dark" : "light";
+                        // Back to the first look: nothing is kept, the device leads again.
+                        try {
+                            if (look === first()) { localStorage.removeItem(key); } else { localStorage.setItem(key, look); }
+                        } catch { set.default = look; }
+                        root.dataset.look = look;
+                        d.querySelector("meta[name=color-scheme]").content = look;
+                    }, true);
+                })(document, window);
+            </script>
+        </xpath>
+    </template>
+
+    <template id="switch" name="Dark and Light Button">
+        <button type="button" class="sm-switch o_not_editable" aria-label="Dark or light colours" title="Dark or light colours">
+            <svg class="sm-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M18.7 5.3l-1.8 1.8M7.1 16.9l-1.8 1.8"/></svg>
+            <svg class="sm-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2Z"/></svg>
+        </button>
+    </template>
+
+    <!-- Wide screens: beside the language. Every Odoo header design calls this place. -->
+    <template id="header_switch" inherit_id="website.placeholder_header_language_selector" name="Dark and Light Button">
+        <xpath expr="." position="inside">
+            <li t-if="website.sm_switch and not is_mobile" class="sm-item d-flex align-items-center"><t t-call="sameh_mode.switch"/></li>
+        </xpath>
+    </template>
+    <!-- Phones: in the bar itself, not inside the menu. -->
+    <template id="header_switch_mobile" inherit_id="website.template_header_mobile" name="Dark and Light Button on Phones">
+        <xpath expr="//button[@data-bs-target='#top_menu_collapse_mobile']" position="before">
+            <t t-if="website.sm_switch" t-call="sameh_mode.switch"/>
+        </xpath>
+    </template>
+</odoo>

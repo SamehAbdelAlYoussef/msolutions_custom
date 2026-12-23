@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Fetched only when it is shown, so the pages carry nothing of it. -->
+    <template id="invitation" name="WhatsApp Invitation">
+        <aside class="sv-ask" aria-labelledby="sv-title">
+            <style>
+                .sv-ask { position: relative; margin-block: 2.5rem; padding: 1.5rem; border: 1px solid var(--rule, #2b2b2a); border-radius: 6px; font-size: 1rem; line-height: 1.5; }
+                .sv-ask.container { max-width: 46rem !important; padding: 1.5rem !important; }
+                .sv-ask .sv-title { margin: 0 2.5rem 1rem 0; font-size: 1.2rem; font-weight: 500; color: var(--ink, inherit); }
+                [dir=rtl] .sv-ask .sv-title, .o_rtl .sv-ask .sv-title { margin: 0 0 1rem 2.5rem; }
+                .sv-ask form { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem; }
+                .sv-ask label { display: block; font-size: .95rem; }
+                .sv-ask :is(input:not([type=checkbox]), select) { display: block; width: 100%; min-height: 44px; margin-top: .3rem; padding: .5rem .7rem; font-size: 1rem; color: var(--ink, inherit); background: var(--field, transparent); border: 1px solid var(--edge, #777); border-radius: 4px; }
+                .sv-ask .sv-wide { grid-column: 1 / -1; }
+                .sv-ask .sv-agree { display: flex; gap: .7rem; align-items: flex-start; }
+                .sv-ask .sv-agree input { flex: none; width: 1.25rem; height: 1.25rem; margin-top: .15rem; accent-color: var(--gold, currentColor); }
+                .sv-ask .sv-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+                .sv-ask .sv-close { position: absolute; top: .5rem; inset-inline-end: .5rem; width: 44px; height: 44px; color: inherit; background: none; border: 0; }
+                .sv-ask .sv-result:not(:empty) { margin: 1rem 0 0; color: var(--ink, inherit); }
+                .sv-ask .sv-result { margin: 0; }
+                body.sv-asking .sd-rail { visibility: hidden; }
+                @media (max-width: 575px) { .sv-ask form { grid-template-columns: 1fr; } }
+            </style>
+            <p id="sv-title" class="sv-title">Leave your WhatsApp number and I will reply about <t t-out="service.name"/></p>
+            <button type="button" class="sv-close" aria-label="Close"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+            <t t-set="no_error">The number was not sent. Please try again.</t>
+            <form t-att-data-error="no_error">
+                <input type="hidden" name="csrf_token" t-att-value="csrf_token"/>
+                <label>Country of the number
+                    <select name="country" autocomplete="off">
+                        <option value="">Choose</option>
+                        <option t-foreach="countries" t-as="country" t-att-value="country.id" t-att-selected="country == chosen or None"><t t-out="country.name"/> (+<t t-out="country.phone_code"/>)</option>
+                    </select>
+                </label>
+                <label>WhatsApp number<input type="tel" name="phone" required="" maxlength="30" autocomplete="tel-national" dir="ltr"/></label>
+                <label class="sv-wide">Your name<input type="text" name="name" maxlength="80" autocomplete="name"/></label>
+                <label class="sv-trap" aria-hidden="true">Company website<input type="text" name="company_site" tabindex="-1" autocomplete="off"/></label>
+                <label class="sv-wide sv-agree"><input type="checkbox" name="agree" value="1" required=""/><span><t t-out="consent_text"/> <a t-if="has_privacy" href="/privacy" target="_blank">Privacy</a></span></label>
+                <div class="sv-wide"><button type="submit" class="btn btn-primary">Send my number</button></div>
+            </form>
+            <p class="sv-result" role="status" aria-live="polite"/>
+        </aside>
+    </template>
+
+    <template id="consent_field" name="Agree to WhatsApp">
+        <div class="mb-3 col-12 s_website_form_field" data-type="boolean" data-name="Field">
+            <div class="form-check">
+                <input id="sv_wa_consent" type="checkbox" value="Yes" class="s_website_form_input form-check-input" name="sv_wa_consent"/>
+                <label class="form-check-label s_website_form_label" for="sv_wa_consent"><span class="s_website_form_label_content" t-out="env['crm.lead']._sv_consent_text(website)"/></label>
+            </div>
+        </div>
+    </template>
+    <template id="service_form" inherit_id="sameh_seo.service_form" name="Agree to WhatsApp">
+        <xpath expr="//div[hasclass('s_website_form_submit')]" position="before"><t t-call="sameh_visitors.consent_field"/></xpath>
+    </template>
+    <template id="consultation" inherit_id="sameh_growth.consultation" name="Agree to WhatsApp">
+        <xpath expr="//div[hasclass('s_website_form_submit')]" position="before"><t t-call="sameh_visitors.consent_field"/></xpath>
+    </template>
+
+    <!-- For the privacy page. Always true for the current settings. -->
+    <template id="privacy_visits" name="Privacy: Visits">
+        <section id="visits" class="o_not_editable" t-if="website.sv_on">
+            <h2>Visits to this website</h2>
+            <p>We count which pages are opened, from which kind of website people come, their country and the kind of device. These totals contain nothing about a person.</p>
+            <p><t t-if="website.cookies_bar">If you accept optional cookies, we</t><t t-else="">We</t> also remember the pages of your visits in this browser with a cookie of our own, so that we know which service
+                interested you. While you have not told us who you are, we do not know it and do not try to find out. We do not pass this on and do not store your IP address with it.</p>
+            <p>When you send a form, open a ticket or leave your number, we connect these visits with your request, so that our answer fits.
+                We write to you on WhatsApp only if you ticked the box for it. Tell us at any time to stop, and we block your number.</p>
+            <p>Visits without a name are deleted <t t-out="website._sv_days()"/> days after the last visit.</p>
+        </section>
+    </template>
+    <function model="website" name="_sv_add_privacy_text"/>
+</odoo>

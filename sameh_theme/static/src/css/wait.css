@@ -1,0 +1,20 @@
+/* sh-wait: something is still on its way. Add the class to the box that will hold the
+   picture, frame or answer and take it off when it is there. It draws on ::after, so
+   nothing moves; the box needs its final size (aspect-ratio or min-height).
+   sh-wait          gold ring in the middle
+   sh-wait sh-shine soft light passing over the box, for cards and pictures
+   sh-wait sh-small small ring, for a button or one line of text
+   The ring shows after a short pause, so fast answers never flash. */
+.sh-wait { position: relative; }
+.sh-wait::after { z-index: 0; } .sh-wait > img { z-index: 1; } :where(.sh-wait > img) { position: relative; } /* a picture covers the ring as it arrives */
+.sh-wait::after { content: ""; position: absolute; inset: 0; width: 2.4rem; height: 2.4rem; margin: auto; border: 2px solid rgba(212, 175, 97, .22); border-top-color: #d4af61; border-radius: 50%; pointer-events: none; animation: sh-turn .8s linear infinite, sh-show .25s .25s both; }
+.sh-wait.sh-small::after { width: 1.1rem; height: 1.1rem; }
+.sh-wait.sh-shine { overflow: hidden; }
+.sh-wait.sh-shine::after { width: 100%; height: 100%; border: 0; border-radius: 0; background: linear-gradient(100deg, transparent 35%, rgba(212, 175, 97, .16) 50%, transparent 65%); animation: sh-pass 1.4s ease-in-out infinite; }
+@keyframes sh-turn { to { transform: rotate(1turn); } }
+@keyframes sh-show { from { opacity: 0; } }
+@keyframes sh-pass { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+@media (prefers-reduced-motion: reduce) { .sh-wait::after, .sh-wait.sh-shine::after { animation: none; opacity: .8; } }
+
+/* Code blocks and wide tables: a thin dark scrollbar on the black page */
+#wrapwrap :is(pre, .table-responsive) { color-scheme: dark; scrollbar-width: thin; scrollbar-color: var(--rim-2, #4a4945) transparent; }

@@ -1,0 +1,154 @@
+{
+  "key": "erp-excel-to-erp",
+  "pillar": "erp-guide",
+  "name": {
+    "en": "From Excel to an ERP system: when to move and how",
+    "ar": "من Excel إلى نظام ERP: متى تنتقل وكيف"
+  },
+  "subtitle": {
+    "en": "Keep what works, move what hurts",
+    "ar": "احتفظ بما ينجح، وانقل ما يسبب المشكلات"
+  },
+  "teaser": {
+    "en": "Excel is good for thinking and poor for running a company with several people. Here is the point where it starts to cost more than a system.",
+    "ar": "Excel ممتاز للتحليل وضعيف في إدارة شركة يعمل فيها عدة أشخاص. هنا تعرف متى يصبح أغلى من النظام."
+  },
+  "tags": [
+    {
+      "en": "ERP",
+      "ar": "نظام ERP"
+    },
+    {
+      "en": "Excel",
+      "ar": "Excel"
+    }
+  ],
+  "meta_title": {
+    "en": "From Excel to ERP: When and How to Move",
+    "ar": "من Excel إلى نظام ERP: متى وكيف تنتقل"
+  },
+  "meta_description": {
+    "en": "Signs that your sheets no longer fit, what to clean before moving, how to import products and balances into Odoo, and what should stay in Excel.",
+    "ar": "علامات أن ملفاتك لم تعد تكفي، وما الذي تنظفه قبل الانتقال، وكيف تستورد المنتجات والأرصدة إلى أودو، وما الذي يبقى في Excel."
+  },
+  "primary_keyword": {
+    "en": "move from Excel to ERP",
+    "ar": "الانتقال من Excel إلى ERP"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Excel vs ERP",
+      "import Excel into Odoo",
+      "replace spreadsheets"
+    ],
+    "ar": [
+      "الفرق بين Excel و ERP",
+      "استيراد بيانات Excel إلى أودو",
+      "بديل Excel لإدارة المخازن"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-implementation",
+    "erp-consulting",
+    "odoo-migration"
+  ],
+  "related_posts": [
+    "erp-guide",
+    "erp-company-system",
+    "erp-odoo-cost",
+    "support-stock-valuation-mismatch"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Move from Excel to an ERP system when several people need the same live number: the stock, a customer balance or an order status. A sheet shows what someone typed last. A system shows what happened, who did it and when. If one person runs the business and the sheet answers every question, you can wait.",
+      "ar": "انتقل من Excel إلى نظام ERP عندما يحتاج عدة أشخاص إلى الرقم نفسه لحظة بلحظة: المخزون، أو رصيد عميل، أو حالة طلب. الملف يعرض آخر ما كتبه أحدهم، والنظام يعرض ما حدث فعلًا ومن فعله ومتى. وإذا كان شخص واحد يدير العمل والملف يجيب عن كل سؤال، فيمكنك الانتظار."
+    },
+    {
+      "tag": "h2",
+      "en": "Five signs that the sheet is no longer enough",
+      "ar": "خمس علامات أن الملف لم يعد يكفي"
+    },
+    {
+      "tag": "oli",
+      "en": "There are files called final, final 2 and final new.",
+      "ar": "لديك ملفات باسم نهائي ونهائي 2 ونهائي جديد."
+    },
+    {
+      "tag": "oli",
+      "en": "Two people sold the last piece.",
+      "ar": "باع شخصان القطعة الأخيرة نفسها."
+    },
+    {
+      "tag": "oli",
+      "en": "A deleted row was noticed after a week.",
+      "ar": "حُذف سطر ولم ينتبه أحد إلا بعد أسبوع."
+    },
+    {
+      "tag": "oli",
+      "en": "Everyone can see every price and cost.",
+      "ar": "الجميع يرى كل الأسعار والتكاليف."
+    },
+    {
+      "tag": "oli",
+      "en": "The monthly report takes days of copy and paste.",
+      "ar": "تقرير الشهر يحتاج أيامًا من النسخ واللصق."
+    },
+    {
+      "tag": "h2",
+      "en": "Clean before you move",
+      "ar": "نظّف قبل أن تنقل"
+    },
+    {
+      "tag": "p",
+      "en": "A new system with old mistakes gives wrong answers faster. Remove double products and customers, give each item one code, and choose one unit for each. Decide what history you really need. Most companies need open balances and open orders, not every old invoice.",
+      "ar": "نظام جديد بأخطاء قديمة يعطيك إجابات خاطئة أسرع. احذف المنتجات والعملاء المكررين، وأعطِ كل صنف كودًا واحدًا، واختر وحدة قياس واحدة له. وحدد ما تحتاجه من البيانات القديمة. أغلب الشركات تحتاج الأرصدة والطلبات المفتوحة، وليس كل فاتورة قديمة."
+    },
+    {
+      "tag": "h2",
+      "en": "How to import the data into Odoo",
+      "ar": "كيف تستورد البيانات إلى أودو؟"
+    },
+    {
+      "tag": "oli",
+      "en": "Open the list, for example Products, and choose the import option in its menu.",
+      "ar": "افتح القائمة، مثل المنتجات، واختر الاستيراد من قائمتها."
+    },
+    {
+      "tag": "oli",
+      "en": "Upload an XLSX or CSV file with one header row.",
+      "ar": "ارفع ملف XLSX أو CSV فيه صف واحد للعناوين."
+    },
+    {
+      "tag": "oli",
+      "en": "Match each column with its field and press Test.",
+      "ar": "اربط كل عمود بحقله واضغط اختبار."
+    },
+    {
+      "tag": "oli",
+      "en": "Import ten rows, check them, then import the rest.",
+      "ar": "استورد عشرة صفوف وراجعها، ثم استورد الباقي."
+    },
+    {
+      "tag": "note",
+      "en": "Do it on a test copy first. Opening stock and accounting balances must be agreed with your accountant, because stock value and accounts have to match from the first day.",
+      "ar": "جرّب على نسخة تجريبية أولًا. واتفق مع محاسبك على مخزون أول المدة والأرصدة، لأن قيمة المخزون يجب أن تطابق الحسابات من اليوم الأول."
+    },
+    {
+      "tag": "h2",
+      "en": "What can stay in Excel",
+      "ar": "ما الذي يمكن أن يبقى في Excel؟"
+    },
+    {
+      "tag": "p",
+      "en": "Budgets, price studies and what-if questions. You can export any list from Odoo and work on it freely. The rule is simple: the system holds the truth, the sheet is for thinking.",
+      "ar": "الموازنات ودراسات الأسعار وأسئلة ماذا لو. يمكنك تصدير أي قائمة من أودو والعمل عليها بحرية. القاعدة بسيطة: النظام يحفظ الحقيقة، والملف للتفكير."
+    },
+    {
+      "tag": "p",
+      "en": "If you want someone to look at your files and tell you honestly whether you need a system now, <a href=\"{{page:contact}}\">send me a short description</a>.",
+      "ar": "إذا أردت من ينظر إلى ملفاتك ويخبرك بصدق هل تحتاج نظامًا الآن، <a href=\"{{page:contact}}\">فأرسل لي وصفًا قصيرًا</a>."
+    }
+  ]
+}

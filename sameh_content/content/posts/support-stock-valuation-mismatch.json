@@ -1,0 +1,249 @@
+{
+ "key": "support-stock-valuation-mismatch",
+ "pillar": "support-guide",
+ "name": {
+  "en": "Odoo stock valuation mismatch: why inventory and accounting differ",
+  "ar": "فرق تقييم المخزون في أودو: لماذا يختلف المخزون عن الحسابات"
+ },
+ "subtitle": {
+  "en": "Odoo 19 changed how stock reaches the ledger, so part of the difference may be normal. Here is how to separate it from real errors",
+  "ar": "غيّر أودو 19 طريقة انتقال المخزون إلى دفتر الأستاذ، فقد يكون جزء من الفرق طبيعيا. إليك طريقة فصله عن الأخطاء الحقيقية"
+ },
+ "teaser": {
+  "en": "The inventory report says one number and the balance sheet another. Learn which differences are normal in Odoo 19, which are errors, and how to correct them safely.",
+  "ar": "تقرير المخزون يعرض رقما والميزانية تعرض رقما آخر. اعرف أي الفروق طبيعي في أودو 19 وأيها خطأ، وكيف تصححه بأمان."
+ },
+ "tags": [
+  {
+   "en": "Odoo support",
+   "ar": "دعم أودو"
+  },
+  {
+   "en": "Inventory",
+   "ar": "المخزون"
+  },
+  {
+   "en": "Accounting",
+   "ar": "المحاسبة"
+  }
+ ],
+ "meta_title": {
+  "en": "Odoo stock valuation mismatch: causes and fixes",
+  "ar": "فرق تقييم المخزون في أودو: الأسباب والحل"
+ },
+ "meta_description": {
+  "en": "Stock value does not match the ledger in Odoo? See what changed in Odoo 19, check the closing entry, bills, costs and negative stock, then fix it safely.",
+  "ar": "قيمة المخزون لا تطابق الحسابات في أودو؟ تعرف على تغييرات أودو 19، وراجع قيد الإقفال والفواتير والتكلفة والمخزون السالب، ثم صحح الفرق بأمان."
+ },
+ "primary_keyword": {
+  "en": "Odoo stock valuation mismatch",
+  "ar": "فرق تقييم المخزون في أودو"
+ },
+ "secondary_keywords": {
+  "en": [
+   "inventory valuation does not match accounting",
+   "Odoo average cost wrong"
+  ],
+  "ar": [
+   "عدم تطابق المخزون مع الحسابات",
+   "متوسط التكلفة في أودو"
+  ]
+ },
+ "search_intent": "informational",
+ "blocks": [
+  {
+   "tag": "p",
+   "en": "<strong>Short answer:</strong> in Odoo 19 the stock report and the ledger can differ until the closing entry is posted, because ordinary receipts and deliveries no longer post one by one. Compare both at the same date after that entry. If a difference remains, check manual stock account entries, bills that do not match receipts, missing costs and negative stock.",
+   "ar": "<strong>الإجابة المختصرة:</strong> في أودو 19 قد يختلف تقرير المخزون عن الحسابات حتى يُرحَّل قيد الإقفال، لأن الاستلامات والتسليمات العادية لم تعد تُرحَّل واحدة تلو الأخرى. قارن الرقمين في التاريخ نفسه بعد هذا القيد. وإذا بقي فرق فراجع القيود اليدوية على حساب المخزون، والفواتير التي لا تطابق الاستلامات، والتكاليف الناقصة، والمخزون السالب."
+  },
+  {
+   "tag": "h2",
+   "en": "What changed in Odoo 19",
+   "ar": "ما الذي تغير في أودو 19"
+  },
+  {
+   "tag": "p",
+   "en": "Up to Odoo 18, automated valuation created a journal entry for every stock move, and the detail was kept in stock valuation layers. In Odoo 19 that layer model is gone. The value is stored on the stock move itself, and there are two methods, set on the product category:",
+   "ar": "حتى أودو 18 كان التقييم الآلي ينشئ قيدا محاسبيا لكل حركة مخزون، وتحفظ التفاصيل في طبقات التقييم (valuation layers). في أودو 19 لم يعد هذا الموديل موجودا، وأصبحت القيمة محفوظة في حركة المخزون نفسها، وهناك طريقتان تحددان في فئة المنتج:"
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Periodic (at closing):</strong> vendor bills go to expenses, and the stock account changes only when the closing entry is made.",
+   "ar": "<strong>Periodic (at closing):</strong> تسجل فواتير الموردين في المصروفات، ولا يتغير حساب المخزون إلا عند إنشاء قيد الإقفال."
+  },
+  {
+   "tag": "li",
+   "en": "<strong>Perpetual (at invoicing):</strong> the stock account changes when bills and invoices are posted, and the closing entry covers what is left, such as goods received but not billed yet.",
+   "ar": "<strong>Perpetual (at invoicing):</strong> يتغير حساب المخزون عند ترحيل فواتير الموردين والعملاء، ويغطي قيد الإقفال ما تبقى، مثل بضاعة تم استلامها ولم تصل فاتورتها."
+  },
+  {
+   "tag": "p",
+   "en": "A team that moved from Odoo 18 and still expects an entry for each delivery will see a \"missing\" amount that is not an error. Custom reports that read the old valuation layers must be rewritten, see <a href=\"{{post:erp-upgrade-18-to-19}}\">upgrading from Odoo 18 to 19</a>.",
+   "ar": "الفريق الذي انتقل من أودو 18 وما زال ينتظر قيدا لكل تسليم سيرى مبلغا \"ناقصا\" وهو ليس خطأ. أما التقارير المخصصة التي تقرأ طبقات التقييم القديمة فيجب إعادة كتابتها، راجع <a href=\"{{post:erp-upgrade-18-to-19}}\">الترقية من أودو 18 إلى 19</a>."
+  },
+  {
+   "tag": "h2",
+   "en": "Compare the right two numbers",
+   "ar": "قارن الرقمين الصحيحين"
+  },
+  {
+   "tag": "oli",
+   "en": "Open <strong>Inventory › Reporting › Stock</strong> and read the total of the <strong>Total Value</strong> column. This is the value Odoo calculates from stock.",
+   "ar": "افتح <strong>Inventory › Reporting › Stock</strong> واقرأ إجمالي عمود <strong>Total Value</strong>. هذه هي القيمة التي يحسبها أودو من المخزون."
+  },
+  {
+   "tag": "oli",
+   "en": "Open the Inventory Valuation report. With Odoo's full accounting application it is under <strong>Accounting › Review › Inventory Valuation</strong>. In Community there is no menu for it, but the report exists at the address <code>/odoo/stock-valuation-closing</code>. It puts the ledger balance, the stock value and the variation between them side by side.",
+   "ar": "افتح تقرير تقييم المخزون. مع تطبيق المحاسبة الكامل من أودو تجده في <strong>Accounting › Review › Inventory Valuation</strong>. وفي نسخة Community لا توجد له قائمة، لكن التقرير موجود على العنوان <code>/odoo/stock-valuation-closing</code>. يعرض رصيد الدفتر وقيمة المخزون والفرق بينهما معا."
+  },
+  {
+   "tag": "oli",
+   "en": "Use the same date and one company in both. The ledger side counts posted entries only, so drafts explain some differences.",
+   "ar": "استخدم التاريخ نفسه وشركة واحدة في الاثنين. جانب الدفتر يحسب القيود المرحّلة فقط، فالمسودات تفسر بعض الفروق."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 1: the closing entry was not made or not posted",
+   "ar": "السبب الأول: لم ينشأ قيد الإقفال أو لم يتم ترحيله"
+  },
+  {
+   "tag": "p",
+   "en": "The <strong>Generate Entry</strong> button in the report creates a journal entry that brings the stock account to the calculated value. It is created as a draft, so an accountant must review and post it. If Odoo answers \"Everything is correctly closed\", the two sides already agree. Do not use this button to hide a difference you do not understand: it will move the error into your profit figures.",
+   "ar": "ينشئ زر <strong>Generate Entry</strong> في التقرير قيدا يجعل حساب المخزون مساويا للقيمة المحسوبة. يتم إنشاؤه كمسودة، فيجب أن يراجعه المحاسب ويرحّله. وإذا أجاب أودو بعبارة \"Everything is correctly closed\" فالطرفان متطابقان. لا تستخدم هذا الزر لإخفاء فرق لا تفهمه، لأنه سينقل الخطأ إلى أرقام أرباحك."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 2: manual entries on the stock account",
+   "ar": "السبب الثاني: قيود يدوية على حساب المخزون"
+  },
+  {
+   "tag": "p",
+   "en": "Opening balances, corrections and bills typed directly on the stock account change the ledger without changing any quantity. Open the journal items of the stock valuation account, group them by journal, and look at everything outside the stock, purchase and sales journals. A common case is an opening stock entered twice: once as a journal entry and again as an inventory count.",
+   "ar": "الأرصدة الافتتاحية والتصحيحات والفواتير المسجلة مباشرة على حساب المخزون تغير الدفتر دون أن تغير أي كمية. افتح عناصر اليومية لحساب تقييم المخزون، وجمّعها حسب اليومية، وراجع كل ما هو خارج يوميات المخزون والمشتريات والمبيعات. ومن الحالات الشائعة إدخال مخزون أول المدة مرتين: مرة كقيد محاسبي ومرة كجرد."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 3: a receipt valued from the wrong document",
+   "ar": "السبب الثالث: استلام تم تقييمه من مستند غير صحيح"
+  },
+  {
+   "tag": "p",
+   "en": "For a purchase receipt, Odoo 19 looks for the value in this order: a manual adjustment, the posted vendor bill, the purchase order price, and finally the cost on the product. So check these points on a product with a strange value:",
+   "ar": "لتقييم استلام المشتريات يبحث أودو 19 عن القيمة بهذا الترتيب: تعديل يدوي، ثم فاتورة المورد المرحّلة، ثم سعر أمر الشراء، ثم التكلفة المسجلة في المنتج. لذلك راجع النقاط التالية في أي منتج قيمته غريبة:"
+  },
+  {
+   "tag": "li",
+   "en": "The bill was entered without linking it to the purchase order, so Odoo cannot use its price.",
+   "ar": "تم إدخال الفاتورة دون ربطها بأمر الشراء، فلا يستطيع أودو استخدام سعرها."
+  },
+  {
+   "tag": "li",
+   "en": "The unit is wrong, for example a carton price on a line counted in pieces.",
+   "ar": "وحدة القياس خاطئة، مثل سعر الكرتونة في سطر كميته بالقطعة."
+  },
+  {
+   "tag": "li",
+   "en": "Goods came in without a purchase order while the product cost was zero.",
+   "ar": "دخلت البضاعة دون أمر شراء وكانت تكلفة المنتج صفرا."
+  },
+  {
+   "tag": "li",
+   "en": "Freight and customs were booked as expenses while management expects them in the product cost. That needs landed costs.",
+   "ar": "سجلت مصاريف الشحن والجمارك كمصروفات بينما تتوقع الإدارة وجودها في تكلفة المنتج. هذا يحتاج إلى التكاليف الإضافية (Landed Costs)."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 4: average cost and negative stock",
+   "ar": "السبب الرابع: متوسط التكلفة والمخزون السالب"
+  },
+  {
+   "tag": "p",
+   "en": "If you deliver goods before recording their receipt, the quantity goes below zero and Odoo values the delivery at the cost it knows at that time. When the receipt arrives and the earlier quantity is zero or negative, the average restarts from the cost of that receipt. In <strong>Inventory › Reporting › Stock</strong>, click the <strong>Unit Cost</strong> of the product to open its history and see the exact move where the cost jumped. Find negative quantities with the \"Negative Stock\" filter in the <strong>Locations</strong> report, which appears in the same menu when developer mode is on.",
+   "ar": "إذا سلمت بضاعة قبل تسجيل استلامها تصبح الكمية أقل من صفر، ويقيّم أودو التسليم بالتكلفة المعروفة لديه وقتها. وعند وصول الاستلام والكمية السابقة صفر أو سالبة يبدأ المتوسط من جديد من تكلفة هذا الاستلام. في <strong>Inventory › Reporting › Stock</strong> اضغط على <strong>Unit Cost</strong> للمنتج لفتح سجله ومعرفة الحركة التي قفزت عندها التكلفة. وابحث عن الكميات السالبة بفلتر \"Negative Stock\" في تقرير <strong>Locations</strong> الذي يظهر في القائمة نفسها عند تفعيل وضع المطور."
+  },
+  {
+   "tag": "h2",
+   "en": "Cause 5: settings changed halfway",
+   "ar": "السبب الخامس: إعدادات تغيرت في منتصف الطريق"
+  },
+  {
+   "tag": "p",
+   "en": "Check the category under <strong>Inventory › Configuration › Products › Categories</strong>: costing method, valuation method and stock account. Moving a product to a category with a different costing method makes Odoo recalculate its cost. Changing the stock account of a category leaves the old balance on the old account. Stock owned by someone else (consignment) is not part of your value, and neither is a product that is not set to track inventory.",
+   "ar": "راجع الفئة من <strong>Inventory › Configuration › Products › Categories</strong>: طريقة حساب التكلفة وطريقة التقييم وحساب المخزون. نقل منتج إلى فئة بطريقة تكلفة مختلفة يجعل أودو يعيد حساب تكلفته. وتغيير حساب المخزون في الفئة يترك الرصيد القديم على الحساب القديم. والبضاعة المملوكة لغيرك (بضاعة الأمانة) لا تدخل في قيمة مخزونك، وكذلك المنتج غير المضبوط على تتبع المخزون."
+  },
+  {
+   "tag": "h2",
+   "en": "Correct it safely",
+   "ar": "صحح الفرق بأمان"
+  },
+  {
+   "tag": "oli",
+   "en": "Work on a test copy first. Take the three products with the largest difference, not all products at once.",
+   "ar": "اعمل على نسخة اختبار أولا. ابدأ بأكبر ثلاثة منتجات فرقا وليس بكل المنتجات معا."
+  },
+  {
+   "tag": "oli",
+   "en": "Correct the source document when that is possible: link or fix the bill, correct the unit, complete the missing receipt.",
+   "ar": "صحح المستند الأصلي متى أمكن: اربط الفاتورة أو صححها، وعدّل وحدة القياس، وأكمل الاستلام الناقص."
+  },
+  {
+   "tag": "oli",
+   "en": "If a receipt has the wrong value and its document cannot be changed, click <strong>Total Value</strong> in the Stock report to list its moves, select that one receipt, and choose <strong>Actions › Adjust Valuation</strong>. Odoo keeps the date, the user and your description.",
+   "ar": "إذا كانت قيمة استلام خاطئة ولا يمكن تعديل مستنده، فاضغط على <strong>Total Value</strong> في تقرير Stock لعرض حركاته، وحدد هذا الاستلام وحده، ثم اختر <strong>Actions › Adjust Valuation</strong>. يحتفظ أودو بالتاريخ والمستخدم والوصف الذي تكتبه."
+  },
+  {
+   "tag": "oli",
+   "en": "Correct quantities with a physical inventory count, never by changing the cost.",
+   "ar": "صحح الكميات بالجرد الفعلي وليس بتغيير التكلفة."
+  },
+  {
+   "tag": "oli",
+   "en": "Generate the closing entry again and let the accountant approve it.",
+   "ar": "أنشئ قيد الإقفال من جديد واترك للمحاسب اعتماده."
+  },
+  {
+   "tag": "note",
+   "en": "Never edit stock moves or journal entries with SQL. Values, quantities and entries depend on each other, and a direct change produces a difference nobody can trace. If the period has been audited or its tax return filed, agree with your accountant on the correction date first.",
+   "ar": "لا تعدل حركات المخزون أو القيود بأوامر SQL أبدا. القيم والكميات والقيود مترابطة، والتعديل المباشر يصنع فرقا لا يمكن تتبعه. وإذا كانت الفترة قد خضعت للمراجعة أو قدم إقرارها الضريبي فاتفق مع المحاسب على تاريخ التصحيح أولا."
+  },
+  {
+   "tag": "h2",
+   "en": "How to prevent it",
+   "ar": "كيف تمنع تكراره"
+  },
+  {
+   "tag": "li",
+   "en": "Compare the two figures every month, not once a year.",
+   "ar": "قارن الرقمين كل شهر وليس مرة في السنة."
+  },
+  {
+   "tag": "li",
+   "en": "Record receipts before deliveries, and create bills from the purchase order.",
+   "ar": "سجل الاستلام قبل التسليم، وأنشئ فواتير الموردين من أمر الشراء."
+  },
+  {
+   "tag": "li",
+   "en": "Limit who may post manual entries on the stock account or change product cost.",
+   "ar": "حدد من يحق له تسجيل قيود يدوية على حساب المخزون أو تغيير تكلفة المنتج."
+  },
+  {
+   "tag": "h2",
+   "en": "When to ask for help",
+   "ar": "متى تطلب المساعدة"
+  },
+  {
+   "tag": "p",
+   "en": "Ask when the difference grows every month, when it began after an upgrade, or when a custom module touches stock moves. Send one product as an example with its receipt, bill and expected cost: one clear case usually explains many. <a href=\"{{service:odoo-support}}\">Odoo technical support</a> covers finding the cause, and <a href=\"{{service:erp-consulting}}\">ERP consulting</a> helps when the question is which valuation method suits you. If some users cannot see values at all, check <a href=\"{{post:support-access-rights-error}}\">access rights</a>. For other problems see the <a href=\"{{post:support-guide}}\">guide to common Odoo problems</a>.",
+   "ar": "اطلب المساعدة إذا كان الفرق يكبر كل شهر، أو بدأ بعد ترقية، أو كان لديك موديول مخصص يتعامل مع حركات المخزون. أرسل منتجا واحدا كمثال مع استلامه وفاتورته والتكلفة المتوقعة، فحالة واحدة واضحة تفسر غالبا حالات كثيرة. يشمل <a href=\"{{service:odoo-support}}\">الدعم الفني لأودو</a> البحث عن السبب، وتفيدك <a href=\"{{service:erp-consulting}}\">استشارات ERP</a> إذا كان السؤال عن طريقة التقييم المناسبة لك. وإذا كان بعض المستخدمين لا يرون القيم أصلا فراجع <a href=\"{{post:support-access-rights-error}}\">صلاحيات الوصول</a>. ولبقية المشاكل راجع <a href=\"{{post:support-guide}}\">دليل مشاكل أودو الشائعة</a>."
+  }
+ ],
+ "related_services": [
+  "odoo-support",
+  "erp-consulting"
+ ],
+ "related_posts": [
+  "support-guide",
+  "support-access-rights-error",
+  "erp-upgrade-18-to-19"
+ ]
+}

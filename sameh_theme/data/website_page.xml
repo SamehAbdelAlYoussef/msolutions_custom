@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="page_home" model="website.page">
+        <field name="url">/home</field>
+        <field name="is_published" eval="True"/>
+        <field name="view_id" ref="sameh_theme.home"/>
+        <field name="website_meta_title">Odoo implementation, development and support | Sameh Abdelaal</field>
+        <field name="website_meta_description">Odoo developer for companies in Saudi Arabia, Egypt, Iraq, Qatar and the UAE: implementation, custom modules, ZATCA and ETA, upgrades and support.</field>
+    </record>
+</odoo>

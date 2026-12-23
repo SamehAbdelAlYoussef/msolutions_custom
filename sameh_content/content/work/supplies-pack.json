@@ -1,0 +1,96 @@
+{
+  "key": "supplies-pack",
+  "name": {
+    "en": "Supplies Pack",
+    "ar": "Supplies Pack"
+  },
+  "h1": {
+    "en": "Moving a client in Iraq from Odoo 17 to Odoo 19",
+    "ar": "نقل عميل في العراق من أودو 17 إلى أودو 19"
+  },
+  "summary": {
+    "en": "Supplies Pack was running on Odoo 17. I migrated it to Odoo 19, and I still work on the system.",
+    "ar": "كانت Supplies Pack تعمل على أودو 17. نقلتُها إلى أودو 19، وما زلت أعمل على النظام."
+  },
+  "sequence": 15,
+  "meta_title": {
+    "en": "Supplies Pack: Odoo 17 to 19 Migration in Iraq",
+    "ar": "Supplies Pack: ترقية من أودو 17 إلى 19 في العراق"
+  },
+  "meta_description": {
+    "en": "A client in Iraq moved from Odoo 17 to Odoo 19, with work continuing. The facts of the project, and the method I use for a version migration.",
+    "ar": "عميل في العراق انتقل من أودو 17 إلى أودو 19 والعمل مستمر. حقائق المشروع، والطريقة التي أتبعها في ترقية الإصدار."
+  },
+  "related_services": [
+    "odoo-migration",
+    "odoo-support",
+    "odoo-development"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Supplies Pack is a client in Iraq whose system ran on Odoo 17. The job was to bring it to Odoo 19.",
+      "ar": "Supplies Pack عميل في العراق كان نظامه يعمل على أودو 17. وكانت المهمة نقله إلى أودو 19."
+    },
+    {
+      "tag": "h2",
+      "en": "What was done",
+      "ar": "ما الذي تم؟"
+    },
+    {
+      "tag": "li",
+      "en": "The system was migrated from Odoo 17 to Odoo 19.",
+      "ar": "نُقل النظام من أودو 17 إلى أودو 19."
+    },
+    {
+      "tag": "li",
+      "en": "My work with the client continues after the version change.",
+      "ar": "يستمر عملي مع العميل بعد تغيير الإصدار."
+    },
+    {
+      "tag": "h2",
+      "en": "How I run a version migration",
+      "ar": "كيف أنفذ ترقية الإصدار"
+    },
+    {
+      "tag": "p",
+      "en": "This is my general method, not a report on this client's system.",
+      "ar": "هذه طريقتي العامة، وليست تقريرًا عن نظام هذا العميل."
+    },
+    {
+      "tag": "oli",
+      "en": "List every installed module and decide which to keep, replace or drop.",
+      "ar": "حصر كل موديول مثبت وتحديد ما يبقى وما يُستبدل وما يُحذف."
+    },
+    {
+      "tag": "oli",
+      "en": "Convert a copy of the database. Between 17 and 19 the data also passes through version 18.",
+      "ar": "تحويل نسخة من قاعدة البيانات. وبين 17 و19 تمر البيانات أيضًا بالإصدار 18."
+    },
+    {
+      "tag": "oli",
+      "en": "Compare the old and new figures, and let users test their daily work on the copy.",
+      "ar": "مقارنة الأرقام القديمة والجديدة، وترك المستخدمين يختبرون عملهم اليومي على النسخة."
+    },
+    {
+      "tag": "oli",
+      "en": "Switch the live system on an agreed date, with the old one kept as a way back.",
+      "ar": "نقل النظام الفعلي في موعد متفق عليه، مع الاحتفاظ بالقديم للرجوع إليه."
+    },
+    {
+      "tag": "h2",
+      "en": "Are you on Odoo 17 or older?",
+      "ar": "هل تعمل على أودو 17 أو أقدم؟"
+    },
+    {
+      "tag": "p",
+      "en": "Start with the list of modules you use. The <a href=\"{{service:odoo-migration}}\">migration page</a> explains what I check before giving a price and what you need to prepare.",
+      "ar": "ابدأ بقائمة الموديولات التي تستخدمها. توضح <a href=\"{{service:odoo-migration}}\">صفحة الترقية</a> ما أفحصه قبل تحديد السعر وما تحتاج إلى تجهيزه."
+    }
+  ],
+  "country": {
+    "en": "Iraq",
+    "ar": "العراق"
+  },
+  "odoo_version": "17 to 19"
+}

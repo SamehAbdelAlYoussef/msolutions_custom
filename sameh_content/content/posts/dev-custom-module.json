@@ -1,0 +1,281 @@
+{
+  "key": "dev-custom-module",
+  "pillar": "dev-guide",
+  "name": {
+    "en": "How to create an Odoo custom module: a complete Odoo 19 example",
+    "ar": "إنشاء موديول مخصص في أودو: مثال كامل للإصدار 19"
+  },
+  "subtitle": {
+    "en": "One real business rule, seven short files, and a test that proves it works",
+    "ar": "قاعدة عمل واحدة حقيقية، وسبعة ملفات قصيرة، واختبار يثبت أنها تعمل"
+  },
+  "teaser": {
+    "en": "Build a small module that stops a sales order from being confirmed before a site visit is done. The code was installed and tested on Odoo 19.",
+    "ar": "ابنِ موديولًا صغيرًا يمنع تأكيد أمر البيع قبل إتمام زيارة الموقع. الكود مثبَّت ومختبَر على أودو 19."
+  },
+  "tags": [
+    {
+      "en": "Odoo development",
+      "ar": "تطوير أودو"
+    },
+    {
+      "en": "Python",
+      "ar": "بايثون"
+    },
+    {
+      "en": "Odoo 19",
+      "ar": "أودو 19"
+    }
+  ],
+  "meta_title": {
+    "en": "How to Create an Odoo Custom Module (Odoo 19)",
+    "ar": "إنشاء موديول مخصص في أودو 19: مثال كامل"
+  },
+  "meta_description": {
+    "en": "Create an Odoo 19 custom module step by step: manifest, models, inheritance, access rights, views, install command and a test, with working code.",
+    "ar": "أنشئ موديولًا مخصصًا في أودو 19 خطوة بخطوة: الملف التعريفي، النماذج، الوراثة، الصلاحيات، الواجهات، التثبيت والاختبار، بكود يعمل."
+  },
+  "primary_keyword": {
+    "en": "how to create an Odoo custom module",
+    "ar": "إنشاء موديول مخصص في أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "Odoo module structure",
+      "Odoo module tutorial",
+      "inherit Odoo model"
+    ],
+    "ar": [
+      "بنية موديول أودو",
+      "شرح برمجة موديول أودو"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-development"
+  ],
+  "related_posts": [
+    "dev-guide",
+    "dev-owl-framework",
+    "dev-api-integration",
+    "erp-upgrade-18-to-19"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An Odoo custom module is a folder with a manifest file, Python models, access rights and XML views. You put it in your own addons folder and install it like any other app. It adds to Odoo through inheritance, so you never edit Odoo's own files.",
+      "ar": "الموديول المخصص في أودو مجلد يحتوي على ملف تعريفي ونماذج Python وصلاحيات وواجهات XML. تضعه في مجلد الإضافات الخاص بك وتثبّته كأي تطبيق آخر. وهو يضيف إلى أودو عن طريق الوراثة، فلا تعدّل ملفات أودو الأصلية أبدًا."
+    },
+    {
+      "tag": "p",
+      "en": "The example below solves a real request: a company that installs equipment must not confirm some orders until an engineer has visited the site. It is part of the <a href=\"{{post:dev-guide}}\">Odoo development guide</a>, which also covers when custom code is the wrong answer.",
+      "ar": "يحل المثال التالي طلبًا واقعيًا: شركة تركّب معدات ولا تريد تأكيد بعض الأوامر قبل أن يزور مهندس الموقع. وهو جزء من <a href=\"{{post:dev-guide}}\">دليل تطوير أودو</a>، الذي يوضح أيضًا متى يكون الكود المخصص حلًا غير مناسب."
+    },
+    {
+      "tag": "h2",
+      "en": "Module structure",
+      "ar": "بنية الموديول"
+    },
+    {
+      "tag": "code",
+      "en": "sale_site_visit/\n├── __init__.py\n├── __manifest__.py\n├── models/\n│   ├── __init__.py\n│   ├── sale_order.py\n│   └── sale_site_visit.py\n├── security/\n│   └── ir.model.access.csv\n└── views/\n    └── sale_order_views.xml"
+    },
+    {
+      "tag": "p",
+      "en": "The folder name is the technical name of the module, so use lower case and underscores. The first <code>__init__.py</code> contains <code>from . import models</code>. The one inside <code>models</code> imports the two model files.",
+      "ar": "اسم المجلد هو الاسم التقني للموديول، فاستخدم حروفًا صغيرة وشرطات سفلية. يحتوي أول ملف <code>__init__.py</code> على السطر <code>from . import models</code>، أما الملف الموجود داخل <code>models</code> فيستدعي ملفي النماذج."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 1: the manifest",
+      "ar": "الخطوة 1: الملف التعريفي"
+    },
+    {
+      "tag": "code",
+      "en": "{\n    \"name\": \"Sale Site Visit\",\n    \"version\": \"19.0.1.0.0\",\n    \"summary\": \"Require a completed site visit before confirming some orders\",\n    \"author\": \"Your Company\",\n    \"license\": \"LGPL-3\",\n    \"depends\": [\"sale\"],\n    \"data\": [\n        \"security/ir.model.access.csv\",\n        \"views/sale_order_views.xml\",\n    ],\n}"
+    },
+    {
+      "tag": "p",
+      "en": "List in <code>depends</code> every module whose models or views you touch. Files in <code>data</code> load in the order written, so security comes before views.",
+      "ar": "اذكر في <code>depends</code> كل موديول تتعامل مع نماذجه أو واجهاته. وتُحمَّل ملفات <code>data</code> بالترتيب المكتوب، ولذلك تأتي الصلاحيات قبل الواجهات."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 2: a new model",
+      "ar": "الخطوة 2: نموذج جديد"
+    },
+    {
+      "tag": "code",
+      "en": "from odoo import fields, models\n\n\nclass SaleSiteVisit(models.Model):\n    _name = \"sale.site.visit\"\n    _description = \"Site Visit\"\n    _order = \"visit_date desc, id desc\"\n\n    order_id = fields.Many2one(\n        \"sale.order\", required=True, index=True, ondelete=\"cascade\"\n    )\n    company_id = fields.Many2one(related=\"order_id.company_id\", store=True)\n    visit_date = fields.Date(required=True, default=fields.Date.context_today)\n    user_id = fields.Many2one(\n        \"res.users\", string=\"Visited by\", default=lambda self: self.env.user\n    )\n    done = fields.Boolean()\n    notes = fields.Text()\n\n    _order_date_uniq = models.Constraint(\n        \"UNIQUE (order_id, visit_date)\",\n        \"This order already has a visit on that date.\",\n    )"
+    },
+    {
+      "tag": "p",
+      "en": "Each class with a new <code>_name</code> becomes a database table. The last lines stop two visits on the same date for one order. In Odoo 19 this is written with <code>models.Constraint</code>: the old <code>_sql_constraints</code> list is ignored with a warning, which many older tutorials do not mention.",
+      "ar": "كل صنف له <code>_name</code> جديد يصبح جدولًا في قاعدة البيانات. وتمنع السطور الأخيرة تسجيل زيارتين للأمر نفسه في تاريخ واحد. يُكتب ذلك في أودو 19 باستخدام <code>models.Constraint</code>، أما قائمة <code>_sql_constraints</code> القديمة فيتجاهلها أودو مع تحذير، وهو ما لا تذكره شروحات قديمة كثيرة."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 3: extend the sales order",
+      "ar": "الخطوة 3: توسيع أمر البيع"
+    },
+    {
+      "tag": "code",
+      "en": "from odoo import _, api, fields, models\nfrom odoo.exceptions import UserError\n\n\nclass SaleOrder(models.Model):\n    _inherit = \"sale.order\"\n\n    visit_required = fields.Boolean()\n    visit_ids = fields.One2many(\"sale.site.visit\", \"order_id\")\n    visit_done = fields.Boolean(compute=\"_compute_visit_done\", store=True)\n\n    @api.depends(\"visit_ids.done\")\n    def _compute_visit_done(self):\n        for order in self:\n            order.visit_done = any(order.visit_ids.mapped(\"done\"))\n\n    def action_confirm(self):\n        for order in self:\n            if order.visit_required and not order.visit_done:\n                raise UserError(\n                    _(\"Complete a site visit before confirming %s.\", order.name)\n                )\n        return super().action_confirm()"
+    },
+    {
+      "tag": "p",
+      "en": "Three details matter here:",
+      "ar": "هناك ثلاث نقاط مهمة هنا:"
+    },
+    {
+      "tag": "li",
+      "en": "<code>_inherit</code> without a new <code>_name</code> adds to the existing model instead of creating another one.",
+      "ar": "استخدام <code>_inherit</code> دون <code>_name</code> جديد يضيف إلى النموذج الموجود بدلًا من إنشاء نموذج آخر."
+    },
+    {
+      "tag": "li",
+      "en": "<code>super()</code> keeps Odoo's own confirmation, and that of any other module, running.",
+      "ar": "استدعاء <code>super()</code> يُبقي عملية التأكيد الأصلية في أودو، وفي أي موديول آخر، تعمل كما هي."
+    },
+    {
+      "tag": "li",
+      "en": "The loop handles several orders at once, because users can confirm a whole list.",
+      "ar": "تتعامل الحلقة مع عدة أوامر معًا، لأن المستخدم قد يؤكد قائمة كاملة دفعة واحدة."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 4: access rights",
+      "ar": "الخطوة 4: الصلاحيات"
+    },
+    {
+      "tag": "code",
+      "en": "id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink\naccess_site_visit_user,site.visit.user,model_sale_site_visit,sales_team.group_sale_salesman,1,1,1,0\naccess_site_visit_manager,site.visit.manager,model_sale_site_visit,sales_team.group_sale_manager,1,1,1,1"
+    },
+    {
+      "tag": "p",
+      "en": "Without this file ordinary users cannot open the new model at all. The four numbers are read, write, create and delete. Here salespeople cannot delete visits and managers can.",
+      "ar": "بدون هذا الملف لا يستطيع المستخدمون العاديون فتح النموذج الجديد إطلاقًا. والأرقام الأربعة هي القراءة والتعديل والإنشاء والحذف. في هذا المثال لا يستطيع مندوبو المبيعات حذف الزيارات، بينما يستطيع المديرون ذلك."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 5: the view",
+      "ar": "الخطوة 5: الواجهة"
+    },
+    {
+      "tag": "code",
+      "en": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<odoo>\n    <record id=\"view_order_form_site_visit\" model=\"ir.ui.view\">\n        <field name=\"name\">sale.order.form.site.visit</field>\n        <field name=\"model\">sale.order</field>\n        <field name=\"inherit_id\" ref=\"sale.view_order_form\"/>\n        <field name=\"arch\" type=\"xml\">\n            <xpath expr=\"//group[@name='order_details']\" position=\"inside\">\n                <field name=\"visit_required\"/>\n            </xpath>\n            <xpath expr=\"//notebook\" position=\"inside\">\n                <page string=\"Site visits\" name=\"site_visits\" invisible=\"not visit_required\">\n                    <field name=\"visit_ids\">\n                        <list editable=\"bottom\">\n                            <field name=\"visit_date\"/>\n                            <field name=\"user_id\"/>\n                            <field name=\"done\"/>\n                            <field name=\"notes\"/>\n                        </list>\n                    </field>\n                </page>\n            </xpath>\n        </field>\n    </record>\n</odoo>"
+    },
+    {
+      "tag": "p",
+      "en": "The view changes only two places in the sales order form. Small, named targets such as <code>order_details</code> survive upgrades better than long paths that count positions. Since Odoo 18 the list tag is <code>list</code>, not <code>tree</code>.",
+      "ar": "تغيّر هذه الواجهة موضعين فقط في نموذج أمر البيع. والاعتماد على عناصر صغيرة لها اسم مثل <code>order_details</code> أكثر ثباتًا عند الترقية من المسارات الطويلة التي تعد المواضع. ومنذ أودو 18 أصبح وسم القائمة <code>list</code> وليس <code>tree</code>."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 6: install it on a test database",
+      "ar": "الخطوة 6: التثبيت على قاعدة اختبار"
+    },
+    {
+      "tag": "code",
+      "en": "python odoo-bin -d test_db --addons-path=addons,/path/to/custom_addons -i sale_site_visit --stop-after-init"
+    },
+    {
+      "tag": "p",
+      "en": "Use <code>-i</code> the first time and <code>-u</code> after each change. If the module does not appear in the Apps screen, turn on developer mode and press <strong>Update Apps List</strong>. The most common mistake is an addons path that points at the module itself and not at the folder that contains it.",
+      "ar": "استخدم <code>-i</code> في المرة الأولى و<code>-u</code> بعد كل تعديل. وإذا لم يظهر الموديول في شاشة التطبيقات، ففعّل وضع المطوّر واضغط <strong>Update Apps List</strong>. والخطأ الأكثر شيوعًا هو أن يشير مسار الإضافات إلى الموديول نفسه وليس إلى المجلد الذي يحتويه."
+    },
+    {
+      "tag": "h2",
+      "en": "Step 7: prove that it works",
+      "ar": "الخطوة 7: أثبت أنه يعمل"
+    },
+    {
+      "tag": "p",
+      "en": "Put this in <code>tests/test_site_visit.py</code>, and add <code>tests/__init__.py</code> with the line <code>from . import test_site_visit</code>:",
+      "ar": "ضع هذا الكود في <code>tests/test_site_visit.py</code>، وأضف ملف <code>tests/__init__.py</code> وفيه السطر <code>from . import test_site_visit</code>:"
+    },
+    {
+      "tag": "code",
+      "en": "from odoo.exceptions import UserError\nfrom odoo.tests import TransactionCase, tagged\n\n\n@tagged(\"post_install\", \"-at_install\")\nclass TestSiteVisit(TransactionCase):\n    def test_confirm_needs_visit(self):\n        partner = self.env[\"res.partner\"].create({\"name\": \"Test customer\"})\n        order = self.env[\"sale.order\"].create(\n            {\"partner_id\": partner.id, \"visit_required\": True}\n        )\n        product = self.env[\"product.product\"].create({\"name\": \"Test service\"})\n        order.order_line = [(0, 0, {\"product_id\": product.id})]\n        with self.assertRaises(UserError):\n            order.action_confirm()\n        order.visit_ids = [(0, 0, {\"done\": True})]\n        order.action_confirm()\n        self.assertEqual(order.state, \"sale\")"
+    },
+    {
+      "tag": "code",
+      "en": "python odoo-bin -d test_db --addons-path=addons,/path/to/custom_addons -u sale_site_visit --test-tags /sale_site_visit --stop-after-init"
+    },
+    {
+      "tag": "p",
+      "en": "I installed this module on a clean Odoo 19 Community database and the test passed. The test is worth more than it looks: at the next upgrade it tells you in a minute whether the rule still holds.",
+      "ar": "ثبّتُّ هذا الموديول على قاعدة أودو 19 Community نظيفة ونجح الاختبار. وفائدة الاختبار أكبر مما تبدو، ففي الترقية القادمة سيخبرك خلال دقيقة هل ما زالت القاعدة تعمل."
+    },
+    {
+      "tag": "h2",
+      "en": "Mistakes that cost hours",
+      "ar": "أخطاء تضيّع ساعات"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Editing Odoo's own files.</strong> The next update overwrites your change, and nobody remembers what it was.",
+      "ar": "<strong>تعديل ملفات أودو الأصلية.</strong> يمحو التحديث التالي تعديلك، ولا يتذكر أحد ما كان."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Forgetting to list a file in the manifest.</strong> The view or access file exists, but Odoo never loads it.",
+      "ar": "<strong>نسيان إضافة ملف إلى الملف التعريفي.</strong> يكون ملف الواجهة أو الصلاحيات موجودًا لكن أودو لا يحمّله."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Restarting without updating.</strong> A restart loads new Python code. New fields and views also need <code>-u</code>.",
+      "ar": "<strong>إعادة التشغيل دون تحديث.</strong> إعادة التشغيل تحمّل كود Python الجديد، أما الحقول والواجهات الجديدة فتحتاج أيضًا إلى <code>-u</code>."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Searching inside a loop.</strong> One query for each order is invisible with ten orders and painful with thousands. Search once for all of them.",
+      "ar": "<strong>البحث داخل حلقة.</strong> استعلام لكل أمر لا يُلاحظ مع عشرة أوامر، ويصبح مرهقًا مع الآلاف. ابحث مرة واحدة للجميع."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Testing only as administrator.</strong> Sign in as a salesperson too, because access problems appear only there.",
+      "ar": "<strong>الاختبار بحساب المدير فقط.</strong> سجّل الدخول بحساب مندوب مبيعات أيضًا، لأن مشكلات الصلاحيات لا تظهر إلا هناك."
+    },
+    {
+      "tag": "h2",
+      "en": "What is missing before production?",
+      "ar": "ما الذي ينقص قبل الاستخدام الفعلي؟"
+    },
+    {
+      "tag": "li",
+      "en": "A record rule for companies that use several legal entities in one database.",
+      "ar": "قاعدة سجلات للشركات التي تعمل بأكثر من كيان قانوني في قاعدة واحدة."
+    },
+    {
+      "tag": "li",
+      "en": "Arabic translations in an <code>i18n/ar.po</code> file.",
+      "ar": "ترجمة عربية في ملف <code>i18n/ar.po</code>."
+    },
+    {
+      "tag": "li",
+      "en": "A decision about who may bypass the rule in an urgent case. Ask the client, do not guess.",
+      "ar": "قرار بشأن من يحق له تجاوز القاعدة في حالة عاجلة. اسأل العميل ولا تفترض."
+    },
+    {
+      "tag": "li",
+      "en": "Version control, a test copy of the real database, and a backup before the first live install.",
+      "ar": "نظام لإدارة الإصدارات، ونسخة اختبار من القاعدة الحقيقية، ونسخة احتياطية قبل أول تثبيت فعلي."
+    },
+    {
+      "tag": "h2",
+      "en": "If you are the client, not the developer",
+      "ar": "إذا كنت العميل ولست المطوّر"
+    },
+    {
+      "tag": "p",
+      "en": "The code above is short because the rule is clear. Most of the cost of a custom module is in agreeing on the rule and its exceptions. Before you ask for a quote, write one sentence saying what must happen, who does it, and what the system should refuse. Then ask the developer for the source code, a test and a short guide at handover.",
+      "ar": "الكود السابق قصير لأن القاعدة واضحة. ومعظم تكلفة الموديول المخصص في الاتفاق على القاعدة واستثناءاتها. قبل أن تطلب عرض سعر، اكتب جملة واحدة تحدد ما يجب أن يحدث، ومن ينفذه، وما الذي يجب أن يرفضه النظام. ثم اطلب من المطوّر عند التسليم الكود المصدري واختبارًا ودليلًا قصيرًا."
+    },
+    {
+      "tag": "p",
+      "en": "For screens that need more than standard forms, continue with <a href=\"{{post:dev-owl-framework}}\">the OWL framework</a>. If you would rather have the module built for you, see the <a href=\"{{service:odoo-development}}\">Odoo development service</a>.",
+      "ar": "وللشاشات التي تحتاج إلى أكثر من النماذج القياسية، تابع مع <a href=\"{{post:dev-owl-framework}}\">إطار OWL</a>. وإذا كنت تفضّل أن يُبنى الموديول لك، فراجع <a href=\"{{service:odoo-development}}\">خدمة تطوير أودو</a>."
+    }
+  ]
+}

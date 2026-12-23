@@ -1,0 +1,90 @@
+{
+  "key": "silkway-tourism",
+  "name": {
+    "en": "Silkway Tourism",
+    "ar": "Silkway Tourism"
+  },
+  "h1": {
+    "en": "Website, CRM and sales for a travel company in Georgia",
+    "ar": "موقع وCRM ومبيعات لشركة سياحة في جورجيا"
+  },
+  "summary": {
+    "en": "One project covering the Odoo website theme, CRM and sales, the server it runs on and the training of the team that uses it.",
+    "ar": "مشروع واحد شمل قالب موقع أودو، وCRM والمبيعات، والسيرفر الذي يعمل عليه، وتدريب الفريق الذي يستخدمه."
+  },
+  "sequence": 40,
+  "url": "https://silkwaytourism.com",
+  "meta_title": {
+    "en": "Silkway Tourism: Odoo for a Travel Company",
+    "ar": "Silkway Tourism: أودو لشركة سياحة"
+  },
+  "meta_description": {
+    "en": "Odoo CRM, sales, a website theme, server setup and training for a tourism company in Georgia. What the project included and who it suits.",
+    "ar": "أودو CRM والمبيعات وقالب الموقع وإعداد السيرفر والتدريب لشركة سياحة في جورجيا. ما الذي شمله المشروع ولمن يناسب."
+  },
+  "related_services": [
+    "odoo-website-development",
+    "odoo-performance",
+    "odoo-implementation"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "A travel company sells through conversations. A request comes in, the trip is adjusted, a price goes out, and it may change again before the customer agrees. Those steps need one place, and the website should lead to it.",
+      "ar": "تبيع شركة السياحة من خلال المحادثات: يصل طلب، وتُعدَّل الرحلة، ويُرسل السعر، وقد يتغير مرة أخرى قبل موافقة العميل. تحتاج هذه الخطوات إلى مكان واحد يقود إليه الموقع."
+    },
+    {
+      "tag": "h2",
+      "en": "Scope of the project",
+      "ar": "نطاق المشروع"
+    },
+    {
+      "tag": "li",
+      "en": "Odoo CRM and sales.",
+      "ar": "أودو CRM والمبيعات."
+    },
+    {
+      "tag": "li",
+      "en": "A website theme for the company.",
+      "ar": "قالب موقع خاص بالشركة."
+    },
+    {
+      "tag": "li",
+      "en": "The server that Odoo runs on.",
+      "ar": "السيرفر الذي يعمل عليه أودو."
+    },
+    {
+      "tag": "li",
+      "en": "Training for the team.",
+      "ar": "تدريب الفريق."
+    },
+    {
+      "tag": "h2",
+      "en": "Why one person did all of it",
+      "ar": "لماذا نفذ شخص واحد كل ذلك؟"
+    },
+    {
+      "tag": "p",
+      "en": "In a small company, a website designer, a hosting provider and an Odoo consultant can easily pass a problem from one to the other. Here one developer was responsible for the theme, the system and the server.",
+      "ar": "في الشركات الصغيرة قد تنتقل المشكلة بين مصمم الموقع وشركة الاستضافة واستشاري أودو. هنا كان مطوّر واحد مسؤولًا عن القالب والنظام والسيرفر."
+    },
+    {
+      "tag": "h2",
+      "en": "Related services",
+      "ar": "خدمات مرتبطة"
+    },
+    {
+      "tag": "p",
+      "en": "See <a href=\"{{service:odoo-website-development}}\">website development</a> for the public side and <a href=\"{{service:odoo-performance}}\">servers and hosting</a> for what runs behind it.",
+      "ar": "راجع <a href=\"{{service:odoo-website-development}}\">تطوير المواقع</a> للجزء الظاهر للزوار، و<a href=\"{{service:odoo-performance}}\">السيرفرات والاستضافة</a> لما يعمل خلفه."
+    }
+  ],
+  "client_sector": {
+    "en": "Tourism and travel",
+    "ar": "السياحة والسفر"
+  },
+  "country": {
+    "en": "Georgia",
+    "ar": "جورجيا"
+  }
+}

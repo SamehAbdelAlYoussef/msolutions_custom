@@ -1,0 +1,25 @@
+/* Forms on black stand on their own lit card: brighter fields, warm edges and a
+   gold ring where the visitor is typing. Light mode keeps its white fields. */
+html:not([data-look="light"]) { --form-card: #171613; --form-field: #292620; --form-field-on: #322e26; --form-edge: #8f836b; }
+html:not([data-look="light"]) :is(.sp-form, .sg-form form, #contactus_form, .sa-auth .oe_login_form, .sa-auth .oe_signup_form, .sa-auth .oe_reset_password_form) {
+    padding: clamp(1.25rem, 3.2vw, 2.6rem) !important; border: 1px solid rgba(212, 175, 97, .34); border-radius: 22px;
+    background: radial-gradient(38rem 16rem at 50% 0, rgba(212, 175, 97, .11), transparent 75%), var(--form-card); box-shadow: 0 40px 80px -50px rgba(212, 175, 97, .5); }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth, .o_portal_wrap) :is(.form-control, .form-select) { background-color: var(--form-field); border-color: var(--form-edge); color: #f7f5f1; transition: border-color .2s, background-color .2s, box-shadow .2s; }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth, .o_portal_wrap) :is(.form-control, .form-select):hover { border-color: var(--gold); }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth, .o_portal_wrap) :is(.form-control, .form-select):focus { background-color: var(--form-field-on); border-color: var(--gold); outline: 1px solid var(--gold); outline-offset: 0; box-shadow: 0 0 0 5px rgba(212, 175, 97, .2); }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth, .o_portal_wrap) .form-control::placeholder { color: #b0a895; opacity: 1; }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth, .o_portal_wrap) .form-select { color-scheme: dark; }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .o_portal_wrap) .form-select option { background: var(--form-field); color: #f7f5f1; }
+html:not([data-look="light"]) :is(.sp-form, .sg-form, #contactus_form, .sa-auth) :is(label, legend) { color: #f7f5f1; }
+/* A field with a button inside is one box */
+html:not([data-look="light"]) .sa-auth .input-group { background: var(--form-field); border-color: var(--form-edge); }
+html:not([data-look="light"]) .sa-auth .input-group > .form-control { background: none; border: 0; outline: 0; box-shadow: none; }
+html:not([data-look="light"]) .sa-auth .form-control:-webkit-autofill { box-shadow: 0 0 0 100px var(--form-field) inset; }
+/* Choices */
+html:not([data-look="light"]) .sp-picks span { background: var(--form-field); border-color: var(--form-edge); color: #f7f5f1; }
+html:not([data-look="light"]) .sp-picks label:hover span { border-color: var(--gold); }
+html:not([data-look="light"]) .sp-picks input:checked + span { background: var(--gold); border-color: var(--gold); color: #0b0b0b; box-shadow: 0 0 0 5px rgba(212, 175, 97, .2); }
+html:not([data-look="light"]) .sp-form [aria-invalid="true"] { border-color: #e58a7b; }
+/* The last block of a page is a white surface with a form of its own */
+html:not([data-look="light"]) .ss-cta form { padding: 0 !important; border: 0; background: none; box-shadow: none; }
+html:not([data-look="light"]) .sp-file-text { background: var(--form-field); color: #d6d0c4; }

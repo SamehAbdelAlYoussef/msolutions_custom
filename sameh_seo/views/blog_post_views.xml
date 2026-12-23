@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="blog_post_view_form" model="ir.ui.view">
+        <field name="name">blog.post.form.sameh.seo</field>
+        <field name="model">blog.post</field>
+        <field name="inherit_id" ref="website_blog.view_blog_post_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group[@name='publishing_details']" position="inside">
+                <field name="cover_alt"/>
+                <field name="last_reviewed_date"/>
+                <field name="reading_time"/>
+            </xpath>
+            <xpath expr="//page[@name='seo']" position="before">
+                <page name="ss_topic" string="Topic and Links">
+                    <group>
+                        <group string="Search">
+                            <field name="focus_keyword"/>
+                            <field name="secondary_keywords"/>
+                            <field name="search_intent"/>
+                            <field name="canonical_url" placeholder="https://"/>
+                        </group>
+                        <group string="Topic">
+                            <field name="pillar_post_id"/>
+                            <field name="cluster_post_ids" widget="many2many_tags" readonly="1"/>
+                            <field name="related_service_ids" widget="many2many_tags"/>
+                            <field name="related_post_ids" widget="many2many_tags" domain="[('id', '!=', id)]"/>
+                        </group>
+                    </group>
+                    <group string="Links to Consider">
+                        <div colspan="2">
+                            <p class="text-muted" invisible="link_suggestions">No suggestion for now.</p>
+                            <field name="link_suggestions" nolabel="1" readonly="1"/>
+                        </div>
+                    </group>
+                </page>
+            </xpath>
+            <!-- Search texts are part of daily writing here, not only of debug mode. -->
+            <xpath expr="//page[@name='seo']" position="attributes">
+                <attribute name="groups"></attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

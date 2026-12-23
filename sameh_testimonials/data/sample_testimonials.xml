@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="sample_1" model="sameh.testimonial">
+        <field name="name">Client name</field>
+        <field name="role">Role</field>
+        <field name="company">Company</field>
+        <field name="quote">Sample text: the client's own words will appear here.</field>
+        <field name="is_sample" eval="True"/>
+        <field name="sequence">901</field>
+    </record>
+    <record id="sample_2" model="sameh.testimonial">
+        <field name="name">Client name</field>
+        <field name="role">Role</field>
+        <field name="company">Company</field>
+        <field name="quote">Sample text: a longer review looks like this. It takes a few lines, so you can check how the message grows and how the slider keeps every message readable.</field>
+        <field name="is_sample" eval="True"/>
+        <field name="sequence">902</field>
+    </record>
+    <record id="sample_3" model="sameh.testimonial">
+        <field name="name">Client name</field>
+        <field name="role">Role</field>
+        <field name="company">Company</field>
+        <field name="quote">Sample text: send a review link to a client, approve the answer, and it replaces these samples.</field>
+        <field name="is_sample" eval="True"/>
+        <field name="sequence">903</field>
+    </record>
+</odoo>

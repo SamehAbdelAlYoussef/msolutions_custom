@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Saved in the page as an empty place. The visitor's browser fills it, so it
+         always shows a running offer although the page may be old. -->
+    <template id="s_sd_offer" name="Offer">
+        <section class="s_sd_offer" data-snippet="s_sd_offer" data-name="Offer">
+            <div class="sd-hint o_not_editable" contenteditable="false">
+                <p class="sd-title">Your approved offer appears here</p>
+                <p class="sd-text">Chosen for this page from Website, Offers.</p>
+            </div>
+        </section>
+    </template>
+
+    <template id="snippets" inherit_id="website.snippets" name="Offer Building Block">
+        <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+            <t t-snippet="sameh_ads.s_sd_offer" string="Offer from my services" group="content"/>
+        </xpath>
+    </template>
+</odoo>

@@ -1,0 +1,35 @@
+{
+    "name": "Sameh Offers",
+    "summary": "Pictured offers inside the website pages, chosen by the page the visitor reads",
+    "version": "19.0.1.2.0",
+    "description": "See README.md.",
+    "category": "Website/Website",
+    "author": "Sameh Abdelaal",
+    "website": "https://sameh.ink",
+    "license": "LGPL-3",
+    "depends": ["sameh_seo", "sameh_theme"],
+    "data": [
+        "security/ir.model.access.csv",
+        "data/ir_cron.xml",
+        "wizard/offer_ai_views.xml",
+        "wizard/campaign_views.xml",
+        "views/stat_views.xml",
+        "views/offer_views.xml",
+        "views/crm_lead_views.xml",
+        "views/res_config_settings_views.xml",
+        "views/menus.xml",
+        "views/templates.xml",
+        "views/snippets.xml",
+    ],
+    "assets": {
+        "web.assets_frontend": [
+            "sameh_ads/static/src/css/offers.css",
+            "sameh_ads/static/src/js/offers.js",
+        ],
+        "website.website_builder_assets": [
+            "sameh_ads/static/src/website_builder/**/*",
+        ],
+    },
+    "post_init_hook": "post_init_hook",
+    "installable": True,
+}

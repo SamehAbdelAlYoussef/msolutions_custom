@@ -1,0 +1,76 @@
+/* The switch: the sun is offered in the dark, the moon in the light */
+.sm-switch { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--soft); transition: color .2s, background .2s; }
+.sm-switch:hover { color: var(--gold); background: var(--raise, #171715); }
+.sm-switch:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.sm-switch svg { grid-area: 1 / 1; width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; transition: opacity .25s, transform .4s; }
+html:not([data-look="light"]) .sm-moon, html[data-look="light"] .sm-sun { opacity: 0; transform: rotate(-70deg) scale(.6); }
+@media (prefers-reduced-motion: reduce) { .sm-switch svg { transition: none; } }
+
+/* Light look: warm paper, ink and a deeper gold for text; buttons keep the bright gold */
+html[data-look="light"] {
+    --bg: #faf8f4; --paper: #1b1a17; --soft: #45423b; --dim: #625d52; --faint: #6f6a5e; --line: #e0dacd;
+    --gold: #7d5a14; --lit: #5e430d; --gold-fill: #d4af61; --lit-fill: #e6c67f; --on-gold: #0b0b0b;
+    --card: #fff; --shade: #efebe3; --raise: #f3efe7; --raise-2: #e9e4d9; --well: #fff; --note: #f7f0dd; --code: #2d2a24;
+    --rim: #8d877a; --rim-2: #b9b3a5; --rim-gold: #b08d47; --rim-gold-2: #dcc797;
+    color-scheme: light;
+}
+html[data-look="light"] #wrapwrap :is(pre, .table-responsive) { color-scheme: light; }
+
+/* The bar and the first screen are the same in both looks: black, with the portrait fading into it.
+   "initial" gives back the dark value that every var() names itself. */
+html[data-look="light"] :is(#wrapwrap > header, .sh-home > .sh-hero) {
+    --bg: #0b0b0b; --paper: #f2f0ed; --soft: #cfcdc8; --dim: #a3a19d; --line: #2b2b2a; --gold: #d4af61; --lit: #f6e3b4;
+    --faint: initial; --gold-fill: initial; --lit-fill: initial; --on-gold: initial; --card: initial; --shade: initial; --raise: initial; --raise-2: initial;
+    --well: initial; --note: initial; --code: initial; --rim: initial; --rim-2: initial; --rim-gold: initial; --rim-gold-2: initial;
+    --body-bg: #0b0b0b; --body-bg-rgb: 11, 11, 11; --body-color: #f2f0ed; --body-color-rgb: 242, 240, 237; --menu: #0b0b0b;
+    --link-color: #d4af61; --link-color-rgb: 212, 175, 97; --link-hover-color: #f6e3b4; --link-hover-color-rgb: 246, 227, 180;
+    --background-color: #0b0b0b; --color: #f2f0ed; --o-cc-bg: #0b0b0b;
+    background-color: #0b0b0b; color: #f2f0ed; color-scheme: dark;
+}
+html[data-look="light"] #wrapwrap > header :is(.navbar, .o_navbar_mobile, .offcanvas, .o_mega_nav) {
+    --navbar-color: #cfcdc8; --navbar-hover-color: #f2f0ed; --navbar-active-color: #f2f0ed; --navbar-brand-color: #f2f0ed; --navbar-brand-hover-color: #f2f0ed;
+    background-color: #0b0b0b; color: #f2f0ed;
+}
+html[data-look="light"] #wrapwrap > header .dropdown-menu { --dropdown-bg: #121110; --dropdown-color: #f2f0ed; --dropdown-link-color: #f2f0ed; --dropdown-link-hover-color: #f2f0ed; --dropdown-link-hover-bg: #232220; }
+html[data-look="light"] #wrapwrap > header .navbar-toggler-icon { filter: none; }
+html[data-look="light"] #wrapwrap > header .btn-close { filter: invert(1) grayscale(1) brightness(2) !important; }
+html[data-look="light"] .sh-land:not(.is-on, [aria-current]) h3 { color: var(--faint); }
+/* Dots drawn in warm white and gold become ink and deep gold */
+html[data-look="light"] .sh-map canvas { filter: invert(1) hue-rotate(180deg) contrast(1.25); }
+html[data-look="light"] .sh-frame img { filter: none; }
+
+/* The blocks that were light on a dark page are dark on a light one */
+html[data-look="light"] :is(.ss-page, .ss-post-extra) .ss-cta { --body: #cfcdc8; --mute: #b3b0aa; --rule: #45423b; --edge: #a39d90; --field: #26241f; }
+html[data-look="light"] :is(.sh-prob, .ss-cta) { --gold: #d4af61; --lit: #f6e3b4; }
+html[data-look="light"] .sh-plist a { border-color: #45423b; }
+html[data-look="light"] .sh-out { -webkit-text-stroke-color: #c7ad72; }
+html[data-look="light"] #footer .sh-foot a:hover { color: var(--paper); }
+
+/* Odoo tints the body of every card for a dark page */
+html[data-look="light"] .card .card-body.card-body:not([class*="bg-"]) { background-color: transparent; }
+
+/* Pieces with their own fixed colours */
+html[data-look="light"] .sa-root { --sa-panel: #fff; --sa-field: #faf8f4; --sa-edge: #8d877a; --sa-mine: #f3e6c6; color-scheme: light; --sa-line: rgba(27, 26, 23, .16); }
+html[data-look="light"] .sd-strip .sd-art { -webkit-mask-image: none; mask-image: none; }
+html[data-look="light"] .sd-offer .sd-close { background: rgba(255, 255, 255, .85); }
+html[data-look="light"] :is(.sd-as-tab > .sd-box .sd-offer, .sd-hold .sd-corner) { box-shadow: 0 12px 40px rgba(60, 48, 20, .2); }
+html[data-look="light"] .s_sd_offer > .sd-hint { color: var(--paper); }
+html[data-look="light"] .sa-view { background: radial-gradient(closest-side, #f0e8d6, var(--bg)); }
+html[data-look="light"] :is(.sa-auth .alert-danger, .sp-error-top) { color: #7c2416; background: #fdeeea; border-color: #d99a8e; }
+html[data-look="light"] .sa-auth .alert-success { color: #17583a; background: #e8f5ed; border-color: #86bd9f; }
+html[data-look="light"] .sp-error { color: #a03321; }
+html[data-look="light"] .sp-form [aria-invalid="true"] { border-color: #b8432f; }
+html[data-look="light"] .sp-portal #discussion { --body-bg: #fff; background: #fff; }
+html[data-look="light"] .st-preview { background: var(--bg); }
+
+/* The opening screen */
+html[data-look="light"].sl-on #sl { color: #1b1a17; }
+html[data-look="light"].sl-on #sl .sl-h { background: #faf8f4; }
+html[data-look="light"] #sl .sl-l { color: #625d52; }
+html[data-look="light"] .ss-cta a:not(.btn) { color: var(--gold); }
+html[data-look="light"] .ss-cta .text-muted { color: var(--mute) !important; }
+html[data-look="light"] :is(.ss-page, .ss-post-extra) .ss-card-meta.text-muted, html[data-look="light"] .ss-card-meta.text-muted span { color: var(--dim) !important; }
+html[data-look="light"] :is(.card-body, .modal-content, .dropdown-menu) .text-muted.text-muted.text-muted { color: var(--dim) !important; }
+html[data-look="light"] #wrapwrap > header .dropdown-item .si-name { color: var(--paper); }
+html[data-look="light"] #wrapwrap > header .dropdown-item.si-tile:is(:hover, :focus, [aria-current]) .si-name { color: var(--gold); }
+html[data-look="light"] .text-primary-emphasis { color: var(--gold) !important; }

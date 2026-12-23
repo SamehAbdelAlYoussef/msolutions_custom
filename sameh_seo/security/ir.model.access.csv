@@ -1,0 +1,21 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+sameh_service_public,sameh.service public,model_sameh_service,base.group_public,1,0,0,0
+sameh_service_portal,sameh.service portal,model_sameh_service,base.group_portal,1,0,0,0
+sameh_service_user,sameh.service user,model_sameh_service,base.group_user,1,0,0,0
+sameh_service_designer,sameh.service designer,model_sameh_service,website.group_website_designer,1,1,1,1
+sameh_service_faq_public,sameh.service.faq public,model_sameh_service_faq,base.group_public,1,0,0,0
+sameh_service_faq_portal,sameh.service.faq portal,model_sameh_service_faq,base.group_portal,1,0,0,0
+sameh_service_faq_user,sameh.service.faq user,model_sameh_service_faq,base.group_user,1,0,0,0
+sameh_service_faq_designer,sameh.service.faq designer,model_sameh_service_faq,website.group_website_designer,1,1,1,1
+sameh_case_study_public,sameh.case.study public,model_sameh_case_study,base.group_public,1,0,0,0
+sameh_case_study_portal,sameh.case.study portal,model_sameh_case_study,base.group_portal,1,0,0,0
+sameh_case_study_user,sameh.case.study user,model_sameh_case_study,base.group_user,1,0,0,0
+sameh_case_study_designer,sameh.case.study designer,model_sameh_case_study,website.group_website_designer,1,1,1,1
+sameh_page_public,sameh.page public,model_sameh_page,base.group_public,1,0,0,0
+sameh_page_portal,sameh.page portal,model_sameh_page,base.group_portal,1,0,0,0
+sameh_page_user,sameh.page user,model_sameh_page,base.group_user,1,0,0,0
+sameh_page_designer,sameh.page designer,model_sameh_page,website.group_website_designer,1,1,1,1
+sameh_country_page_public,sameh.country.page public,model_sameh_country_page,base.group_public,1,0,0,0
+sameh_country_page_portal,sameh.country.page portal,model_sameh_country_page,base.group_portal,1,0,0,0
+sameh_country_page_user,sameh.country.page user,model_sameh_country_page,base.group_user,1,0,0,0
+sameh_country_page_designer,sameh.country.page designer,model_sameh_country_page,website.group_website_designer,1,1,1,1

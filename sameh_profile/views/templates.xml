@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- A website: the picture of the whole page follows the pointer. Needs: item -->
+    <template id="website_card" name="Website of the Profile">
+        <t t-set="pr_link" t-value="item._pr_link()"/>
+        <article class="pr-card pr-site" role="listitem">
+            <div class="pr-frame">
+                <div class="pr-bar" aria-hidden="true"><i/><i/><i/><span t-if="item._pr_domain()" dir="ltr" t-out="item._pr_domain()"/></div>
+                <div class="pr-view sh-wait">
+                    <img t-if="item.picture" t-att-src="env['website'].image_url(item, 'picture_small')"
+                         t-attf-srcset="#{env['website'].image_url(item, 'picture_small')} 640w, #{env['website'].image_url(item, 'picture')} 1200w"
+                         sizes="(max-width: 599px) 84vw, (max-width: 991px) 46vw, 31vw" alt="" loading="lazy" draggable="false"/>
+                    <span t-else="" class="pr-word" t-out="item.name"/>
+                </div>
+            </div>
+            <div class="pr-text">
+                <h3><a t-if="pr_link" class="pr-main" t-att-href="pr_link" target="_blank" rel="noopener" t-out="item.name"/><t t-else="" t-out="item.name"/></h3>
+                <p t-if="item.text" t-out="item.text"/>
+                <p class="pr-do">
+                    <span t-if="pr_link" class="pr-go" aria-hidden="true">Open the website</span>
+                    <a t-if="item._pr_project()" class="pr-more" t-att-href="item._pr_project()">Project details<span class="visually-hidden">: <t t-out="item.name"/></span></a>
+                </p>
+            </div>
+        </article>
+    </template>
+
+    <!-- What I offer: the parts of a company come together around one system, then the steps -->
+    <!-- What one system is worth, in eight seconds: one order, and stock, invoice and report follow.
+         Drawn with text and styles: no picture to load, sharp on every screen. The movement is in profile.css. -->
+    <template id="scene" name="One Order Moves the Company">
+        <div class="pr-scene" role="img" aria-label="One sales order is confirmed. The stock goes down, the invoice is ready and the sales of the day change without typing anything again.">
+            <div class="pr-order" aria-hidden="true">
+                <p class="pr-top"><b>New sales order</b><span class="pr-state"><i>Draft</i><i>Confirmed</i></span></p>
+                <p><span>Office chair × 2</span><span>3,000</span></p>
+                <p><span>Wooden desk × 1</span><span>4,500</span></p>
+                <p class="pr-sum"><b>7,500</b><span class="pr-press"><em>Confirm</em><svg viewBox="0 0 24 24"><path d="M5 2.500l14.500 11-6.300.8 3.600 6.700-2.900 1.500-3.500-6.800-4.600 4.500z"/></svg></span></p>
+            </div>
+            <div class="pr-wires" aria-hidden="true"><i/><i/><i/></div>
+            <div class="pr-ends" aria-hidden="true">
+                <div class="pr-stock"><b>Stock</b><span class="pr-boxes"><i t-foreach="12" t-as="box"/></span><span class="pr-roll2"><i>12</i><i>9</i></span></div>
+                <div class="pr-bill"><b>Invoice</b><span class="pr-paper"><i/><i/><i/><em>Ready</em></span><span>7,500</span></div>
+                <div class="pr-day"><b>Sales today</b><span class="pr-bars"><i/><i/><i/><i/><i/></span><span class="pr-roll2"><i>18,400</i><i>25,900</i></span></div>
+            </div>
+            <p class="pr-tell" aria-hidden="true"><span>One click on the order</span><span>The stock goes down by itself</span><span>The invoice is ready by itself</span><span>And you see the numbers of today at once</span></p>
+        </div>
+    </template>
+
+    <template id="offer_section" name="What I Offer">
+        <t t-set="pr_offers" t-value="env['sameh.profile.offer']._pr_offers()"/>
+        <section class="pr-offer o_cc o_cc1 o_not_editable" id="offer" contenteditable="false">
+            <div class="container-fluid sh-wide">
+                <div class="pr-one">
+                    <div class="pr-say">
+                        <h2>One system for all the work of your company</h2>
+                        <p>I plan your system and build it on Odoo, so sales, stock and accounts live in one place.</p>
+                        <div class="pr-ask">
+                            <a class="btn btn-primary btn-lg" href="/contactus">Tell me about your company</a>
+                            <t t-set="pr_guide" t-value="website._ss_post_url('erp-company-system')"/>
+                            <a t-if="pr_guide" t-att-href="pr_guide">How does a company system work?</a>
+                        </div>
+                    </div>
+                    <t t-call="sameh_profile.scene"/>
+                </div>
+                <ol t-if="pr_offers" class="pr-steps">
+                    <li t-foreach="pr_offers" t-as="offer">
+                        <h3><a t-if="offer._pr_link()" t-att-href="offer._pr_link()" t-out="offer.name"/><t t-else="" t-out="offer.name"/></h3>
+                        <p t-if="offer.text" t-out="offer.text"/>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </template>
+
+    <!-- One pass of the moving strip of clients: the logo on its own colour, or the name -->
+    <template id="client_run" name="Clients of the Profile">
+        <div class="pr-logos" t-att-role="'list' if not pr_copy else None" t-att-aria-hidden="'true' if pr_copy else None">
+            <div t-foreach="pr_items[1]" t-as="client" class="pr-client" t-att-role="'listitem' if not pr_copy else None">
+                <div t-attf-class="pr-logo #{'' if client.logo else 'pr-named'}" t-attf-style="#{'background:%s' % (client.logo_color or '#ffffff') if client.logo else ''}">
+                    <img t-if="client.logo" t-att-src="env['website'].image_url(client, 'logo')" t-att-alt="'' if pr_copy else client.name" draggable="false"/>
+                    <b t-else="" t-out="client.name"/>
+                </div>
+                <span t-if="client.text" t-out="client.text"/>
+            </div>
+        </div>
+    </template>
+
+    <!-- Needs: pr_items = (websites, clients) -->
+    <template id="sections" name="Websites and Clients">
+        <div t-if="pr_items[0]" class="pr-part" id="websites">
+            <div class="pr-head">
+                <h2>Websites I built on Odoo</h2>
+                <p class="pr-hint">Move the pointer over a website and it moves with you.</p>
+            </div>
+            <div class="pr-grid" role="list"><t t-foreach="pr_items[0]" t-as="item" t-call="sameh_profile.website_card"/></div>
+        </div>
+        <div t-if="pr_items[1]" class="pr-part" id="clients">
+            <div class="pr-head"><h2>Clients I worked with</h2></div>
+            <div class="pr-strip">
+                <div class="pr-roll" t-attf-style="--time:#{max(24, len(pr_items[1]) * 4)}s">
+                    <t t-call="sameh_profile.client_run"><t t-set="pr_copy" t-value="False"/></t>
+                    <t t-call="sameh_profile.client_run"><t t-set="pr_copy" t-value="True"/></t>
+                </div>
+            </div>
+        </div>
+    </template>
+
+    <!-- Home page: takes the place of the list of projects, which stays on /work -->
+    <template id="home_section" inherit_id="sameh_work.home_section" name="Websites and Clients on the Home Page">
+        <xpath expr="//div[hasclass('sw-home')]" position="attributes">
+            <attribute name="t-if">not any(pr_items)</attribute>
+        </xpath>
+        <xpath expr="//div[hasclass('sw-home')]" position="before">
+            <t t-set="pr_items" t-value="env['sameh.profile.item']._pr_items(home=True)"/>
+            <div t-if="any(pr_items)" class="container-fluid sh-wide pr-all o_not_editable" contenteditable="false">
+                <t t-call="sameh_profile.sections"/>
+                <a class="btn sh-ghost btn-lg" href="/profile">See the whole profile</a>
+            </div>
+        </xpath>
+    </template>
+
+    <template id="profile_page" name="Profile">
+        <t t-call="website.layout">
+            <div id="wrap" class="ss-page pr-page">
+                <t t-if="page_record" t-call="sameh_seo.page_hero"><t t-set="record" t-value="page_record"/></t>
+                <header t-else="" class="ss-hero py-5"><div class="container"><t t-call="sameh_seo.breadcrumbs"/><h1 class="ss-hero-title">Profile</h1></div></header>
+                <t t-call="sameh_profile.offer_section"/>
+                <t t-set="pr_items" t-value="env['sameh.profile.item']._pr_items()"/>
+                <div class="container pr-all"><t t-call="sameh_profile.sections"/></div>
+                <t t-call="sameh_seo.cta"/>
+            </div>
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,289 @@
+{
+  "key": "dev-guide",
+  "pillar": null,
+  "name": {
+    "en": "Odoo development guide: when to customize, and how it is done",
+    "ar": "دليل تطوير أودو: متى تحتاج إلى التخصيص وكيف يُنفّذ"
+  },
+  "subtitle": {
+    "en": "Settings, Studio or code: how to choose, what drives the cost, and how to keep upgrades possible",
+    "ar": "الإعدادات أم Studio أم الكود: كيف تختار، وما الذي يحدد التكلفة، وكيف تحافظ على إمكانية الترقية"
+  },
+  "teaser": {
+    "en": "Most needs in Odoo can be met without code. This guide helps you see which ones cannot, and what good custom work looks like.",
+    "ar": "معظم الاحتياجات في أودو يمكن تلبيتها دون كود. يساعدك هذا الدليل على معرفة ما لا يمكن، وكيف يبدو العمل المخصص الجيد."
+  },
+  "tags": [
+    {
+      "en": "Odoo development",
+      "ar": "تطوير أودو"
+    },
+    {
+      "en": "Customization",
+      "ar": "التخصيص"
+    }
+  ],
+  "meta_title": {
+    "en": "Odoo Development Guide: Settings, Studio or Code",
+    "ar": "دليل تطوير أودو: إعدادات أم Studio أم كود؟"
+  },
+  "meta_description": {
+    "en": "Decide between Odoo settings, Studio and a custom module. Learn how Odoo is built, what drives the cost, and how to keep custom work safe to upgrade.",
+    "ar": "كيف تختار بين إعدادات أودو وStudio والموديول المخصص، وكيف يُبنى أودو، وما الذي يحدد التكلفة، وكيف تحافظ على سهولة الترقية."
+  },
+  "primary_keyword": {
+    "en": "Odoo development guide",
+    "ar": "دليل تطوير أودو"
+  },
+  "secondary_keywords": {
+    "en": [
+      "when to customize Odoo",
+      "Odoo Studio or custom module",
+      "Odoo customization cost factors"
+    ],
+    "ar": [
+      "متى تحتاج تخصيص أودو",
+      "أودو ستوديو أم موديول مخصص"
+    ]
+  },
+  "search_intent": "informational",
+  "related_services": [
+    "odoo-development",
+    "odoo-integration",
+    "custom-software"
+  ],
+  "related_posts": [
+    "dev-custom-module",
+    "dev-api-integration",
+    "dev-owl-framework",
+    "erp-guide",
+    "erp-upgrade-18-to-19"
+  ],
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "Customize Odoo with code only when a real business rule cannot be handled by settings, by an existing module, or by a small change in how you work. When code is needed, it should be a separate module that extends Odoo without editing its files. That one habit decides whether your next upgrade is a project or a crisis.",
+      "ar": "لا تخصّص أودو بالكود إلا عندما توجد قاعدة عمل حقيقية لا تكفي لها الإعدادات، ولا موديول موجود، ولا تغيير بسيط في طريقة العمل. وعندما يلزم الكود، يجب أن يكون موديولًا منفصلًا يوسّع أودو دون تعديل ملفاته. هذه العادة وحدها تحدد هل تكون الترقية القادمة مشروعًا عاديًا أم أزمة."
+    },
+    {
+      "tag": "p",
+      "en": "The first half of this guide is for people who pay for development. The second half is for those who write it, with links to working code for Odoo 19.",
+      "ar": "النصف الأول من هذا الدليل لمن يدفع تكلفة التطوير، والنصف الثاني لمن يكتب الكود، مع روابط إلى أمثلة تعمل على أودو 19."
+    },
+    {
+      "tag": "h2",
+      "en": "Four ways to change Odoo, from cheapest to most expensive",
+      "ar": "أربع طرق لتغيير أودو، من الأقل تكلفة إلى الأعلى"
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>Settings.</strong> Approval limits, price lists, access rights and automation rules are already there. They survive upgrades with the least work.",
+      "ar": "<strong>الإعدادات.</strong> حدود الموافقات وقوائم الأسعار والصلاحيات وقواعد الأتمتة موجودة بالفعل، وهي الأقل عناءً عند الترقية."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>An existing module.</strong> From Odoo, from the Odoo Community Association, or from the app store. Check that it supports your version, who maintains it, and whether you receive the source code.",
+      "ar": "<strong>موديول موجود.</strong> من أودو، أو من جمعية مجتمع أودو OCA، أو من متجر التطبيقات. تأكد من دعمه لإصدارك، ومن الذي يتولى صيانته، وهل تحصل على الكود المصدري."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>Odoo Studio.</strong> Adds fields and changes screens without code. It is part of Enterprise, not Community.",
+      "ar": "<strong>أودو ستوديو.</strong> يضيف حقولًا ويغيّر الشاشات دون كود. وهو جزء من Enterprise وليس Community."
+    },
+    {
+      "tag": "oli",
+      "en": "<strong>A custom module.</strong> For rules, calculations and connections that nothing above can do.",
+      "ar": "<strong>موديول مخصص.</strong> للقواعد والحسابات وعمليات الربط التي لا يحققها ما سبق."
+    },
+    {
+      "tag": "h2",
+      "en": "Studio or a custom module?",
+      "ar": "أودو ستوديو أم موديول مخصص؟"
+    },
+    {
+      "tag": "p",
+      "en": "Studio suits an extra field, a simple report or a small form. Choose a module when the change must calculate something, stop a user from making a mistake, post accounting entries, exchange data with another system, or be tested and moved between servers. If you are on Community, the choice is between settings, an existing module and code.",
+      "ar": "يناسب ستوديو إضافة حقل أو تقرير بسيط أو نموذج صغير. واختر الموديول عندما يكون المطلوب حسابًا، أو منع المستخدم من خطأ، أو إنشاء قيود محاسبية، أو تبادل بيانات مع نظام آخر، أو شيئًا يحتاج إلى اختبار ونقل بين السيرفرات. وإذا كنت على Community، فالاختيار بين الإعدادات وموديول موجود والكود."
+    },
+    {
+      "tag": "h2",
+      "en": "Signs that you need custom work",
+      "ar": "علامات على أنك تحتاج إلى تطوير مخصص"
+    },
+    {
+      "tag": "li",
+      "en": "Your team exports to a spreadsheet every day to calculate something Odoo already has the data for.",
+      "ar": "يصدّر فريقك البيانات إلى ملف كل يوم لحساب شيء بياناته موجودة في أودو أصلًا."
+    },
+    {
+      "tag": "li",
+      "en": "A rule is enforced by memory: \"we always ask Ahmed before we ship\".",
+      "ar": "توجد قاعدة تعتمد على الذاكرة: \"نسأل أحمد دائمًا قبل الشحن\"."
+    },
+    {
+      "tag": "li",
+      "en": "The same data is typed into two systems.",
+      "ar": "تُكتب البيانات نفسها في نظامين."
+    },
+    {
+      "tag": "p",
+      "en": "And signs that you do not: the request is only about appearance, only one person wants it, or nobody has used the standard process for a full month yet.",
+      "ar": "وهناك علامات على أنك لا تحتاج إليه: أن يكون الطلب شكليًا فقط، أو يريده شخص واحد، أو لم يستخدم أحد الدورة القياسية شهرًا كاملًا بعد."
+    },
+    {
+      "tag": "h2",
+      "en": "What drives the cost",
+      "ar": "ما الذي يحدد التكلفة؟"
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Exceptions.</strong> \"Commission is 2%\" is simple. \"Except returns, shared deals and old customers\" is the real work.",
+      "ar": "<strong>الاستثناءات.</strong> \"العمولة 2%\" أمر بسيط. أما \"باستثناء المرتجعات والصفقات المشتركة والعملاء القدامى\" فهو العمل الحقيقي."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Accounting effect.</strong> Anything that creates journal entries needs more checking.",
+      "ar": "<strong>الأثر المحاسبي.</strong> كل ما ينشئ قيودًا يحتاج إلى مراجعة أكثر."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Other systems.</strong> Each connection adds failure cases to handle.",
+      "ar": "<strong>الأنظمة الأخرى.</strong> كل ربط يضيف حالات فشل يجب التعامل معها."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Volume.</strong> Code that is fine with a hundred lines may be slow with ten thousand.",
+      "ar": "<strong>حجم البيانات.</strong> الكود المناسب لمئة سطر قد يكون بطيئًا مع عشرة آلاف."
+    },
+    {
+      "tag": "li",
+      "en": "<strong>Upgrades.</strong> Every custom module has to be reviewed for each new version. Count that in.",
+      "ar": "<strong>الترقيات.</strong> كل موديول مخصص يحتاج إلى مراجعة مع كل إصدار جديد، فاحسب ذلك من البداية."
+    },
+    {
+      "tag": "h2",
+      "en": "How to write a request a developer can price",
+      "ar": "كيف تكتب طلبًا يستطيع المطوّر تسعيره"
+    },
+    {
+      "tag": "oli",
+      "en": "Describe today's process in five lines.",
+      "ar": "صف طريقة العمل الحالية في خمسة أسطر."
+    },
+    {
+      "tag": "oli",
+      "en": "Say what should happen instead, and who presses the button.",
+      "ar": "اذكر ما يجب أن يحدث بدلًا منها، ومن يضغط الزر."
+    },
+    {
+      "tag": "oli",
+      "en": "Give three real examples with numbers, one of them an exception.",
+      "ar": "أعطِ ثلاثة أمثلة حقيقية بالأرقام، أحدها حالة استثنائية."
+    },
+    {
+      "tag": "oli",
+      "en": "Say how you will know that it works.",
+      "ar": "حدّد كيف ستعرف أنه يعمل."
+    },
+    {
+      "tag": "h2",
+      "en": "How Odoo is built",
+      "ar": "كيف بُني أودو"
+    },
+    {
+      "tag": "p",
+      "en": "Three layers matter. The database is PostgreSQL. The server is written in Python, where the ORM turns classes into tables and applies access rights. The interface uses XML views, plus JavaScript components for special screens. A module can touch any of the three, and other modules can extend it in turn.",
+      "ar": "هناك ثلاث طبقات مهمة. قاعدة البيانات هي PostgreSQL. والسيرفر مكتوب بلغة Python، وفيه يحوّل ORM الأصناف إلى جداول ويطبّق الصلاحيات. والواجهة تستخدم XML مع مكونات JavaScript للشاشات الخاصة. ويمكن للموديول أن يتعامل مع أي منها، ويمكن لموديولات أخرى أن توسّعه بدورها."
+    },
+    {
+      "tag": "h2",
+      "en": "Where to go next, by task",
+      "ar": "إلى أين تتجه بعد ذلك، بحسب المهمة"
+    },
+    {
+      "tag": "h3",
+      "en": "Add a rule or a new record type",
+      "ar": "إضافة قاعدة أو نوع جديد من السجلات"
+    },
+    {
+      "tag": "p",
+      "en": "Start with <a href=\"{{post:dev-custom-module}}\">how to create an Odoo custom module</a>. It builds a small module that blocks an order until a condition is met, including access rights and a test.",
+      "ar": "ابدأ بـ <a href=\"{{post:dev-custom-module}}\">إنشاء موديول مخصص في أودو</a>. يبني المقال موديولًا صغيرًا يوقف الأمر حتى يتحقق شرط معين، مع الصلاحيات واختبار."
+    },
+    {
+      "tag": "h3",
+      "en": "Connect another system",
+      "ar": "ربط نظام آخر"
+    },
+    {
+      "tag": "p",
+      "en": "Read the <a href=\"{{post:dev-api-integration}}\">Odoo API integration guide</a>. Odoo 19 introduced the JSON-2 API and marked XML-RPC as deprecated, so many older examples are not a good base for new work.",
+      "ar": "اقرأ <a href=\"{{post:dev-api-integration}}\">شرح واجهة API في أودو</a>. قدّم أودو 19 واجهة JSON-2 وأعلن قرب إلغاء XML-RPC، ولذلك لا تصلح أمثلة قديمة كثيرة أساسًا لعمل جديد."
+    },
+    {
+      "tag": "h3",
+      "en": "Build a special screen",
+      "ar": "بناء شاشة خاصة"
+    },
+    {
+      "tag": "p",
+      "en": "See the <a href=\"{{post:dev-owl-framework}}\">Odoo OWL framework article</a>, with a field widget you can install and change.",
+      "ar": "راجع <a href=\"{{post:dev-owl-framework}}\">مقال إطار OWL في أودو</a>، وفيه أداة حقل يمكنك تثبيتها وتعديلها."
+    },
+    {
+      "tag": "h3",
+      "en": "Move existing modules to a new version",
+      "ar": "نقل موديولات موجودة إلى إصدار جديد"
+    },
+    {
+      "tag": "p",
+      "en": "The <a href=\"{{post:erp-upgrade-18-to-19}}\">Odoo 18 to 19 upgrade checklist</a> lists the renamed fields and removed models.",
+      "ar": "تعرض <a href=\"{{post:erp-upgrade-18-to-19}}\">قائمة فحص الترقية من أودو 18 إلى 19</a> الحقول التي تغيرت أسماؤها والنماذج التي أُزيلت."
+    },
+    {
+      "tag": "h2",
+      "en": "What good custom work looks like",
+      "ar": "كيف يبدو العمل المخصص الجيد"
+    },
+    {
+      "tag": "li",
+      "en": "Odoo's own files are unchanged.",
+      "ar": "ملفات أودو الأصلية لم تُمس."
+    },
+    {
+      "tag": "li",
+      "en": "Each module does one job and has a name that says what it does.",
+      "ar": "لكل موديول وظيفة واحدة واسم يدل عليها."
+    },
+    {
+      "tag": "li",
+      "en": "Access rights are set for each role, not opened to everyone.",
+      "ar": "الصلاحيات محددة لكل دور، وليست مفتوحة للجميع."
+    },
+    {
+      "tag": "li",
+      "en": "Important rules have automated tests.",
+      "ar": "للقواعد المهمة اختبارات آلية."
+    },
+    {
+      "tag": "li",
+      "en": "Changes go through a test copy before the live system.",
+      "ar": "تمر التعديلات على نسخة اختبار قبل النظام العامل."
+    },
+    {
+      "tag": "li",
+      "en": "You hold the source code and its history.",
+      "ar": "الكود المصدري وسجل تعديلاته في حوزتك."
+    },
+    {
+      "tag": "p",
+      "en": "As an example of scale, I built a commission engine that creates journal entries, goes through approvals, and was tuned for more than ten thousand sales order lines. For an ERP project as a whole, and where development fits in it, read the <a href=\"{{post:erp-guide}}\">ERP implementation guide</a>.",
+      "ar": "وكمثال على الحجم، بنيت محرك عمولات ينشئ القيود المحاسبية، ويمر بالموافقات، وضُبط أداؤه لأكثر من عشرة آلاف سطر من أوامر البيع. ولفهم مشروع ERP كاملًا وموضع التطوير فيه، اقرأ <a href=\"{{post:erp-guide}}\">دليل تطبيق نظام ERP</a>."
+    },
+    {
+      "tag": "p",
+      "en": "If you have a request ready, the <a href=\"{{service:odoo-development}}\">Odoo development service</a> explains how I work, or you can <a href=\"{{page:contact}}\">contact me</a> and describe it in a few lines.",
+      "ar": "إذا كان لديك طلب جاهز، فصفحة <a href=\"{{service:odoo-development}}\">خدمة تطوير أودو</a> توضح طريقة عملي، أو <a href=\"{{page:contact}}\">تواصل معي</a> وصفه في بضعة أسطر."
+    }
+  ]
+}

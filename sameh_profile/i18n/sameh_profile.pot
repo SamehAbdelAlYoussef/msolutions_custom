@@ -1,0 +1,410 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sameh_profile
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 10:19+0000\n"
+"PO-Revision-Date: 2026-12-23 10:19+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<b>7,500</b>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid ""
+"<b>Invoice</b><span class=\"pr-"
+"paper\"><i/><i/><i/><em>Ready</em></span><span>7,500</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid ""
+"<b>New sales order</b><span class=\"pr-"
+"state\"><i>Draft</i><i>Confirmed</i></span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid ""
+"<b>Sales today</b><span class=\"pr-bars\"><i/><i/><i/><i/><i/></span><span "
+"class=\"pr-roll2\"><i>18,400</i><i>25,900</i></span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<b>Stock</b>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<em>Confirm</em>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_kanban
+msgid "<span class=\"ms-1\">Home page</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_kanban
+msgid "<span class=\"ms-1\">Published</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<span class=\"pr-roll2\"><i>12</i><i>9</i></span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<span>Office chair × 2</span><span>3,000</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid ""
+"<span>One click on the order</span><span>The stock goes down by "
+"itself</span><span>The invoice is ready by itself</span><span>And you see "
+"the numbers of today at once</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid "<span>Wooden desk × 1</span><span>4,500</span>"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__active
+msgid "Active"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.actions.act_window,help:sameh_profile.website_action
+msgid "Add a website you built"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_form
+msgid "Archived"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.ui.menu,name:sameh_profile.menu_certificates
+msgid "Certificates"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.ui.menu,name:sameh_profile.menu_reviews
+msgid "Client Reviews"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.sections
+msgid "Clients I worked with"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__logo_color
+msgid "Colour behind the Logo"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__create_uid
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__create_date
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_ir_qweb__display_name
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__display_name
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__display_name
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/controllers/main.py:0
+msgid "Home"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.offer_section
+msgid "How does a company system work?"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.offer_section
+msgid ""
+"I plan your system and build it on Odoo, so sales, stock and accounts live "
+"in one place."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_ir_qweb__id
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__id
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__id
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__id
+msgid "ID"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__write_uid
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__write_date
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__url
+msgid "Link"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.sections
+msgid "Move the pointer over a website and it moves with you."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__name
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__name
+msgid "Name"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_form
+msgid "Name of the company"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,help:sameh_profile.field_sameh_work_client__wall_show
+msgid "On the profile page, with the logo or the name."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__text
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__text
+msgid "One Line"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,help:sameh_profile.field_sameh_work_client__text
+msgid "One or two words: furniture, food, real estate."
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.scene
+msgid ""
+"One sales order is confirmed. The stock goes down, the invoice is ready and "
+"the sales of the day change without typing anything again."
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.offer_section
+msgid "One system for all the work of your company"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.website_card
+msgid "Open the website"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__picture
+msgid "Page Picture"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__picture_small
+msgid "Page Picture for Cards"
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/controllers/main.py:0
+#: model_terms:ir.ui.view,arch_db:sameh_profile.profile_page
+msgid "Profile"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model,name:sameh_profile.model_sameh_work_client
+msgid "Project Client"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__case_study_id
+msgid "Project Page"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.website_card
+msgid "Project details"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__is_published
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__is_published
+msgid "Published"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model,name:sameh_profile.model_ir_qweb
+msgid "Qweb"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__text
+msgid "Sector"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.home_section
+msgid "See the whole profile"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__sequence
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__sequence
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_offer__service_id
+msgid "Service Page"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__wall_show
+msgid "Show in Clients"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__home_show
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_work_client__home_show
+msgid "Show on Home Page"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__show_address
+msgid "Show the Address"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_form
+msgid "Take a New Picture"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.offer_section
+msgid "Tell me about your company"
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/models/profile_item.py:0
+msgid ""
+"The page could not be photographed. Some websites refuse it, so upload a "
+"picture instead."
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/models/profile_item.py:0
+msgid "The website did not answer. The last picture is still in place."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,help:sameh_profile.field_sameh_profile_item__picture
+#: model:ir.model.fields,help:sameh_profile.field_sameh_profile_item__picture_small
+msgid "The whole page from top to bottom, it moves under the pointer."
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/models/profile_item.py:0
+msgid ""
+"There is no Chrome on this server. Upload a picture of the page instead."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,field_description:sameh_profile.field_sameh_profile_item__open_link
+msgid "Visitors Can Open It"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model,name:sameh_profile.model_sameh_profile_item
+msgid "Website of the Profile"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.actions.act_window,name:sameh_profile.website_action
+#: model:ir.ui.menu,name:sameh_profile.menu_websites
+msgid "Websites"
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.sections
+msgid "Websites I built on Odoo"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.actions.act_window,name:sameh_profile.offer_action
+#: model:ir.model,name:sameh_profile.model_sameh_profile_offer
+#: model:ir.ui.menu,name:sameh_profile.menu_offers
+msgid "What I Offer"
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,help:sameh_profile.field_sameh_profile_item__text
+msgid "What the company does."
+msgstr ""
+
+#. module: sameh_profile
+#: model:ir.model.fields,help:sameh_profile.field_sameh_work_client__logo_color
+msgid "White logos need a dark colour."
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/models/client.py:0
+msgid "Write the colour like #1a1917."
+msgstr ""
+
+#. module: sameh_profile
+#. odoo-python
+#: code:addons/sameh_profile/models/profile_item.py:0
+msgid "Write the link first."
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.actions.act_window,help:sameh_profile.website_action
+msgid "Write the name and the link, then take the picture with one button."
+msgstr ""
+
+#. module: sameh_profile
+#: model_terms:ir.ui.view,arch_db:sameh_profile.item_form
+msgid "example.com"
+msgstr ""

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- "One system": scattered Odoo app tiles fly in and click into one gold-lit
+         board, light reveals the name, then the black opens onto the page.
+
+         Everything is inside the page: no request, no script file. The page is
+         rendered underneath from the start and stays readable and clickable.
+         * html.sl-on : first page of a visit. html.sl-by : later pages, one line of light.
+         * html.sl-go : the loader is leaving. No JavaScript: nothing is shown.
+         * The style alone clears the screen before 4 seconds if scripts stall.
+         * Replay it with ?loader=1, keep it on the waiting motion (max 4s) with ?loader=hold.
+         Do not use the characters &amp;, &lt; or &gt; in the style or script: QWeb escapes them. -->
+    <template id="loader" name="Sameh Page Loader" inherit_id="website.layout">
+        <xpath expr="//div[@id='wrapwrap']" position="before">
+            <t t-set="sl_ar" t-value="(lang or '').startswith('ar')"/>
+            <div t-if="request and not request.params.get('enable_editor') and '/web/' not in request.httprequest.path + '/'" id="sl" class="o_not_editable" aria-hidden="true" t-attf-style="--s:#{-1 if sl_ar else 1}">
+                <style>
+                    #sl{display:none}
+                    .sl-on #sl,.sl-by #sl{display:block;position:fixed;inset:0;z-index:100000;overflow:hidden;pointer-events:none;direction:ltr}
+                    .sl-on #sl{--u:min(19vw,14vh,126px);--e:cubic-bezier(.65,0,.2,1);color:#f2f0ed;font-family:"Host Grotesk","Alexandria","Segoe UI",system-ui,sans-serif;animation:sl-gone .3s 3.6s both}
+                    #sl .sl-h{position:absolute;top:0;left:0;right:0;height:50.1%;background:#090909}
+                    #sl .sl-h2{top:auto;bottom:0}
+                    #sl .sl-h::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,#d4af6100,#d4af61 15%,#fbe6b4 50%,#d4af61 85%,#d4af6100);box-shadow:0 0 28px 2px #d4af6188;transform:scaleX(0)}
+                    #sl .sl-h2::after{bottom:auto;top:0}
+                    #sl .sl-s{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*.3);perspective:1100px}
+                    #sl .sl-glow{position:absolute;left:50%;top:38%;width:calc(var(--u)*10);height:calc(var(--u)*6);margin:calc(var(--u)*-3) 0 0 calc(var(--u)*-5);background:radial-gradient(closest-side,#d4af613d,#d4af6100);animation:sl-in .4s .5s both}
+                    #sl .sl-p{display:grid;grid-template-columns:repeat(3,var(--u));gap:calc(var(--u)*.07);transform-style:preserve-3d;transform:rotateX(52deg) rotateZ(45deg);margin:calc(var(--u)*-.35) 0}
+                    #sl b{position:relative;width:var(--u);height:var(--u);border-radius:22%;display:grid;place-items:center;background:linear-gradient(135deg,#2e2b26,#151412);box-shadow:inset 0 0 0 1px #413a2d,1px 1px #7d683c,2px 2px #665430,3px 3px #524326,4px 4px #40351f,5px 5px #302818,6px 6px #221d12,7px 7px #17140e,8px 8px #100e0a;will-change:transform,opacity;animation:sl-fly .56s calc(var(--i)*13ms) both}
+                    #sl b svg{position:relative;width:58%;height:58%;overflow:visible}
+                    #sl b i{position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,#d4af61cc,#d4af6126);box-shadow:inset 0 0 0 2px #f3d694;animation:sl-lit .5s calc(.5s + var(--d)*40ms) both,sl-run 1.6s calc(1.15s + var(--d)*110ms) infinite}
+                    #sl .sl-t{text-align:center}
+                    #sl .sl-n{position:relative;font-size:min(11vw,10vh,5.4rem);font-weight:600;line-height:1.4;letter-spacing:-.025em}
+                    [dir=rtl] #sl .sl-n{letter-spacing:0}
+                    #sl .sl-w{overflow:hidden;padding:0 .08em}
+                    #sl .sl-w,#sl .sl-n i{animation:sl-w .46s .32s var(--e) both}
+                    #sl .sl-w span{display:block;animation:sl-w2 .46s .32s var(--e) both}
+                    #sl .sl-n i{position:absolute;inset:0}
+                    #sl .sl-n i::after{content:"";position:absolute;top:-45%;bottom:-45%;left:calc(50% + var(--s)*50% - .9em);width:1.8em;background:radial-gradient(closest-side,#fff1cf 0,#fbe6b4 100%) center/2px 62% no-repeat,radial-gradient(.16em 50% at center,#f3d694cc,#d4af6100),radial-gradient(closest-side,#d4af6140,#d4af6100);animation:sl-ray .5s .32s both}
+                    #sl .sl-l{font-size:min(4.6vw,3vh,1.5rem);line-height:1.6;color:#c4beb2;animation:sl-up .35s .5s both}
+                    #sl .sl-r{position:relative;width:9rem;height:2px;margin:1.4rem auto 0;overflow:hidden;background:#d4af6133;animation:sl-in .3s 1.15s both}
+                    #sl .sl-r i{position:absolute;inset:0;background:linear-gradient(90deg,#d4af6100,#fbe6b4,#d4af6100);animation:sl-gleam 1.1s 1.15s infinite both}
+                    .sl-go #sl .sl-s{animation:sl-gone .2s both}
+                    .sl-go #sl .sl-p{animation:sl-dive .24s ease-in both}
+                    .sl-go #sl .sl-h{animation:sl-top .34s .12s var(--e) both}
+                    .sl-go #sl .sl-h2{animation-name:sl-bot}
+                    .sl-go #sl .sl-h::after{animation:sl-line .2s var(--e) both}
+                    .sl-by #sl .sl-s,.sl-by #sl .sl-h2{display:none}
+                    .sl-by #sl .sl-h{height:2px;overflow:hidden;background:none}
+                    .sl-by #sl .sl-h::after{box-shadow:none;animation:sl-pass .5s var(--e) both}
+                    @keyframes sl-fly{0%{opacity:0;transform:rotateZ(-45deg) rotateX(-52deg) translate3d(var(--x),var(--y),var(--z)) rotateX(52deg) rotateZ(45deg) rotateX(var(--a)) rotateY(var(--b));animation-timing-function:cubic-bezier(.45,.05,.15,1)}10%{opacity:1}84%{transform:rotateZ(-45deg) rotateX(-52deg) translate3d(0,calc(var(--u)*-.09),0) rotateX(52deg) rotateZ(45deg) rotateX(0deg) rotateY(0deg);animation-timing-function:ease-in}100%{opacity:1;transform:rotateZ(-45deg) rotateX(-52deg) translate3d(0,0,0) rotateX(52deg) rotateZ(45deg) rotateX(0deg) rotateY(0deg)}}
+                    @keyframes sl-lit{0%{opacity:0}40%{opacity:1}100%{opacity:.4}}
+                    @keyframes sl-run{0%,60%,100%{opacity:.4}25%{opacity:1}}
+                    @keyframes sl-w{0%{transform:translateX(calc(var(--s)*-101%))}}
+                    @keyframes sl-w2{0%{transform:translateX(calc(var(--s)*101%))}}
+                    @keyframes sl-ray{0%,100%{opacity:0}20%,75%{opacity:1}}
+                    @keyframes sl-in{0%{opacity:0}}
+                    @keyframes sl-up{0%{opacity:0;transform:translateY(.7em)}}
+                    @keyframes sl-gleam{0%{transform:translateX(calc(var(--s)*-100%))}100%{transform:translateX(calc(var(--s)*100%))}}
+                    @keyframes sl-gone{100%{opacity:0;visibility:hidden}}
+                    @keyframes sl-dive{100%{transform:translateZ(420px) rotateX(38deg) rotateZ(45deg)}}
+                    @keyframes sl-top{100%{transform:translateY(-104%)}}
+                    @keyframes sl-bot{100%{transform:translateY(104%)}}
+                    @keyframes sl-line{100%{transform:none}}
+                    @keyframes sl-pass{0%{transform:translateX(calc(var(--s)*-100%))}100%{transform:translateX(calc(var(--s)*100%))}}
+                    @media (prefers-reduced-motion:reduce){
+                    #sl *,#sl ::after{animation:none!important}
+                    #sl .sl-n i,#sl .sl-r{display:none}
+                    .sl-go.sl-on #sl{animation:sl-gone .3s both}
+                    .sl-by #sl{display:none}
+                    }
+                    @media print{#sl{display:none!important}}
+                </style>
+                <script>
+                    (function (d, w) {
+                        var box = d.currentScript.parentNode, c = d.documentElement.classList, late = false, wait = true;
+                        var arg = new URLSearchParams(location.search).get("loader");
+                        // The website editor shows the page in a frame.
+                        if (w.top !== w) { return; }
+                        // Coming from outside, typing the address or a refresh plays it, for the owner too.
+                        // Walking through the site and going back do not.
+                        var inside = d.referrer.indexOf(location.origin + "/") === 0;
+                        var nav = w.performance ? performance.getEntriesByType("navigation")[0] : null;
+                        var kind = nav ? nav.type : "";
+                        var play = arg ? true : kind === "reload" ? true : kind === "back_forward" ? false : !inside;
+                        function end() {
+                            c.remove("sl-on", "sl-by", "sl-go");
+                            box.remove();
+                        }
+                        if (!play) {
+                            c.add("sl-by");
+                            setTimeout(end, 700);
+                            return;
+                        }
+                        c.add("sl-on");
+                        // Ready: the page is parsed and its main picture is there (or was given 1.8s).
+                        function ready() {
+                            var img = d.querySelector("#wrapwrap img[fetchpriority=high]");
+                            return arg === "hold" || d.readyState === "loading" ? false : !wait || !img || img.complete;
+                        }
+                        function look() {
+                            if (late || ready()) {
+                                c.add("sl-go");
+                                setTimeout(end, 480);
+                            } else {
+                                setTimeout(look, 60);
+                            }
+                        }
+                        requestAnimationFrame(function () { setTimeout(look, 1100); });
+                        setTimeout(function () { wait = false; }, 1800);
+                        setTimeout(function () { late = true; }, 3400);
+                        setTimeout(end, 4000);
+                    })(document, window);
+                </script>
+                <div class="sl-h"/>
+                <div class="sl-h sl-h2"/>
+                <div class="sl-s">
+                    <div class="sl-glow"/>
+                    <div class="sl-p">
+                        <b style="--x:-26vw;--y:-10vh;--z:60px;--a:70deg;--b:-60deg;--i:2;--d:0"><i/><svg viewBox="0 0 50 50"><path d="M4 25a4 4 0 0 1 4-4h7v25H4V25Z" fill="#985184"/><path d="M26 8c0-2.2 1.8-4 4.1-4H46v38c0 2.2-1.8 4-4.1 4H26V8Z" fill="#FBB945"/><path d="M15 17.0C15 14.8 16.8 13 19.1 13H35v28.9C35 44.1 33.1 46 30.8 46H15V17.0Z" fill="#FC868B"/><path d="M26 46h4.8c2.3 0 4.1-1.8 4.1-4.0V13h-9v33Z" fill="#F86126"/><path d="m15 46 4.9-.002A4.0 4.0 0 0 0 24 41.9V21h-9v25Z" fill="#962B48"/></svg></b>
+                        <b style="--x:-12vw;--y:-17vh;--z:-60px;--a:-80deg;--b:40deg;--i:0;--d:1"><i/><svg viewBox="0 0 50 50"><path d="M45.8 9c3.5.041 5.5 4.4 3.0 6.9l-8.4 8.4L36.5 27 25 9h20.8ZM10.9 25.7a3.9 3.9 0 0 0 0 5.6l8.4 8.4a3.9 3.9 0 0 0 5.6 0L23.5 36 15 27l-4.0-1.2Z" fill="#985184"/><path d="M1.1 15.9C-1.3 13.4.608 9.0 4.1 9H25l15.4 15.3a3.9 3.9 0 0 1 0 5.6l-9.8 9.8a3.9 3.9 0 0 1-5.6 0L1.1 15.9Z" fill="#1AD3BB"/><path d="M25 39.8a3.9 3.9 0 0 0 0-5.6l-8.4-8.4a3.9 3.9 0 0 0-5.6 0L25 39.8Zm-7.3-23.5L25 9l9.1 9.0a5.9 5.9 0 0 0-8.4 0l-3.1 3.1a3.4 3.4 0 0 1-4.9 0 3.4 3.4 0 0 1 0-4.9Z" fill="#005E7A"/></svg></b>
+                        <b style="--x:18vw;--y:-14vh;--z:140px;--a:50deg;--b:80deg;--i:3;--d:2"><i/><svg viewBox="0 0 50 50"><path d="M0 12h50v26a4 4 0 0 1-4 4H0V12Z" fill="#985184"/><path d="M4 21a4 4 0 0 1-4-4v-5a4 4 0 0 1 4-4h46v9a4 4 0 0 1-4 4H4Z" fill="#1AD3BB"/><path d="M0 16h50v4a4 4 0 0 1-4 4H4a4 4 0 0 1-4-4v-4Z" fill="#005E7A"/></svg></b>
+                        <b style="--x:-26vw;--y:6vh;--z:-120px;--a:-60deg;--b:-70deg;--i:1;--d:1"><i/><svg viewBox="0 0 50 50"><path d="m25 4 6.8 4L15.5 19v16l.5 5.7-9-5.2v-21L25 4Z" fill="#FBB945"/><path d="m18.0 41.9-6.1-3.5V17.5L30.0 6.9l6.2 3.6L22.0 23.5l-3.9 18.4Z" fill="#F86126"/><path d="M36.3 10.6 43 14.5v21L25 46l-6.9-4.0V21.2l18.2-10.6Z" fill="#985184"/></svg></b>
+                        <b style="--x:5vw;--y:20vh;--z:260px;--a:70deg;--b:50deg;--i:8;--d:2"><i/><svg viewBox="0 0 50 50"><path d="M38 46H12c-4.4 0-8-3.4-8-7.8V4h30c2.2 0 4 1.7 4 3.9V46Z" fill="#2EBCFA"/><path d="M12 46h26a7.9 7.9 0 0 0 8-8H20a8 8 0 0 1-8 8Z" fill="#144496"/><path d="M38 8C23.4 8 10.6 16.0 4 27.8V4h30a4 4 0 0 1 4 4Z" fill="#088BF5"/><path d="M20.4 34h1.1v-1.7c3.2-.198 5.3-1.7 5.3-4.4v-.021c0-2.3-1.4-3.4-4.4-4.1l-.952-.198v-3.0c1.0.167 1.7.74 1.8 1.7l.011.0 3.2-.01.0-.01c-.115-2.5-2.0-4.2-5.1-4.4V16h-1.1v1.7c-3.0.145-5.2 1.7-5.2 4.3v.021c0 2.3 1.5 3.6 4.3 4.2l.941.1v3.0c-1.2-.115-1.9-.625-2.1-1.5l-.01-.022-3.2.01-.021.0c.084 2.6 2.2 4.1 5.4 4.2V34Zm-1.7-12.1v-.022c0-.75.6-1.2 1.7-1.3v2.7c-1.2-.323-1.7-.729-1.7-1.4Zm4.8 6.4v.02c0 .802-.68 1.2-1.8 1.3v-2.8c1.3.343 1.8.697 1.8 1.4Z" fill="#fff"/></svg></b>
+                        <b style="--x:27vw;--y:-3vh;--z:-40px;--a:40deg;--b:-60deg;--i:4;--d:3"><i/><svg viewBox="0 0 50 50"><path d="M50 19.0c0-.735-.737-1.2-1.3-.938l-28 12.4a1.0 1.0 0 0 0-.602.9v9.5c0 .565.4 1.0 1 1.0h25c2.2 0 4-1.8 4-4.0V19.0Z" fill="#FBB945"/><path d="M42 14.0c0-.722-.719-1.2-1.3-.942l-30 12.3a1.0 1.0 0 0 0-.624.9v14.5c0 .562.4 1.0 1 1.0h27c2.2 0 4-1.8 4-4.0V14.0Z" fill="#FC868B"/><path d="m42 21.0-21.3 9.4c-.365.1-.602.5-.602.9v9.5c0 .564.4 1.0 1 1.0h17c2.2 0 4-1.8 4-4.0V21.0Z" fill="#F86126"/><path d="M32 9.0c0-.72-.719-1.2-1.3-.94l-30 12.3a1.0 1.0 0 0 0-.624.9v19.6C0 41.5.448 42 1 42h27c2.2 0 4-1.8 4-4.0V9.0Z" fill="#1AD3BB"/><path d="M32 16.6 10.6 25.4a1.0 1.0 0 0 0-.624.9v14.5c0 .562.4 1.0 1 1.0h17c2.2 0 4-1.8 4-4.0V16.6Z" fill="#1A6F66"/></svg></b>
+                        <b style="--x:-20vw;--y:22vh;--z:160px;--a:-70deg;--b:60deg;--i:5;--d:2"><i/><svg viewBox="0 0 50 50"><path d="M34 17a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" fill="#985184"/><path d="M12 24a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" fill="#FBB945"/><path d="M46 24a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z" fill="#1AD3BB"/><path d="M25 30H4a4 4 0 0 0-4 4v4a4 4 0 0 0 4 4h21V30Z" fill="#FBB945"/><path d="M46 30H25v12h21a4 4 0 0 0 4-4v-4a4 4 0 0 0-4-4Z" fill="#1AD3BB"/><path d="M12 30h14c6.6 0 12 5.3 12 12H24c-6.6 0-12-5.3-12-12Z" fill="#985184"/></svg></b>
+                        <b style="--x:12vw;--y:26vh;--z:-140px;--a:60deg;--b:-40deg;--i:6;--d:3"><i/><svg viewBox="0 0 50 50"><path d="m30.8 34.6-8.1 10.3L5.4 31.3a3.8 3.8 0 0 1-.616-5.4l5.7-7.2 20.2 15.9Z" fill="#985184"/><path d="m22.6 44.9-10.4-8.3 8.1-10.2 10.5 8.2L22.7 45l-.115-.091Z" fill="#005E7A"/><path d="m22.5 44.8.144.1 22.4-28.7a3.8 3.8 0 0 0-.636-5.3L37.2 5 20.2 26.3l10.5 8.2-8.1 10.3-.144-.113Z" fill="#1AD3BB"/></svg></b>
+                        <b style="--x:24vw;--y:16vh;--z:90px;--a:-50deg;--b:70deg;--i:7;--d:4"><i/><svg viewBox="0 0 50 50"><path d="M9.5 8 6 36h6.0a6.5 6.5 0 0 0 12.9 0H25a6 6 0 0 0 12 0h.019a6.5 6.5 0 0 0 12.9 0H50v-1l-.045-.273a6.2 6.2 0 0 0-.058-.386l-.023-.118-.02-.1-3.7-22.7A4 4 0 0 0 42.1 8H9.5Z" fill="#985184"/><path d="m14 8-2 28a6 6 0 0 1-12 0v-1l3.4-23.5A4 4 0 0 1 7.4 8H14Zm21 0 2 28a6 6 0 0 1-12 0V8h10Z" fill="#FBB945"/><path d="M12 36a6 6 0 1 1-12 0h12Zm25 0a6 6 0 0 1-12 0h12Z" fill="#F78613"/><path d="M12.0 36a6.5 6.5 0 0 0 12.9 0H12.0Zm25 0a6.5 6.5 0 0 0 12.9 0H37.0Z" fill="#712258"/></svg></b>
+                    </div>
+                    <div class="sl-t">
+                        <div class="sl-n"><div class="sl-w"><span t-out="'سامح عبدالعال' if sl_ar else 'Sameh Abdelaal'"/></div><i/></div>
+                        <div class="sl-l" t-out="'نظام واحد لكل شركتك' if sl_ar else 'One system for the whole company'"/>
+                        <div class="sl-r"><i/></div>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

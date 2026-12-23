@@ -1,0 +1,203 @@
+{
+  "key": "erp-consulting",
+  "name": {
+    "en": "ERP Consulting",
+    "ar": "استشارات ERP"
+  },
+  "h1": {
+    "en": "Decide what your ERP must do before you pay for one",
+    "ar": "حدّد ما تحتاجه من نظام ERP قبل أن تدفع ثمنه"
+  },
+  "summary": {
+    "en": "For owners comparing systems, holding a quote they cannot judge, or stuck in a project that stopped moving. You get a written answer you can use with any supplier.",
+    "ar": "لأصحاب الشركات الذين يقارنون بين الأنظمة، أو لديهم عرض سعر يصعب تقييمه، أو مشروع متوقف. تحصل على رأي مكتوب يمكنك استخدامه مع أي مورّد."
+  },
+  "icon": "compass",
+  "sequence": 90,
+  "meta_title": {
+    "en": "ERP Consulting Before You Buy or Rebuild",
+    "ar": "استشارات ERP قبل الشراء أو إعادة البناء"
+  },
+  "meta_description": {
+    "en": "Get your ERP requirements, a review of a supplier's quote or a plan for a stalled project in writing, from a developer who builds these systems.",
+    "ar": "احصل كتابةً على متطلبات نظام ERP، أو مراجعة لعرض مورّد، أو خطة لمشروع متعثر، من مطوّر ينفذ هذه الأنظمة بنفسه."
+  },
+  "primary_keyword": {
+    "en": "ERP consulting",
+    "ar": "استشارات ERP"
+  },
+  "secondary_keywords": {
+    "en": [
+      "independent ERP consultant",
+      "ERP requirements analysis",
+      "rescue an ERP project"
+    ],
+    "ar": [
+      "استشاري أنظمة ERP",
+      "تحليل متطلبات ERP",
+      "اختيار نظام ERP"
+    ]
+  },
+  "search_intent": "commercial",
+  "blocks": [
+    {
+      "tag": "p",
+      "en": "An ERP consultation answers three questions before you pay for a system: what it must do, what standard Odoo already covers, and whether a supplier's quote is complete. You receive the result in writing, such as a requirements document or questions for the supplier. I also sell Odoo implementation, so I am not a neutral judge of every ERP.",
+      "ar": "تجيب استشارة ERP عن ثلاثة أسئلة قبل أن تدفع ثمن نظام: ما الذي يجب أن يفعله؟ وما الذي يغطيه أودو القياسي أصلًا؟ وهل عرض المورّد مكتمل؟ تستلم نتيجة مكتوبة، مثل وثيقة متطلبات أو قائمة أسئلة ترسلها إلى المورّد. وأنا أقدم تنفيذ أودو أيضًا، لذلك لست حَكمًا محايدًا بين كل الأنظمة."
+    },
+    {
+      "tag": "h2",
+      "en": "Three situations I can help with",
+      "ar": "ثلاث حالات أستطيع المساعدة فيها"
+    },
+    {
+      "tag": "h3",
+      "en": "You have not chosen a system yet",
+      "ar": "لم تختر نظامًا بعد"
+    },
+    {
+      "tag": "p",
+      "en": "We follow your real work: how an order arrives, who approves a purchase, how stock is counted, when the accountant closes the month. The result is a requirements document of a few pages, sorted into \"needed on day one\", \"later\" and \"not needed\".",
+      "ar": "نتتبع عملك الفعلي: كيف يصل الطلب، ومن يعتمد الشراء، وكيف يُجرد المخزون، ومتى يقفل المحاسب الشهر. والنتيجة وثيقة متطلبات من بضع صفحات، مقسمة إلى: مطلوب من اليوم الأول، ولاحقًا، وغير مطلوب."
+    },
+    {
+      "tag": "h3",
+      "en": "You have a quote and cannot judge it",
+      "ar": "لديك عرض سعر ولا تستطيع تقييمه"
+    },
+    {
+      "tag": "p",
+      "en": "I read it line by line and mark what is unclear, what is missing and what standard features already cover. Typical gaps are data transfer, training, e-invoicing, support after launch and who owns the custom code. You receive questions to send back to the supplier.",
+      "ar": "أقرؤه بندًا بندًا وأحدد ما هو غامض، وما هو ناقص، وما تغطيه الوظائف القياسية أصلًا. ومن النواقص المعتادة: نقل البيانات، والتدريب، والفوترة الإلكترونية، والدعم بعد الإطلاق، وملكية الكود المخصص. وتستلم أسئلة ترسلها إلى المورّد."
+    },
+    {
+      "tag": "h3",
+      "en": "Your project has stopped",
+      "ar": "مشروعك متوقف"
+    },
+    {
+      "tag": "p",
+      "en": "The money is spent, half the screens work and the team has returned to Excel. I look at what was built, talk to the people who should be using it, and tell you which parts can be saved. Sometimes the best plan is a smaller launch next month. Sometimes it is to stop.",
+      "ar": "صُرف المال، ونصف الشاشات يعمل، وعاد الفريق إلى Excel. أنظر فيما بُني، وأتحدث مع من يُفترض أن يستخدموه، وأخبرك بالأجزاء التي يمكن إنقاذها. قد تكون أفضل خطة إطلاقًا أصغر في الشهر المقبل، وقد تكون التوقف."
+    },
+    {
+      "tag": "h2",
+      "en": "What the advice is based on",
+      "ar": "على ماذا تستند النصيحة؟"
+    },
+    {
+      "tag": "p",
+      "en": "I build these systems myself. I have worked on Odoo with clients in Saudi Arabia, the UAE, Qatar, Iraq, Jordan, Syria and Egypt, on projects such as <a href=\"{{work:tatpack}}\">TatPack</a>, where sales, stock, manufacturing, quality and accounting had to agree with each other. So when I say a request is small or expensive, I have the code in mind.",
+      "ar": "أبني هذه الأنظمة بنفسي. أعمل على أودو مع عملاء في السعودية والإمارات وقطر والعراق والأردن وسوريا ومصر، في مشاريع مثل <a href=\"{{work:tatpack}}\">TatPack</a>، حيث كان على المبيعات والمخزون والتصنيع والجودة والحسابات أن تتطابق. فحين أقول إن طلبًا ما بسيط أو مكلف، فأنا أفكر في الكود الذي يحتاجه."
+    },
+    {
+      "tag": "note",
+      "en": "To be open about it: my experience is with Odoo, and I also sell implementation. I can tell you when Odoo is a poor fit, but I am not a neutral judge of every ERP on the market. The documents you receive are written so you can take them to someone else.",
+      "ar": "للشفافية: خبرتي في أودو، كما أنني أقدم خدمة التنفيذ. أستطيع أن أخبرك متى لا يناسبك أودو، لكنني لست حكمًا محايدًا بين كل أنظمة ERP في السوق. وتُكتب الوثائق التي تستلمها بحيث يمكنك تقديمها إلى أي جهة أخرى."
+    },
+    {
+      "tag": "h2",
+      "en": "How a consultation runs",
+      "ar": "كيف تسير الاستشارة؟"
+    },
+    {
+      "tag": "oli",
+      "en": "A short call about the decision you need to make, and by when.",
+      "ar": "مكالمة قصيرة عن القرار الذي تحتاج إلى اتخاذه وموعده."
+    },
+    {
+      "tag": "oli",
+      "en": "You receive the scope and price of the review in writing.",
+      "ar": "تستلم نطاق المراجعة وسعرها كتابةً."
+    },
+    {
+      "tag": "oli",
+      "en": "Conversations with the people who do the work, not only with managers.",
+      "ar": "محادثات مع من ينفذون العمل، لا مع المديرين فقط."
+    },
+    {
+      "tag": "oli",
+      "en": "A written result, then a call to go through it and challenge it.",
+      "ar": "نتيجة مكتوبة، ثم مكالمة لمراجعتها ومناقشتها."
+    },
+    {
+      "tag": "h2",
+      "en": "Bring these to the first call",
+      "ar": "ما تحضره إلى المكالمة الأولى"
+    },
+    {
+      "tag": "li",
+      "en": "The number of users, branches and warehouses.",
+      "ar": "عدد المستخدمين والفروع والمستودعات."
+    },
+    {
+      "tag": "li",
+      "en": "The tools you use now, including the spreadsheets nobody admits to.",
+      "ar": "الأدوات المستخدمة حاليًا، بما فيها ملفات Excel التي لا يعترف بها أحد."
+    },
+    {
+      "tag": "li",
+      "en": "Any quote or contract you already have.",
+      "ar": "أي عرض سعر أو عقد لديك بالفعل."
+    },
+    {
+      "tag": "li",
+      "en": "The one problem that made you start looking.",
+      "ar": "المشكلة التي جعلتك تبدأ البحث."
+    },
+    {
+      "tag": "h2",
+      "en": "Not part of this service",
+      "ar": "ما ليس ضمن هذه الخدمة"
+    },
+    {
+      "tag": "p",
+      "en": "Legal review of contracts, tax advice and financial audits. If the decision depends on one of these, I will tell you to ask that specialist first.",
+      "ar": "المراجعة القانونية للعقود، والاستشارات الضريبية، والتدقيق المالي. إن كان القرار يتوقف على أحدها فسأنصحك بسؤال المختص أولًا."
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "en": "Do I have to hire you for the implementation afterwards?",
+        "ar": "هل يجب أن أتعاقد معك على التنفيذ بعد الاستشارة؟"
+      },
+      "a": {
+        "en": "No. The document is yours. If you do want me to build it, the same document becomes the start of the <a href=\"{{service:odoo-implementation}}\">implementation</a> plan.",
+        "ar": "لا، الوثيقة ملكك. وإن أردت أن أنفذه، تصبح الوثيقة نفسها بداية خطة <a href=\"{{service:odoo-implementation}}\">التنفيذ</a>."
+      }
+    },
+    {
+      "q": {
+        "en": "Is our company too small for an ERP?",
+        "ar": "هل شركتنا أصغر من أن تحتاج إلى ERP؟"
+      },
+      "a": {
+        "en": "Size matters less than repetition. If the same information is typed in three places, it is worth a conversation. If one spreadsheet works and everyone trusts it, keep it.",
+        "ar": "الحجم أقل أهمية من التكرار. إن كانت المعلومة نفسها تُكتب في ثلاثة أماكن فالأمر يستحق النقاش. وإن كان ملف واحد يعمل والجميع يثق به فاحتفظ به."
+      }
+    },
+    {
+      "q": {
+        "en": "What can I read before we talk?",
+        "ar": "ماذا يمكنني أن أقرأ قبل أن نتحدث؟"
+      },
+      "a": {
+        "en": "The <a href=\"{{post:erp-guide}}\">ERP implementation guide</a> explains the stages and the mistakes to avoid.",
+        "ar": "يشرح <a href=\"{{post:erp-guide}}\">دليل تطبيق ERP</a> المراحل والأخطاء التي ينبغي تجنبها."
+      }
+    }
+  ],
+  "related_services": [
+    "odoo-implementation",
+    "odoo-support",
+    "custom-software"
+  ],
+  "related_work": [
+    "taqat-prop"
+  ],
+  "cta": {
+    "en": "Tell me which decision you face",
+    "ar": "أخبرني بالقرار الذي أمامك"
+  }
+}

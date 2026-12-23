@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Home page: ordinary editable sections inside the standard layout. The
+         site keeps Odoo's own header, menu, language switch and footer. -->
+    <template id="home" name="Home">
+        <t t-call="website.layout">
+            <t t-set="pageName" t-value="'homepage'"/>
+            <div id="wrap" class="oe_structure sh-home">
+<section class="sh-hero o_cc o_cc1" data-name="Hero"><div class="container-fluid sh-wide">
+<div class="sh-say"><h1>Odoo implementation, development and support</h1>
+<p class="lead">Your sales, stock, invoices and customers in one system, with one person who answers for it before and after go-live.</p>
+<div class="sh-act"><a class="btn btn-primary btn-lg" href="https://wa.me/201017729427" target="_blank" rel="noopener">Message me on WhatsApp</a><a class="btn sh-ghost btn-lg" href="#services">See the services</a></div></div>
+<div class="sh-face" data-loader-target="1"><img src="/sameh_theme/static/src/img/sameh.webp" alt="Sameh Abdelaal" width="720" height="900" fetchpriority="high"/></div>
+</div></section>
+<section class="sh-apps o_cc o_cc1" data-name="Odoo Apps"><div class="sh-track"><div class="sh-run"><div class="sh-app"><img src="/sameh_theme/static/src/img/apps/sale_management.svg" alt="" width="48" height="48"/><div>Sales</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/purchase.svg" alt="" width="48" height="48"/><div>Purchase</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/stock.svg" alt="" width="48" height="48"/><div>Inventory</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/account.svg" alt="" width="48" height="48"/><div>Accounting</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/crm.svg" alt="" width="48" height="48"/><div>CRM</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/mrp.svg" alt="" width="48" height="48"/><div>Manufacturing</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/hr.svg" alt="" width="48" height="48"/><div>Employees</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/point_of_sale.svg" alt="" width="48" height="48"/><div>Point of Sale</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/website.svg" alt="" width="48" height="48"/><div>Website</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/project.svg" alt="" width="48" height="48"/><div>Project</div></div>
+</div><div class="sh-run" aria-hidden="true"><div class="sh-app"><img src="/sameh_theme/static/src/img/apps/sale_management.svg" alt="" width="48" height="48"/><div>Sales</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/purchase.svg" alt="" width="48" height="48"/><div>Purchase</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/stock.svg" alt="" width="48" height="48"/><div>Inventory</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/account.svg" alt="" width="48" height="48"/><div>Accounting</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/crm.svg" alt="" width="48" height="48"/><div>CRM</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/mrp.svg" alt="" width="48" height="48"/><div>Manufacturing</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/hr.svg" alt="" width="48" height="48"/><div>Employees</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/point_of_sale.svg" alt="" width="48" height="48"/><div>Point of Sale</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/website.svg" alt="" width="48" height="48"/><div>Website</div></div>
+<div class="sh-app"><img src="/sameh_theme/static/src/img/apps/project.svg" alt="" width="48" height="48"/><div>Project</div></div>
+</div></div></section>
+<section class="sh-serv o_cc o_cc1" id="services" data-name="Services"><div class="container-fluid sh-wide"><h2>Choose the service you need</h2>
+<div class="sh-cards">
+<a class="sh-card" href="/services/odoo-support"><img src="/sameh_content/static/src/img/services/odoo-support-800.webp" srcset="/sameh_content/static/src/img/services/odoo-support-800.webp 800w, /sameh_content/static/src/img/services/odoo-support.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="Odoo support" loading="lazy" width="1600" height="900"/><h3>Odoo support</h3><p>Something is broken, slow or wrong. I find the cause and fix it.</p><div class="sh-go">Start this service</div></a>
+<a class="sh-card" href="/services/odoo-implementation"><img src="/sameh_content/static/src/img/services/odoo-implementation-800.webp" srcset="/sameh_content/static/src/img/services/odoo-implementation-800.webp 800w, /sameh_content/static/src/img/services/odoo-implementation.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="Odoo implementation" loading="lazy" width="1600" height="900"/><h3>Odoo implementation</h3><p>Sales, purchase, inventory, accounting and CRM set up around how you work, and your team trained on it.</p><div class="sh-go">Start this service</div></a>
+<a class="sh-card" href="/services/odoo-development"><img src="/sameh_content/static/src/img/services/odoo-development-800.webp" srcset="/sameh_content/static/src/img/services/odoo-development-800.webp 800w, /sameh_content/static/src/img/services/odoo-development.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="Custom modules" loading="lazy" width="1600" height="900"/><h3>Custom modules</h3><p>The part standard Odoo does not cover, built so upgrades stay possible.</p><div class="sh-go">Start this service</div></a>
+<a class="sh-card" href="/services/odoo-e-invoicing"><img src="/sameh_content/static/src/img/services/odoo-e-invoicing-800.webp" srcset="/sameh_content/static/src/img/services/odoo-e-invoicing-800.webp 800w, /sameh_content/static/src/img/services/odoo-e-invoicing.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="ZATCA and ETA e-invoicing" loading="lazy" width="1600" height="900"/><h3>ZATCA and ETA e-invoicing</h3><p>Invoices sent to the authority straight from Odoo.</p><div class="sh-go">Start this service</div></a>
+<a class="sh-card" href="/services/odoo-migration"><img src="/sameh_content/static/src/img/services/odoo-migration-800.webp" srcset="/sameh_content/static/src/img/services/odoo-migration-800.webp 800w, /sameh_content/static/src/img/services/odoo-migration.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="Version upgrades" loading="lazy" width="1600" height="900"/><h3>Version upgrades</h3><p>Your data and custom modules on a newer Odoo, tested on a copy first.</p><div class="sh-go">Start this service</div></a>
+<a class="sh-card" href="/services/odoo-performance"><img src="/sameh_content/static/src/img/services/odoo-performance-800.webp" srcset="/sameh_content/static/src/img/services/odoo-performance-800.webp 800w, /sameh_content/static/src/img/services/odoo-performance.webp?v=2 1600w" sizes="(max-width: 599px) 92vw, (max-width: 991px) 46vw, 31vw" alt="Speed and servers" loading="lazy" width="1600" height="900"/><h3>Speed and servers</h3><p>Slow screens traced and fixed. Hosting on Docker and Nginx.</p><div class="sh-go">Start this service</div></a>
+</div>
+<div class="sh-more"><a href="/services/erp-consulting">ERP consulting</a>
+<a href="/services/odoo-website-development">Odoo websites and stores</a>
+<a href="/services/odoo-integration">Integrations</a>
+<a href="/services/ai-solutions">AI in Odoo</a>
+<a href="/services/custom-software">Apps and custom software</a>
+<a class="btn btn-primary btn-lg" href="/services">See all services</a></div>
+</div></section>
+<section class="sh-map o_cc o_cc1" id="countries" data-name="Countries"><div class="container-fluid sh-wide"><canvas class="o_not_editable" aria-hidden="true"></canvas><div class="sh-lands"><h2>Clients in eight countries</h2><ul>
+<li class="sh-land is-on" data-land="s" tabindex="0"><h3><img src="/base/static/img/country_flags/sa.png" alt="" loading="lazy" width="36" height="24"/>Saudi Arabia</h3><p>More than 5 projects with Noptechs, an Odoo Gold Partner. ZATCA, Muqeem and Yaqeen connected to Odoo.</p></li>
+<li class="sh-land" data-land="e" tabindex="0"><h3><img src="/base/static/img/country_flags/eg.png" alt="" loading="lazy" width="36" height="24"/>Egypt</h3><p>Manager Solutions, a platform that gives each customer a separate Odoo. ETA e-invoice and e-receipt.</p></li>
+<li class="sh-land" data-land="i" tabindex="0"><h3><img src="/base/static/img/country_flags/iq.png" alt="" loading="lazy" width="36" height="24"/>Iraq</h3><p>Supplies Pack: moved from Odoo 17 to Odoo 19, and the work continues.</p></li>
+<li class="sh-land" data-land="q" tabindex="0"><h3><img src="/base/static/img/country_flags/qa.png" alt="" loading="lazy" width="36" height="24"/>Qatar</h3><p>Taqat Prop: property search on the website feeds the CRM.</p></li>
+<li class="sh-land" data-land="u" tabindex="0"><h3><img src="/base/static/img/country_flags/ae.png" alt="" loading="lazy" width="36" height="24"/>United Arab Emirates</h3><p>An HR mobile app, and a clinic platform for Al Dalil Medical Center in Sharjah.</p></li>
+<li class="sh-land" data-land="j" tabindex="0"><h3><img src="/base/static/img/country_flags/jo.png" alt="" loading="lazy" width="36" height="24"/>Jordan</h3><p>Odoo work for clients in Jordan.</p></li>
+<li class="sh-land" data-land="y" tabindex="0"><h3><img src="/base/static/img/country_flags/sy.png" alt="" loading="lazy" width="36" height="24"/>Syria</h3><p>Odoo work for clients in Syria.</p></li>
+<li class="sh-land" data-land="g" tabindex="0"><h3><img src="/base/static/img/country_flags/ge.png" alt="" loading="lazy" width="36" height="24"/>Georgia</h3><p>Silkway Tourism: CRM, sales, website, server and training.</p></li>
+</ul></div></div></section>
+<section class="sh-work o_cc o_cc1" id="work" data-name="Work"></section>
+<section class="s_sameh_testimonials" data-snippet="s_sameh_testimonials" data-name="Client Reviews"></section>
+<section class="sh-prob" data-name="Problems"><div class="container-fluid sh-wide"><h2>Is something wrong in your Odoo right now?</h2><div class="sh-plist">
+<a t-att-href="website._ss_post_url(&quot;support-odoo-slow&quot;)"><h3>Odoo is slow</h3></a>
+<a t-att-href="website._ss_post_url(&quot;support-internal-server-error&quot;)"><h3>Internal Server Error</h3></a>
+<a t-att-href="website._ss_post_url(&quot;support-emails-not-sending&quot;)"><h3>Emails are not going out</h3></a>
+<a t-att-href="website._ss_post_url(&quot;support-access-rights-error&quot;)"><h3>Access rights error</h3></a>
+<a t-att-href="website._ss_post_url(&quot;support-stock-valuation-mismatch&quot;)"><h3>Stock value does not match accounting</h3></a>
+</div></div></section>
+<section class="sh-how o_cc o_cc1" data-name="Process"><div class="container-fluid sh-wide"><h2>How we work together</h2><ol>
+<li><h3>A short call</h3><p>You show me how you work and what is in the way.</p></li>
+<li><h3>A written plan</h3><p>Scope, stages, time and price before anything starts.</p></li>
+<li><h3>A test system</h3><p>You try each stage before it touches your real data.</p></li>
+<li><h3>Go-live and after</h3><p>Recorded training, a user guide and follow-up.</p></li>
+</ol></div></section>
+<section class="sh-reel o_cc o_cc1" data-name="Screens"><div class="sh-track o_not_editable">
+<div class="sh-run"><img src="/sameh_theme/static/src/img/tatpack-phone.webp" alt="TatPack ERP" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/tatpack-640.webp" srcset="/sameh_theme/static/src/img/tatpack-640.webp 640w, /sameh_theme/static/src/img/tatpack.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/relief-phone.webp" alt="Relief Center" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/relief-640.webp" srcset="/sameh_theme/static/src/img/relief-640.webp 640w, /sameh_theme/static/src/img/relief.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/msolutions-phone.webp" alt="Manager Solutions" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/msolutions-640.webp" srcset="/sameh_theme/static/src/img/msolutions-640.webp 640w, /sameh_theme/static/src/img/msolutions.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/taqatprop-phone.webp" alt="Taqat Prop" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/taqatprop-640.webp" srcset="/sameh_theme/static/src/img/taqatprop-640.webp 640w, /sameh_theme/static/src/img/taqatprop.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/silkway-phone.webp" alt="Silkway Tourism" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/silkway-640.webp" srcset="/sameh_theme/static/src/img/silkway-640.webp 640w, /sameh_theme/static/src/img/silkway.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+</div><div class="sh-run" aria-hidden="true"><img src="/sameh_theme/static/src/img/tatpack-phone.webp" alt="TatPack ERP" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/tatpack-640.webp" srcset="/sameh_theme/static/src/img/tatpack-640.webp 640w, /sameh_theme/static/src/img/tatpack.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/relief-phone.webp" alt="Relief Center" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/relief-640.webp" srcset="/sameh_theme/static/src/img/relief-640.webp 640w, /sameh_theme/static/src/img/relief.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/msolutions-phone.webp" alt="Manager Solutions" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/msolutions-640.webp" srcset="/sameh_theme/static/src/img/msolutions-640.webp 640w, /sameh_theme/static/src/img/msolutions.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/taqatprop-phone.webp" alt="Taqat Prop" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/taqatprop-640.webp" srcset="/sameh_theme/static/src/img/taqatprop-640.webp 640w, /sameh_theme/static/src/img/taqatprop.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+<img src="/sameh_theme/static/src/img/silkway-phone.webp" alt="Silkway Tourism" loading="lazy" width="390" height="780"/><img src="/sameh_theme/static/src/img/silkway-640.webp" srcset="/sameh_theme/static/src/img/silkway-640.webp 640w, /sameh_theme/static/src/img/silkway.webp 1200w" sizes="(max-width: 599px) 358px, 40vw" alt="" loading="lazy" decoding="async" width="1200" height="750"/>
+</div></div></section>
+<section class="sh-end o_cc o_cc1" data-name="Contact"><div class="container-fluid sh-wide"><h2>Tell me what you need from Odoo</h2>
+<div class="sh-act"><a class="btn btn-primary btn-lg" href="https://wa.me/201017729427" target="_blank" rel="noopener">Message me on WhatsApp</a><a class="btn sh-ghost btn-lg" href="/contactus">Write to me</a></div></div></section>
+            </div>
+        </t>
+    </template>
+</odoo>
