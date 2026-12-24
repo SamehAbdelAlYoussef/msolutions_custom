@@ -263,7 +263,6 @@ class SaasBackup(models.Model):
         ICP.set_param("saas_backup.last_failed", manifest.get("last_backup_failed") or "")
         ICP.set_param("saas_backup.failed_tenants",
                       json.dumps(manifest.get("failed_tenants") or []))
-        ICP.set_param("saas_backup.generated_at", manifest.get("generated_at") or "")
 
         # backup_state is stored (so it can be filtered on). It recomputes on
         # backup changes via @api.depends, but 48h-staleness is time-based, so

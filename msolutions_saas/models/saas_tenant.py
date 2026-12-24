@@ -352,7 +352,8 @@ class SaasTenant(models.Model):
                                              or fields.Datetime.now()),
             })
         ICP = self.env["ir.config_parameter"].sudo()
-        ICP.set_param("saas_health.generated_at", data.get("generated_at") or "")
+        # No timestamp here: writing a parameter clears the caches of every worker,
+        # so only values that rarely change belong in ir.config_parameter.
         ICP.set_param("saas_health.orphan_dbs",
                       json.dumps(data.get("orphan_dbs") or []))
         ICP.set_param("saas_health.unreachable_count",
@@ -1954,6 +1955,8 @@ class SaasTenant(models.Model):
             orphans = json.loads(ICP.get_param("saas_health.orphan_dbs") or "[]")
         except Exception:  # noqa: BLE001
             orphans = []
+        last = self.search([("reachability_checked_at", "!=", False)],
+                           order="reachability_checked_at desc", limit=1)
         return {
             "unreachable": self.search_count(
                 [("state", "=", "active"),
@@ -1963,7 +1966,8 @@ class SaasTenant(models.Model):
                  ("reachability_state", "=", "stale")]),
             "orphans": orphans,
             "orphan_count": len(orphans),
-            "generated_at": ICP.get_param("saas_health.generated_at") or "",
+            "generated_at": (last.reachability_checked_at.strftime("%Y-%m-%dT%H:%M:%SZ")
+                             if last else ""),
         }
 
     @api.model

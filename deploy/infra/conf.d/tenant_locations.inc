@@ -89,7 +89,9 @@ location ~ ^/(report/|web/export/|xlsx_reports?/) {
 
 location / {
     # التحقق من التينانت
-    limit_conn tenant_conn 8;
+    # HTTP/2 counts every parallel request as a connection: one page of one user
+    # opens more than 20, so 8 refused normal customers with 429.
+    limit_conn tenant_conn 40;
     limit_req zone=tenant_rps burst=200 nodelay;
     limit_req zone=ip_rps burst=100 nodelay;
     if ($valid_tenant = 0) {
@@ -118,8 +120,26 @@ location / {
     proxy_set_header X-Forwarded-Proto $scheme;
 }
 
-location ~* /web/static/ {
-    proxy_pass http://odoo_servers;
-    expires max;
-    add_header Cache-Control "public, immutable";
+# Public files only: module static files and asset bundles whose URL carries a hash.
+# The host is part of the key, so tenants never share an entry. No cookie is sent.
+location ~ "^/([a-z0-9_]+/static/|web/assets/([0-9]+/)?[0-9a-f]{7}/)" {
+    if ($valid_tenant = 0) { return 404; }
+    if ($maintenance_tenant) { return 503; }
+    limit_req zone=ip_rps burst=400 nodelay;
+    proxy_pass http://$tenant_upstream;
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_set_header Cookie "";
+    proxy_cache tenant_static;
+    proxy_cache_key $host$request_uri;
+    proxy_ignore_headers Cache-Control Expires Set-Cookie Vary;
+    proxy_hide_header Set-Cookie;
+    proxy_cache_valid 200 1h;
+    proxy_cache_lock on;
+    proxy_cache_use_stale error timeout updating http_502 http_503 http_504;
+    proxy_cache_background_update on;
+    add_header X-Cache $upstream_cache_status;
+    add_header X-Content-Type-Options "nosniff" always;
 }
