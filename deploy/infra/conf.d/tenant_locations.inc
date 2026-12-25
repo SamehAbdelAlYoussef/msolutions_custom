@@ -68,7 +68,7 @@ location /longpolling/poll {
 location ~ ^/web/database/(manager|create|duplicate|drop|restore|backup|change_password) { return 404; }
 
 # Bot scanners (most of the traffic): close without answering.
-location ~* (^/\.env|^/\.git|/wp-(admin|login|config|content|includes)|^/phpmyadmin|^/boaform|^/info\.php|^/docker-compose|\.php$) { return 444; }
+location ~* (^/\.env|^/\.git|/wp-(admin|login|config|content|includes)|^/phpmyadmin|^/boaform|^/info\.php|^/docker-compose|\.php$|\.aspx?$|\.aspx?/|^/Bin/|ScreenConnect) { return 444; }
 
 
 # Heavy requests (reports, exports, downloads): same gate as '/', own pool.
@@ -91,7 +91,7 @@ location / {
     # التحقق من التينانت
     # HTTP/2 counts every parallel request as a connection: one page of one user
     # opens more than 20, so 8 refused normal customers with 429.
-    limit_conn tenant_conn 40;
+    limit_conn tenant_conn 80;
     limit_req zone=tenant_rps burst=200 nodelay;
     limit_req zone=ip_rps burst=100 nodelay;
     if ($valid_tenant = 0) {
@@ -137,6 +137,7 @@ location ~ "^/([a-z0-9_]+/static/|web/assets/([0-9]+/)?[0-9a-f]{7}/)" {
     proxy_ignore_headers Cache-Control Expires Set-Cookie Vary;
     proxy_hide_header Set-Cookie;
     proxy_cache_valid 200 1h;
+    proxy_cache_valid 404 10m;
     proxy_cache_lock on;
     proxy_cache_use_stale error timeout updating http_502 http_503 http_504;
     proxy_cache_background_update on;

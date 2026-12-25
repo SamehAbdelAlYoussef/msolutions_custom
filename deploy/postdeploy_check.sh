@@ -36,6 +36,19 @@ for t in $CONTROL_DB $TENANTS; do
   [ "$lcode" = 200 ] && ok "$host /web/login 200" || bad "$host /web/login $lcode"
 done
 
+# Warm every interactive worker: each odoo_web worker loads a tenant's registry
+# on its first request for that tenant (1-5 s). Hit the login page in parallel
+# enough times that every worker caches every tenant now, instead of leaving
+# the first real visitor after a restart to pay that cost.
+for t in $CONTROL_DB $TENANTS; do
+  host="$t.$DOMAIN"; [ "$t" = "$CONTROL_DB" ] && host="$DOMAIN"
+  for i in $(seq 1 ${WARM_REQUESTS:-24}); do
+    curl -sk -o /dev/null --max-time 60 "https://$host/web/login" &
+  done
+  wait
+done
+ok "workers warmed"
+
 wcode=$(curl -sk -o /dev/null -w '%{http_code}' --max-time 20 "https://$DOMAIN/websocket")
 [ "$wcode" != 502 ] && [ "$wcode" != 000 ] && ok "websocket upstream answers ($wcode)" || bad "websocket upstream $wcode"
 
