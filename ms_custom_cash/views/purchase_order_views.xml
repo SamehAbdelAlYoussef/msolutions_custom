@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Fully / partially received: standard field of purchase_stock, shown by default and searchable -->
+    <record id="view_purchase_order_list_ms" model="ir.ui.view">
+        <field name="name">purchase.order.list.ms.custom.cash</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='receipt_status']" position="attributes">
+                <attribute name="optional">show</attribute>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_purchase_order_filter_ms" model="ir.ui.view">
+        <field name="name">purchase.order.search.ms.custom.cash</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter string="Receipt: not received" name="ms_receipt_pending" domain="[('receipt_status', '=', 'pending')]"/>
+                <filter string="Receipt: partially received" name="ms_receipt_partial" domain="[('receipt_status', '=', 'partial')]"/>
+                <filter string="Receipt: fully received" name="ms_receipt_full" domain="[('receipt_status', '=', 'full')]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_utm_campaign_form_ms_custom_cash" model="ir.ui.view">
+        <field name="name">utm.campaign.form.ms.custom.cash</field>
+        <field name="model">utm.campaign</field>
+        <field name="inherit_id" ref="utm.utm_campaign_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Campaign value">
+                    <field name="ms_expected_revenue"/>
+                    <field name="ms_currency_id" invisible="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_utm_campaign_list_ms_custom_cash" model="ir.ui.view">
+        <field name="name">utm.campaign.list.ms.custom.cash</field>
+        <field name="model">utm.campaign</field>
+        <field name="inherit_id" ref="utm.utm_campaign_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='stage_id']" position="after">
+                <field name="ms_currency_id" column_invisible="True"/>
+                <field name="ms_expected_revenue"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_utm_campaign_kanban_ms_custom_cash" model="ir.ui.view">
+        <field name="name">utm.campaign.kanban.ms.custom.cash</field>
+        <field name="model">utm.campaign</field>
+        <field name="inherit_id" ref="utm.utm_campaign_view_kanban"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='tag_ids']" position="after">
+                <field name="ms_currency_id" invisible="1"/>
+                <field name="ms_expected_revenue"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

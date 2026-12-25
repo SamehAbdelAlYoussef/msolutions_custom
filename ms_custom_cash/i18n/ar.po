@@ -1,0 +1,776 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_custom_cash
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260630\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 17:22+0000\n"
+"PO-Revision-Date: 2026-12-25 17:22+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/crm_lead.py:0
+msgid "%(channel)s message from %(name)s"
+msgstr "رسالة %(channel)s من %(name)s"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "%(order)s has only %(open)s left to pay."
+msgstr "%(order)s باقي عليه %(open)s بس."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "%s has an open bounced cheque. Check before selling on credit."
+msgstr "%s عنده شيك مرتد مفتوح. راجع قبل البيع بالآجل."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid ""
+"%s has an open bounced cheque: credit sales are blocked by company settings."
+msgstr "%s عنده شيك مرتد مفتوح: البيع الآجل موقوف من إعدادات الشركة."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "%s has another customer or currency than the payment."
+msgstr "%s عميله أو عملته مختلفة عن الدفعة."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "A discount needs an approver, a type and a reason. Missing: %s"
+msgstr "الخصم محتاج معتمد ونوع وسبب. الناقص: %s"
+
+#. module: ms_custom_cash
+#: model:res.groups,name:ms_custom_cash.group_ms_branch_accountant
+msgid "Accountant limited to own branch"
+msgstr "محاسب مقصور على فرعه"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "Allocate the payment to at least one sales order."
+msgstr "وزّع الدفعة على أمر بيع واحد على الأقل."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__allocated
+msgid "Allocated"
+msgstr "المخصص"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "Allocated %(allocated)s does not equal the payment amount %(amount)s."
+msgstr "المبلغ الموزع %(allocated)s لا يساوي مبلغ الدفعة %(amount)s."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__allocation
+msgid "Allocation"
+msgstr "طريقة التوزيع"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__value
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__amount
+msgid "Amount"
+msgstr "المبلغ"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Amount \"%s\" is not a number."
+msgstr "المبلغ \"%s\" ليس رقما."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Bank"
+msgstr "البنك"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Bank statement %s"
+msgstr "كشف البنك %s"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__file
+msgid "Bank statement (CSV or Excel)"
+msgstr "كشف البنك (CSV)"
+
+#. module: ms_custom_cash
+#: model:ir.actions.act_window,name:ms_custom_cash.action_ms_bank_match
+#: model:ir.model,name:ms_custom_cash.model_ms_bank_match_wizard
+#: model:ir.ui.menu,name:ms_custom_cash.menu_ms_bank_match
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_bank_match_form
+msgid "Bank statement matching"
+msgstr "مطابقة كشف البنك"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_ms_branch
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_bank_statement_line__ms_branch_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move__ms_branch_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move_line__ms_branch_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_payment__ms_branch_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__ms_branch_id
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_branch_form
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_res_users_form_ms_branch
+msgid "Branch"
+msgstr "الفرع"
+
+#. module: ms_custom_cash
+#: model:ir.actions.act_window,name:ms_custom_cash.action_ms_branch
+#: model:ir.ui.menu,name:ms_custom_cash.menu_ms_branches
+msgid "Branches"
+msgstr "الفروع"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__ms_multi_payment_wizard__allocation__value
+msgid "By amount"
+msgstr "بالمبلغ"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__ms_multi_payment_wizard__allocation__percent
+msgid "By percent"
+msgstr "بالنسبة"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_crm_stage
+msgid "CRM Stages"
+msgstr "مراحل إدارة علاقات العملاء"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_utm_campaign__ms_expected_revenue
+msgid "Campaign expected revenue"
+msgstr "الإيراد المتوقع للحملة"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_utm_campaign_form_ms_custom_cash
+msgid "Campaign value"
+msgstr "قيمة الحملة"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_crm_lead_form_ms
+msgid "Cash requirements"
+msgstr "متطلبات الكاش"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__ms_channel
+msgid "Channel"
+msgstr "القناة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Clear outstanding"
+msgstr "تسوية المعلّق"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_bank_match_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__company_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_res_partner
+msgid "Contact"
+msgstr "جهة الاتصال"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__create_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__create_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__create_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__create_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__create_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__create_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__currency_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__currency_id
+msgid "Currency"
+msgstr "العملة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__partner_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__partner_id
+msgid "Customer"
+msgstr "الطرف"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_partner__ms_code
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__ms_code
+msgid "Customer code"
+msgstr "كود العميل"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__date
+msgid "Date"
+msgstr "التاريخ"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Date \"%s\" is not readable. Use YYYY-MM-DD or DD/MM/YYYY."
+msgstr "التاريخ \"%s\" غير مقروء. استخدم YYYY-MM-DD أو DD/MM/YYYY."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__partner_shipping_id
+msgid "Delivery Address"
+msgstr "عنوان التوصيل"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_multi_payment_form
+msgid "Discard"
+msgstr "تجاهل"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_order_form_ms_custom_cash
+msgid "Discount approval"
+msgstr "اعتماد الخصم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_discount_approver_id
+msgid "Discount approved by"
+msgstr "الخصم معتمد من"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_discount_reason
+msgid "Discount reason"
+msgstr "سبب الخصم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_discount_type
+msgid "Discount type"
+msgstr "نوع الخصم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_payment__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_stage__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket_team__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_product_category__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_repair_order__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_partner__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:ms_custom_cash.field_utm_campaign__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "Each sales order can only be listed once."
+msgstr "كل أمر بيع يتكتب مرة واحدة بس."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__filename
+msgid "Filename"
+msgstr "اسم الملف"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__sale_order__ms_discount_type__fixed
+msgid "Fixed amount"
+msgstr "مبلغ ثابت"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_helpdesk_ticket
+msgid "Helpdesk Ticket"
+msgstr "طلب"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_helpdesk_ticket_team
+msgid "Helpdesk Ticket Team"
+msgstr "فريق طلبات خدمة العملاء"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move_line__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_payment__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_stage__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket_team__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_product_category__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_repair_order__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_partner__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order_line__id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_utm_campaign__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__journal_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__journal_id
+msgid "Journal"
+msgstr "دفتر اليومية"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_account_move
+msgid "Journal Entry"
+msgstr "قيد اليومية"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_account_move_line
+msgid "Journal Item"
+msgstr "عنصر اليومية"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__write_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__write_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__write_uid
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__write_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__write_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__write_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_bank_statement_line__ms_last_payment_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move__ms_last_payment_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_last_payment_date
+msgid "Last payment date"
+msgstr "تاريخ الدفعة الأخيرة"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_crm_lead
+msgid "Lead"
+msgstr "عميل مهتم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__crm_lead__ms_channel__manual
+msgid "Manual"
+msgstr "يدوي"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_bank_match_form
+msgid "Match with suspense payments"
+msgstr "مطابقة مع الدفعات المعلّقة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Matched: %d"
+msgstr "تمت مطابقته: %d"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__crm_lead__ms_channel__meta
+msgid "Meta (Facebook / Instagram / Messenger)"
+msgstr "ميتا (فيسبوك / إنستجرام / ماسنجر)"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/crm_lead.py:0
+msgid "Meta contact %s"
+msgstr "عميل ميتا %s"
+
+#. module: ms_custom_cash
+#: model:ir.actions.act_window,name:ms_custom_cash.action_ms_meta_leads
+#: model:ir.ui.menu,name:ms_custom_cash.menu_ms_meta_dashboard
+msgid "Meta dashboard"
+msgstr "لوحة ميتا"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_partner__ms_meta_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__ms_meta_id
+msgid "Meta sender ID"
+msgstr "معرف المرسل في ميتا"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_utm_campaign__ms_currency_id
+msgid "Ms Currency"
+msgstr "عملة MS"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_repair_order__ms_repair_categ_ids
+msgid "Ms Repair Categ"
+msgstr ""
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__ms_survey_filename
+msgid "Ms Survey Filename"
+msgstr ""
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_partner__ms_national_id
+#: model:ir.model.fields,field_description:ms_custom_cash.field_res_users__ms_national_id
+msgid "National ID"
+msgstr "الرقم القومي"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_stage__ms_requires_received
+msgid "Needs goods received in the warehouse"
+msgstr "محتاج البضاعة تكون مستلمة في المخزن"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_stage__ms_requires_survey
+msgid "Needs the survey uploaded"
+msgstr "محتاج الاستبيان يكون مرفوع"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "Not matched: %d"
+msgstr "لم تتم مطابقته: %d"
+
+#. module: ms_custom_cash
+#: model:crm.stage,name:ms_custom_cash.crm_stage_on
+msgid "ON"
+msgstr "ON"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,help:ms_custom_cash.field_product_category__ms_for_repair
+msgid ""
+"Only products of the categories flagged here, and of their sub-categories, "
+"can be repaired. While no category is flagged, all products can."
+msgstr "بس المنتجات اللي فئاتها متعلّمة هنا تتصلّح."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket_team__ms_auto_repair
+msgid "Open a repair order automatically for each ticket"
+msgstr "افتح أمر إصلاح تلقائيا لكل تذكرة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__open_amount
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_open_amount
+msgid "Open amount"
+msgstr "المبلغ المفتوح"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "Open bounced cheque"
+msgstr "شيك مرتد مفتوح"
+
+#. module: ms_custom_cash
+#: model:ir.actions.act_window,name:ms_custom_cash.action_ms_multi_payment
+#: model:ir.ui.menu,name:ms_custom_cash.menu_ms_multi_payment
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_multi_payment_form
+msgid "Pay several sales orders"
+msgstr "دفع على أكتر من أمر بيع"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_ms_multi_payment_wizard
+msgid "Pay several sales orders at once"
+msgstr "دفع على أكتر من أمر بيع في مرة"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_order_form_ms_custom_cash
+msgid "Payment dates"
+msgstr "تواريخ الدفع"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+#: model:ir.model,name:ms_custom_cash.model_account_payment
+msgid "Payments"
+msgstr "الدفعات"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__percent
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__sale_order__ms_discount_type__percent
+msgid "Percent"
+msgstr "نسبة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "Percentages must add up to 100."
+msgstr "النسب لازم تجمع 100."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket__ms_previous_product_ids
+msgid "Previous products received by the customer"
+msgstr "المنتجات السابقة اللي استلمها العميل"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_product_category
+msgid "Product Category"
+msgstr "فئة المنتج"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_repair_order__product_id
+msgid "Product to Repair"
+msgstr "المنتج المطلوب إصلاحه"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_purchase_order_filter_ms
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_sales_order_filter_ms_custom_cash
+msgid "Receipt: fully received"
+msgstr "الاستلام: مستلم بالكامل"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_purchase_order_filter_ms
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_sales_order_filter_ms_custom_cash
+msgid "Receipt: not received"
+msgstr "الاستلام: لم يُستلم"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_purchase_order_filter_ms
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_sales_order_filter_ms_custom_cash
+msgid "Receipt: partially received"
+msgstr "الاستلام: مستلم جزئياً"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__ms_received
+msgid "Received in the warehouse"
+msgstr "تم الاستلام في المخزن"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__memo
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_multi_payment_form
+msgid "Register payments"
+msgstr "تسجيل المدفوعات"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_repair_order
+msgid "Repair Order"
+msgstr "أمر الإصلاح"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/helpdesk.py:0
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket__repair_ids
+msgid "Repair orders"
+msgstr "أوامر الإصلاح"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_helpdesk_ticket__ms_repair_count
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_helpdesk_ticket_form_ms
+msgid "Repairs"
+msgstr "أوامر الإصلاح"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_bank_match_wizard__result
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_bank_match_form
+msgid "Result"
+msgstr "النتيجة"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_sale_order
+msgid "Sales Order"
+msgstr "أمر البيع"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "بند أمر المبيعات"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__order_id
+msgid "Sales order"
+msgstr "أمر البيع"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_ms_multi_payment_line
+msgid "Sales order allocation"
+msgstr "توزيع على أمر بيع"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_wizard__line_ids
+msgid "Sales orders"
+msgstr "أوامر البيع"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_salesperson_ids
+msgid "Sales team members"
+msgstr "أعضاء فريق المبيعات"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_bank_statement_line__ms_second_payment_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_account_move__ms_second_payment_date
+#: model:ir.model.fields,field_description:ms_custom_cash.field_sale_order__ms_second_payment_date
+msgid "Second payment date"
+msgstr "تاريخ الدفعة الثانية"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid ""
+"Set the outstanding account on the payment methods of journal %s first."
+msgstr "حدد الحساب الوسيط في طرق الدفع الخاصة بدفتر اليومية %s أولا."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_product_category__ms_for_repair
+msgid "Show in repair orders"
+msgstr "يظهر في أوامر الصيانة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/crm_lead.py:0
+msgid "Stage \"%s\" needs the goods to be received in the warehouse first."
+msgstr "المرحلة \"%s\" محتاجة البضاعة تتستلم في المخزن الأول."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/crm_lead.py:0
+msgid "Stage \"%s\" needs the survey uploaded on the lead first."
+msgstr "المرحلة \"%s\" محتاجة الاستبيان يترفع على الفرصة الأول."
+
+#. module: ms_custom_cash
+#: model:ir.actions.server,name:ms_custom_cash.action_ms_start_repair
+msgid "Start repair"
+msgstr "بدء الصيانة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__ms_survey_file
+msgid "Survey"
+msgstr "ملف المعاينة"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_crm_lead__ms_has_survey
+msgid "Survey uploaded"
+msgstr "تم رفع المعاينة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "The file needs the columns: date, reference, amount."
+msgstr "الملف محتاج الأعمدة: date, reference, amount."
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/account_move.py:0
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "The last payment date cannot be before the second payment date."
+msgstr "تاريخ الدفعة الأخيرة مينفعش يكون قبل تاريخ الدفعة الثانية."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_repair_order__ticket_id
+msgid "Ticket"
+msgstr "التذكرة"
+
+#. module: ms_custom_cash
+#: model_terms:ir.ui.view,arch_db:ms_custom_cash.view_ms_multi_payment_form
+msgid "Total"
+msgstr "الإجمالي"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_utm_campaign
+msgid "UTM Campaign"
+msgstr "حملة UTM"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/crm_lead.py:0
+msgid "Unknown contact"
+msgstr "جهة اتصال غير معروفة"
+
+#. module: ms_custom_cash
+#: model:ir.model,name:ms_custom_cash.model_res_users
+msgid "User"
+msgstr "المستخدم"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_branch__user_ids
+msgid "Users"
+msgstr "المستخدمون"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields.selection,name:ms_custom_cash.selection__crm_lead__ms_channel__whatsapp
+msgid "WhatsApp"
+msgstr "واتساب"
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,help:ms_custom_cash.field_helpdesk_ticket_team__ms_auto_repair
+msgid "When a ticket is opened, a repair order linked to it is created."
+msgstr "أول ما التذكرة تتفتح، بيتعمل أمر إصلاح مرتبط بيها."
+
+#. module: ms_custom_cash
+#: model:ir.model.fields,field_description:ms_custom_cash.field_ms_multi_payment_line__wizard_id
+msgid "Wizard"
+msgstr "المعالج"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "approver"
+msgstr "المعتمد"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "discount type"
+msgstr "نوع الخصم"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_multi_payment.py:0
+msgid "id"
+msgstr ""
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "no payment found"
+msgstr "لا توجد دفعة مطابقة"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/sale_order.py:0
+msgid "reason"
+msgstr "السبب"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/ms_bank_match.py:0
+msgid "several payments have this amount"
+msgstr "أكثر من دفعة بنفس المبلغ"
+
+#. module: ms_custom_cash
+#. odoo-python
+#: code:addons/ms_custom_cash/models/helpdesk.py:0
+msgid "ticket_id"
+msgstr ""

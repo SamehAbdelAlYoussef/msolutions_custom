@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_ms_branches" name="Branches" parent="account.menu_finance_configuration"
+              action="action_ms_branch" sequence="90"/>
+    <menuitem id="menu_ms_multi_payment" name="Pay several sales orders" parent="account.menu_finance_receivables"
+              action="action_ms_multi_payment" sequence="90"/>
+    <menuitem id="menu_ms_bank_match" name="Bank statement matching" parent="account.menu_finance_reports"
+              action="action_ms_bank_match" sequence="90"/>
+    <menuitem id="menu_ms_meta_dashboard" name="Meta dashboard" parent="crm.crm_menu_root"
+              action="action_ms_meta_leads" sequence="90"/>
+</odoo>

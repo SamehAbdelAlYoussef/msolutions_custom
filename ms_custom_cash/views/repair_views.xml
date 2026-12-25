@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_product_category_form_ms" model="ir.ui.view">
+        <field name="name">product.category.form.ms.custom.cash</field>
+        <field name="model">product.category</field>
+        <field name="inherit_id" ref="product.product_category_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='parent_id']" position="after">
+                <field name="ms_for_repair"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="view_repair_order_form_ms" model="ir.ui.view">
+        <field name="name">repair.order.form.ms.custom.cash</field>
+        <field name="model">repair.order</field>
+        <field name="inherit_id" ref="repair.view_repair_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='under_warranty']" position="before">
+                <field name="ticket_id" invisible="not ticket_id" readonly="1"/>
+                <field name="ms_repair_categ_ids" invisible="1"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="action_ms_start_repair" model="ir.actions.server">
+        <field name="name">Start repair</field>
+        <field name="model_id" ref="repair.model_repair_order"/>
+        <field name="binding_model_id" ref="repair.model_repair_order"/>
+        <field name="binding_view_types">list,form</field>
+        <field name="state">code</field>
+        <field name="code">records.action_ms_start_repair()</field>
+    </record>
+</odoo>

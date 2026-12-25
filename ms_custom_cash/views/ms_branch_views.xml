@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_branch_form" model="ir.ui.view">
+        <field name="name">ms.branch.form</field>
+        <field name="model">ms.branch</field>
+        <field name="arch" type="xml">
+            <form string="Branch">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="company_id"/>
+                    </group>
+                    <field name="user_ids" readonly="1"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="view_ms_branch_list" model="ir.ui.view">
+        <field name="name">ms.branch.list</field>
+        <field name="model">ms.branch</field>
+        <field name="arch" type="xml">
+            <list><field name="name"/><field name="company_id"/></list>
+        </field>
+    </record>
+    <record id="action_ms_branch" model="ir.actions.act_window">
+        <field name="name">Branches</field>
+        <field name="res_model">ms.branch</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <record id="view_res_users_form_ms_branch" model="ir.ui.view">
+        <field name="name">res.users.form.ms.branch</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Branch" name="ms_branch">
+                    <group>
+                        <field name="ms_branch_id"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="group_ms_branch_accountant" model="res.groups">
+        <field name="name">Accountant limited to own branch</field>
+        <field name="implied_ids" eval="[(4, ref('account.group_account_user'))]"/>
+    </record>
+
+    <!-- Global rules on purpose: rules of a group are added to each other, and accounting already gives every
+         accountant all the entries. Entries without a branch stay visible, so that none is lost. -->
+    <record id="rule_account_move_own_branch" model="ir.rule">
+        <field name="name">Journal entries: own branch only</field>
+        <field name="model_id" ref="account.model_account_move"/>
+        <field name="domain_force">['|', ('ms_branch_id', '=', False), ('ms_branch_id', 'in', user.ms_branch_id.ids)] if user.has_group('ms_custom_cash.group_ms_branch_accountant') else [(1, '=', 1)]</field>
+    </record>
+    <record id="rule_account_move_line_own_branch" model="ir.rule">
+        <field name="name">Journal items: own branch only</field>
+        <field name="model_id" ref="account.model_account_move_line"/>
+        <field name="domain_force">['|', ('ms_branch_id', '=', False), ('ms_branch_id', 'in', user.ms_branch_id.ids)] if user.has_group('ms_custom_cash.group_ms_branch_accountant') else [(1, '=', 1)]</field>
+    </record>
+    <record id="rule_account_payment_own_branch" model="ir.rule">
+        <field name="name">Payments: own branch only</field>
+        <field name="model_id" ref="account.model_account_payment"/>
+        <field name="domain_force">['|', ('ms_branch_id', '=', False), ('ms_branch_id', 'in', user.ms_branch_id.ids)] if user.has_group('ms_custom_cash.group_ms_branch_accountant') else [(1, '=', 1)]</field>
+    </record>
+</odoo>

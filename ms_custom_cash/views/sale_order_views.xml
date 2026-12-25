@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form_ms_custom_cash" model="ir.ui.view">
+        <field name="name">sale.order.form.ms.custom.cash</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <!-- the field that sales_orders_payment_follow shows to everyone, not the standard one behind a setting -->
+            <xpath expr="//field[@name='partner_shipping_id'][not(@groups)]" position="attributes">
+                <attribute name="context">{'default_type': 'delivery', 'show_address': False, 'show_vat': False, 'default_parent_id': partner_id, 'ms_address_only': True}</attribute>
+            </xpath>
+            <xpath expr="//group[@name='sales_person']" position="inside">
+                <field name="ms_salesperson_ids" widget="many2many_tags"/>
+            </xpath>
+            <xpath expr="//page[@name='other_information']" position="inside">
+                <group string="Payment dates" name="ms_payment_dates">
+                    <field name="ms_second_payment_date"/>
+                    <field name="ms_last_payment_date"/>
+                </group>
+                <group string="Discount approval" name="ms_discount">
+                    <field name="ms_discount_approver_id"/>
+                    <field name="ms_discount_type"/>
+                    <field name="ms_discount_reason"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_sales_order_filter_ms_custom_cash" model="ir.ui.view">
+        <field name="name">sale.order.search.ms.custom.cash</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_sales_order_filter"/>
+        <field name="arch" type="xml">
+            <xpath expr="//filter[@name='my_sale_orders_filter']" position="after">
+                <separator/>
+                <filter string="Receipt: not received" name="ms_receipt_pending"
+                        domain="[('delivery_status', '=', 'pending')]"/>
+                <filter string="Receipt: partially received" name="ms_receipt_partial"
+                        domain="[('delivery_status', 'in', ('started', 'partial'))]"/>
+                <filter string="Receipt: fully received" name="ms_receipt_full"
+                        domain="[('delivery_status', '=', 'full')]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

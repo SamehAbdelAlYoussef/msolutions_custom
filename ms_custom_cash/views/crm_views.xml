@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_crm_stage_form_ms" model="ir.ui.view">
+        <field name="name">crm.stage.form.ms.custom.cash</field>
+        <field name="model">crm.stage</field>
+        <field name="inherit_id" ref="crm.crm_stage_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='name']" position="after">
+                <field name="ms_requires_received"/>
+                <field name="ms_requires_survey"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_crm_lead_form_ms" model="ir.ui.view">
+        <field name="name">crm.lead.form.ms.custom.cash</field>
+        <field name="model">crm.lead</field>
+        <field name="inherit_id" ref="crm.crm_lead_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="inside">
+                <group string="Cash requirements">
+                    <field name="ms_channel"/>
+                    <field name="ms_received"/>
+                    <field name="ms_survey_file" filename="ms_survey_filename"/>
+                    <field name="ms_survey_filename" invisible="1"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_ms_meta_leads" model="ir.actions.act_window">
+        <field name="name">Meta dashboard</field>
+        <field name="res_model">crm.lead</field>
+        <field name="view_mode">pivot,graph,list,form</field>
+        <field name="domain">[('ms_channel', 'in', ('meta', 'whatsapp'))]</field>
+        <field name="context">{'pivot_row_groupby': ['ms_channel', 'campaign_id']}</field>
+    </record>
+</odoo>
