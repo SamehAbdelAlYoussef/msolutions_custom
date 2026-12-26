@@ -1,0 +1,20 @@
+{
+    'name': 'MS HR - miniCASH',
+    'summary': 'miniCASH specific HR data: shifts, leave policy and accruals, official holidays, sanctions list',
+    'version': '19.0.1.0.0',
+    'category': 'Human Resources/Attendances',
+    'author': 'Msolutions',
+    'license': 'LGPL-3',
+    'depends': ['ms_hr'],
+    'data': [
+        'data/company_data.xml',
+        'data/resource_calendar_data.xml',
+        'data/hr_leave_type_data.xml',
+        'data/hr_leave_accrual_data.xml',
+        'data/resource_leave_holidays_data.xml',
+        'data/ms_hr_violation_data.xml',
+    ],
+    'installable': True,
+    'application': False,
+    'auto_install': False,
+}

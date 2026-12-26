@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Official holidays with fixed Gregorian dates for 2027. Hijri holidays (Eid, Hijri New Year, Prophet's birthday)
+     and Sham El-Nessim change every year: HR adds them each year from the government decree. -->
+<odoo noupdate="1">
+    <record id="holiday_2027_christmas" model="resource.calendar.leaves">
+        <field name="name">Christmas Day</field>
+        <field name="date_from">2027-01-07 00:00:00</field>
+        <field name="date_to">2027-01-07 23:59:59</field>
+    </record>
+    <record id="holiday_2027_police" model="resource.calendar.leaves">
+        <field name="name">25 January Revolution and Police Day</field>
+        <field name="date_from">2027-01-25 00:00:00</field>
+        <field name="date_to">2027-01-25 23:59:59</field>
+    </record>
+    <record id="holiday_2027_sinai" model="resource.calendar.leaves">
+        <field name="name">Sinai Liberation Day</field>
+        <field name="date_from">2027-04-25 00:00:00</field>
+        <field name="date_to">2027-04-25 23:59:59</field>
+    </record>
+    <record id="holiday_2027_labour" model="resource.calendar.leaves">
+        <field name="name">Labour Day</field>
+        <field name="date_from">2027-05-01 00:00:00</field>
+        <field name="date_to">2027-05-01 23:59:59</field>
+    </record>
+    <record id="holiday_2027_june30" model="resource.calendar.leaves">
+        <field name="name">30 June Revolution</field>
+        <field name="date_from">2027-06-30 00:00:00</field>
+        <field name="date_to">2027-06-30 23:59:59</field>
+    </record>
+    <record id="holiday_2027_july23" model="resource.calendar.leaves">
+        <field name="name">23 July Revolution</field>
+        <field name="date_from">2027-07-23 00:00:00</field>
+        <field name="date_to">2027-07-23 23:59:59</field>
+    </record>
+    <record id="holiday_2027_armed" model="resource.calendar.leaves">
+        <field name="name">Armed Forces Day</field>
+        <field name="date_from">2027-10-06 00:00:00</field>
+        <field name="date_to">2027-10-06 23:59:59</field>
+    </record>
+</odoo>

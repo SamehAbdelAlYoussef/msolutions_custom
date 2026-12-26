@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="payroll.hr_payslip_run_action" model="ir.actions.act_window">
+        <field name="name">Pay Runs</field>
+    </record>
+    <record id="payroll.hr_payslip_run_menu" model="ir.ui.menu">
+        <field name="name">Pay Runs</field>
+    </record>
+</odoo>

@@ -1,0 +1,1043 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_hr_minicash
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 15:29+0000\n"
+"PO-Revision-Date: 2026-12-26 15:29+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_july23
+msgid "23 July Revolution"
+msgstr "ثورة 23 يوليو"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_police
+msgid "25 January Revolution and Police Day"
+msgstr "ثورة 25 يناير وعيد الشرطة"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_june30
+msgid "30 June Revolution"
+msgstr "ثورة 30 يونيو"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w4
+msgid "Absence from work without permission or accepted excuse"
+msgstr "الغياب عن العمل بدون إذن أو عذر مقبول"
+
+#. module: ms_hr_minicash
+#: model:ir.model,name:ms_hr_minicash.model_hr_leave_accrual_plan
+msgid "Accrual Plan"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_annual_casual
+msgid "Annual Leave - Casual"
+msgstr "إجازة سنوية - عارضة"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_annual_regular
+msgid "Annual Leave - Regular"
+msgstr "إجازة سنوية - اعتيادي"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.accrual.plan,name:ms_hr_minicash.accrual_plan_annual_casual
+msgid "Annual Leave Accrual - Casual"
+msgstr "استحقاق الإجازة السنوية - عارضة"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.accrual.plan,name:ms_hr_minicash.accrual_plan_annual_regular
+msgid "Annual Leave Accrual - Regular"
+msgstr "استحقاق الإجازة السنوية - اعتيادي"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_armed
+msgid "Armed Forces Day"
+msgstr "عيد القوات المسلحة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b6
+msgid "Assaulting superiors"
+msgstr "الاعتداء علي الرؤساء"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_bereavement
+msgid "Bereavement Leave (3 consecutive days)"
+msgstr "إجازة وفاة قريب (3 أيام متصلة)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b2
+msgid "Breaching order or public morals while at work"
+msgstr "الإخلال بالنظام أو الآداب العامة أثناء التواجد بالعمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j13
+msgid "Bringing in alcoholic beverages or any legally unauthorized items"
+msgstr "إدخال مشروبات روحية أو أية أشياء غير مصرح بها قانوناً"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j12
+msgid ""
+"Bringing in publications or printouts and distributing them without "
+"management approval whatever their type"
+msgstr "إدخال منشورات أو مطبوعات وتوزيعها بدون إذن من الإدارة أياً كان نوعها"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j16
+msgid "Carelessness in using work tools or wasting them"
+msgstr "عدم الحرص في إستعمال أدوات العمل أو الإسراف في إستهلاكها"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_christmas
+msgid "Christmas Day"
+msgstr "عيد الميلاد المجيد"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w1
+msgid ""
+"Delay in attendance 15-30 minutes without permission or accepted excuse"
+msgstr "التأخير عن مواعيد الحضور من 15 - 30 دقيقة بدون إذن أو عذر مقبول"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w2
+msgid ""
+"Delay in attendance more than 30 up to 60 minutes without permission or "
+"accepted excuse"
+msgstr ""
+"التأخير عن مواعيد الحضور لمدة أكثر من 30 دقيقة إلى 60 دقيقة دون إذن أو عذر "
+"مقبول"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w3
+msgid ""
+"Delay in attendance more than 60 minutes without permission or accepted "
+"excuse"
+msgstr "التأخير عن مواعيد الحضور لمدة أكثر من 60 دقيقة دون إذن أو عذر مقبول"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e3_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j3_l4
+msgid "Demotion by one grade"
+msgstr "إنزال درجة وظيفية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j10_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j12_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j33_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j34_l4
+msgid "Demotion to next lower grade without reducing pay"
+msgstr ""
+"خفض الوظيفة إلى الدرجة الأدنى مباشرة دون الإخلال بقيمة الأجر الذي كان "
+"يتقاضاه"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j19_l3
+msgid "Demotion without reducing pay"
+msgstr "خفض الوظيفة دون الإخلال بقيمة الأجر"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b6_l2
+msgid "Deprivation of annual increment"
+msgstr "الحرمان من العلاوة السنوية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e7_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j7_l4
+msgid "Deprivation of half annual increment"
+msgstr "الحرمان من نصف العلاوة السنوية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b1_l2
+msgid "Deprivation of half increment"
+msgstr "الحرمان من نصف العلاوة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j27_l4
+msgid "Deprivation of half of the annual increment"
+msgstr "حرمان من نصف العلاوة السنوية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j34
+msgid ""
+"Direct managers failing to report violations in the workplace or not knowing"
+" about team members violations of company policies"
+msgstr ""
+"عدم قيام الرؤساء المباشرين بالإبلاغ عن المخالفات التي تقع في أماكن العمل "
+"والتي تصل إلي علمهم أو عدم معرفتهم بمخالفة أحد أفراد فرق العمل لسياسات "
+"ولوائح الشركة (نتيجة سوء المتابعة أو قلة التنظيم)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j28
+msgid "Disclosing confidential matters learned by virtue of the position"
+msgstr ""
+"إفشاء الموظف للأمور التي يطلع عليها بحكم وظيفته إذا كانت سرية بطبيعتها أو "
+"بموجب تعليمات تقضي بذلك"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b11_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b1_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b3_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b4_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b5_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b6_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b7_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b8_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j10_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j12_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j13_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j18_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j19_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j21_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j22_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j24_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j25_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j26_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j28_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j29_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j31_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j35_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j36_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j37_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w8_l3
+msgid "Dismissal after investigation"
+msgstr "الفصل بعد التحقيق"
+
+#. module: ms_hr_minicash
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_hr_leave_accrual_plan__display_name
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar__display_name
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar_leaves__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e3
+msgid "Eating smelly food inside the branch"
+msgstr "أكل ماكولات ذات رائحة داخل الفرع"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b8
+msgid ""
+"Employee being drunk or under the influence of drugs during work or "
+"committing indecent acts"
+msgstr ""
+"وجود العامل أثناء العمل في حالة سكر أو تحت تأثير مخدر أو ارتكابه أفعال مخلة "
+"بالآداب"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b7
+msgid "Employee breaching elegance or job dignity in the workplace"
+msgstr "خروج العامل علي مقتضي اللياقة أو كرامة الوظيفة في مكان العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j38
+msgid "Employee doing work outside his scope without assignment"
+msgstr "قيام العامل بعمل ليس من اختصاصه دون تكليف"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j22
+msgid ""
+"Employee refusing the assigned work without justification provided it does "
+"not substantially differ from his original work"
+msgstr ""
+"رفض الموظف بدون مبرر العمل الموكل إليه بشرط ألا يختلف اختلافا جوهرياً في "
+"عمله الأصلي"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b1
+msgid ""
+"Employee saying something inconsistent with respect for others religion or "
+"belief during work"
+msgstr ""
+"تفوه العامل بما لايتفق والاحترام الواجب لدين أو عقيدة الآخرين أثناء العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j35
+msgid ""
+"Employee violating occupational safety and health rules and instructions"
+msgstr ""
+"مخالفة الموظف لأحكام وتعليمات السلامة والصحة المهنية وكافة القرارات "
+"والتعليمات التي تصدرها الشركة في هذا الشأن"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j29
+msgid ""
+"Engaging in an activity similar to the company activity or having an "
+"interest related to the job duties unless authorized"
+msgstr ""
+"مزاولة نشاط مماثل لنشاط الشركة أو أن يكون للموظف أية مصلحة به تتعلق بأعمال "
+"وظيفته ما لم يكن مصرح له بذلك"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b9
+msgid "Feigning illness or intentionally injuring oneself to obtain leave"
+msgstr "التمارض أو افتعال إصابة فيه أو جرح بقصد الحصول علي إجازة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b10_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b2_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b4_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b5_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b6_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b7_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b9_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e2_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e3_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e4_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e5_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j11_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j13_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j16_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j18_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j19_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j21_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j22_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j27_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j29_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j2_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j30_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j31_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j32_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j34_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j38_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j3_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j4_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j5_l4
+msgid "Five days"
+msgstr "خمسة أيام"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j24_l1
+msgid "Five days + repair cost and restoring the item"
+msgstr "خمسة أيام مع تحميله قيمة الإصلاح بعودة الشيء لأصله"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b10_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b5_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e7_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j10_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j11_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j16_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j17_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j18_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j20_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j21_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j27_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j32_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j7_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w7_l4
+msgid "Four days"
+msgstr "أربعة أيام"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e8
+msgid "Giving the customer a discount higher than agreed"
+msgstr "إعطاء العميل نسبة خصم أكبر من المتفق عليها"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j26
+msgid ""
+"Gross negligence in performing job duties causing serious damage or loss of "
+"life or damage to company property or entrusted property"
+msgstr ""
+"الإهمال الجسيم في أداء واجبات الوظيفة بما قد ينشأ عنه ضرر بليغ أو تلف "
+"للأرواح أو تلف في ممتلكات الشركة أو ما يكون مودعاً لديها لحساب عملائها أو "
+"أية خسائر مادية أو جسيمة"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_hajj
+msgid "Hajj Leave (once - one paid month)"
+msgstr "إجازة حج (مرة واحدة - شهر مدفوع)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e10_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e1_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e6_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e8_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e9_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j14_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j15_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j1_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j6_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j8_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j9_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w1_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w2_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w6_l1
+msgid "Half day"
+msgstr "نصف يوم"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w4_l2
+msgid "Half day + absence day"
+msgstr "نصف يوم + يوم الغياب"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j23_l2
+msgid "Half day + repair cost and restoring the item"
+msgstr "نصف يوم مع تحميله قيمة الإصلاح بعودة الشيء لأصله"
+
+#. module: ms_hr_minicash
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_hr_leave_accrual_plan__id
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar__id
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar_leaves__id
+msgid "ID"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b11
+msgid "Inciting an illegal strike or sit-in inside the workplace"
+msgstr "التحريض علي الإضراب غير المشروع عن العمل أو الاعتصام داخل مقر العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j21
+msgid "Inciting violation of work orders and instructions or their execution"
+msgstr "التحريض علي مخالفة الأوامر والتعليمات الخاصة بالعمل أو علي تنفيذها"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j30
+msgid ""
+"Keeping the original of any work document or removing it from designated "
+"files"
+msgstr ""
+"احتفاظ الموظف لنفسه بأصل أي مستند من مستندات العمل أو قيامه بنزع هذا الأصل "
+"من الملفات المخصصة"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_labour
+msgid "Labour Day"
+msgstr "عيد العمال"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w8
+msgid ""
+"Leaving the workplace or departing before the specified times without "
+"permission or accepted excuse"
+msgstr "ترك مكان العمل أو الانصراف قبل المواعيد المحددة دون إذن أو عذر مقبول"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j33
+msgid "Managers misusing their granted authority"
+msgstr "سوء استعمال الرؤساء السلطات المخولة لهم"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w7
+msgid "Manipulating the attendance or departure recording method or both"
+msgstr "التلاعب في طريقة إثبات الحضور أو الانصراف أو كلاهما"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_marriage
+msgid "Marriage Leave (6 consecutive days - once)"
+msgstr "إجازة زواج (6 أيام متصلة - مرة واحدة)"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_maternity
+msgid "Maternity Leave (after 10 months)"
+msgstr "إجازة وضع (بعد 10 أشهر)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j31
+msgid "Moving work-related documents outside the workplace without permission"
+msgstr "نقل الموظف مستندات تتعلق بالعمل خارج مقر العمل وبدون إذن"
+
+#. module: ms_hr_minicash
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_hr_leave_accrual_plan__name
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar__name
+msgid "Name"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j17
+msgid ""
+"Negligence in keeping books, files, records or work documents or not storing"
+" them in designated places after work"
+msgstr ""
+"الإهمال في مسك الدفاتر أو الملفات أو السجلات أو المستندات المستخدمة في العمل"
+" أو عدم حفظها في الأماكن المخصصة لها بعد انتهاء العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j24
+msgid ""
+"Negligence in maintaining machines, devices or tools, using them poorly, "
+"continuing to operate them despite a defect, or not reporting the defect"
+msgstr ""
+"الإهمال في صيانة الآلات أو الأجهزة أو الأدوات واستخدامها بشكل سئ أو "
+"الاستمرار في تشغيلها رغم وجود خلل بها وعدم التبليغ عن هذا الخلل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j19
+msgid ""
+"Negligence in protecting company funds or property or what is entrusted to "
+"it for its customers causing damage or loss"
+msgstr ""
+"الإهمال في المحافظة علي أموال أو ممتلكات الشركة أو ما يكون مودعاً لديها "
+"لحساب عملائها بما قد يعرضها للتلف أو الفقد مما يترتب عليه ضرر"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_newborn
+msgid "Newborn Leave (one day)"
+msgstr "إجازة مولود (يوم واحد)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e6
+msgid "No assistant salesperson with customers"
+msgstr "عدم وجود سيلز مساعد مع العملاء"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e2
+msgid "No branch music or playing external music"
+msgstr "عدم وجود الموسيقي الحاصة بالفرع أو تشغيل اي موسيقي خارجية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e10
+msgid ""
+"Not answering customers more than once or not returning the customer call "
+"when an excuse prevented answering"
+msgstr ""
+"عدم الرد علي العملاء أكثر من مره أو عدم الرجوع لمكالمة العميل في حالة حدوث "
+"ظرف ادي لعدم الرد"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j7
+msgid ""
+"Not dedicating work time to job duties such as reading newspapers or "
+"magazines or being outside the workplace without permission"
+msgstr ""
+"عدم تخصيص وقت العمل لأداء واجبات الوظيفة مثل قراءة الصحف أو المجلات أو "
+"الوجود في غير محل العمل بدون إذن"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j36
+msgid "Not delivering collected company money on time without justification"
+msgstr "عدم توريد النقود المحصلة لحساب الشركة في المواعيد المقررة بدون مبرر"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e5
+msgid "Not following up on the cleanliness of the customer office"
+msgstr "عدم متابعة نظافة المكتب المخصص بالعملاء"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e7
+msgid "Not following up with the customer for full payment"
+msgstr "عدم متابعة العميل للسداد الكامل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e4
+msgid "Not organizing products inside the branch"
+msgstr "عدم تنظيم المنتجات الموجودة داخل الفرع"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j6
+msgid ""
+"Not reporting a change of marital status or residence within one week of the"
+" change"
+msgstr ""
+"عدم الإخطار عن تغيير الحالة الاجتماعية ومحل الإقامة خلال أسبوع على الأكثر من"
+" تاريخ التغيير"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e1
+msgid ""
+"Not sending complete customer data to accounting (ID - address - or any "
+"other data)"
+msgstr ""
+"عدم أرسال بيانات العميل كاملة للحسابات (بطاقة - عنوان - أو أي بيانات أخري)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w5
+msgid ""
+"Not signing attendance or departure records or their equivalent without "
+"permission or accepted excuse"
+msgstr ""
+"عدم التوقيع في سجلات الحضور أو الانصراف أو ما يقوم مقامها بدون إذن أو عذر "
+"مقبول"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j2
+msgid "Not wearing the full work uniform if any"
+msgstr "عدم ارتداء اليونيفورم الخاص بالعمل بالكامل (إن وجد)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j1
+msgid "Not wearing the work badge when required"
+msgstr "عدم وضع الشارة الخاصة بالعمل \"متى وجدت\""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b2_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e10_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e1_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e2_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e4_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e5_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e6_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e7_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e8_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e9_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j14_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j15_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j17_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j1_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j20_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j2_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j4_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j5_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j6_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j7_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j8_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j9_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w1_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w2_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w5_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w6_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w7_l1
+msgid "One day"
+msgstr "يوم"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w4_l3
+msgid "One day + absence day"
+msgstr "يوم + يوم الغياب"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j23_l3
+msgid "One day + repair cost and restoring the item"
+msgstr "يوم مع تحميله قيمة الإصلاح بعودة الشيء لأصله"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b10
+msgid ""
+"Participating in or fabricating rumors in the company intentionally or "
+"unintentionally"
+msgstr "المشاركة أو إفتعال إشاعات بالشركة بقصد أو بدون قصد"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j27
+msgid ""
+"Performing work for others with or without pay during working hours without "
+"permission"
+msgstr "أداء أعمال للغير بأجر أو بغير أجر في أوقات العمل بدون إذن"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j38_l4
+msgid "Postpone increment due date"
+msgstr "تأجيل استحقاق العلاوة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j22_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j24_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j31_l2
+msgid "Postpone increment due date for 3 months"
+msgstr "تأجيل موعد استحقاق العلاوة لمدة 3 شهور"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b4_l2
+msgid "Postpone increment for 3 months"
+msgstr "تأجيل استحقاق العلاوة 3 شهور"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j33_l2
+msgid "Postpone promotion up to one year"
+msgstr "تأجيل الترقية عند استحقاقها لمدة لا تزيد عن سنة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w1_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w2_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w5_l1
+msgid "Quarter day"
+msgstr "ربع يوم"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w4_l1
+msgid "Quarter day + absence day"
+msgstr "ربع يوم + يوم الغياب"
+
+#. module: ms_hr_minicash
+#: model:ir.model.fields,field_description:ms_hr_minicash.field_resource_calendar_leaves__name
+msgid "Reason"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b3
+msgid ""
+"Receiving money or gifts for performing job duties or refraining from them"
+msgstr ""
+"الحصول على نقود أو هدايا بمناسبة قيامه بواجباته الوظيفية أو الامتناع عن "
+"القيام بها"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j8
+msgid "Receiving visitors who are not company employees"
+msgstr "إستقبال زائرين من غير العاملين بالشركة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j37
+msgid ""
+"Recording false facts in company books or papers or removing or deleting "
+"data to gain benefit for oneself or others"
+msgstr ""
+"إثبات العامل وقائع غير صحيحة أو مخالفة للحقيقة بدفاتر الشركة وأوراقها أو "
+"استبعاد أو حذف بيانات بقصد الحصول على فائدة لنفسه أو للغير"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j3
+msgid ""
+"Refusing inspection when entering or leaving the company when requested"
+msgstr "رفض التفتيش عند الدخول إلى الشركة أو عند الخروج متى طلب منه ذلك"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b4
+msgid ""
+"Refusing to attend or give statements in investigations or refusing to sign "
+"statements or not providing papers in the employee possession"
+msgstr ""
+"الامتناع عن الحضور أو رفض الإدلاء بالأقوال في التحقيقات أو رفض التوقيع علي "
+"الأقوال أو الامتناع عن تقديم الأوراق والمستندات التي تكون في حوزة العامل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j5
+msgid "Refusing to sign the medical examination when requested by management"
+msgstr "الامتناع عن توقيع الكشف الطبي عند طلب الإدارة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j11
+msgid "Removing or tearing work-related publications or printouts"
+msgstr "نزع أو تمزيق المنشورات أو المطبوعات المتعلقة بدواعي العمل"
+
+#. module: ms_hr_minicash
+#: model:ir.model,name:ms_hr_minicash.model_resource_calendar_leaves
+msgid "Resource Time Off Detail"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ir.model,name:ms_hr_minicash.model_resource_calendar
+msgid "Resource Working Time"
+msgstr ""
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j12_l2
+msgid "Salary reduction by one annual increment"
+msgstr "خفض الأجر بمقدار علاوة سنوية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j29_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j30_l4
+msgid "Salary reduction by one increment (A)"
+msgstr "تخفيض الأجر بمقدار علاوة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b4_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b6_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b7_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b9_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j18_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j19_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j31_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j33_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w8_l2
+msgid "Salary reduction by one increment (B)"
+msgstr "خفض الأجر بمقدار علاوة"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_sick
+msgid "Sick Leave"
+msgstr "إجازة مرضية"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar.leaves,name:ms_hr_minicash.holiday_2027_sinai
+msgid "Sinai Liberation Day"
+msgstr "عيد تحرير سيناء"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j14
+msgid "Sleeping during work"
+msgstr "النوم أثناء العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j15
+msgid "Smoking in the workplace"
+msgstr "التدخين في أماكن العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_w6
+msgid ""
+"Staying at the workplace after work ends or returning after working hours "
+"without permission or accepted excuse"
+msgstr ""
+"البقاء في مكان العمل بعد انتهائه أو العودة إليه بعد انتهاء مواعيد العمل دون "
+"إذن أو عذر مقبول"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_study
+msgid "Study Leave (after management approval)"
+msgstr "إجازة دراسية (بعد موافقة الإدارة)"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j25
+msgid ""
+"Tampering or intentionally committing any act that damages facilities, "
+"tools, devices or others or inciting it"
+msgstr ""
+"العبث أو ارتكاب أي فعل عن طريق العمد يترتب عليه إتلاف منشآت أو أدوات أو "
+"أجهزة أوغيرها أو التحريض علي ذلك"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j23
+msgid "Tampering with company work tools and devices in good faith"
+msgstr "العبث بأدوات وأجهزة العمل بالشركة بحسن نية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b10_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b1_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b2_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b5_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b7_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b9_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e10_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e1_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e2_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e3_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e4_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e5_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e9_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j11_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j12_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j13_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j14_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j15_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j16_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j17_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j1_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j20_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j22_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j2_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j30_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j32_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j34_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j38_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j3_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j4_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j5_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j9_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w5_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w6_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w7_l3
+msgid "Three days"
+msgstr "ثلاثة أيام"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w3_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w3_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w3_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w3_l4
+msgid "Treated as absent"
+msgstr "يعتبر الموظف غائباً"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_e9
+msgid ""
+"Trying to register an order created in another branch to give an extra "
+"discount or changing the customer name for the same reason"
+msgstr ""
+"محاولة تسجيل طلب (أوردر) تم إنشاءه في فرع اخر لإعطاء العميل خصماً إضافياً او"
+" تغيير اسم العميل لنفس السبب"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b10_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b2_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b9_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e10_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e1_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e2_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e3_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e4_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e5_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e6_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e7_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e8_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e9_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j11_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j14_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j15_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j16_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j17_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j1_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j20_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j21_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j27_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j2_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j30_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j32_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j34_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j38_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j3_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j4_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j5_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j6_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j7_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j8_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j9_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w2_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w5_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w6_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w7_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w8_l1
+msgid "Two days"
+msgstr "يومان"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w4_l4
+msgid "Two days + absence day"
+msgstr "يومان + يوم الغياب"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j23_l4
+msgid "Two days + repair cost and restoring the item"
+msgstr "يومان مع تحميله قيمة الإصلاح بعودة الشيء لأصله"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_umrah
+msgid "Umrah Leave (once - 15 days)"
+msgstr "إجازة عمرة (مرة واحدة - 15 يوم)"
+
+#. module: ms_hr_minicash
+#: model:hr.leave.type,name:ms_hr_minicash.leave_type_unpaid
+msgid "Unpaid Leave"
+msgstr "إجازة بدون أجر"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b11_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b11_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b11_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b1_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b3_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b3_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b3_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b8_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b8_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_b8_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j10_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j13_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j24_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j25_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j25_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j25_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j26_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j26_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j26_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j28_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j28_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j28_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j29_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j35_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j35_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j36_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j36_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j37_l2
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j37_l3
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j37_l4
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w8_l4
+msgid "Unreadable in the list copy - set by management"
+msgstr "غير مقروء في نسخة اللائحة - يُحدد من الإدارة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j9
+msgid "Using company telephones for personal purposes without permission"
+msgstr "إستعمال تليفونات الشركة لأغراض شخصية بدون إذن"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j18
+msgid ""
+"Using tools or other company-owned devices for private and personal purposes"
+msgstr ""
+"إستعمال الأدوات أو غيرها من الأجهزة المملوكة للشركة في أغراض خاصة وشخصية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_b5
+msgid ""
+"Verbal or gesture assault on colleagues or subordinates or causing "
+"disturbances in the workplace"
+msgstr ""
+"الاعتداء بالقول أو بالإشارة علي الزملاء أو المرؤوسين أو إحداث شغب بدائرة "
+"العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j20
+msgid ""
+"Violating or not executing orders or instructions issued by management or "
+"superiors related to work and its organization"
+msgstr ""
+"مخالفة أو عدم تنفيذ الأوامر أو التعليمات الصادرة من الإدارة أو الرؤساء و "
+"المتعلقة بالعمل وتنظيمه"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j4
+msgid "Violating the rules and instructions posted in the workplace"
+msgstr "مخالفة القواعد والتعليمات المعلقة في أماكن العمل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j32
+msgid "Violating the rules for using company transport"
+msgstr "مخالفة قواعد استخدام وحدات النقل بالشركة"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e6_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_e8_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j6_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j8_l1
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_w1_l1
+msgid "Warning"
+msgstr "إنذار"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j23_l1
+msgid "Warning + repair cost and restoring the item"
+msgstr "إنذار مع تحميله قيمة الإصلاح بعودة الشيء لأصله"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j35_l1
+msgid "Warning with dismissal"
+msgstr "إنذار بالفصل"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.type,name:ms_hr_minicash.vtype_j10
+msgid ""
+"Writing data or posting advertisements on walls or elsewhere without "
+"approval from management or HR"
+msgstr ""
+"كتابة بيانات أو لصق إعلانات على الجدران أو غيرها بدون إذن من الإدارة أو من "
+"إدارة الموارد البشرية"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j33_l1
+msgid "Written warning (penalty)"
+msgstr "إنذار كتابي"
+
+#. module: ms_hr_minicash
+#: model:ms.hr.violation.level,penalty:ms_hr_minicash.vtype_j36_l1
+msgid "Written warning with dismissal"
+msgstr "إنذار كتابي بالفصل"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar,name:ms_hr_minicash.cal_minicash_admin
+msgid "miniCASH - Administration (09:00 - 18:00, Friday off)"
+msgstr "miniCASH - الإدارة (09:00 - 18:00، الجمعة راحة)"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar,name:ms_hr_minicash.cal_minicash_show_1
+msgid "miniCASH - Showrooms Shift 1 (11:00 - 19:00)"
+msgstr "miniCASH - المعارض شيفت أول (11:00 - 19:00)"
+
+#. module: ms_hr_minicash
+#: model:resource.calendar,name:ms_hr_minicash.cal_minicash_show_2
+msgid "miniCASH - Showrooms Shift 2 (15:00 - 23:00)"
+msgstr "miniCASH - المعارض شيفت ثاني (15:00 - 23:00)"

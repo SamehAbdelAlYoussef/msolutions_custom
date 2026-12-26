@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_ms_hr_violation_type_hr,ms.hr.violation.type hr,model_ms_hr_violation_type,hr.group_hr_user,1,1,1,1
+access_ms_hr_violation_type_user,ms.hr.violation.type user,model_ms_hr_violation_type,base.group_user,1,0,0,0
+access_ms_hr_violation_level_hr,ms.hr.violation.level hr,model_ms_hr_violation_level,hr.group_hr_user,1,1,1,1
+access_ms_hr_violation_level_user,ms.hr.violation.level user,model_ms_hr_violation_level,base.group_user,1,0,0,0
+access_ms_hr_violation_hr,ms.hr.violation hr,model_ms_hr_violation,hr.group_hr_user,1,1,1,1

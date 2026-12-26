@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_ms_hr_violation_list" model="ir.ui.view">
+        <field name="name">ms.hr.violation.list</field>
+        <field name="model">ms.hr.violation</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="date"/>
+                <field name="employee_id"/>
+                <field name="type_id"/>
+                <field name="occurrence"/>
+                <field name="applied_penalty"/>
+                <field name="applied_days"/>
+                <field name="applied_amount"/>
+                <field name="state" widget="badge"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_ms_hr_violation_form" model="ir.ui.view">
+        <field name="name">ms.hr.violation.form</field>
+        <field name="model">ms.hr.violation</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_confirm" string="Sign Penalty" type="object" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_cancel" string="Cancel" type="object" invisible="state == 'cancelled'"/>
+                    <button name="action_reset_draft" string="Reset to Draft" type="object" invisible="state != 'cancelled'"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,confirmed"/>
+                </header>
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="employee_id"/>
+                            <field name="type_id"/>
+                            <field name="date"/>
+                            <field name="investigation_done"/>
+                            <field name="investigation_date"/>
+                        </group>
+                        <group string="Penalty">
+                            <field name="occurrence"/>
+                            <field name="preview_penalty" invisible="state != 'draft'"/>
+                            <field name="preview_days" invisible="state != 'draft'"/>
+                            <field name="needs_hr_decision" invisible="not needs_hr_decision"/>
+                            <field name="applied_penalty"/>
+                            <field name="applied_days"/>
+                            <field name="applied_amount"/>
+                            <field name="notice_date"/>
+                        </group>
+                    </group>
+                    <field name="description" placeholder="Violation facts..."/>
+                </sheet>
+                <chatter/>
+            </form>
+        </field>
+    </record>
+    <record id="view_ms_hr_violation_search" model="ir.ui.view">
+        <field name="name">ms.hr.violation.search</field>
+        <field name="model">ms.hr.violation</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="employee_id"/>
+                <field name="type_id"/>
+                <filter string="Signed" name="confirmed" domain="[('state','=','confirmed')]"/>
+                <filter string="Draft" name="draft" domain="[('state','=','draft')]"/>
+                <group>
+                    <filter string="Employee" name="group_employee" context="{'group_by':'employee_id'}"/>
+                    <filter string="Violation" name="group_type" context="{'group_by':'type_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+    <record id="action_ms_hr_violation" model="ir.actions.act_window">
+        <field name="name">Violations and Sanctions</field>
+        <field name="res_model">ms.hr.violation</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="view_ms_hr_violation_search"/>
+    </record>
+    <record id="view_ms_hr_violation_type_list" model="ir.ui.view">
+        <field name="name">ms.hr.violation.type.list</field>
+        <field name="model">ms.hr.violation.type</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="code"/>
+                <field name="name"/>
+                <field name="category"/>
+            </list>
+        </field>
+    </record>
+    <record id="view_ms_hr_violation_type_form" model="ir.ui.view">
+        <field name="name">ms.hr.violation.type.form</field>
+        <field name="model">ms.hr.violation.type</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="code"/>
+                        <field name="name"/>
+                        <field name="category"/>
+                    </group>
+                    <field name="level_ids">
+                        <list editable="bottom">
+                            <field name="level"/>
+                            <field name="penalty"/>
+                            <field name="days"/>
+                            <field name="is_warning"/>
+                            <field name="needs_review"/>
+                        </list>
+                    </field>
+                </sheet>
+            </form>
+        </field>
+    </record>
+    <record id="action_ms_hr_violation_type" model="ir.actions.act_window">
+        <field name="name">Violation Types</field>
+        <field name="res_model">ms.hr.violation.type</field>
+        <field name="view_mode">list,form</field>
+    </record>
+    <menuitem id="menu_ms_hr_sanctions" name="Sanctions" parent="hr.menu_hr_root" sequence="90"/>
+    <menuitem id="menu_ms_hr_violations" name="Violations and Sanctions" parent="menu_ms_hr_sanctions" action="action_ms_hr_violation" sequence="10"/>
+    <menuitem id="menu_ms_hr_violation_types" name="Violation Types" parent="menu_ms_hr_sanctions" action="action_ms_hr_violation_type" sequence="20"/>
+</odoo>

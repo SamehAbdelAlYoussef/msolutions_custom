@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_payslip_run_view_form_ms" model="ir.ui.view">
+        <field name="name">hr.payslip.run.form.ms</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header/button[@name='close_payslip_run']" position="attributes">
+                <attribute name="invisible">1</attribute>
+            </xpath>
+            <xpath expr="//button[@name='draft_payslip_run']" position="before">
+                <button name="action_generate_payslips" string="Generate for All Employees" type="object"
+                        invisible="state != 'draft'" class="btn-primary"/>
+                <button name="action_compute_all" string="Compute" type="object"
+                        invisible="state not in ('draft', 'ready')"/>
+                <button name="action_validate" string="Validate" type="object"
+                        invisible="state != 'ready'" class="btn-primary"/>
+                <button name="action_mark_paid" string="Pay" type="object"
+                        invisible="state != 'close'" class="btn-primary"/>
+                <button name="action_unpaid" string="Mark as Unpaid" type="object"
+                        invisible="state != 'paid'"/>
+            </xpath>
+            <xpath expr="//button[@name='draft_payslip_run']" position="attributes">
+                <attribute name="invisible">state != 'close'</attribute>
+            </xpath>
+            <xpath expr="//button[@name='draft_payslip_run']" position="after">
+                <button name="action_cancel_run" string="Cancel" type="object"
+                        invisible="state not in ('draft', 'ready', 'close')"/>
+            </xpath>
+            <xpath expr="//field[@name='state']" position="attributes">
+                <attribute name="statusbar_visible">draft,ready,close,paid</attribute>
+            </xpath>
+            <xpath expr="//group[@name='other']" position="inside">
+                <field name="currency_id" invisible="1"/>
+                <field name="total_gross"/>
+                <field name="total_deductions"/>
+                <field name="total_net"/>
+                <field name="payslip_count"/>
+                <field name="pending_count"/>
+            </xpath>
+        </field>
+    </record>
+    <record id="hr_payslip_run_view_tree_ms" model="ir.ui.view">
+        <field name="name">hr.payslip.run.list.ms</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='state']" position="before">
+                <field name="payslip_count"/>
+                <field name="total_gross"/>
+                <field name="total_net" decoration-bf="1"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

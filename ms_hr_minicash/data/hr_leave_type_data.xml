@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Annual leave: 15 regular + 6 casual per year, accrued monthly after 6 months (see accrual plans) -->
+    <record id="leave_type_annual_regular" model="hr.leave.type">
+        <field name="name">Annual Leave - Regular</field>
+        <field name="requires_allocation">True</field>
+        <field name="allocation_validation_type">hr</field>
+        <field name="leave_validation_type">manager</field>
+        <field name="ms_requires_notice" eval="True"/>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_annual_casual" model="hr.leave.type">
+        <field name="name">Annual Leave - Casual</field>
+        <field name="requires_allocation">True</field>
+        <field name="allocation_validation_type">hr</field>
+        <field name="leave_validation_type">manager</field>
+        <field name="ms_requires_notice" eval="True"/>
+        <field name="time_type">leave</field>
+    </record>
+    <!-- Sick leave: the list gives no day count, so no balance is enforced -->
+    <record id="leave_type_sick" model="hr.leave.type">
+        <field name="name">Sick Leave</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+    </record>
+    <!-- Once in service: allocate once per employee by HR -->
+    <record id="leave_type_hajj" model="hr.leave.type">
+        <field name="name">Hajj Leave (once - one paid month)</field>
+        <field name="requires_allocation">True</field>
+        <field name="allocation_validation_type">hr</field>
+        <field name="leave_validation_type">manager</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_umrah" model="hr.leave.type">
+        <field name="name">Umrah Leave (once - 15 days)</field>
+        <field name="requires_allocation">True</field>
+        <field name="allocation_validation_type">hr</field>
+        <field name="leave_validation_type">manager</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_marriage" model="hr.leave.type">
+        <field name="name">Marriage Leave (6 consecutive days - once)</field>
+        <field name="requires_allocation">True</field>
+        <field name="allocation_validation_type">hr</field>
+        <field name="leave_validation_type">manager</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_bereavement" model="hr.leave.type">
+        <field name="name">Bereavement Leave (3 consecutive days)</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_newborn" model="hr.leave.type">
+        <field name="name">Newborn Leave (one day)</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_maternity" model="hr.leave.type">
+        <field name="name">Maternity Leave (after 10 months)</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_study" model="hr.leave.type">
+        <field name="name">Study Leave (after management approval)</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+    </record>
+    <record id="leave_type_unpaid" model="hr.leave.type">
+        <field name="name">Unpaid Leave</field>
+        <field name="requires_allocation">False</field>
+        <field name="leave_validation_type">hr</field>
+        <field name="time_type">leave</field>
+        <field name="unpaid" eval="True"/>
+    </record>
+</odoo>

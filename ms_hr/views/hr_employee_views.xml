@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_employee_form_ms_hr" model="ir.ui.view">
+        <field name="name">hr.employee.form.ms.hr</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Wage and Sanctions" name="ms_hr">
+                    <group>
+                        <group string="Wage">
+                            <field name="ms_join_date"/>
+                            <field name="ms_basic_wage"/>
+                            <field name="ms_daily_wage"/>
+                            <field name="ms_hourly_wage"/>
+                        </group>
+                    </group>
+                    <field name="ms_violation_ids" readonly="1">
+                        <list>
+                            <field name="date"/>
+                            <field name="type_id"/>
+                            <field name="occurrence"/>
+                            <field name="applied_penalty"/>
+                            <field name="applied_days"/>
+                            <field name="applied_amount"/>
+                            <field name="state"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>

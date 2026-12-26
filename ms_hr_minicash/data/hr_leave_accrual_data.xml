@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Accrual starts after 6 months of service: 1.25 day/month regular, 0.5 day/month casual -->
+    <record id="accrual_plan_annual_regular" model="hr.leave.accrual.plan">
+        <field name="name">Annual Leave Accrual - Regular</field>
+        <field name="time_off_type_id" ref="leave_type_annual_regular"/>
+        <field name="accrued_gain_time">end</field>
+        <field name="can_be_carryover" eval="False"/>
+    </record>
+    <record id="accrual_level_annual_regular" model="hr.leave.accrual.level">
+        <field name="accrual_plan_id" ref="accrual_plan_annual_regular"/>
+        <field name="sequence">1</field>
+        <field name="start_count">6</field>
+        <field name="milestone_date">after</field>
+        <field name="start_type">month</field>
+        <field name="frequency">monthly</field>
+        <field name="added_value">1.25</field>
+        <field name="added_value_type">day</field>
+    </record>
+    <record id="accrual_plan_annual_casual" model="hr.leave.accrual.plan">
+        <field name="name">Annual Leave Accrual - Casual</field>
+        <field name="time_off_type_id" ref="leave_type_annual_casual"/>
+        <field name="accrued_gain_time">end</field>
+        <field name="can_be_carryover" eval="False"/>
+    </record>
+    <record id="accrual_level_annual_casual" model="hr.leave.accrual.level">
+        <field name="accrual_plan_id" ref="accrual_plan_annual_casual"/>
+        <field name="sequence">1</field>
+        <field name="start_count">6</field>
+        <field name="milestone_date">after</field>
+        <field name="start_type">month</field>
+        <field name="frequency">monthly</field>
+        <field name="added_value">0.5</field>
+        <field name="added_value_type">day</field>
+    </record>
+</odoo>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- miniCASH overtime rules from the VACATIONS & WORKING HOURS list -->
+<odoo noupdate="1">
+    <record id="base.main_company" model="res.company">
+        <field name="ms_ot_day_rate">1.35</field>
+        <field name="ms_ot_night_rate">1.70</field>
+        <field name="ms_rest_day_rate">2.0</field>
+        <field name="ms_holiday_rate">3.0</field>
+    </record>
+</odoo>

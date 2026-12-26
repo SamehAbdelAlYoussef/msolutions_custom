@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="ms_cat_basic" model="hr.salary.rule.category"><field name="name">Basic</field><field name="code">BASIC</field></record>
+    <record id="ms_cat_ot" model="hr.salary.rule.category"><field name="name">Overtime</field><field name="code">OT</field></record>
+    <record id="ms_cat_ded" model="hr.salary.rule.category"><field name="name">Deduction</field><field name="code">DED</field></record>
+    <record id="ms_cat_net" model="hr.salary.rule.category"><field name="name">Net</field><field name="code">NET</field></record>
+
+    <record id="ms_rule_basic" model="hr.salary.rule">
+        <field name="name">Basic</field><field name="code">BASIC</field><field name="sequence">1</field>
+        <field name="category_id" ref="ms_cat_basic"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = contract.wage</field>
+    </record>
+    <record id="ms_rule_ot" model="hr.salary.rule">
+        <field name="name">Overtime</field><field name="code">MS_OT</field><field name="sequence">10</field>
+        <field name="category_id" ref="ms_cat_ot"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = inputs.MS_OT.amount if inputs.MS_OT else 0.0</field>
+    </record>
+    <record id="ms_rule_sanc" model="hr.salary.rule">
+        <field name="name">Sanctions deduction</field><field name="code">MS_SANC</field><field name="sequence">20</field>
+        <field name="category_id" ref="ms_cat_ded"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -(inputs.MS_SANC.amount if inputs.MS_SANC else 0.0)</field>
+    </record>
+    <record id="ms_rule_unpaid" model="hr.salary.rule">
+        <field name="name">Unpaid leave deduction</field><field name="code">MS_UNPAID</field><field name="sequence">21</field>
+        <field name="category_id" ref="ms_cat_ded"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = -(inputs.MS_UNPAID.amount if inputs.MS_UNPAID else 0.0)</field>
+    </record>
+    <record id="ms_rule_gross" model="hr.salary.rule">
+        <field name="name">Gross</field><field name="code">GROSS</field><field name="sequence">50</field>
+        <field name="category_id" ref="ms_cat_net"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = BASIC + MS_OT</field>
+    </record>
+    <record id="ms_rule_net" model="hr.salary.rule">
+        <field name="name">Net Salary</field><field name="code">NET</field><field name="sequence">100</field>
+        <field name="category_id" ref="ms_cat_net"/><field name="amount_select">code</field>
+        <field name="amount_python_compute">result = GROSS + MS_SANC + MS_UNPAID</field>
+    </record>
+
+    <record id="ms_hr_struct_regular" model="hr.payroll.structure">
+        <field name="name">Monthly Salary - MS</field>
+        <field name="code">MS_MONTHLY</field>
+        <field name="rule_ids" eval="[(6,0,[ref('ms_rule_basic'),ref('ms_rule_ot'),ref('ms_rule_sanc'),ref('ms_rule_unpaid'),ref('ms_rule_gross'),ref('ms_rule_net')])]"/>
+    </record>
+</odoo>

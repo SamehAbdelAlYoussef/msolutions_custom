@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Explicit attendance lines (5,0,0 clears Odoo's default Mon-Fri 8h lines). Admin rest day = Friday. -->
+    <record id="cal_minicash_admin" model="resource.calendar">
+        <field name="name">miniCASH - Administration (09:00 - 18:00, Friday off)</field>
+        <field name="tz">Africa/Cairo</field>
+        <field name="hours_per_day">9</field>
+        <field name="attendance_ids" eval="[(5,0,0), (0,0,{'name': 'admin 5', 'dayofweek': '5', 'hour_from': 9, 'hour_to': 18}), (0,0,{'name': 'admin 6', 'dayofweek': '6', 'hour_from': 9, 'hour_to': 18}), (0,0,{'name': 'admin 0', 'dayofweek': '0', 'hour_from': 9, 'hour_to': 18}), (0,0,{'name': 'admin 1', 'dayofweek': '1', 'hour_from': 9, 'hour_to': 18}), (0,0,{'name': 'admin 2', 'dayofweek': '2', 'hour_from': 9, 'hour_to': 18}), (0,0,{'name': 'admin 3', 'dayofweek': '3', 'hour_from': 9, 'hour_to': 18})]"/>
+    </record>
+    <record id="cal_minicash_show_1" model="resource.calendar">
+        <field name="name">miniCASH - Showrooms Shift 1 (11:00 - 19:00)</field>
+        <field name="tz">Africa/Cairo</field>
+        <field name="hours_per_day">8</field>
+        <field name="attendance_ids" eval="[(5,0,0), (0,0,{'name': 'show1 0', 'dayofweek': '0', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 1', 'dayofweek': '1', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 2', 'dayofweek': '2', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 3', 'dayofweek': '3', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 4', 'dayofweek': '4', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 5', 'dayofweek': '5', 'hour_from': 11, 'hour_to': 19}), (0,0,{'name': 'show1 6', 'dayofweek': '6', 'hour_from': 11, 'hour_to': 19})]"/>
+    </record>
+    <record id="cal_minicash_show_2" model="resource.calendar">
+        <field name="name">miniCASH - Showrooms Shift 2 (15:00 - 23:00)</field>
+        <field name="tz">Africa/Cairo</field>
+        <field name="hours_per_day">8</field>
+        <field name="attendance_ids" eval="[(5,0,0), (0,0,{'name': 'show2 0', 'dayofweek': '0', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 1', 'dayofweek': '1', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 2', 'dayofweek': '2', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 3', 'dayofweek': '3', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 4', 'dayofweek': '4', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 5', 'dayofweek': '5', 'hour_from': 15, 'hour_to': 23}), (0,0,{'name': 'show2 6', 'dayofweek': '6', 'hour_from': 15, 'hour_to': 23})]"/>
+    </record>
+</odoo>

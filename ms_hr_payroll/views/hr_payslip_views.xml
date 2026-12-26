@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_payslip_view_form_ms" model="ir.ui.view">
+        <field name="name">hr.payslip.form.ms</field>
+        <field name="model">hr.payslip</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_payslip_paid" string="Mark as Paid" type="object"
+                        invisible="state != 'done' or paid"/>
+            </xpath>
+            <xpath expr="//field[@name='paid']" position="after">
+                <field name="paid_date" invisible="not paid"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

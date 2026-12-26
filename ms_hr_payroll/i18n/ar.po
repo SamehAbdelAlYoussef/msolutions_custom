@@ -1,0 +1,348 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ms_hr_payroll
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 16:45+0000\n"
+"PO-Revision-Date: 2026-12-26 16:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/res_company.py:0
+msgid "%d of the next month"
+msgstr "%d من الشهر التالي"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/res_company.py:0
+msgid "%d of the pay month"
+msgstr "%d من شهر المرتب"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "A paid pay run cannot be reset to draft."
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_basic
+#: model:hr.salary.rule.category,name:ms_hr_payroll.ms_cat_basic
+msgid "Basic"
+msgstr "الأساسي"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Cancel"
+msgstr "إلغاء"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields.selection,name:ms_hr_payroll.selection__hr_payslip_run__state__cancel
+msgid "Cancelled"
+msgstr "ملغي"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Cannot compute payslips of this pay run."
+msgstr "مش ممكن إعادة حساب كشوف المسير ده."
+
+#. module: ms_hr_payroll
+#: model:ir.model,name:ms_hr_payroll.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Compute"
+msgstr "حساب"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Compute the pay run before validating."
+msgstr "احسب كشوف المسير قبل الاعتماد."
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule.category,name:ms_hr_payroll.ms_cat_ded
+msgid "Deduction"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payroll_structure__display_name
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip__display_name
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__display_name
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_res_company__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields.selection,name:ms_hr_payroll.selection__hr_payslip_run__state__close
+msgid "Done"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields.selection,name:ms_hr_payroll.selection__hr_payslip_run__state__draft
+msgid "Draft"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Generate for All Employees"
+msgstr "توليد الكشوف لكل الموظفين"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Generate payslips before validating."
+msgstr "ولّد الكشوف قبل الاعتماد."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Generated %s payslip(s)."
+msgstr "تم توليد %s كشف مرتب."
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_gross
+msgid "Gross"
+msgstr "الإجمالي"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payroll_structure__id
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip__id
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__id
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_res_company__id
+msgid "ID"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,help:ms_hr_payroll.field_res_company__ms_payroll_closing_day
+msgid ""
+"Last day of the monthly payroll cycle. The cycle starts the day after the "
+"previous closing day and ends on the closing day."
+msgstr ""
+"آخر يوم في دورة الرواتب الشهرية. الدورة بتبدأ اليوم اللي بعد الإغلاق السابق "
+"وتنتهي يوم الإغلاق."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/res_company.py:0
+msgid "Last day of the pay month"
+msgstr "آخر يوم في شهر المرتب"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_view_form_ms
+msgid "Mark as Paid"
+msgstr "تسجيل الدفع"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Mark as Unpaid"
+msgstr "إلغاء الدفع"
+
+#. module: ms_hr_payroll
+#: model:hr.payroll.structure,name:ms_hr_payroll.ms_hr_struct_regular
+msgid "Monthly Salary - MS"
+msgstr "مرتب شهري - MS"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payroll_structure__name
+msgid "Name"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule.category,name:ms_hr_payroll.ms_cat_net
+msgid "Net"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_net
+msgid "Net Salary"
+msgstr "صافي المرتب"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Only open or closed pay runs can be cancelled."
+msgstr "المسيرات المفتوحة أو المعتمدة بس هي اللي تتلغي."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Only paid pay runs can be marked as unpaid."
+msgstr "المسيرات المدفوعة بس هي اللي يتلغى دفعها."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip.py:0
+msgid "Only validated payslips can be marked as paid."
+msgstr "الكشوف المعتمدة بس هي اللي تتحط مدفوعة."
+
+#. module: ms_hr_payroll
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_ot
+#: model:hr.salary.rule.category,name:ms_hr_payroll.ms_cat_ot
+msgid "Overtime"
+msgstr "الإضافي"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip.py:0
+msgid "Overtime (from attendance)"
+msgstr "الإضافي (من الحضور)"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields.selection,name:ms_hr_payroll.selection__hr_payslip_run__state__paid
+msgid "Paid"
+msgstr "مدفوع"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip__paid_date
+msgid "Paid on"
+msgstr "تاريخ الدفع"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Pay"
+msgstr "دفع"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Payroll Batch %s - %s"
+msgstr "مسير رواتب %s - %s"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.view_company_form_ms_hr_payroll
+msgid "Payroll Cycle"
+msgstr "سايكل الرواتب"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_res_company__ms_payroll_closing_day
+msgid "Payroll cycle closing day"
+msgstr "يوم إغلاق سايكل الرواتب"
+
+#. module: ms_hr_payroll
+#: model:ir.model,name:ms_hr_payroll.model_hr_payslip
+msgid "Payslip"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model,name:ms_hr_payroll.model_hr_payslip_run
+msgid "Payslip Batches"
+msgstr ""
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__payslip_count
+msgid "Payslips"
+msgstr "كشوف الرواتب"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Payslips can only be generated while the pay run is in draft."
+msgstr "الكشوف بتتولد بس والمسير في حالة مسودة أو جاهز."
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields.selection,name:ms_hr_payroll.selection__hr_payslip_run__state__ready
+msgid "Ready"
+msgstr "جاهز"
+
+#. module: ms_hr_payroll
+#: model:ir.model,name:ms_hr_payroll.model_hr_payroll_structure
+msgid "Salary Structure"
+msgstr ""
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip.py:0
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_sanc
+msgid "Sanctions deduction"
+msgstr "خصم الجزاءات"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Set the period first."
+msgstr "حدد الفترة الأول."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Skipped %s employee(s) without a contract/structure."
+msgstr "تم تخطي %s موظف بدون عقد أو هيكل مرتب."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Some payslips are not computed yet."
+msgstr "فيه كشوف لسه ما اتحسبتش."
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__state
+msgid "Status"
+msgstr ""
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip.py:0
+msgid "This payslip belongs to a closed batch."
+msgstr "الكشف ده تابع لمسير مغلق."
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__pending_count
+msgid "To Validate"
+msgstr "بانتظار الاعتماد"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__total_deductions
+msgid "Total Deductions"
+msgstr "إجمالي الخصومات"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__total_gross
+msgid "Total Gross"
+msgstr "إجمالي المستحقات"
+
+#. module: ms_hr_payroll
+#: model:ir.model.fields,field_description:ms_hr_payroll.field_hr_payslip_run__total_net
+msgid "Total Net"
+msgstr "صافي الإجمالي"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip.py:0
+#: model:hr.salary.rule,name:ms_hr_payroll.ms_rule_unpaid
+msgid "Unpaid leave deduction"
+msgstr "خصم الإجازة بدون أجر"
+
+#. module: ms_hr_payroll
+#: model_terms:ir.ui.view,arch_db:ms_hr_payroll.hr_payslip_run_view_form_ms
+msgid "Validate"
+msgstr "اعتماد"
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Validate all payslips before closing the pay run (%s pending)."
+msgstr "اعتمد كل الكشوف قبل إغلاق المسير (فاضل %s)."
+
+#. module: ms_hr_payroll
+#. odoo-python
+#: code:addons/ms_hr_payroll/models/hr_payslip_run.py:0
+msgid "Validate the pay run before paying."
+msgstr "اعتمد المسير قبل الدفع."

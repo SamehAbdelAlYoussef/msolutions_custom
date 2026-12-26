@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_ms_hr_payroll" model="ir.ui.view">
+        <field name="name">res.company.form.ms.hr.payroll</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="ms_hr.view_company_form_ms_hr"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='ms_hr_settings']/group" position="inside">
+                <group string="Payroll Cycle">
+                    <field name="ms_payroll_closing_day"/>
+                </group>
+            </xpath>
+        </field>
+    </record>
+</odoo>
